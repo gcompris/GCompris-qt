@@ -14,13 +14,14 @@
 .import core 1.0 as GCompris
 .import "../../core/core.js" as Core
 
-
 var items
 var mode
 
 // num[] will contain the random values
 var num = []
 var originalArrangement = []
+var sortMode
+var expectedArray
 
 // for random datasets, we have to dynamically generate values
 // items.levels should be treated as read only, thus we keep a local copy
@@ -49,7 +50,10 @@ function start(items_, mode_) {
     // For defined letters in ordering_alphabets datasets, parse the string
     if(mode === "alphabets") {
         for(var level_ind in levels) {
-            levels[level_ind].values = levels[level_ind].string.split("|")
+            // For default datasets, we use a pipe-separated string. For server-made datasets, we use a values list.
+            if(levels[level_ind].string) {
+                levels[level_ind].values = levels[level_ind].string.split("|")
+            }
         }
     }
 
@@ -82,7 +86,8 @@ function initLevel() {
         display_instruction = (levels[items.currentLevel].mode === 'ascending') ? numbers_asc : numbers_desc;
 
     items.instruction.text = display_instruction;
-    initGrids()
+    initGrids();
+    items.client.startTiming();
 }
 
 function initGrids() {
@@ -93,6 +98,7 @@ function initGrids() {
     for(var i = 0;i < num.length; i++) {
         items.originListModel.append({
             "elementValue" : num[i].toString(),
+            "displayValue" : mode === "numbers" ? Core.convertNumberToLocaleString(num[i], GCompris.ApplicationInfo.localeShort, 'f', -1) : num[i].toString(),
             "borderColor" : "#808080"
         })
     }
@@ -142,6 +148,7 @@ function generateNumbers() {
         num.reverse();
 
     originalArrangement = num.slice();
+
     num = Core.shuffle(num)
 }
 
@@ -184,6 +191,8 @@ function checkOrder() {
         items.bonus.good("lion")
     else
         items.bonus.bad("lion")
+
+    items.client.sendToServer(success)
 }
 
 function moveFromTargetList(from_, to_, n_) {
@@ -193,6 +202,7 @@ function moveFromTargetList(from_, to_, n_) {
 function dropElement(element_, fromListName_) {
     var modelObj = {
         "elementValue" : element_.elementValue,
+        "displayValue" : element_.displayValue,
         "borderColor" : "#808080"
     }
     if(fromListName_ === "target") {
