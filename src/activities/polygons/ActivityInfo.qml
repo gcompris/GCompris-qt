@@ -33,6 +33,6 @@ ActivityInfo {
     qsTr("Tab: select next point") + ("</li><li>") +
     qsTr("Delete: delete selected point") + ("</li></ul>")
   credit: ""
-  section: "discovery arts"
+  section: "math measures"
   createdInVersion: 270000
 }
