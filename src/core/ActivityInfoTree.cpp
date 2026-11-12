@@ -13,6 +13,7 @@
 
 #include <QDir>
 #include <QFile>
+#include <QSet>
 #include <QtDebug>
 #include <QQmlProperty>
 #include <QQmlComponent>

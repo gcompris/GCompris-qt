@@ -11,6 +11,7 @@
 #define ACTIVITYINFO_H
 
 #include <QObject>
+#include <QMap>
 #include <QString>
 #include <QStringList>
 #include <QQmlListProperty>
