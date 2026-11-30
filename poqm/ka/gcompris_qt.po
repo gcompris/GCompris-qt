@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: activities/adjacent_numbers/ActivityConfig.qml:19
 #: activities/clickanddraw/ActivityConfig.qml:22
@@ -14102,6 +14102,8 @@ msgid ""
 "Guide the Number Muncher to all the expressions that do not equal the number "
 "at the bottom of the screen."
 msgstr ""
+"მიიყვანეთ რიცხვთმჭამელი ეკრანის ქვედა მხარეს ყველა გამოსახულებასთან, რომელიც "
+"რიცხვს არ უდრის."
 
 #. Help goal
 #: activities/gnumch-inequality/ActivityInfo.qml:21
@@ -14141,7 +14143,7 @@ msgctxt "ActivityInfo|"
 msgid ""
 "Guide the Number Muncher to all the multiples of the number at the bottom of "
 "the screen."
-msgstr ""
+msgstr "მიიყვანეთ რიცხვთმჭამელი რიცხვის ყველა ნამრავლთან ეკრანის ქვედა მხარეს."
 
 #. Help manual
 #: activities/gnumch-multiples/ActivityInfo.qml:23
@@ -15133,7 +15135,7 @@ msgctxt "HanoiReal|"
 msgid ""
 "Build the same tower in the empty area as the one you see on the right-hand "
 "side"
-msgstr ""
+msgstr "ააგეთ იგივე კოშკი ცარიელ მხარეს ისე, როგორც მას მარჯვენა მხარეს ხედავთ"
 
 #. Activity title
 #: activities/hexagon/ActivityInfo.qml:15
@@ -15160,6 +15162,8 @@ msgid ""
 "Try to find the strawberry under the blue fields. The fields become redder "
 "as you get closer."
 msgstr ""
+"სცადეთ, იპოვოთ მარწყვი ლურჯ ველებში. ველი, რაც უფრო უახლოვდებით, უფრო "
+"წითლდება."
 
 #. Activity title
 #: activities/imagename/ActivityInfo.qml:18
@@ -16130,6 +16134,8 @@ msgid ""
 "If the answer is correct, type the corresponding result, and click on the OK "
 "button to validate your answer."
 msgstr ""
+"თუ პასუხი სწორია, აკრიფეთ შესაბამისი შედეგი და დააწკაპუნეთ ღილაკზე 'OK', რომ "
+"დაადასტუროთ თქვენი პასუხი."
 
 #: activities/learn_decimals_additions/ActivityInfo.qml:26
 #: activities/learn_decimals_subtractions/ActivityInfo.qml:26
@@ -16144,6 +16150,8 @@ msgid ""
 "represents a full unit, and each square in it represents one tenth of this "
 "unit."
 msgstr ""
+"ნაჩვენებია მიმატება ორი ათობითი რიცხვით. ზოლი ისრით წარმოადგენს მთელ ერთეულს "
+"და მასში არსებული თითოეული კვადრატი წარმოადგენს ამ ერთეულის ერთ მეათედს."
 
 #: activities/learn_decimals_additions/Learn_decimals_additions.qml:20
 msgctxt "Learn_decimals_additions|"
@@ -16160,6 +16168,8 @@ msgid ""
 "If the answer is correct, type the corresponding result, and click on the OK "
 "button to validate your answer."
 msgstr ""
+"თუ პასუხი სწორია, აკრიფეთ შესაბამისი შედეგი და დააწკაპუნეთ ღილაკზე 'OK', რომ "
+"დაადასტუროთ თქვენი პასუხი."
 
 #: activities/learn_decimals_additions/resource/1/Data.qml:13
 msgctxt "Data|"
@@ -16195,6 +16205,8 @@ msgid ""
 "Learn subtraction with decimal numbers by manipulating their visual "
 "representation."
 msgstr ""
+"ისწავლეთ ათობითი რიცხვების გამოკლება მათი ვიზუალური წარმოდგენის "
+"მანიპულირებით."
 
 #. Help manual
 #: activities/learn_decimals_subtractions/ActivityInfo.qml:22
@@ -16228,6 +16240,8 @@ msgid ""
 "If the answer is correct, type the corresponding result, and click on the OK "
 "button to validate your answer."
 msgstr ""
+"თუ პასუხი სწორია, აკრიფეთ შესაბამისი შედეგი და დააწკაპუნეთ ღილაკზე 'OK', რომ "
+"დაადასტუროთ თქვენი პასუხი."
 
 #: activities/learn_decimals_subtractions/resource/1/Data.qml:13
 msgctxt "Data|"
