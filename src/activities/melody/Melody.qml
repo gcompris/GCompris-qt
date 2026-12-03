@@ -78,6 +78,27 @@ ActivityBase {
             items.running = false
         }
 
+        Keys.enabled: !items.buttonsBlocked
+        Keys.onPressed: (event) => {
+            switch(event.key) {
+                case Qt.Key_1:
+                    activityBackground.partClicked(0);
+                    break;
+                case Qt.Key_2:
+                    activityBackground.partClicked(1);
+                    break;
+                case Qt.Key_3:
+                    activityBackground.partClicked(2);
+                    break;
+                case Qt.Key_4:
+                    activityBackground.partClicked(3);
+                    break;
+                case Qt.Key_Tab:
+                    activityBackground.repeatPressed();
+                    break;
+            }
+        }
+
         Item {
             id: layoutArea
             width: parent.width
@@ -107,6 +128,7 @@ ActivityBase {
             id: part
             required property int index
             property alias anim: anim
+            property alias partSound: partSound
             source: activity.resourceUrl + 'xylofon_part' + (index + 1) + '.svg'
             rotation: - 80
             anchors.horizontalCenter: xylofon.horizontalCenter
@@ -115,10 +137,6 @@ ActivityBase {
             anchors.verticalCenterOffset: - xylofon.paintedHeight * 0.1
             sourceSize.width: xylofon.paintedWidth * 0.5
             fillMode: Image.PreserveAspectFit
-
-            function play() {
-                partSound.play()
-            }
 
             GCSoundEffect {
                 id: partSound
@@ -145,16 +163,9 @@ ActivityBase {
 
             MouseArea {
                 anchors.fill: parent
-                enabled: !questionPlayer.running && !knock.running && !introDelay.running
-                && !anim.running && !items.buttonsBlocked
+                enabled: !items.buttonsBlocked
                 onClicked: {
-                    anim.start()
-                    activityBackground.playNote(part.index)
-                    items.answer.push(part.index)
-                    if(items.answer.length >= items.question.length) {
-                        items.buttonsBlocked = true;
-                        feedbackTimer.restart();
-                    }
+                    activityBackground.partClicked(part.index);
                 }
             }
         }
@@ -165,9 +176,19 @@ ActivityBase {
             delegate: PartDelegate {}
         }
 
-        function playNote(index: int) {
-            parts.itemAt(index).play()
+        function partClicked(partIndex: int) {
+            var currentItem = parts.itemAt(partIndex);
+            if(!currentItem.anim.running && !questionPlayer.running && !knock.running && !introDelay.running) {
+                currentItem.anim.start();
+                currentItem.partSound.play();
+                items.answer.push(partIndex);
+                if(items.answer.length >= items.question.length) {
+                    items.buttonsBlocked = true;
+                    feedbackTimer.restart();
+                }
+            }
         }
+
         Timer {
             id: introDelay
             interval: 1000
@@ -195,11 +216,12 @@ ActivityBase {
         Timer {
             id: questionPlayer
             onTriggered: {
-                var partIndex = items.questionToPlay.shift()
+                var partIndex = items.questionToPlay.shift();
                 if(partIndex !== undefined) {
-                    parts.itemAt(partIndex).anim.start()
-                    activityBackground.playNote(partIndex)
-                    start()
+                    var partToPlay = parts.itemAt(partIndex);
+                    partToPlay.anim.start();
+                    partToPlay.partSound.play();
+                    start();
                 }
             }
         }
@@ -246,7 +268,7 @@ ActivityBase {
                 activityBackground.repeat();
             }
             onHomeClicked: activity.home()
-            onRepeatClicked: activityBackground.repeat()
+            onRepeatClicked: activityBackground.repeatPressed()
         }
 
         Bonus {
@@ -312,6 +334,13 @@ ActivityBase {
                 items.questionToPlay = items.question.slice()
                 items.answer = []
                 knock.start()
+            }
+        }
+
+        function repeatPressed() {
+            if(!items.buttonsBlocked && !questionPlayer.running && !knock.running
+                && !introDelay.running) {
+                   activityBackground.repeat();
             }
         }
 
