@@ -36,23 +36,23 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Pyramid of Meidum"),
-            "text": qsTr("Five miles south of Saqqara in Egypt stands the mysterious tower-like pyramid of Meidum, which today scarcely resembles a typical pyramid at all. This pyramid was probably built during the reign of the 4th Dynasty pharaoh Sneferu, although it is believed by some that the pyramid may have been started by Sneferu’s predecessor, Huni. At some point during its construction the steps of the pyramid were filled with limestone encasing marking the first attempt by the ancient Egyptians at the construction of a true pyramid."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/egypt/meidumPyramid.webp",
-            "text2": qsTr("Pyramid of Meidum"),
-            "x": "0.609",
-            "y": "0.260",
-            "height": "0.07",
-            "width": "0.07"
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
             "title": qsTr("Red Pyramid"),
             "text": qsTr("The Red Pyramid was one of the finest and most successful attempts by Pharaoh Sneferu in building world’s first ever smooth sided pyramid during the Ancient Egypt period. The height of the pyramid is 104 meters making it the world’s 4th largest pyramid in Egypt. The pyramid has been built with red limestone stones, hence the name. The local people of Egypt called it as el-heram el-watwaat meaning the Bat Pyramid."),
             "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/egypt/redPyramid.webp",
             "text2": qsTr("Red Pyramid"),
             "x": "0.535",
             "y": "0.240",
+            "height": "0.07",
+            "width": "0.07"
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
+            "title": qsTr("Pyramid of Meidum"),
+            "text": qsTr("Five miles south of Saqqara in Egypt stands the mysterious tower-like pyramid of Meidum, which today scarcely resembles a typical pyramid at all. This pyramid was probably built during the reign of the 4th Dynasty pharaoh Sneferu, although it is believed by some that the pyramid may have been started by Sneferu’s predecessor, Huni. At some point during its construction the steps of the pyramid were filled with limestone encasing marking the first attempt by the ancient Egyptians at the construction of a true pyramid."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/egypt/meidumPyramid.webp",
+            "text2": qsTr("Pyramid of Meidum"),
+            "x": "0.609",
+            "y": "0.260",
             "height": "0.07",
             "width": "0.07"
         }

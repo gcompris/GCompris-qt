@@ -25,6 +25,17 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
+            "title": qsTr("Terracotta Army"),
+            "text": qsTr("The Terracotta Army is a collection of thousands of life-sized clay soldiers, horses, and chariots buried with China's first emperor, Qin Shi Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the figures date back to approximately 210 BCE and are celebrated for their incredible detail, with each warrior uniquely crafted to represent the diverse ranks and roles of an ancient Chinese army."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/china/terracottaArmy.webp",
+            "text2": qsTr("Terracotta Army"),
+            "x": "0.609",
+            "y": "0.510 ",
+            "height": "0.07",
+            "width": "0.07"
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
             "title": qsTr("Leshan Giant Buddha"),
             "text": qsTr("The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal statue carved into a cliff at the confluence of the Min, Dadu, and Qingyi rivers. Standing at 71 meters (233 feet), it is the tallest pre-modern statue in the world and a UNESCO World Heritage Site. Built during the Tang Dynasty (713–803 AD), the statue represents Maitreya, the Buddha of the future, and was created to calm the turbulent waters threatening local boat traffic. Ingeniously designed, the statue includes a hidden drainage system to prevent erosion. Its serene expression and intricate craftsmanship make it a symbol of spiritual and artistic achievement."),
             "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/china/leshanGiantBuddha.webp",
@@ -42,17 +53,6 @@ QtObject {
             "text2": qsTr("Potala Palace"),
             "x": "0.300",
             "y": "0.600",
-            "height": "0.07",
-            "width": "0.07"
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Terracotta Army"),
-            "text": qsTr("The Terracotta Army is a collection of thousands of life-sized clay soldiers, horses, and chariots buried with China's first emperor, Qin Shi Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the figures date back to approximately 210 BCE and are celebrated for their incredible detail, with each warrior uniquely crafted to represent the diverse ranks and roles of an ancient Chinese army."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/china/terracottaArmy.webp",
-            "text2": qsTr("Terracotta Army"),
-            "x": "0.609",
-            "y": "0.510 ",
             "height": "0.07",
             "width": "0.07"
         },
