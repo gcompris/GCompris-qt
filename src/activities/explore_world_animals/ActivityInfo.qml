@@ -26,7 +26,12 @@ ActivityInfo {
   //: Help manual
   manual: qsTr("There are two levels in this game.") + ("<br><br>") +
           qsTr("In level one, players enjoy exploring each animal on the screen. Click on the question mark, and learn about the animal, what its name is, and what it looks like. Study well this information, because you will be tested in level 2.") + ("<br><br>") +
-          qsTr("In level two, a random text prompt is displayed and you must click on the animal that matches the text.")
+          qsTr("In level two, a random text prompt is displayed and you must click on the animal that matches the text.") + ("<br><br>") +
+          qsTr("<b>Keyboard controls:</b>") + ("<ul><li>") +
+          qsTr("Arrows: move the selection cursor through the items") + ("</li><li>") +
+          qsTr("Space: click on selected item, or close the information panel") + ("</li><li>") +
+          qsTr("Tab: click on the repeat button when it is visible") + ("</li><li>") +
+          qsTr("Enter: click on the OK button when it is visible") + ("</li></ul>")
   credit: ""
   section: "sciences experiment"
   createdInVersion: 0

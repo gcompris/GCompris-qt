@@ -16,6 +16,17 @@ QtObject {
     property var tab : [
         {
             "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
+            "title": qsTr("Panda"),
+            "text": qsTr("The panda is a bear with black and white fur that lives in a few mountain ranges in central China. Pandas mostly eat bamboo."),
+            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/panda.webp",
+            "text2": qsTr("Panda"),
+            "x": 0.765,
+            "y": 0.45,
+            "width": 0.1,
+            "height": 0.1
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
             "title": qsTr("Crocodile"),
             "text": qsTr("The crocodile is a large amphibious reptile. It lives mostly in large tropical rivers, where it is an ambush predator."),
             "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/crocodile.webp",
@@ -38,17 +49,6 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
-            "title": qsTr("Koala"),
-            "text": qsTr("Koalas are herbivore marsupials that live in the eucalyptus forests of eastern Australia."),
-            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/koala.webp",
-            "text2": qsTr("Koala"),
-            "x": 0.885,
-            "y": 0.64,
-            "width": 0.1,
-            "height": 0.1
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
             "title": qsTr("Ring-tailed lemur"),
             "text": qsTr("The ring-tailed lemur is a primate that lives in the dry regions of southwest Madagascar. Its striped tail makes it easy to recognize."),
             "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/lemur.webp",
@@ -60,12 +60,12 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
-            "title": qsTr("Panda"),
-            "text": qsTr("The panda is a bear with black and white fur that lives in a few mountain ranges in central China. Pandas mostly eat bamboo."),
-            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/panda.webp",
-            "text2": qsTr("Panda"),
-            "x": 0.765,
-            "y": 0.45,
+            "title": qsTr("Koala"),
+            "text": qsTr("Koalas are herbivore marsupials that live in the eucalyptus forests of eastern Australia."),
+            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/koala.webp",
+            "text2": qsTr("Koala"),
+            "x": 0.885,
+            "y": 0.64,
             "width": 0.1,
             "height": 0.1
         }
