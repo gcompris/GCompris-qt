@@ -1,16 +1,33 @@
-clickable_minimum_required: "7.6"
+clickable_minimum_required: "8.10"
 builder: cmake
 kill: gcompris-qt
 build_args: "-DUBUNTU_TOUCH=ON"
-dependencies_target:
-  - libqt5charts5-dev
-  - qml-module-qt-labs-calendar
-install_qml:
-  - /usr/lib/${ARCH_TRIPLET}/qt5/qml/Qt/labs/calendar
+framework: ubuntu-touch-26.04-1.x
 make_jobs: 4
+dependencies_target:
+  - qt6-base-dev
+  - qt6-declarative-dev
+  - qt6-multimedia-dev
+  - qt6-sensors-dev
+  - qt6-svg-dev
+  - qt6-tools-dev
+  - qt6-charts-dev
+  - qt6-graphs-dev
+  - qt6-quick3d-dev
+  - qt6-svg-plugins
+  - qml6-module-qtquick-effects
+install_lib:
+  - /usr/lib/${ARCH_TRIPLET}/libQt6QuickEffects.so.*
+install_qml:
+  - /usr/lib/${ARCH_TRIPLET}/qt6/qml/QtQuick/Effects
+
+skip_review: true
 libraries:
   Box2D:
-    builder: qmake
+    builder: cmake
     make_jobs: 2
     src_dir: external/qml-box2d
     prebuild: git submodule update --init --recursive
+    dependencies_target:
+      - qt6-base-dev
+      - qt6-declarative-dev
