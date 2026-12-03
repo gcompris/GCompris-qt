@@ -26,6 +26,28 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
+            "title": qsTr("Qutub Minar"),
+            "text": qsTr("Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and the second tallest minar in India after Fateh Burj at Mohali. Along with the ancient and medieval monuments surrounding it, they form the Qutb Complex, which is a UNESCO World Heritage Site. The tower, located in the Mehrauli area of Delhi, is made of red sandstone and marble."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/qutubMinar.webp",
+            "text2": qsTr("Qutub Minar"),
+            "x": "0.310",
+            "y": "0.275",
+            "height": "0.05",
+            "width": "0.05"
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
+            "title": qsTr("Rang Ghar"),
+            "text": qsTr("The Rang Ghar is a two-storied building which once served as the royal sports-pavilion where Ahom kings and nobles were spectators at games like buffalo fights and other sports at Rupahi Pathar - particularly during the Rongali Bihu festival in the Ahom capital of Rangpur."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/rangGhar.webp",
+            "text2": qsTr("Rang Ghar"),
+            "x": "0.870",
+            "y": "0.310",
+            "height": "0.05",
+            "width": "0.05"
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
             "title": qsTr("Hawa Mahal"),
             "text": qsTr("Hawa Mahal is a palace in Jaipur, India, so named because it was essentially a high screen wall built so that the women of the royal household could observe street festivals while unseen from the outside. Constructed of red and pink sandstone, the palace sits on the edge of the City Palace, and extends to the zenana, or women's chambers."),
             "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/hawaMahal.webp",
@@ -37,23 +59,23 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Gateway of India"),
-            "text": qsTr("The Gateway of India is one of India's most unique landmarks situated in the city of Mumbai. The colossal structure was constructed in 1924. Located at the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered by the Arabian Sea in the Colaba district. The Gateway of India is a monument that marks India's chief ports and is a major tourist attraction for visitors who arrive in India for the first time."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/gatewayofIndia.webp",
-            "text2": qsTr("Gateway of India"),
-            "x": "0.185",
-            "y": "0.610",
-            "height": "0.05",
-            "width": "0.05"
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
             "title": qsTr("Great Stupa"),
             "text": qsTr("The Great Stupa at Sanchi is the oldest stone structure in India and was originally commissioned by the emperor Ashoka the Great in the 3rd century BCE. Its nucleus was a simple hemispherical brick structure built over the relics of the Buddha. It was crowned by the chatra, a parasol-like structure symbolizing high rank, which was intended to honor and shelter the relics."),
             "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/greatStupa.webp",
             "text2": qsTr("Great Stupa"),
             "x": "0.320",
             "y": "0.445",
+            "height": "0.05",
+            "width": "0.05"
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
+            "title": qsTr("Victoria Memorial"),
+            "text": qsTr("The Victoria Memorial was built to commemorate the peak of the British Empire in India. It represents the architectural climax of Kolkata city, and blends the best of the British and Mughal architecture. The Victoria Memorial hall was built with white Makrana marbles."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/victoriaMemorial.webp",
+            "text2": qsTr("Victoria Memorial"),
+            "x": "0.675",
+            "y": "0.500",
             "height": "0.05",
             "width": "0.05"
         },
@@ -81,12 +103,12 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Mysore Palace"),
-            "text": qsTr("Mysore Palace or Mysore Maharaja Palace is one of the largest and most spectacular monuments in India. Also known as Amba Vilas, it is located in the heart of the city of Mysore. The palace was initially built by the Wodeyar kings in the 14th century."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/mysorePalace.webp",
-            "text2": qsTr("Mysore Palace"),
-            "x": "0.300",
-            "y": "0.845",
+            "title": qsTr("Gateway of India"),
+            "text": qsTr("The Gateway of India is one of India's most unique landmarks situated in the city of Mumbai. The colossal structure was constructed in 1924. Located at the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered by the Arabian Sea in the Colaba district. The Gateway of India is a monument that marks India's chief ports and is a major tourist attraction for visitors who arrive in India for the first time."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/gatewayofIndia.webp",
+            "text2": qsTr("Gateway of India"),
+            "x": "0.185",
+            "y": "0.610",
             "height": "0.05",
             "width": "0.05"
         },
@@ -103,34 +125,12 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Victoria Memorial"),
-            "text": qsTr("The Victoria Memorial was built to commemorate the peak of the British Empire in India. It represents the architectural climax of Kolkata city, and blends the best of the British and Mughal architecture. The Victoria Memorial hall was built with white Makrana marbles."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/victoriaMemorial.webp",
-            "text2": qsTr("Victoria Memorial"),
-            "x": "0.675",
-            "y": "0.500",
-            "height": "0.05",
-            "width": "0.05"
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Rang Ghar"),
-            "text": qsTr("The Rang Ghar is a two-storied building which once served as the royal sports-pavilion where Ahom kings and nobles were spectators at games like buffalo fights and other sports at Rupahi Pathar - particularly during the Rongali Bihu festival in the Ahom capital of Rangpur."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/rangGhar.webp",
-            "text2": qsTr("Rang Ghar"),
-            "x": "0.870",
-            "y": "0.310",
-            "height": "0.05",
-            "width": "0.05"
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Qutub Minar"),
-            "text": qsTr("Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and the second tallest minar in India after Fateh Burj at Mohali. Along with the ancient and medieval monuments surrounding it, they form the Qutb Complex, which is a UNESCO World Heritage Site. The tower, located in the Mehrauli area of Delhi, is made of red sandstone and marble."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/qutubMinar.webp",
-            "text2": qsTr("Qutub Minar"),
-            "x": "0.310",
-            "y": "0.275",
+            "title": qsTr("Mysore Palace"),
+            "text": qsTr("Mysore Palace or Mysore Maharaja Palace is one of the largest and most spectacular monuments in India. Also known as Amba Vilas, it is located in the heart of the city of Mysore. The palace was initially built by the Wodeyar kings in the 14th century."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/india/mysorePalace.webp",
+            "text2": qsTr("Mysore Palace"),
+            "x": "0.300",
+            "y": "0.845",
             "height": "0.05",
             "width": "0.05"
         }

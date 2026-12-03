@@ -14,6 +14,17 @@ QtObject {
     property var tab: [
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
+            "title": qsTr("Arakura Fuji Sengen Shrine"),
+            "text": qsTr("The shrine was founded in 705 to enshrine the deity of the site. Following the great eruption of Mt. Fuji in 807, the emperor dispatched an imperial envoy to this shrine to perform a ritual to halt the eruption. It is said that during the Warring States Period, when Takeda Nobutora, the father of a famous warlord Takeda Shingen, battled with the Hojo Family, he set up camp here, prayed for victory, and won the battle. He then dedicated his sword to this shrine. Today, locals and those from afar visit the shrine to ward off evil, to pray for family happiness, and safe childbirth. In the spring, the cherry blossom trees bloom and crowds gather to enjoy the stunning view of Mt. Fuji."),
+            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/japan/arakuraShrine.webp",
+            "text2": qsTr("Arakura Fuji Sengen Shrine"),
+            "x": "0.680",
+            "y": "0.470",
+            "height": "0.05",
+            "width": "0.05"
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
             "title": qsTr("Himeji Castle"),
             "text": qsTr("Himeji-jo is the finest surviving example of early 17th-century Japanese castle architecture, comprising 83 buildings with highly developed systems of defence and ingenious protection devices dating from the beginning of the Shogun period. It is a masterpiece of construction in wood, combining function with aesthetic appeal, both in its elegant appearance unified by the white plastered earthen walls and in the subtlety of the relationships between the building masses and the multiple roof layers."),
             "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/japan/himejiCastle.webp",
@@ -36,17 +47,6 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
-            "title": qsTr("Arakura Fuji Sengen Shrine"),
-            "text": qsTr("The shrine was founded in 705 to enshrine the deity of the site. Following the great eruption of Mt. Fuji in 807, the emperor dispatched an imperial envoy to this shrine to perform a ritual to halt the eruption. It is said that during the Warring States Period, when Takeda Nobutora, the father of a famous warlord Takeda Shingen, battled with the Hojo Family, he set up camp here, prayed for victory, and won the battle. He then dedicated his sword to this shrine. Today, locals and those from afar visit the shrine to ward off evil, to pray for family happiness, and safe childbirth. In the spring, the cherry blossom trees bloom and crowds gather to enjoy the stunning view of Mt. Fuji."),
-            "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/japan/arakuraShrine.webp",
-            "text2": qsTr("Arakura Fuji Sengen Shrine"),
-            "x": "0.680",
-            "y": "0.470",
-            "height": "0.05",
-            "width": "0.05"
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_monuments/resource/key.svg",
             "title": qsTr("Okinawa Shuri Castle"),
             "text": qsTr("Shuri Castle, located in Naha, Okinawa, Japan, is a UNESCO World Heritage Site and a symbol of the Ryukyu Kingdom's rich cultural history. Originally constructed in the 14th century, the castle served as the political, economic, and cultural hub of the kingdom for centuries. Renowned for its distinctive fusion of Chinese and Japanese architectural styles, Shuri Castle features vermilion lacquered structures, ornate decorations, and a commanding hilltop position. Though destroyed during World War II, it was meticulously reconstructed and became a key tourist attraction. Tragically, much of the castle was lost in a fire in 2019, but efforts to restore it are ongoing, reflecting its enduring importance to Okinawa's heritage."),
             "image2": "qrc:/gcompris/src/activities/explore_monuments/resource/japan/okinawaShuriCastle.webp",
@@ -55,7 +55,7 @@ QtObject {
             "y": "0.875",
             "height": "0.05",
             "width": "0.05"
-        },
+        }
     ]
 
     property var instructions: [

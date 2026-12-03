@@ -21,7 +21,12 @@ ActivityInfo {
   //: Help prerequisite
   prerequisite: qsTr("Knowledge of different monuments.")
   //: Help manual
-  manual: qsTr("Click on the spots to learn about the monuments and then locate them on the map.")
+  manual: qsTr("Click on the spots to learn about the monuments and then locate them on the map.") + ("<br><br>") +
+          qsTr("<b>Keyboard controls:</b>") + ("<ul><li>") +
+          qsTr("Arrows: move the selection cursor through the items") + ("</li><li>") +
+          qsTr("Space: click on selected item, or close the information panel") + ("</li><li>") +
+          qsTr("Tab: click on the repeat button when it is visible") + ("</li><li>") +
+          qsTr("Enter: click on the OK button when it is visible") + ("</li></ul>")
   credit: qsTr("Photos taken from Wikipedia.") + ("<ul><li>") +
           ('"Chichen Itza 3" by Daniel Schwen (https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg), CC BY-SA 4.0') + ("</li><li>") +
           ('"1 cristor redentor 2014" by Chensiyuan (https://commons.wikimedia.org/wiki/File:1_cristor_redentor_2014.jpg), CC BY-SA 4.0') + ("</li><li>") +
