@@ -29,18 +29,6 @@ QtObject {
             "height": 0.19
         },
         {
-            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/chicken.svg",
-            "title": qsTr("Chicken"),
-            "text": qsTr("The chicken goes 'cluck'. Domestic chickens have wings, but are not capable of long-distance flight. They have a comb on their head."),
-            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/chickens.$CA"),
-            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/chicken.webp",
-            "text2": qsTr("This animal has a comb on its head."),
-            "x": 0.7,
-            "y": 0.8,
-            "width": 0.19,
-            "height": 0.12
-        },
-        {
             "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/cow.svg",
             "title": qsTr("Cow"),
             "text": qsTr("The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-developed sense of taste, with around 20,000 taste buds. They can detect odours 8km away."),
@@ -51,6 +39,18 @@ QtObject {
             "y": 0.46,
             "width": 0.21,
             "height": 0.16
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/owl.svg",
+            "title": qsTr("Owl"),
+            "text": qsTr("The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision and hearing at night."),
+            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/owl.$CA"),
+            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/owl.webp",
+            "text2": qsTr("This animal is a nocturnal bird."),
+            "x": 0.88,
+            "y": 0.37,
+            "width": 0.07,
+            "height": 0.08
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/cat.svg",
@@ -77,28 +77,16 @@ QtObject {
             "height": 0.14
         },
         {
-            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/duck.svg",
-            "title": qsTr("Duck"),
-            "text": qsTr("The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof feathers and webbed feet which enable them to swim on the water."),
-            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/duck.$CA"),
-            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/duck.webp",
-            "text2": qsTr("This animal has webbed feet and can swim on the water."),
-            "x": 0.33,
-            "y": 0.83,
-            "width": 0.245,
-            "height": 0.14
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/owl.svg",
-            "title": qsTr("Owl"),
-            "text": qsTr("The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision and hearing at night."),
-            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/owl.$CA"),
-            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/owl.webp",
-            "text2": qsTr("This animal is a nocturnal bird."),
-            "x": 0.88,
-            "y": 0.37,
-            "width": 0.07,
-            "height": 0.08
+            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/sheep.svg",
+            "title": qsTr("Sheep"),
+            "text": qsTr("The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece can be sheared and used to produce textile fibre."),
+            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/sheep.$CA"),
+            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/sheep.webp",
+            "text2": qsTr("This animal produces wool."),
+            "x": 0.64,
+            "y": 0.59,
+            "width": 0.16,
+            "height": 0.16
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/dog.svg",
@@ -113,16 +101,28 @@ QtObject {
             "height": 0.14
         },
         {
-            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/sheep.svg",
-            "title": qsTr("Sheep"),
-            "text": qsTr("The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece can be sheared and used to produce textile fibre."),
-            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/sheep.$CA"),
-            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/sheep.webp",
-            "text2": qsTr("This animal produces wool."),
-            "x": 0.64,
-            "y": 0.59,
-            "width": 0.16,
-            "height": 0.16
+            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/duck.svg",
+            "title": qsTr("Duck"),
+            "text": qsTr("The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof feathers and webbed feet which enable them to swim on the water."),
+            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/duck.$CA"),
+            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/duck.webp",
+            "text2": qsTr("This animal has webbed feet and can swim on the water."),
+            "x": 0.33,
+            "y": 0.83,
+            "width": 0.245,
+            "height": 0.14
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/chicken.svg",
+            "title": qsTr("Chicken"),
+            "text": qsTr("The chicken goes 'cluck'. Domestic chickens have wings, but are not capable of long-distance flight. They have a comb on their head."),
+            "audio": GCompris.ApplicationInfo.getAudioFilePath("qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/chickens.$CA"),
+            "image2": "qrc:/gcompris/src/activities/explore_farm_animals/resource/animals/chicken.webp",
+            "text2": qsTr("This animal has a comb on its head."),
+            "x": 0.7,
+            "y": 0.8,
+            "width": 0.19,
+            "height": 0.12
         }
     ]
 

@@ -47,6 +47,8 @@ function initLevel() {
     items.progressbar.currentSubLevel = 1
     items.progressbar.currentSubLevel = 0
     items.descriptionPanel.visible = false
+    items.keyboardControls = false
+    items.selectedSpotIndex = -1
     items.buttonsBlocked = false
 
     reload();
@@ -147,4 +149,42 @@ function repeat() {
 
 function getCurrentQuestion() {
     return items.dataset.item.tab[items.questionOrder[items.progressbar.currentSubLevel]];
+}
+
+function moveCursorLeft() {
+    items.keyboardControls = true;
+
+    if(items.selectedSpotIndex === -1) {
+        items.selectedSpotIndex = 0;
+        return
+    }
+
+    var newIndex = items.selectedSpotIndex - 1;
+    if(newIndex < 0) {
+        newIndex = items.dataModel.count -1;
+    }
+    items.selectedSpotIndex = newIndex;
+}
+
+function moveCursorRight() {
+    items.keyboardControls = true;
+
+    if(items.selectedSpotIndex === -1) {
+        items.selectedSpotIndex = 0;
+        return
+    }
+
+    var newIndex = items.selectedSpotIndex + 1;
+    if(newIndex >= items.dataModel.count) {
+        newIndex = 0;
+    }
+    items.selectedSpotIndex = newIndex;
+}
+
+function selectItem() {
+    if(items.selectedSpotIndex < 0 || items.selectedSpotIndex >= items.dataModel.count) {
+        return;
+    } else {
+        items.dataModel.itemAt(items.selectedSpotIndex).itemPressed();
+    }
 }
