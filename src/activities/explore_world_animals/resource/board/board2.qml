@@ -16,17 +16,6 @@ QtObject {
     property var tab : [
         {
             "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
-            "title": qsTr("Chameleon"),
-            "text": qsTr("The chameleon lives in Africa and Madagascar and is well-known for its ability to change its skin color in a couple of seconds."),
-            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/chameleon.webp",
-            "text2": qsTr("Chameleon"),
-            "x": 0.6,
-            "y": 0.615,
-            "width": 0.1,
-            "height": 0.1
-        },
-        {
-            "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
             "title": qsTr("Polar bear"),
             "text": qsTr("The polar bear is one of the world's largest predatory mammals. It weighs up to a ton and can be as long as 3 meters!"),
             "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/polar_bear.webp",
@@ -38,12 +27,12 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
-            "title": qsTr("Kangaroo"),
-            "text": qsTr("The kangaroo lives in Australia and is well-known for the pouch on its belly used to cradle baby kangaroos."),
-            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/kangaroo.webp",
-            "text2": qsTr("Kangaroo"),
-            "x": 0.840,
-            "y": 0.63,
+            "title": qsTr("Moose"),
+            "text": qsTr("Being the largest of all the deers, the moose eats as much as 25 kg per day. However, it's not easy, so sometimes the moose has to stand on its hind legs to reach branches up to 4 meters!"),
+            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/moose.webp",
+            "text2": qsTr("Moose"),
+            "x": 0.125,
+            "y": 0.37,
             "width": 0.1,
             "height": 0.1
         },
@@ -60,15 +49,26 @@ QtObject {
         },
         {
             "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
-            "title": qsTr("Moose"),
-            "text": qsTr("Being the largest of all the deers, the moose eats as much as 25 kg per day. However, it's not easy, so sometimes the moose has to stand on its hind legs to reach branches up to 4 meters!"),
-            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/moose.webp",
-            "text2": qsTr("Moose"),
-            "x": 0.125,
-            "y": 0.37,
+            "title": qsTr("Chameleon"),
+            "text": qsTr("The chameleon lives in Africa and Madagascar and is well-known for its ability to change its skin color in a couple of seconds."),
+            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/chameleon.webp",
+            "text2": qsTr("Chameleon"),
+            "x": 0.6,
+            "y": 0.615,
             "width": 0.1,
             "height": 0.1
-        }
+        },
+        {
+            "image": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/question.svg",
+            "title": qsTr("Kangaroo"),
+            "text": qsTr("The kangaroo lives in Australia and is well-known for the pouch on its belly used to cradle baby kangaroos."),
+            "image2": "qrc:/gcompris/src/activities/explore_world_animals/resource/animals/kangaroo.webp",
+            "text2": qsTr("Kangaroo"),
+            "x": 0.840,
+            "y": 0.63,
+            "width": 0.1,
+            "height": 0.1
+        },
     ]
 
     property var instructions : [
