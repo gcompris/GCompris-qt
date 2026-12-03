@@ -34,6 +34,34 @@ Image {
 
     signal displayDescription(var animal)
 
+    function itemPressed() {
+        if(items.progressbar.currentSubLevel >= progressbar.numberOfSubLevels) {
+            return
+        }
+        var questionTargetId = items.questionOrder[Activity.items.progressbar.currentSubLevel]
+        if (Activity.items.score.currentSubLevel === 1) {
+            if(animalImg.audio) {
+                audioVoices.play(animalImg.audio);
+            }
+            displayDescription(animalImg)
+            star.visible = true;
+        } else {
+            items.buttonsBlocked = true;
+            if (questionId === questionTargetId) {
+                animWin.start();
+                items.progressbar.currentSubLevel ++;
+                items.progressbar.playWinAnimation();
+                items.goodAnswerSound.play();
+            } else {
+                var errorPosition = activityBackground.mapFromItem(animalImg, animalImg.width * 0.5, animalImg.height * 0.5)
+                items.errorRectangle.x = errorPosition.x;
+                items.errorRectangle.y = errorPosition.y;
+                items.errorRectangle.startAnimation();
+                items.badAnswerSound.play();
+            }
+        }
+    }
+
     SequentialAnimation {
         id: anim
         running: true
@@ -67,31 +95,8 @@ Image {
         mouseEnabled: progressbar.currentSubLevel != progressbar.numberOfSubLevels && !items.buttonsBlocked
 
         onPressed: {
-            if(items.progressbar.currentSubLevel >= progressbar.numberOfSubLevels) {
-                return
-            }
-            var questionTargetId = items.questionOrder[Activity.items.progressbar.currentSubLevel]
-            if (Activity.items.score.currentSubLevel === 1) {
-                if(animalImg.audio) {
-                    audioVoices.play(animalImg.audio);
-                }
-                displayDescription(animalImg)
-                star.visible = true;
-            } else {
-                items.buttonsBlocked = true;
-                if (questionId === questionTargetId) {
-                    animWin.start();
-                    items.progressbar.currentSubLevel ++;
-                    items.progressbar.playWinAnimation();
-                    items.goodAnswerSound.play();
-                } else {
-                    var errorPosition = activityBackground.mapFromItem(animalImg, animalImg.width * 0.5, animalImg.height * 0.5)
-                    items.errorRectangle.x = errorPosition.x;
-                    items.errorRectangle.y = errorPosition.y;
-                    items.errorRectangle.startAnimation();
-                    items.badAnswerSound.play();
-                }
-            }
+            items.keyboardControls = false;
+            animalImg.itemPressed();
         }
     }
 

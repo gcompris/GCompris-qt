@@ -101,7 +101,45 @@ ActivityBase {
             property bool bonusPlaying: false
             property bool buttonsBlocked: false
             property bool descriptionBonusDone: false
+
+            // For keyboard controls
+            property bool keyboardControls: false
+            property int selectedSpotIndex: -1
+            readonly property AnimalLevels selectedItem: dataModel.itemAt(selectedSpotIndex)
         }
+
+        Keys.enabled: !items.buttonsBlocked && progressbar.currentSubLevel != progressbar.numberOfSubLevels
+        Keys.onPressed: (event) => {
+            switch(event.key) {
+                case Qt.Key_Left:
+                case Qt.Key_Up:
+                    Activity.moveCursorLeft();
+                    break;
+                case Qt.Key_Right:
+                case Qt.Key_Down:
+                    Activity.moveCursorRight();
+                    break;
+                case Qt.Key_Space:
+                    if(descriptionPanel.visible) {
+                        descriptionPanel.closeDescriptionPanel();
+                    } else {
+                        Activity.selectItem();
+                    }
+                    break;
+                case Qt.Key_Tab:
+                    if(repeatItem.visible && repeatItem.enabled) {
+                        repeatItem.indirectClicked();
+                    }
+                    break;
+                case Qt.Key_Return:
+                case Qt.Key_Enter:
+                    if(okButton.visible) {
+                        Activity.nextLevel();
+                    }
+                    break;
+            }
+        }
+
 
         Loader {
             id: dataset
@@ -197,10 +235,9 @@ ActivityBase {
             anchors.right: parent.right
             anchors.margins: GCStyle.baseMargins
             visible: items.score.currentSubLevel == 2 && activity.hasAudioQuestions //&& ApplicationSettings.isAudioVoicesEnabled
+            enabled: !items.audioVoices.isPlaying()
             onClicked: {
-                if(!items.audioVoices.isPlaying()) {
-                    Activity.repeat();
-                }
+                Activity.repeat();
             }
         }
 
@@ -223,6 +260,40 @@ ActivityBase {
                     displayDescription.connect(displayDescriptionItem)
                 }
             }
+        }
+
+        Rectangle {
+            id: keyboardCursor
+            color: GCStyle.whiteBg
+            radius: width
+            visible: items.keyboardControls && items.selectedItem != null
+            border.width: GCStyle.midBorder
+            border.color: GCStyle.selectedDarkBlue
+            x: 0
+            y: 0
+            width: 4 * GCStyle.midBorder
+            height: width
+
+            states: [
+                State {
+                    name: "hiddenCursor"
+                    when: !keyboardCursor.visible
+                    PropertyChanges {
+                        target: keyboardCursor
+                        x: 0
+                        y: 0
+                    }
+                },
+                State {
+                    name: "visibleCursor"
+                    when: keyboardCursor.visible
+                    PropertyChanges {
+                        target: keyboardCursor
+                        x: items.selectedItem.x + (items.selectedItem.width - width) * 0.5
+                        y: items.selectedItem.y + (items.selectedItem.height - width) * 0.5
+                    }
+                }
+            ]
         }
 
         function displayDescriptionItem(animal) {
