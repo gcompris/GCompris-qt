@@ -21,7 +21,10 @@ ActivityInfo {
   //: Help prerequisite
   prerequisite: qsTr("Move and click the mouse.")
   //: Help manual
-  manual: qsTr("Listen to the sound sequence played, and repeat it by clicking on the xylophone's bars. You can listen again the sound sequence by clicking on the repeat button.")
+  manual: qsTr("Listen to the sound sequence played, and repeat it by clicking on the xylophone's bars. You can listen again the sound sequence by clicking on the repeat button.") + ("<br><br>") +
+          qsTr("<b>Keyboard controls:</b>") + ("<ul><li>") +
+          qsTr("Digits 1 to 4: play the corresponding notes") + ("</li><li>") +
+          qsTr("Tab: repeat the question") + ("</li></ul>")
   credit: ""
   section: "discovery memory music"
   createdInVersion: 5000
