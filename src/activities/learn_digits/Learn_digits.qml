@@ -63,6 +63,8 @@ ActivityBase {
             property alias locale: activityBackground.locale
             property alias iAmReady: iAmReady
             property alias errorRectangle: errorRectangle
+            property alias repeatItem: repeatItem
+            property alias okButton: okButton
             property int nbSubLevel
             property int answer: 0
             property int question: 0
@@ -70,6 +72,7 @@ ActivityBase {
             property int circlesModel: 3
             property int selectedCircle: -1
             property bool inputLocked: false
+            readonly property bool repeatEnabled: !inputLocked && !audioVoices.isPlaying()
             readonly property var levels: activity.datasets
             property int mode: 1 // default is arabic numerals
             property bool voicesEnabled: true
@@ -170,11 +173,8 @@ ActivityBase {
             source: "qrc:/gcompris/src/core/resource/bar_repeat.svg"
             width: repeatArea.height > repeatArea.width ? repeatArea.width * 0.6 : repeatArea.height * 0.6
             anchors.centerIn: repeatArea
-            onClicked: {
-                if(!items.inputLocked && !audioVoices.isPlaying()) {
-                    Activity.playLetter(items.question.toString());
-                }
-            }
+            enabled: items.repeatEnabled
+            onClicked: Activity.playLetter(items.question.toString());
         }
 
         Item {
@@ -227,10 +227,7 @@ ActivityBase {
                 source: "qrc:/gcompris/src/core/resource/bar_ok.svg"
                 width: scoreArea.scoreItemsSize
                 enabled: !items.inputLocked
-                onClicked: {
-                    if(!items.inputLocked)
-                        Activity.checkAnswer();
-                }
+                onClicked: Activity.checkAnswer();
             }
             states: [
                 State {
