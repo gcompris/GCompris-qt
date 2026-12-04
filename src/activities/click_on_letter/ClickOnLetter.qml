@@ -94,6 +94,7 @@ ActivityBase {
             property alias errorRectangle: errorRectangle
             property bool buttonsBlocked: false
             property alias voiceTimer: voiceTimer
+            readonly property bool repeatEnabled: !buttonsBlocked && !activity.audioVoices.isPlaying()
         }
 
         onStart: {
@@ -128,9 +129,9 @@ ActivityBase {
             Keys.enabled: !items.buttonsBlocked && !dialogActivityConfig.visible
             Keys.onPressed: (event) => {
                 if(event.key === Qt.Key_Tab) {
-                    activity.audioVoices.clearQueue();
-                    activity.audioVoices.stop();
-                    Activity.playLetter(Activity.currentLetter);
+                    if(items.repeatEnabled) {
+                        repeatItem.indirectClicked();
+                    }
                 } else {
                     activityBackground.handleKeys(event);
                 }
@@ -202,15 +203,14 @@ ActivityBase {
             id: repeatItem
             source: "qrc:/gcompris/src/core/resource/bar_repeat.svg";
             width: GCStyle.bigButtonHeight
+            enabled: items.repeatEnabled
             anchors {
                 top: parent.top
                 right: parent.right
                 margins: GCStyle.baseMargins
             }
             onClicked: {
-                if(!activity.audioVoices.isPlaying()) {
-                    Activity.playLetter(Activity.currentLetter);
-                }
+                Activity.playLetter(Activity.currentLetter);
             }
         }
 
