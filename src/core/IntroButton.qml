@@ -40,13 +40,15 @@ Rectangle {
 
     MouseArea {
         id: buttonArea
-        hoverEnabled: true
+        enabled: button.enabled
+        hoverEnabled: button.enabled
         anchors.fill: parent
         onClicked: parent.clicked()
     }
     states: [
     State {
         name: "notclicked"
+        when: !buttonArea.enabled || !buttonArea.pressed && !buttonArea.containsMouse
         PropertyChanges {
             button {
                 scale: 1.0

@@ -179,7 +179,7 @@ ActivityBase {
                     horizontalCenter: parent.horizontalCenter
                 }
                 onClicked: Activity.checkResult()
-                mouseArea.enabled: !items.buttonsBlocked
+                enabled: !items.buttonsBlocked
             }
         }
 

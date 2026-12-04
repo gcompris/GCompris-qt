@@ -36,7 +36,8 @@ Image {
         anchors.topMargin: -root.exceed
         width: root.width + 2*root.exceed
         height: root.height + 2*root.exceed
-        hoverEnabled: !ApplicationInfo.isMobile
+        enabled: root.enabled
+        hoverEnabled: root.enabled
         onClicked: root.clicked()
         onPressed: root.pressed()
         onReleased: root.released()
@@ -45,6 +46,7 @@ Image {
     states: [
         State {
             name: "notclicked"
+            when: !mouseArea.enabled || !mouseArea.pressed && !mouseArea.containsMouse
             PropertyChanges {
                 root {
                     scale: 1.0

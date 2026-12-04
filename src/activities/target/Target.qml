@@ -236,7 +236,7 @@ ActivityBase {
             anchors.bottom: score.top
             anchors.right: parent.right
             anchors.margins: GCStyle.baseMargins
-            mouseArea.enabled: !items.inputLocked
+            enabled: !items.inputLocked
             visible: items.currentArrow == items.nbArrow
             onClicked: {
                 Activity.checkAnswer();

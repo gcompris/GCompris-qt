@@ -25,8 +25,6 @@ Image {
     sourceSize.width: width
     sourceSize.height: height
 
-    property alias mouseArea: mouseArea
-
     signal clicked
     // use indirectClicked if you want a visual scale animation when clicked without the mouse/touch (like with the keyboard)
     signal indirectClicked
@@ -38,6 +36,7 @@ Image {
     MouseArea {
         id: mouseArea
         anchors.fill: parent
+        enabled: button.enabled
         hoverEnabled: button.enabled
         onClicked: button.clicked()
     }
@@ -51,16 +50,8 @@ Image {
 
     states: [
         State {
-            name: "reset"
-            when: !mouseArea.enabled
-            PropertyChanges {
-                button {
-                    scale: 1.0
-                }
-            }
-        },
-        State {
             name: "notclicked"
+            when: !mouseArea.enabled || !mouseArea.pressed && !mouseArea.containsMouse
             PropertyChanges {
                 button {
                     scale: 1.0

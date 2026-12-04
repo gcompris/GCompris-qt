@@ -97,6 +97,7 @@ Item {
         states: [
             State {
                 name: "notclicked"
+                when: !mouseDown.enabled || !mouseDown.pressed && !mouseDown.containsMouse
                 PropertyChanges {
                     bpmDown {
                         scale: 1.0
@@ -170,6 +171,7 @@ Item {
         states: [
             State {
                 name: "notclicked"
+                when: !mouseUp.enabled || !mouseUp.pressed && !mouseUp.containsMouse
                 PropertyChanges {
                     bpmUp {
                         scale: 1.0

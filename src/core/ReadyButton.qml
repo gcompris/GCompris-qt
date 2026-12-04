@@ -73,7 +73,8 @@ Rectangle {
     MouseArea {
         id: mouseArea
         anchors.fill: parent
-        hoverEnabled: true
+        enabled: iAmReady.enabled
+        hoverEnabled: iAmReady.enabled
 
         onClicked: {
             iAmReady.visible = false
@@ -84,6 +85,7 @@ Rectangle {
     states: [
         State {
             name: "notClicked"
+            when: !mouseArea.enabled || !mouseArea.pressed && !mouseArea.containsMouse
             PropertyChanges {
                 iAmReady {
                     scale: 1.0
