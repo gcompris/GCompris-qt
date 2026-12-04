@@ -488,16 +488,8 @@ ActivityBase {
             anchors.right: parent.right
             anchors.rightMargin: GCStyle.baseMargins
             enabled: !items.buttonsBlocked
-            ParticleSystemStarLoader {
-                id: okButtonParticles
-                clip: false
-            }
-            MouseArea {
-                id: okButtonMouseArea
-                anchors.fill: parent
-                onClicked: {
-                    Activity.checkAnswer()
-                }
+            onClicked: {
+                Activity.checkAnswer()
             }
         }
 

@@ -211,8 +211,7 @@ ActivityBase {
                     anchors.fill: parent
                     fillMode: Image.PreserveAspectFit
                     source: window.lighton === 1 ? activity.resourceUrl + "on.svg" : activity.resourceUrl + "off.svg"
-                    mouseArea.hoverEnabled: !items.blockClicks
-                    mouseArea.enabled: !items.blockClicks
+                    enabled: !items.blockClicks
                     onClicked: Activity.windowPressed(window.index)
                     visible: true
                 }

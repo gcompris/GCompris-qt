@@ -322,7 +322,7 @@ ActivityBase {
             source: "qrc:/gcompris/src/core/resource/bar_ok.svg"
             width: Math.min(GCStyle.bigButtonHeight, activityBackground.width * 0.2)
             onClicked: Activity.verifyAnswer()
-            mouseArea.enabled: !items.buttonsBlocked && items.selectedPosition != -1
+            enabled: !items.buttonsBlocked && items.selectedPosition != -1
         }
 
         Bonus {

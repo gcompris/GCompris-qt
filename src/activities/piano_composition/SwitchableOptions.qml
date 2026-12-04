@@ -29,7 +29,8 @@ Image {
     MouseArea {
         id: mouseArea
         anchors.fill: parent
-        hoverEnabled: true
+        enabled: switchableOptions.enabled
+        hoverEnabled: switchableOptions.enabled
         onClicked: {
             parent.currentIndex = (parent.currentIndex + 1) % nbOptions
             parent.clicked()
@@ -39,6 +40,7 @@ Image {
     states: [
         State {
             name: "notclicked"
+            when: !mouseArea.enabled || !mouseArea.pressed && !mouseArea.containsMouse
             PropertyChanges {
                 switchableOptions {
                     scale: 1.0

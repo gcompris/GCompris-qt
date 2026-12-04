@@ -414,7 +414,7 @@ ActivityBase {
                 anchors.right: parent.right
                 anchors.bottom: parent.bottom
                 onClicked: Activity.checkResult()
-                mouseArea.enabled: !items.buttonsBlocked
+                enabled: !items.buttonsBlocked
             }
 
             Score {

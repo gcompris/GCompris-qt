@@ -643,8 +643,7 @@ ActivityBase {
                 right: showMapButton.left
                 rightMargin: GCStyle.baseMargins
             }
-            mouseArea.enabled: ledContainer.phraseRunning == false
-            mouseArea.hoverEnabled: ledContainer.phraseRunning == false
+            enabled: ledContainer.phraseRunning == false
             onClicked: {
                 ledContainer.soundList = []
                 for(var f = 0 ; f < items.questionValue.length; ++ f) {

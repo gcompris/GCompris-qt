@@ -229,6 +229,7 @@ ActivityBase {
                             states: [
                                 State {
                                     name: "notclicked"
+                                    when: !mouseArea.enabled || !mouseArea.pressed && !mouseArea.containsMouse
                                     PropertyChanges {
                                         img {
                                             scale: 1.0

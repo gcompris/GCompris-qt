@@ -52,6 +52,7 @@ Item {
     states: [
         State {
             name: "notclicked"
+            when: !mouseArea.enabled || !mouseArea.pressed && !mouseArea.containsMouse
             PropertyChanges {
                 buttonBg {
                     scale: 1.0

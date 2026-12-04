@@ -257,7 +257,7 @@ ActivityBase {
             anchors.topMargin: GCStyle.baseMargins
             anchors.horizontalCenter: parent.horizontalCenter
             onClicked: Activity.checkResult()
-            mouseArea.enabled: !items.inputLocked
+            enabled: !items.inputLocked
         }
 
         states: [

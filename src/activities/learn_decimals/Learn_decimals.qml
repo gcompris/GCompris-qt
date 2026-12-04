@@ -838,7 +838,7 @@ ActivityBase {
             anchors.bottom: bar.top
             anchors.bottomMargin: bar.height * 0.5
             onClicked: items.typeResult? Activity.verifyNumberTyping(answerBackground.userEntry) : Activity.verifyNumberRepresentation()
-            mouseArea.enabled: !items.buttonsBlocked
+            enabled: !items.buttonsBlocked
         }
 
         Bonus {

@@ -34,6 +34,7 @@ Item {
     MouseArea {
         id: mouseArea
         anchors.fill: parent
+        enabled: slideButton.enabled
         hoverEnabled: slideButton.enabled
         onClicked: {
             items.selectedButton = null; // hide keyboard navigation after a click
@@ -84,16 +85,8 @@ Item {
 
     states: [
         State {
-            name: "reset"
-            when: !mouseArea.enabled
-            PropertyChanges {
-                arrowImage {
-                    scale: 1.0
-                }
-            }
-        },
-        State {
             name: "notclicked"
+            when: !mouseArea.enabled || !mouseArea.pressed && !mouseArea.containsMouse
             PropertyChanges {
                 arrowImage {
                     scale: 1.0

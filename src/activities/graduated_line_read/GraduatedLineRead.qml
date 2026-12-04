@@ -554,7 +554,7 @@ ActivityBase {
             anchors.horizontalCenter: score.horizontalCenter
             onClicked: Activity.checkResult()
             visible: (items.cursor.children[items.solutionGrad].textValue !== "") || (activityMode === "number2tick")
-            mouseArea.enabled: !items.buttonsBlocked
+            enabled: !items.buttonsBlocked
         }
 
         Bonus {

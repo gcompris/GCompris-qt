@@ -373,7 +373,7 @@ ActivityBase {
             width: activityBackground.baseSizeValue
             onClicked: Activity.checkResult()
             visible: (items.currentAnswer === answerModel.count)
-            mouseArea.enabled: !items.buttonsBlocked
+            enabled: !items.buttonsBlocked
         }
 
         Score {
