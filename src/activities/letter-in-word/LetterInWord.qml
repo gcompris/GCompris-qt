@@ -91,6 +91,7 @@ ActivityBase {
             property alias englishFallbackDialog: englishFallbackDialog
             property string question
             property bool buttonsBlocked: false
+            readonly property bool repeatEnabled: !buttonsBlocked && !audioVoices.isPlaying()
             property alias voiceTimer: voiceTimer
         }
 
@@ -242,19 +243,22 @@ ActivityBase {
                 right: parent.right
                 margins: GCStyle.baseMargins
             }
+            enabled: items.repeatEnabled
             onClicked:{
-                if(!audioVoices.isPlaying() && !items.buttonsBlocked) {
-                    Activity.playLetter(Activity.currentLetter);
-                    animateX.restart();
-                }
+                Activity.playLetter(Activity.currentLetter);
+                animateX.restart();
             }
         }
 
         Keys.enabled: !items.buttonsBlocked
         Keys.onSpacePressed: wordsView.currentItem.select();
-        Keys.onTabPressed: repeatItem.clicked();
-        Keys.onEnterPressed: ok.clicked();
-        Keys.onReturnPressed: ok.clicked();
+        Keys.onTabPressed: {
+            if(items.repeatEnabled) {
+                repeatItem.indirectClicked();
+            }
+        }
+        Keys.onEnterPressed: ok.indirectClicked();
+        Keys.onReturnPressed: ok.indirectClicked();
         Keys.onRightPressed: wordsView.moveCurrentIndexRight();
         Keys.onLeftPressed: wordsView.moveCurrentIndexLeft();
         Keys.onDownPressed: wordsView.moveCurrentIndexDown();
