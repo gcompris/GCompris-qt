@@ -54,7 +54,7 @@ function initLevel() {
     dataset[items.currentLevel] = Core.shuffle(dataset[items.currentLevel])
     hasWon = false
     items.initAnim.restart()
-    items.objectSelected = false
+    items.buttonsBlocked = false
 }
 
 function tempModelToContainer() {

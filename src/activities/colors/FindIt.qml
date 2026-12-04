@@ -72,7 +72,8 @@ ActivityBase {
             property bool firstQuestion: true
             property bool audioOk: false
             property alias score: score
-            property bool objectSelected: true
+            property bool buttonsBlocked: true
+            readonly property bool repeatEnabled: !buttonsBlocked && audioOk && !activity.audioVoices.isPlaying()
             // we need to know the number of objects to calculate itemWidth before populating the container
             property int objectCount: 1
             // we need to copy tempModel to containerModel only once and only after all the rest is initialized
@@ -87,6 +88,7 @@ ActivityBase {
         }
         onStop: Activity.stop()
 
+        Keys.enabled: !items.buttonsBlocked
         Keys.onPressed: (event) => {
             if(event.key === Qt.Key_Space) {
                 container.currentItem.select()
@@ -102,7 +104,7 @@ ActivityBase {
         Keys.onLeftPressed: container.moveCurrentIndexLeft();
         Keys.onDownPressed: container.moveCurrentIndexDown();
         Keys.onUpPressed: container.moveCurrentIndexUp();
-        Keys.onTabPressed: if(repeatItem.visible) repeatItem.clicked();
+        Keys.onTabPressed: if(items.repeatEnabled) repeatItem.indirectClicked();
 
         GCSoundEffect {
             id: goodAnswerSound
@@ -153,6 +155,7 @@ ActivityBase {
                 }
                 ScriptAction { script: instructionPanel.initQuestion() }
                 NumberAnimation { target: instructionPanel; property: "opacity"; to: 1; duration: 300 }
+                ScriptAction { script: items.buttonsBlocked = false }
             }
 
             // fade-out anim only before bonus start
@@ -242,13 +245,13 @@ ActivityBase {
             height: GCStyle.bigButtonHeight
             z: bar.z + 1
             visible: items.audioOk
+            enabled: items.repeatEnabled
             anchors {
                 bottom: bar.top
                 right: parent.right
                 margins: GCStyle.baseMargins
             }
-            onClicked: if (!activity.audioVoices.isPlaying() && !items.objectSelected)
-                           instructionPanel.initQuestion()
+            onClicked: instructionPanel.initQuestion()
         }
 
         Score {

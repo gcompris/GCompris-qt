@@ -25,13 +25,7 @@ Image {
     sourceSize.height: height
 
     function select() {
-        if(items.objectSelected)
-            return
-        items.objectSelected = true
-        if(Activity.hasWon) {
-            return
-        }
-
+        items.buttonsBlocked = true
         if(question === Activity.getCurrentTextQuestion()) {
             particles.burst(40)
             animWin.start()
@@ -50,7 +44,7 @@ Image {
     MouseArea {
         id: mouseArea
         anchors.fill: parent
-        enabled: !items.objectSelected
+        enabled: !items.buttonsBlocked
         onClicked: select()
     }
 
@@ -85,11 +79,6 @@ Image {
               easing.type: Easing.InOutQuad
           }
           ScriptAction { script: Activity.nextQuestion() }
-          onRunningChanged: {
-              if (running == false) {
-                  items.objectSelected = false
-              }
-          }
     }
 
     ParticleSystemStarLoader {
@@ -128,7 +117,7 @@ Image {
         }
         onRunningChanged: {
             if (running == false) {
-                items.objectSelected = false
+                items.buttonsBlocked = false
             }
         }
     }
