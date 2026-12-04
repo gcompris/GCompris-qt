@@ -165,8 +165,8 @@ function processKey(event) {
         if(items.selectedCircle >= 0)
             items.circlesLine.itemAt(items.selectedCircle).clickCircle();
     } else if(event.key === Qt.Key_Enter || event.key === Qt.Key_Return) {
-        checkAnswer();
-    } else if(event.key === Qt.Key_Tab && !operationMode && items.voicesEnabled) {
-        playLetter(items.question.toString());
+        items.okButton.indirectClicked();
+    } else if(event.key === Qt.Key_Tab && !operationMode && items.voicesEnabled && items.repeatEnabled) {
+        items.repeatItem.indirectClicked();
     }
 }
