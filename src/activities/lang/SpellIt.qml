@@ -53,7 +53,9 @@ Item {
         imageReview.start()
     }
     Keys.onTabPressed: {
-        repeatItem.clicked()
+        if(!activity.audioVoices.isPlaying()) {
+            repeatItem.indirectClicked()
+        }
     }
 
     Item {
@@ -241,6 +243,7 @@ Item {
             margins: GCStyle.baseMargins
 
         }
+        enabled: !activity.audioVoices.isPlaying()
         onClicked: Activity.playWord(goodWord.voice)
         Behavior on opacity { PropertyAnimation { duration: 200 } }
     }

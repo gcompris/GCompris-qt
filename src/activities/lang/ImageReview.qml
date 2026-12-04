@@ -121,7 +121,9 @@ Item {
             imageReview.nextWord()
             event.accepted = true
         } else if(event.key === Qt.Key_Tab) {
-            repeatItem.clicked()
+            if(!activity.audioVoices.isPlaying()) {
+                repeatItem.indirectClicked()
+            }
         }
     }
 
@@ -321,6 +323,7 @@ Item {
                 top: parent.top
                 left: parent.left
             }
+            enabled: !activity.audioVoices.isPlaying()
             onClicked: Activity.playWord(imageReview.word.voice)
             Behavior on opacity { PropertyAnimation { duration: 200 } }
         }

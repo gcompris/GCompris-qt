@@ -73,16 +73,15 @@ Item {
             } else if(event.key === Qt.Key_Up){
                 keyNavigation = true
                 wordListView.decrementCurrentIndex()
-            } else if(event.key === Qt.Key_Space){
-                keyNavigation = true
-                wordListView.currentItem.children[1].pressed()
             } else if(event.key === Qt.Key_Enter ||
                     event.key === Qt.Key_Return ||
                     event.key === Qt.Key_Space){
                 keyNavigation = true
                 wordListView.currentItem.children[1].pressed()
-            } else if(event === Qt.Key_Tab){
-                repeatItem.clicked()
+            } else if(event.key === Qt.Key_Tab){
+                if(!activity.audioVoices.isPlaying()) {
+                    repeatItem.indirectClicked()
+                }
             } else {
                 acceptEvent = false
             }
@@ -268,6 +267,7 @@ Item {
                 left: parent.left
                 margins: GCStyle.baseMargins
             }
+            enabled: !activity.audioVoices.isPlaying()
             onClicked: Activity.playWord(goodWord.voice)
             Behavior on opacity { PropertyAnimation { duration: 200 } }
         }
