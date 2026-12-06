@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-16 22:18+0300\n"
+"PO-Revision-Date: 2026-12-05 20:38+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2261,7 +2261,7 @@ msgid ""
 msgstr ""
 "Bir sözcük işlemcide olduğu gibi gerçek veya sanal klavyede yazmanız "
 "yeterlidir.\n"
-"    “Başlık” düğmesine tıklamak metni büyütür. Benzer şekilde,“altyazı” "
+"    “Başlık” düğmesine tıklamak metni büyütür. Benzer şekilde,“alt yazı” "
 "düğmesi metni biraz daha küçültecektir. “Paragraf”a tıklamak biçimlendirmeyi "
 "kaldırır."
 
@@ -2525,7 +2525,7 @@ msgid ""
 "set, select the 'user' level set and start the level editor by clicking on "
 "the corresponding button."
 msgstr ""
-"Etkinlik ayarları menüsünde öntanımlı “Yerleşik” düzey kümesi ile kendin "
+"Etkinlik ayarları menüsünde varsayılan “Yerleşik” düzey kümesi ile kendin "
 "tanımlayabileceğin bir düzey kümesi (“Kullanıcı”) arasında seçim "
 "yapabilirsin. Bir düzey kümesi oluşturmak için “Kullanıcı” düzey kümesini "
 "seç ve ilgili düğmeye tıklayarak düzey düzenleyicisini başlat."
@@ -3587,7 +3587,7 @@ msgid ""
 "Mark's birthday is on November 4. In 2017 his party was exactly two weeks "
 "later.<br> Find the date of his party in 2017"
 msgstr ""
-"Mark’ın doğum günü 4 Kasım’da. Partisi tam olarak iki hafta sonra. 2017’deki "
+"Mark’ın yaş günü 4 Kasım’da. Partisi tam olarak iki hafta sonra. 2017’deki "
 "partisinin tarihini bul"
 
 #: activities/calendar/calendar_dataset.js:296
@@ -5618,7 +5618,7 @@ msgstr "1’den 1 milyara kadar rakamlar."
 #: activities/comparator/resource/7/Data.qml:14
 msgctxt "Data|"
 msgid "1 decimal place between 0 and 9.9, same integer part."
-msgstr "0 ile 9,9 arasında 1 ondalık basamak, aynı tamsayı kısım."
+msgstr "0 ile 9,9 arasında 1 ondalık basamak, aynı tam sayı kısım."
 
 #: activities/comparator/resource/8/Data.qml:14
 msgctxt "Data|"
@@ -6585,7 +6585,7 @@ msgid ""
 msgstr ""
 "Soldaki sinyal oluşturucu, girdi olarak alınan belirli bir süre içinde 0 ile "
 "1 arasında değişen sinyaller üretmek için kullanılır. Zaman periyodu "
-"öntanımlı olarak 1 saniyedir; ancak 0,25 ile 2 saniye arasında "
+"varsayılan olarak 1 saniyedir; ancak 0,25 ile 2 saniye arasında "
 "değiştirilebilir."
 
 #: activities/digital_electricity/TutorialDataset.qml:542
@@ -6655,6 +6655,19 @@ msgstr ""
 
 #. Help manual
 #: activities/drawing_wheels/ActivityInfo.qml:27
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid ""
+#| "Make beautiful drawings by rolling the gear in the cogwheel with the "
+#| "chosen pen. Select a wheel size, a gear size, pen's settings and color "
+#| "from the popup panels, and press the play button to roll the gear. On the "
+#| "first level, only some specific wheel and gear size combinations are "
+#| "available to get started. On the second level, all size combinations are "
+#| "available to give more creative freedom. You can use the file menu to "
+#| "save your image, open a previously saved image, or create a new image "
+#| "with selected background color. Saving an image will save it in an SVG "
+#| "file (vector format), along with a PNG file (pixel format). Only the SVG "
+#| "file can be opened again from the activity."
 msgctxt "ActivityInfo|"
 msgid ""
 "Make beautiful drawings by rolling the gear in the cogwheel with the chosen "
@@ -6667,11 +6680,14 @@ msgid ""
 msgstr ""
 "Seçtiğin kalemle dişli çarkı döndürerek güzel çizimler yap. Açılan "
 "panellerden bir çark boyutu, bir dişli boyutu, kalem ayarları ve renk seç ve "
-"dişliyi döndürmek için oynat düğmesine bas. Dosya menüsünü kullanarak "
-"resmini kaydedebilir, önceden kaydedilmiş bir resmi açabilir veya seçilen "
-"arka plan rengiyle yeni bir resim oluşturabilirsin. Bir resmi kaydetmek, onu "
-"bir SVG dosyası (vektör biçim) ve bir PNG dosyası (piksel biçim) olarak "
-"kaydeder. Etkinlikten yalnızca SVG dosyası yeniden açılabilir."
+"dişliyi döndürmek için oynat düğmesine bas. Birinci düzeyde, başlamak için "
+"yalnızca belirli tekerlek ve dişli boyutu kombinasyonları bulunur. İkinci "
+"düzeyde ise daha fazla yaratıcı özgürlük sağlamak için tüm boyut "
+"kombinasyonları vardır. Dosya menüsünü kullanarak resmini kaydedebilir, "
+"önceden kaydedilmiş bir resmi açabilir veya seçilen arka plan rengiyle yeni "
+"bir resim oluşturabilirsin. Bir resmi kaydetmek, onu bir SVG dosyası (vektör "
+"biçim) ve bir PNG dosyası (piksel biçim) olarak kaydeder. Etkinlikten "
+"yalnızca SVG dosyası yeniden açılabilir."
 
 #: activities/drawing_wheels/ActivityInfo.qml:29
 #: activities/sketch/ActivityInfo.qml:28
@@ -6958,9 +6974,12 @@ msgstr ""
 
 #: activities/enumerate/resource/1/Data.qml:13
 #: activities/enumerate/resource/1/Data.qml:29
+#, fuzzy
+#| msgctxt "Data|"
+#| msgid "Enumerate up to 2 fruit."
 msgctxt "Data|"
 msgid "Enumerate up to 4 fruit."
-msgstr "4 meyveye kadar numaralandır."
+msgstr "2 meyveye kadar numaralandır."
 
 #: activities/enumerate/resource/1/Data.qml:17
 msgctxt "Data|"
@@ -6975,10 +6994,13 @@ msgstr "3 meyveye kadar numaralandır."
 #: activities/enumerate/resource/2/Data.qml:13
 #: activities/enumerate/resource/2/Data.qml:29
 #: activities/enumerate/resource/3/Data.qml:29
+#, fuzzy
+#| msgctxt "Data|"
+#| msgid "Group 2 types of fruit and enumerate each group (3 fruit max)."
 msgctxt "Data|"
 msgid "Group 2 types of fruit and enumerate each group (5 fruit max)."
 msgstr ""
-"2 çeşit meyveyi gruplandır ve her bir grubu numaralandır (en çok 5 meyve)."
+"2 çeşit meyveyi gruplandır ve her bir grubu numaralandır (en çok 3 meyve)."
 
 #: activities/enumerate/resource/2/Data.qml:17
 msgctxt "Data|"
@@ -7544,7 +7566,7 @@ msgid ""
 "of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
 "visited tourist attraction."
 msgstr ""
-"Petra, kayalara oyulmuş mimarisi ve su kanalı sistemi ile ünlü güney Ürdün "
+"Petra, kayalara oyulmuş mimârisi ve su kanalı sistemi ile ünlü güney Ürdün "
 "Ma’an vilayetinde bulunan tarihi ve arkeolojik bir şehirdir. Muhtemelen MÖ "
 "312’de Arap Nabatalıların başkenti olarak kurulan bu şehir, Ürdün’ün en çok "
 "ziyaret edilen turistik cazibesinin yanı sıra Ürdün’ün de sembolüdür."
@@ -7763,8 +7785,8 @@ msgid ""
 "Memorial hall was built with white Makrana marbles."
 msgstr ""
 "Viktoriya Anıtı, Britanya İmparatorluğu’nun Hindistan’daki zirvesini anmak "
-"için inşa edildi. Kolkata şehrinin mimari doruk noktasını temsil eder ve "
-"İngiliz ve Babür mimarisinin en iyi özelliklerini harmanlamaktadır. "
+"için inşa edildi. Kolkata şehrinin mimâri doruk noktasını temsil eder ve "
+"İngiliz ve Babür mimârisinin en iyi özelliklerini harmanlamaktadır. "
 "Viktoriya Anıt salonu beyaz Makrana mermerleri ile inşa edildi."
 
 #: activities/explore_monuments/resource/board/board2.qml:117
@@ -7858,7 +7880,7 @@ msgstr ""
 "Her yıl 4 milyondan fazla ziyaretçi alan Carcassonne, Mont Saint Michel ve "
 "Paris’in Notre–Dame’ı ile paralel olarak Fransa’nın en prestijli turistik "
 "yerleri arasındadır. 1997 yılından bu yana UNESCO Dünya Mirası Listesi’nde "
-"olan Carcassonne, ortaçağ mimarisinin dramatik bir temsilidir ve yeni "
+"olan Carcassonne, ortaçağ mimârisinin dramatik bir temsilidir ve yeni "
 "kasabanın güneydoğusundaki Aude Nehri’nin üstünde yüksek bir kayalıkta "
 "bulunmaktadır."
 
@@ -7943,7 +7965,7 @@ msgstr ""
 "Prestijli, görkemli, muazzam, abartılı, bu sıfatlar Chambord’un ihtişamını "
 "tam olarak tarif etmek için yeterli mi? Loire Vadisi’nin en büyük şatosu, "
 "alanını keşfedecek kadar şanslı olanlar için gerçekten de sürprizlerle "
-"doludur. Bu dikkat çekici mimari yapı kesinlikle bir kaleden daha "
+"doludur. Bu dikkat çekici mimâri yapı kesinlikle bir kaleden daha "
 "fazlasıdır: Gerçekliğe dönüşen bir kralın hayalidir."
 
 #: activities/explore_monuments/resource/board/board3.qml:84
@@ -7983,7 +8005,7 @@ msgid ""
 "importance. It is one of the largest and most important medieval Gothic "
 "buildings in Europe."
 msgstr ""
-"Avignon’un en büyük cazibe merkezi önemli tarihi, dini ve mimari önemi olan "
+"Avignon’un en büyük cazibe merkezi önemli tarihi, dini ve mimâri önemi olan "
 "geniş bir kale olan Palais des Papes’dir (Papalık Sarayı). Avrupa’daki en "
 "büyük ve en önemli ortaçağdan kalma Gotik yapılardan biridir."
 
@@ -8003,7 +8025,7 @@ msgid ""
 "influenced the construction and development of this French Château over the "
 "centuries."
 msgstr ""
-"Chenonceau Şatosu, muhteşem mimarisi ve tarihi önemi ile dünyanın her "
+"Chenonceau Şatosu, muhteşem mimârisi ve tarihi önemi ile dünyanın her "
 "yerinden binlerce turisti kendine çeken Loire Vadisi, Chateaux’nun bir "
 "parçasıdır. Chenonceau Şatosu bazen tarihçiler tarafından Ladies Kalesi "
 "olarak adlandırılır; kadınsı figürler yüzyıllar boyu Fransız Şatosunun "
@@ -8053,7 +8075,7 @@ msgid ""
 "most photographed building in the country and one of the most popular "
 "tourist attractions in Germany."
 msgstr ""
-"Nihai masal kalesi Neuschwanstein, Bavyera’nın güneybatısında, Füssen "
+"Nihâî masal kalesi Neuschwanstein, Bavyera’nın güneybatısında, Füssen "
 "yakınlarındaki engebeli bir tepede bulunmaktadır. Disneyland parklarındaki "
 "Uyuyan Güzel Kalelerinin ilham kaynağıydı. Kale 1886’da neredeyse "
 "tamamlandığında delirmiş olarak ilan edilen Bavyera Kralı II. Ludwig "
@@ -8203,7 +8225,7 @@ msgid ""
 msgstr ""
 "Kaliforniya, San Diego’daki Point Loma’da yer alan Cabrillo Ulusal Anıtı, "
 "Amerika Birleşik Devletleri’nin Batı Sahili’ndeki ilk Avrupalı olan Juan "
-"Rodriguez Cabrillo’yu anıyor. Cabrillo, doğum gününe kadar Portekiz’i Yeni "
+"Rodriguez Cabrillo’yu anıyor. Cabrillo, yaş gününe kadar Portekiz’i Yeni "
 "Dünya fethi sırasında taşıdı. Meksika’nın batı kıyısındaki Barra de "
 "Navidad’tan ayrıldıktan üç ay sonra, Eylül 1542’de San Diego Körfezi’ne "
 "geldi."
@@ -8313,7 +8335,7 @@ msgid ""
 msgstr ""
 "36 ikonik kolon üzerine beyaz taş ile inşa edilen Lincoln Anıtı, Amerika "
 "Birleşik Devletleri’ndeki en tanınmış yapılardan biridir. Anıt, Batı Potomac "
-"Parkı’ndaki Ulusal Alışveriş Merkezi’nin batı ucunda, Neoklasik mimariye bir "
+"Parkı’ndaki Ulusal Alışveriş Merkezi’nin batı ucunda, Neoklasik mimâriye bir "
 "örnektir. Lincoln’un İkinci Buluşma Adresinin ve muhtemelen en ünlü "
 "konuşması olan Gettysburg’un kitabesinin yazıtlarıyla çevrelenmiş, iki "
 "taraflı odalardan oluşan 19 metre yüksekliğinde heybetli bir İbrahim Lincoln "
@@ -8558,7 +8580,7 @@ msgstr ""
 "1644) Çing hanedanlığının (1644–1912) sonuna kadar yaklaşık 500 yıl boyunca "
 "Çin imparatorlarının evi ve ulusun siyasi merkezi olarak hizmet vermiş "
 "muhteşem bir imparatorluk sarayı kompleksidir. 1406 ve 1420 yılları arasında "
-"yapılan bu geniş mimari şaheser, 180 dönümlük bir alana yayılmakta ve "
+"yapılan bu geniş mimâri şaheser, 180 dönümlük bir alana yayılmakta ve "
 "geleneksel Çin saray tasarımını sergileyen 8.700 odalı 980’den fazla "
 "korunmuş bina içermektedir. Bir hendek ve devasa bir duvarla çevrili olan "
 "Yasak Şehir, bir zamanlar halkın erişimine kapalıydı ve imparatorluğun "
@@ -8618,7 +8640,7 @@ msgstr ""
 "almaktadır. Aslen 7. yüzyılda yapılan ve 17. yüzyılda genişletilen saray, "
 "Dalai Lamaların kışlık ikametgâhı ve Tibet yönetiminin merkezi olarak hizmet "
 "vermiştir. 13 kat yükselen ve 1.000’den fazla odası bulunan saray, karmaşık "
-"Tibet mimarisini, canlı duvar resimlerini ve kutsal emanetleri bir araya "
+"Tibet mimârisini, canlı duvar resimlerini ve kutsal emanetleri bir araya "
 "getirmektedir. İdari alanları barındıran Beyaz Saray ile dini çalışmalara ve "
 "ibadetlere adanmış Kırmızı Saray olarak ikiye ayrılmıştır. Potala Sarayı, "
 "Tibet’in ruhani ve tarihi mirasının bir kanıtı olarak ayaktadır."
@@ -8673,7 +8695,7 @@ msgstr ""
 "yapıdır ve türünün dünyadaki en yüksek örneğidir. 35 metrelik Ay Pagodası "
 "ise sırlı çinilerden inşa edilmiştir. Bu pagodalar yin ve yang uyumunu "
 "temsil etmekte ve bir su altı cam tüneli ile birbirine bağlanmaktadır. "
-"Geceleri aydınlatılan bu yapılar, geleneksel Çin mimarisini ve çağdaş "
+"Geceleri aydınlatılan bu yapılar, geleneksel Çin mimârisini ve çağdaş "
 "yaratıcılığı sergileyen popüler cazibe merkezleridir."
 
 #: activities/explore_monuments/resource/board/board7.qml:72
@@ -8698,12 +8720,12 @@ msgstr ""
 "Çin’in Guangdong Eyaleti, Kaiping kentinde bulunan Diaolou Kuleleri, 19. "
 "yüzyılın sonlarından 20. yüzyılın başlarına kadar haydutlara ve sellere "
 "karşı korunmak amacıyla yapılmış çok katlı müstahkem yapılardır. Romanesk ve "
-"Barok gibi Batı mimari tarzlarını geleneksel Çin unsurlarıyla harmanlayan bu "
+"Barok gibi Batı mimâri tarzlarını geleneksel Çin unsurlarıyla harmanlayan bu "
 "yapılar, denizaşırı Çinli göçmenlerin zenginliğini ve etkisini "
 "yansıtmaktadır. Betonarme olarak inşa edilen bu kuleler, Çin’in kırsal "
 "kesimindeki kültürel ve ekonomik geçiş dönemini simgelemektedir. 2007’de "
 "UNESCO Dünya Mirası Listesi’ne alınan özgün 3.000 kuleden geriye kalan "
-"yaklaşık 1.800 tanesi, bu eşsiz mimari mirasa ışık tutmaktadır."
+"yaklaşık 1.800 tanesi, bu eşsiz mimâri mirasa ışık tutmaktadır."
 
 #: activities/explore_monuments/resource/board/board7.qml:85
 msgctxt "board7|"
@@ -8738,7 +8760,7 @@ msgid ""
 msgstr ""
 "İtalya’nın Roma kentindeki Panteon, MS 126 yılında İmparator Hadrianus "
 "döneminde, Marcus Agrippa tarafından yaptırılan daha önceki yapıların yerine "
-"yapılmış simgesel bir antik tapınaktır. Mimari parlaklığıyla tanınan "
+"yapılmış simgesel bir antik tapınaktır. Mimâri parlaklığıyla tanınan "
 "tapınak, doğal ışığın iç mekanı aydınlatmasına izin veren, cenneti "
 "simgeleyen merkezi bir göz deliğine sahip devasa bir kubbeli çatıya "
 "sahiptir. Başlangıçta tüm Roma tanrılarına adanmış olan yapı, daha sonra MS "
@@ -8746,7 +8768,7 @@ msgstr ""
 "olarak bilinen bir Hıristiyan kilisesine dönüştürülmüştür. Dünyanın en büyük "
 "betonarme kubbesi olan kubbesi, yüzyıllar boyunca mimarlara ilham veren "
 "olağanüstü bir mühendislik ve simetri sergiler. Panteon’un uyumlu oranları "
-"ve tarihi önemi, onu klasik mimarinin zamansız bir başyapıtı haline "
+"ve tarihi önemi, onu klasik mimârinin zamansız bir başyapıtı haline "
 "getirmektedir."
 
 #: activities/explore_monuments/resource/board/board8.qml:28
@@ -8772,11 +8794,11 @@ msgstr ""
 "kentinin kalbinde yer alan ikonik bir Gotik başyapıttır. Yaklaşık altı "
 "yüzyıl boyunca inşa edilen katedral, dünyanın en büyük katedrallerinden "
 "biridir ve Milano’nun sanatsal ve kültürel mirasının bir sembolüdür. "
-"Karmaşık cephesi Gotik mimarinin ihtişamını yansıtan sayısız heykel, kule ve "
+"Karmaşık cephesi Gotik mimârinin ihtişamını yansıtan sayısız heykel, kule ve "
 "gargoyle ile süslenmiştir. Ziyaretçiler, güzel vitray pencereler ve karmaşık "
 "mermer detaylar içeren çarpıcı iç mekanlarını keşfedebilir veya şehrin ve "
 "Alpler’in nefes kesici manzarasını görmek için çatıya çıkabilirler. Duomo, "
-"İtalya’nın zengin tarihinin ve mimari parlaklığının bir kanıtı olarak "
+"İtalya’nın zengin tarihinin ve mimâri parlaklığının bir kanıtı olarak "
 "durmaktadır."
 
 #: activities/explore_monuments/resource/board/board8.qml:39
@@ -8799,16 +8821,16 @@ msgid ""
 "drawing millions of visitors annually for its historical, cultural, and "
 "architectural significance."
 msgstr ""
-"Resmi adıyla Cattedrale di Santa Maria del Fiore olarak bilinen Floransa "
+"Resmî adıyla Cattedrale di Santa Maria del Fiore olarak bilinen Floransa "
 "Katedrali, İtalya’nın Floransa kentinde bulunan Gotik ve Rönesans "
-"mimarisinin ünlü bir başyapıtıdır. 1436 yılında tamamlanan katedral, Filippo "
+"mimârisinin ünlü bir başyapıtıdır. 1436 yılında tamamlanan katedral, Filippo "
 "Brunelleschi tarafından tasarlanan, bir mühendislik harikası ve şehrin "
 "sembolü olmaya devam eden kırmızı kiremitli devasa kubbesiyle ünlüdür. "
 "Katedralin 19. yüzyılda eklenen karmaşık mermer cephesi, zengin bir şekilde "
 "dekore edilmiş iç mekanını ve sanatsal hazinelerini tamamlamaktadır. "
 "Giotto’nun Campanile’si ve Aziz John Vaftizhanesi ile birlikte UNESCO Dünya "
 "Mirası Listesi’nin bir parçasını oluşturan katedral, tarihi, kültürel ve "
-"mimari önemi nedeniyle her yıl milyonlarca ziyaretçi çekmektedir."
+"mimâri önemi nedeniyle her yıl milyonlarca ziyaretçi çekmektedir."
 
 #: activities/explore_monuments/resource/board/board8.qml:50
 #: activities/explore_monuments/resource/board/board8.qml:53
@@ -8829,7 +8851,7 @@ msgid ""
 "with intricately carved columns and arches. Recognized as a UNESCO World "
 "Heritage Site, it remains a symbol of resilience and ingenuity."
 msgstr ""
-"İtalya’nın Pisa kentinde bulunan Pisa Kulesi, dünyaca ünlü bir mimari "
+"İtalya’nın Pisa kentinde bulunan Pisa Kulesi, dünyaca ünlü bir mimâri "
 "harikadır. Şehrin katedrali için bağımsız bir çan kulesi olarak inşa edilen "
 "kule, dengesiz temel toprağının neden olduğu istenmeyen eğimiyle ünlüdür. "
 "Yapımına 1173 yılında başlanan kulenin inşası yaklaşık 200 yıl sürmüş ve bu "
@@ -8859,7 +8881,7 @@ msgid ""
 "Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
 "cultural, and religious heritage."
 msgstr ""
-"İtalya’nın Venedik kentinde bulunan Aziz Mark Bazilikası, Bizans mimarisinin "
+"İtalya’nın Venedik kentinde bulunan Aziz Mark Bazilikası, Bizans mimârisinin "
 "simgesel bir başyapıtı ve kentin en ünlü simgelerinden biridir. İlk olarak "
 "828 yılında Evangelist Aziz Markos’un kutsal emanetlerini barındırmak üzere "
 "inşa edilen bazilika, 11. yüzyılda bugünkü haliyle yeniden inşa edilmiştir. "
@@ -8897,7 +8919,7 @@ msgstr ""
 "piroklastik akıntıların ölümcül bir kombinasyonunu ortaya çıkarmış, bu da "
 "şehri ve sakinlerini yutarak binaları, eserleri ve hatta insan kalıntılarını "
 "inanılmaz ayrıntılarla korumuştur. Pompeii kazıları günlük Roma yaşamı, "
-"mimarisi ve toplumu hakkında değerli bilgiler sağlamış, iyi planlanmış "
+"mimârisi ve toplumu hakkında değerli bilgiler sağlamış, iyi planlanmış "
 "sokakları, evleri, hamamları ve tapınakları olan bir şehri ortaya "
 "çıkarmıştır. Günümüzde UNESCO Dünya Mirası Listesi’nde yer alan Pompeii, "
 "tarihin en önemli arkeolojik keşiflerinden biri olmayı sürdürmektedir."
@@ -8931,7 +8953,7 @@ msgid ""
 msgstr ""
 "Himeji-jo, Şogun döneminin başlangıcından kalma son derece gelişmiş savunma "
 "sistemleri ve ustalıklı koruma aygıtlarına sahip 83 binadan oluşan 17. "
-"yüzyıl başı Japon kale mimarisinin günümüze ulaşan en iyi örneğidir. Hem "
+"yüzyıl başı Japon kale mimârisinin günümüze ulaşan en iyi örneğidir. Hem "
 "beyaz sıvalı toprak duvarlarla birleştirilmiş zarif görünümü hem de bina "
 "kütleleri ve çoklu çatı katmanları arasındaki ilişkilerin inceliği ile "
 "işlevi estetik çekicilikle birleştiren ahşap bir yapı şaheseridir."
@@ -9022,7 +9044,7 @@ msgstr ""
 "Listesi’nde yer almaktadır ve Ryukyu Krallığı’nın zengin kültürel tarihinin "
 "bir sembolüdür. Aslen 14. yüzyılda inşa edilen kale, yüzyıllar boyunca "
 "krallığın siyasi, ekonomik ve kültürel merkezi olarak hizmet vermiştir. Çin "
-"ve Japon mimari tarzlarının kendine özgü birleşimiyle tanınan Şuri Kalesi, "
+"ve Japon mimâri tarzlarının kendine özgü birleşimiyle tanınan Şuri Kalesi, "
 "kırmızı lake yapılara, süslü dekorasyonlara ve tepeye hakim bir konuma "
 "sahiptir. Dünya Savaşı sırasında yıkılmış olmasına rağmen, titizlikle "
 "yeniden yapılmış ve önemli bir turistik cazibe merkezi haline gelmiştir. "
@@ -9840,9 +9862,12 @@ msgstr ""
 
 #. Activity title
 #: activities/fifteen/ActivityInfo.qml:15
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "The fifteen puzzle"
 msgctxt "ActivityInfo|"
 msgid "The fifteen game"
-msgstr "On beş oyunu"
+msgstr "On beş yapbozu"
 
 #. Help title
 #: activities/fifteen/ActivityInfo.qml:17
@@ -15184,27 +15209,27 @@ msgstr "0 ve 1.000.000 arasında bulunacak derece."
 #: activities/grammar_analysis/ActivityInfo.qml:18
 msgctxt "ActivityInfo|"
 msgid "Grammatical analysis"
-msgstr "Dilbilgisi çözümlemesi"
+msgstr "Dil bilgisi çözümlemesi"
 
 #. Help title
 #: activities/grammar_analysis/ActivityInfo.qml:20
 #: activities/grammar_classes/ActivityInfo.qml:20
 msgctxt "ActivityInfo|"
 msgid "Identify grammatical classes in the given sentences."
-msgstr "Verilen tümcelerdeki dilbilgisi sınıflarını tanımla."
+msgstr "Verilen tümcelerdeki dil bilgisi sınıflarını tanımla."
 
 #. Help goal
 #: activities/grammar_analysis/ActivityInfo.qml:23
 #: activities/grammar_classes/ActivityInfo.qml:23
 msgctxt "ActivityInfo|"
 msgid "Learn to identify grammatical classes."
-msgstr "Dilbilgisi sınıflarını tanımlamayı öğren."
+msgstr "Dil bilgisi sınıflarını tanımlamayı öğren."
 
 #. Help manual
 #: activities/grammar_analysis/ActivityInfo.qml:26
 msgctxt "ActivityInfo|"
 msgid "Assign the requested grammatical classes to the corresponding words."
-msgstr "İstenen dilbilgisi sınıflarını ilgili sözcüklere ata."
+msgstr "İstenen dil bilgisi sınıflarını ilgili sözcüklere ata."
 
 #: activities/grammar_analysis/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -15212,7 +15237,7 @@ msgid ""
 "Select a grammatical class from the list, then select the box under a word "
 "and assign it the class."
 msgstr ""
-"Listeden bir dilbilgisi sınıfı seç, ardından bir sözcüğün altındaki kutuyu "
+"Listeden bir dil bilgisi sınıfı seç, ardından bir sözcüğün altındaki kutuyu "
 "seç ve sınıfı ona ata."
 
 #: activities/grammar_analysis/ActivityInfo.qml:28
@@ -15256,17 +15281,17 @@ msgstr "Boş"
 #: activities/grammar_analysis/GrammarAnalysis.qml:26
 msgctxt "GrammarAnalysis|"
 msgid "Grammatical analysis"
-msgstr "Dilbilgisi çözümlemesi"
+msgstr "Dil bilgisi çözümlemesi"
 
 #: activities/grammar_analysis/GrammarAnalysis.qml:27
 msgctxt "GrammarAnalysis|"
 msgid "Learn to identify grammatical classes."
-msgstr "Dilbilgisi sınıflarını tanımlamayı öğren."
+msgstr "Dil bilgisi sınıflarını tanımlamayı öğren."
 
 #: activities/grammar_analysis/GrammarAnalysis.qml:28
 msgctxt "GrammarAnalysis|"
 msgid "Find all the words corresponding to the requested grammatical classes."
-msgstr "İstenen dilbilgisi sınıflarına karşılık gelen tüm sözcükleri bul."
+msgstr "İstenen dil bilgisi sınıflarına karşılık gelen tüm sözcükleri bul."
 
 #: activities/grammar_analysis/GrammarAnalysis.qml:29
 msgctxt "GrammarAnalysis|"
@@ -15274,7 +15299,7 @@ msgid ""
 "Select a grammatical class from the list, then select the box under a word "
 "and assign it the class."
 msgstr ""
-"Listeden bir dilbilgisi sınıfı seç, ardından bir sözcüğün altındaki kutuyu "
+"Listeden bir dil bilgisi sınıfı seç, ardından bir sözcüğün altındaki kutuyu "
 "seç ve sınıfı ona ata"
 
 #: activities/grammar_analysis/GrammarAnalysis.qml:30
@@ -15286,13 +15311,13 @@ msgstr "Eşleşen sınıf yoksa kutuyu boş bırak."
 #: activities/grammar_classes/ActivityInfo.qml:18
 msgctxt "ActivityInfo|"
 msgid "Grammatical classes"
-msgstr "Dilbilgisi sınıflandırmaları"
+msgstr "Dil bilgisi sınıflandırmaları"
 
 #. Help manual
 #: activities/grammar_classes/ActivityInfo.qml:26
 msgctxt "ActivityInfo|"
 msgid "Assign the requested grammatical class to the corresponding words."
-msgstr "İstenen dilbilgisi sınıflarını ilgili sözcüklere ata."
+msgstr "İstenen dil bilgisi sınıflarını ilgili sözcüklere ata."
 
 #: activities/grammar_classes/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -15300,8 +15325,8 @@ msgid ""
 "Select the grammatical class from the list, then select the box under a word "
 "and assign it the class."
 msgstr ""
-"Listeden dilbilgisi sınıfını seç, ardından bir sözcüğün altındaki kutuyu seç "
-"ve sınıfı ona ata."
+"Listeden dil bilgisi sınıfını seç, ardından bir sözcüğün altındaki kutuyu "
+"seç ve sınıfı ona ata."
 
 #: activities/grammar_classes/ActivityInfo.qml:28
 msgctxt "ActivityInfo|"
@@ -15311,17 +15336,17 @@ msgstr "Sınıf eşleşmiyorsa kutuyu boş bırak."
 #: activities/grammar_classes/GrammarClasses.qml:15
 msgctxt "GrammarClasses|"
 msgid "Grammatical classes"
-msgstr "Dilbilgisi sınıflandırmaları"
+msgstr "Dil bilgisi sınıflandırmaları"
 
 #: activities/grammar_classes/GrammarClasses.qml:16
 msgctxt "GrammarClasses|"
 msgid "Learn to identify grammatical classes."
-msgstr "Dilbilgisi sınıflarını tanımlamayı öğren."
+msgstr "Dil bilgisi sınıflarını tanımlamayı öğren."
 
 #: activities/grammar_classes/GrammarClasses.qml:17
 msgctxt "GrammarClasses|"
 msgid "Find all the words corresponding to the requested grammatical class."
-msgstr "İstenen dilbilgisi sınıflarına karşılık gelen tüm sözcükleri bul."
+msgstr "İstenen dil bilgisi sınıflarına karşılık gelen tüm sözcükleri bul."
 
 #: activities/grammar_classes/GrammarClasses.qml:18
 msgctxt "GrammarClasses|"
@@ -15329,8 +15354,8 @@ msgid ""
 "Select the grammatical class from the list, then select the box under a word "
 "and assign it the class."
 msgstr ""
-"Listeden dilbilgisi sınıfını seç, ardından bir sözcüğün altındaki kutuyu seç "
-"ve sınıfı ona ata."
+"Listeden dil bilgisi sınıfını seç, ardından bir sözcüğün altındaki kutuyu "
+"seç ve sınıfı ona ata."
 
 #: activities/grammar_classes/GrammarClasses.qml:19
 msgctxt "GrammarClasses|"
@@ -15647,12 +15672,12 @@ msgstr "%1. Düzey"
 #: activities/guesscount/guesscount.js:140
 msgctxt "guesscount|"
 msgid "result is not positive integer"
-msgstr "sonuç pozitif bir tamsayı değil"
+msgstr "sonuç pozitif bir tam sayı değil"
 
 #: activities/guesscount/guesscount.js:142
 msgctxt "guesscount|"
 msgid "result is not an integer"
-msgstr "sonuç bir tamsayı değil"
+msgstr "sonuç bir tam sayı değil"
 
 #: activities/guesscount/Guesscount.qml:151
 #, qt-format
@@ -15710,6 +15735,17 @@ msgstr "Sayıları karşılaştırma alıştırması yap."
 
 #. Help manual
 #: activities/guessnumber/ActivityInfo.qml:23
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid ""
+#| "Read the instructions that give you the range of the number to find. "
+#| "Enter a number in the top right entry box, and press the OK button to "
+#| "validate it. You will be told if your number is higher or lower than the "
+#| "one to find. Then try again until you find the correct answer. The "
+#| "distance between the helicopter and the right side of the screen "
+#| "represents how far you are from the number to find. If the helicopter is "
+#| "above or under the vertical center of the screen, it means your number is "
+#| "higher or lower than the number to find."
 msgctxt "ActivityInfo|"
 msgid ""
 "Read the instructions that give you the range of the number to find. Enter a "
@@ -15721,12 +15757,12 @@ msgid ""
 "number to find."
 msgstr ""
 "Sana bulman gereken numara aralığını veren yönergeleri oku. Sağ üstteki "
-"giriş kutusuna bir sayı gir. Numaranın bulunandan yüksek veya düşük olup "
-"olmadığı sana söylenecektir. Ardından doğru yanıtı bulana kadar yeniden "
-"dene. Tux ile ekranın sağ tarafı arasındaki uzaklık, bulunacak numaradan ne "
-"kadar uzakta olduğunu gösterir. Tux, ekranın dikey merkezinin üstünde veya "
-"altındaysa bu, numaranın bulunacak sayının üzerinde veya altında olduğu "
-"anlamına gelir."
+"giriş kutusuna bir sayı gir ve onu doğrulamak için OK düğmesine bas. "
+"Numaranın bulunandan yüksek veya düşük olup olmadığı sana söylenecektir. "
+"Ardından doğru yanıtı bulana kadar yeniden dene. Helikopter ile ekranın sağ "
+"tarafı arasındaki uzaklık, bulunacak numaradan ne kadar uzakta olduğunu "
+"gösterir. Helikopter, ekranın dikey merkezinin üstünde veya altındaysa bu, "
+"numaranın bulunacak sayının üzerinde veya altında olduğu anlamına gelir."
 
 #: activities/guessnumber/ActivityInfo.qml:25
 msgctxt "ActivityInfo|"
@@ -15739,14 +15775,20 @@ msgid "Backspace: erase a number"
 msgstr "Geri Sil: Bir sayı sil"
 
 #: activities/guessnumber/guessnumber.js:57
+#, fuzzy
+#| msgctxt "guessnumber|"
+#| msgid "Your number is too high."
 msgctxt "guessnumber|"
 msgid "Your number is too high"
-msgstr "Sayın çok büyük"
+msgstr "Sayın çok büyük."
 
 #: activities/guessnumber/guessnumber.js:60
+#, fuzzy
+#| msgctxt "guessnumber|"
+#| msgid "Your number is too low."
 msgctxt "guessnumber|"
 msgid "Your number is too low"
-msgstr "Sayın çok küçük"
+msgstr "Sayın çok küçük."
 
 #: activities/guessnumber/guessnumber.js:65
 msgctxt "guessnumber|"
@@ -15775,10 +15817,12 @@ msgstr "Sayıyı buldun!"
 #: activities/guessnumber/resource/5/Data.qml:29
 #: activities/guessnumber/resource/5/Data.qml:33
 #: activities/guessnumber/resource/5/Data.qml:37
-#, qt-format
+#, fuzzy, qt-format
+#| msgctxt "Data|"
+#| msgid "Guess a number between %1 and %2."
 msgctxt "Data|"
 msgid "Guess a number between 1 and %1."
-msgstr "1 ile %1 arasında bir sayı tahmin et."
+msgstr "%1 ile %2 arasında bir sayı tahmin et."
 
 #: activities/hangman/ActivityConfig.qml:42
 msgctxt "ActivityConfig|"
@@ -19659,13 +19703,13 @@ msgstr "Yazı tipi seçicisi"
 #: activities/menu/ConfigurationItem.qml:378
 msgctxt "ConfigurationItem|"
 msgid "Font size"
-msgstr "Yazıtipi puntosu"
+msgstr "Yazı tipi puntosu"
 
 #: activities/menu/ConfigurationItem.qml:397
 #: activities/menu/ConfigurationItem.qml:430
 msgctxt "ConfigurationItem|"
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: activities/menu/ConfigurationItem.qml:406
 msgctxt "ConfigurationItem|"
@@ -19685,7 +19729,7 @@ msgstr "Öğretmenin sunucu yapılandırması"
 #: activities/menu/ConfigurationItem.qml:653
 msgctxt "ConfigurationItem|"
 msgid "Mixed case (default)"
-msgstr "Karışık BÜYÜK/küçük harf (öntanımlı)"
+msgstr "Karışık BÜYÜK/küçük harf (varsayılan)"
 
 #: activities/menu/ConfigurationItem.qml:657
 msgctxt "ConfigurationItem|"
@@ -19791,11 +19835,17 @@ msgstr ""
 "parola yanlış."
 
 #: activities/menu/Menu.qml:213
+#, fuzzy
+#| msgctxt "Menu|"
+#| msgid ""
+#| "GCompris is connected to teacher's server, and the user is authenticated "
+#| "as %1."
 msgctxt "Menu|"
 msgid ""
 "GCompris is connected to teacher's server, and the user is authenticated."
 msgstr ""
-"GCompris öğretmenin sunucusuna bağlı ve kullanıcının kimliği doğrulanmış."
+"GCompris öğretmenin sunucusuna bağlı ve kullanıcının kimliği %1 olarak "
+"doğrulanmış."
 
 #: activities/menu/Menu.qml:214
 msgctxt "Menu|"
@@ -24374,8 +24424,8 @@ msgid ""
 "friends: 2 girls and 1 boy. The girls already have some pieces of candy. How "
 "should she split the pieces of candy so that they all have the same amount?"
 msgstr ""
-"Ece’nin doğum günü için 3 arkadaşıyla paylaşacağı 8 tane şekeri var: 2 kız "
-"ve 1 erkek. Kızların zaten biraz şekerleri var. Şeker parçalarını, hepsinde "
+"Ece’nin yaş günü için 3 arkadaşıyla paylaşacağı 8 tane şekeri var: 2 kız ve "
+"1 erkek. Kızların zaten biraz şekerleri var. Şeker parçalarını, hepsinde "
 "aynı miktarda olacak şekilde nasıl bölmeli?"
 
 #: activities/share/resource/1/Data.qml:248
@@ -24569,7 +24619,7 @@ msgid ""
 "friends equally: 2 girls and 1 boy. How should she split the pieces of candy "
 "between her friends?"
 msgstr ""
-"Ece’nin doğum günü için 3 arkadaşıyla eşit olarak paylaşacağı 8 parça şekeri "
+"Ece’nin yaş günü için 3 arkadaşıyla eşit olarak paylaşacağı 8 parça şekeri "
 "var: 2 kız ve 1 erkek. Şeker parçalarını arkadaşları arasında nasıl "
 "bölüştürmeli?"
 
@@ -26706,12 +26756,9 @@ msgid "Maximum value: 500."
 msgstr "En yüksek değer: 500."
 
 #: activities/target/resource/4/Data.qml:14
-#, fuzzy
-#| msgctxt "Data|"
-#| msgid "Maximum value: 50000."
 msgctxt "Data|"
 msgid "Maximum value: 5000."
-msgstr "En yüksek değer: 50000."
+msgstr "En yüksek değer: 5000."
 
 #: activities/target/resource/5/Data.qml:14
 msgctxt "Data|"
@@ -27831,7 +27878,7 @@ msgid ""
 "Merge Norwegian counties Nord-Trøndelag and Sør-Trøndelag into Trøndelag in "
 "geo-country activity."
 msgstr ""
-"Norveç ilçelerini Nord–Trøndelag ve Sør–Trøndelag’ı coğrafi ülke "
+"Norveç ilçelerini Nord–Trøndelag ve Sør–Trøndelag’ı coğrafî ülke "
 "faaliyetlerinde Trøndelag ile birleştir."
 
 #: core/ChangeLog.qml:170
@@ -27988,7 +28035,7 @@ msgstr "Lisans"
 msgctxt "DialogAbout|"
 msgid "translator-credits"
 msgstr ""
-"Kaan Özdinçer (kaanozdincer@gmail.com)\n"
+"Kaan ÖZDİNÇER (kaanozdincer@gmail.com)\n"
 "Filiz Karadil (filizalvr@gmail.com)\n"
 "Emir SARI (emir_sari@icloud.com)"
 
@@ -28331,7 +28378,7 @@ msgstr "Dosya silinemiyor!"
 #: core/GCCreationHandler.qml:230
 msgctxt "GCCreationHandler|"
 msgid "A file with this name already exists. Do you want to replace it?"
-msgstr "Bu adda bir dosya halihazırda var. Onu değiştirmek istiyor musun?"
+msgstr "Bu adda bir dosya hâlihazırda var. Onu değiştirmek istiyor musun?"
 
 #: core/GCCreationHandler.qml:231 core/GCCreationHandler.qml:238
 msgctxt "GCCreationHandler|"
@@ -28406,7 +28453,7 @@ msgstr "Başlat"
 #: core/LanguageList.qml:34
 msgctxt "LanguageList|"
 msgid "Your system default"
-msgstr "Öntanımlı sistem ayarı"
+msgstr "Varsayılan sistem ayarı"
 
 #: core/LanguageList.qml:34
 msgctxt "LanguageList|"
@@ -28446,7 +28493,7 @@ msgstr "GCompris’i sessiz çalıştır."
 #: core/main.cpp:114
 msgctxt "QObject|"
 msgid "Disable the kiosk mode (default)."
-msgstr "Otomat kipini devre dışı bırak (öntanımlı)."
+msgstr "Otomat kipini devre dışı bırak (varsayılan)."
 
 #: core/main.cpp:117
 msgctxt "QObject|"
@@ -28668,6 +28715,753 @@ msgctxt "Tutorial|"
 msgid "Start"
 msgstr "Başlat"
 
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Arrows: move the selection cursor through the panel items and board spots"
+#~ msgstr ""
+#~ "Oklar: Seçim imlecini, panel ögeleri ve tahta noktaları arasında hareket "
+#~ "ettir"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Space: select an item in the list, and place it on a spot. If there is "
+#~ "nothing selected in the list, remove item from selected spot"
+#~ msgstr ""
+#~ "Boşluk: Listedeki bir ögeyi seç ve onu bir noktaya yerleştir; listede "
+#~ "seçili bir şey yoksa ögeyi, seçili noktadan kaldır"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Tab: toggle navigation between the panel and the board without any other "
+#~ "action"
+#~ msgstr "Sekme: Başka hiçbir eylem yapmadan, panel ve tahta arasında dolaş"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Delete or Backspace: remove item from selected spot"
+#~ msgstr "Sil veya Geri Sil: Seçili ögeyi, seçili noktadan kaldır"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Arrows: move the cursor"
+#~ msgstr "Oklar: İmleci hareket ettir"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Tab: toggle navigation between the grid and the list"
+#~ msgstr "Sekme: Izgara ve liste arasında dolaşmayı aç/kapat"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Space: add or remove an item in the grid, or select an item in the list"
+#~ msgstr ""
+#~ "Boşluk: Izgaraya bir öge ekle veya bir ögeyi kaldır veya listedeki bir "
+#~ "ögeyi seç"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Numbers from 1 to 9: directly select the corresponding item in the list"
+#~ msgstr ""
+#~ "1’den 9’a kadar sayılar: Doğrudan listedeki karşılık gelen ögeyi seç"
+
+#~ msgctxt "ActivityConfig|"
+#~ msgid "Template Mode"
+#~ msgstr "Şablon Kipi"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Compass"
+#~ msgstr "Pergel"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Use the compass to draw."
+#~ msgstr "Çizim yapmak için pergeli kullan."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Learn how to draw circles and arcs with a compass."
+#~ msgstr "Pergelle nasıl çemberler ve yaylar çizeceğini öğren."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "In template mode, each level contains a template to replicate or to get "
+#~ "inspiration from. In free mode, you can draw freely and adjust the canvas "
+#~ "size and grid spacing as you want from the compass settings menu."
+#~ msgstr ""
+#~ "Şablon kipinde, her düzey, kopyalayabileceğin veya ilham alabileceğin bir "
+#~ "şablon içerir. Serbest kipte, pergel ayarları menüsünden tuval boyutunu "
+#~ "ve ızgara aralığını istediğin gibi ayarlayarak özgürce çizebilirsin."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "<br><b>Drawing with the compass:</b>"
+#~ msgstr "<br><b>Pergelle çizim yapmak:</b>"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Move the compass by dragging the leg without the pen."
+#~ msgstr "Kalem olmadan ayağı sürükleyerek pergeli hareket ettir."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Move the pen by dragging the other leg or the circle around the pen tip."
+#~ msgstr ""
+#~ "Kalemin diğer ayağını veya kalem ucunun etrafındaki daireyi sürükleyerek "
+#~ "kalemi hareket ettir."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Rotate and draw by dragging the pen with the left mouse button."
+#~ msgstr "Sol fare düğmesiyle kalemi sürükleyerek döndür ve çiz."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Rotate without drawing by dragging the compass hinge, or by dragging the "
+#~ "pen with the right mouse button."
+#~ msgstr ""
+#~ "Pergelin menteşesini sürükleyerek veya sağ fare düğmesiyle kalemi "
+#~ "sürükleyerek çizim yapmadan döndür."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "The snap to grid setting can be temporarily inverted by pressing the "
+#~ "Control key."
+#~ msgstr ""
+#~ "Kontrol düğmesine basılarak ızgaraya tutturma ayarı geçici olarak tersine "
+#~ "çevrilebilir."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "<b>Templates:</b>"
+#~ msgstr "<b>Şablonlar:</b>"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Each level in template mode presents a template to replicate or to get "
+#~ "inspiration from."
+#~ msgstr ""
+#~ "Şablon kipindeki her düzey, kopyalanacak veya ilham alınacak bir şablon "
+#~ "sunar."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Each template is divided into steps which can be scrolled through using "
+#~ "the arrows."
+#~ msgstr "Her şablon, oklar kullanılarak sarılabilen adımlara bölünmüştür."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Each step shows where to place the tip of the compass and the circle or "
+#~ "arc to be drawn."
+#~ msgstr ""
+#~ "Her adımda pergelin ucunun nereye yerleştirileceği ve çizilecek çember "
+#~ "veya yayın şekli gösterilmektedir."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "You can change the position of the template by clicking on its corners."
+#~ msgstr "Şablonun konumunu, köşelerine tıklayarak değiştirebilirsin."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Ctrl: invert snap to grid while it is pressed"
+#~ msgstr "Kontrol: Basılıyken ızgaraya tutturmayı tersine çevir"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "P: open the pen panel"
+#~ msgstr "P: Kalem panelini aç"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Left arrow: previous template step"
+#~ msgstr "Sol ok: Önceki şablon adımı"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Right arrow: next template step"
+#~ msgstr "Sağ ok: Sonraki şablon adımı"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Tab: toggle the template visibility"
+#~ msgstr "Sekme: Şablon görünürlüğünü aç/kapat"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Space: toggle the compass and grid visibility"
+#~ msgstr "Boşluk: Pergel ve ızgara görünürlüğünü aç/kapat"
+
+#~ msgctxt "compass|"
+#~ msgid "Free mode"
+#~ msgstr "Serbest kip"
+
+#~ msgctxt "Compass|"
+#~ msgid "Previous step"
+#~ msgstr "Önceki adım"
+
+#~ msgctxt "Compass|"
+#~ msgid "Next step"
+#~ msgstr "Sonraki adım"
+
+#~ msgctxt "Compass|"
+#~ msgid "All steps"
+#~ msgstr "Tüm adımlar"
+
+#~ msgctxt "Compass|"
+#~ msgid "Current step"
+#~ msgstr "Şu anki adım"
+
+#~ msgctxt "Compass|"
+#~ msgid "File menu"
+#~ msgstr "Dosya menüsü"
+
+#~ msgctxt "Compass|"
+#~ msgid "Compass and grid settings"
+#~ msgstr "Pergel ve ızgara ayarları"
+
+#~ msgctxt "Compass|"
+#~ msgid "Pen settings"
+#~ msgstr "Kalem ayarları"
+
+#~ msgctxt "Compass|"
+#~ msgid "Undo"
+#~ msgstr "Geri al"
+
+#~ msgctxt "Compass|"
+#~ msgid "Redo"
+#~ msgstr "Yinele"
+
+#~ msgctxt "Compass|"
+#~ msgid "Show template"
+#~ msgstr "Şablonu göster"
+
+#~ msgctxt "Compass|"
+#~ msgid "Hide template"
+#~ msgstr "Şablonu gizle"
+
+#~ msgctxt "Compass|"
+#~ msgid "Show compass and grid"
+#~ msgstr "Pergeli ve ızgarayı göster"
+
+#~ msgctxt "Compass|"
+#~ msgid "Hide compass and grid"
+#~ msgstr "Pergeli ve ızgarayı gizle"
+
+#~ msgctxt "Compass|"
+#~ msgid "Save your image"
+#~ msgstr "Görselini kaydet"
+
+#~ msgctxt "Compass|"
+#~ msgid "Open an image"
+#~ msgstr "Görsel aç"
+
+#~ msgctxt "Compass|"
+#~ msgid "Create a new image"
+#~ msgstr "Yeni görsel oluştur"
+
+#~ msgctxt "Compass|"
+#~ msgid "Background color"
+#~ msgstr "Arka plan rengi"
+
+#~ msgctxt "Compass|"
+#~ msgid "Canvas size"
+#~ msgstr "Tuval büyüklüğü"
+
+#~ msgctxt "Compass|"
+#~ msgid "Grid spacing"
+#~ msgstr "Izgara boşluklandırması"
+
+#~ msgctxt "Compass|"
+#~ msgid "Snap to grid"
+#~ msgstr "Izgaraya tuttur"
+
+#~ msgctxt "Compass|"
+#~ msgid "Show grid"
+#~ msgstr "Izgarayı göster"
+
+#~ msgctxt "Compass|"
+#~ msgid "Color"
+#~ msgstr "Renk"
+
+#~ msgctxt "Compass|"
+#~ msgid "Opacity"
+#~ msgstr "Matlık"
+
+#~ msgctxt "Compass|"
+#~ msgid " Pen size"
+#~ msgstr "Kalem büyüklüğü"
+
+#~ msgctxt "Compass|"
+#~ msgid "You did not save this image. Do you want to close this activity?"
+#~ msgstr "Bu görseli kaydetmedin. Bu etkinliği kapatmak mı istiyorsun?"
+
+#~ msgctxt "Compass|"
+#~ msgid "Do you want to erase this image?"
+#~ msgstr "Bu görseli silmek mi istiyorsun?"
+
+#~ msgctxt "Compass|"
+#~ msgid "Yes"
+#~ msgstr "Evet"
+
+#~ msgctxt "Compass|"
+#~ msgid "No"
+#~ msgstr "Hayır"
+
+#~ msgctxt "Data|"
+#~ msgid "The target"
+#~ msgstr "Hedef"
+
+#~ msgctxt "Data|"
+#~ msgid "The peony"
+#~ msgstr "Şakayık"
+
+#~ msgctxt "Data|"
+#~ msgid "The snail"
+#~ msgstr "Salyangoz"
+
+#~ msgctxt "Data|"
+#~ msgid "The rose"
+#~ msgstr "Gül"
+
+#~ msgctxt "Data|"
+#~ msgid "The swirl"
+#~ msgstr "Girdap"
+
+#~ msgctxt "Data|"
+#~ msgid "The spiral"
+#~ msgstr "Sarmal"
+
+#~ msgctxt "Data|"
+#~ msgid "The twist"
+#~ msgstr "Büküm"
+
+#~ msgctxt "Data|"
+#~ msgid "The face"
+#~ msgstr "Yüz"
+
+#~ msgctxt "Data|"
+#~ msgid "The bear"
+#~ msgstr "Ayı"
+
+#~ msgctxt "Data|"
+#~ msgid "The lion"
+#~ msgstr "Aslan"
+
+#~ msgctxt "Data|"
+#~ msgid "The mouse"
+#~ msgstr "Fare"
+
+#~ msgctxt "Data|"
+#~ msgid "The shell"
+#~ msgstr "Kabuk"
+
+#~ msgctxt "Data|"
+#~ msgid "The lotus flower"
+#~ msgstr "Nilüfer"
+
+#~ msgctxt "Data|"
+#~ msgid "The carpet of flowers"
+#~ msgstr "Çiçek halısı"
+
+#~ msgctxt "Data|"
+#~ msgid "The clover"
+#~ msgstr "Yonca"
+
+#~ msgctxt "Data|"
+#~ msgid "The balloon"
+#~ msgstr "Balon"
+
+#~ msgctxt "Data|"
+#~ msgid "The daisy"
+#~ msgstr "Papatya"
+
+#~ msgctxt "Data|"
+#~ msgid "The periwinkle"
+#~ msgstr "Cezayir menekşesi"
+
+#~ msgctxt "Data|"
+#~ msgid "The soccer ball"
+#~ msgstr "Futbol topu"
+
+#~ msgctxt "Enumerate|"
+#~ msgid "Enumerate up to %1 fruits."
+#~ msgstr "%1 meyveye kadar numaralandır."
+
+#~ msgctxt "Enumerate|"
+#~ msgid "Group %1 types of fruit and enumerate each group (%2 fruits max)."
+#~ msgstr ""
+#~ "%1 çeşit meyveyi gruplandır ve her bir grubu numaralandır (en çok %2 "
+#~ "meyve)."
+
+#~ msgctxt "Data|"
+#~ msgid "Enumerate up to %1 fruits."
+#~ msgstr "%1 meyveye kadar numaralandır."
+
+#~ msgctxt "Data|"
+#~ msgid "Group %1 types of fruit and enumerate each group (%2 fruits max)."
+#~ msgstr ""
+#~ "%1 çeşit meyveyi gruplandır ve her bir grubu numaralandır (en çok %2 "
+#~ "meyve)."
+
+#~ msgctxt "board1|"
+#~ msgid ""
+#~ "Bisons live on the plains of North America and were hunted by the Native "
+#~ "Americans for food. However, their near-extinction is due to the fact "
+#~ "that the colonizers massacred them for sport and to clear land, rather "
+#~ "than to hunting by indigenous peoples."
+#~ msgstr ""
+#~ "Bizonlar, Kuzey Amerika ovalarında yaşar ve yerli Amerikalılar tarafından "
+#~ "yiyecek için avlanırdı. Ancak, neredeyse nesillerinin tükenmesinin "
+#~ "nedeni, yerli halklar tarafından avlanmaları değil, sömürgecilerin onları "
+#~ "spor amaçlı ve arazi açmak için katletmeleridir."
+
+#~ msgctxt "Guessnumber|"
+#~ msgid "Guess a number between %1 and %2."
+#~ msgstr "%1 ile %2 arasında bir sayı tahmin et."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Arrows: move the selection cursor through the pegs"
+#~ msgstr "Oklar: Seçim imlecini kazıklar arasında hareket ettir"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Space or Enter: select/deselect the top disc on the selected peg, or move "
+#~ "the selected disc to the selected peg"
+#~ msgstr ""
+#~ "Boşluk veya Giriş: Seçili kazıktaki üst diski seç/seçimini kaldır veya "
+#~ "seçili diski seçili kazığa taşı"
+
+#~ msgctxt "ActivityConfig|"
+#~ msgid "Uppercase letters"
+#~ msgstr "BÜYÜK harfler"
+
+#~ msgctxt "ActivityConfig|"
+#~ msgid "Lowercase letters"
+#~ msgstr "küçük harfler"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Keyboard training"
+#~ msgstr "Klavye antrenmanı"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Find the requested character and type it on the keyboard."
+#~ msgstr "İstenen karakteri bul ve onu klavyede gir."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Learn to type on a keyboard."
+#~ msgstr "Klavyede yazmayı öğren."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "A character is displayed. Find it on the keyboard and type it."
+#~ msgstr "Bir karakter görüntülenir. Onu klavyede bul ve yaz."
+
+#~ msgctxt "Data|"
+#~ msgid "Calculate remaining stars up to 10, with 2 or 3 different star sets."
+#~ msgstr ""
+#~ "2 veya 3 farklı yıldız kümesiyle 10’a kadar kalan yıldızları hesapla."
+
+#~ msgctxt "Data|"
+#~ msgid "Add stars up to 10, with 2 or 3 different star sets."
+#~ msgstr "2 veya 3 yıldız kümesiyle 10’a kadar yıldızlar ekle."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Space or Enter: move Tux to the selected square"
+#~ msgstr "Boşluk veya Giriş: Tux’u seçili kareye taşı"
+
+#~ msgctxt "ActivityConfig|"
+#~ msgid "Use the default starting hole"
+#~ msgstr "Varsayılan başlangıç deliğini kullan"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Peg solitaire"
+#~ msgstr "Solo Test"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Remove all the pieces in the correct order until only one remains."
+#~ msgstr "Yalnızca bir tane kalana kadar tüm parçaları doğru sırada kaldır."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "To move a piece, make it jump another one in an orthogonal direction, to "
+#~ "a hole two positions away. The jumped piece is removed from the board. "
+#~ "You can click on a movable piece and then on its destination, or drag and "
+#~ "drop it to its destination. The game is over when no more piece can be "
+#~ "moved, and is won if only one piece remains. If the option to use the "
+#~ "default starting hole is not selected, you need to choose the first piece "
+#~ "to remove by clicking on it. You can use the undo button to undo your "
+#~ "last move, and the redo button to redo it."
+#~ msgstr ""
+#~ "Bir taşı hareket ettirmek için onu dik yönde başka bir taşın üzerinden, "
+#~ "iki pozisyon ötedeki bir deliğe zıplat. Zıplayan taş tahtadan kaldırılır. "
+#~ "Hareket ettirilebilir bir taşa ve ardından hedef konumuna tıklayabilir "
+#~ "veya sürükleyip bırakarak hedef konumuna taşıyabilirsin. Oyun, artık "
+#~ "hiçbir taş hareket ettirilemediğinde sona erer ve yalnızca bir taş "
+#~ "kaldığında kazanılır. Varsayılan başlangıç deliğini kullanma seçeneği "
+#~ "seçilmemişse kaldırmak istediğin ilk taşı üzerine tıklayarak seçmen "
+#~ "gerekir. Son hamleni geri almak için geri al düğmesini, yinelemek içinse "
+#~ "yinele düğmesini kullanabilirsin."
+
+#~ msgctxt "peg_solitaire|"
+#~ msgid "English board"
+#~ msgstr "İngiliz Tahtası"
+
+#~ msgctxt "peg_solitaire|"
+#~ msgid "French board"
+#~ msgstr "Fransız Tahtası"
+
+#~ msgctxt "peg_solitaire|"
+#~ msgid "32 holes diamond board"
+#~ msgstr "32 Delikli Elmas Tahta"
+
+#~ msgctxt "peg_solitaire|"
+#~ msgid "Asymmetrical board"
+#~ msgstr "Asimetrik Tahta"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Polygons"
+#~ msgstr "Çokgenler"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Learn about special polygons and draw them in a grid."
+#~ msgstr "Özel çokgenleri öğren ve onları bir ızgarada çiz."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Learn about special polygons."
+#~ msgstr "Özel çokgenleri öğren."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Click on the grid to place points corresponding to the ends of the "
+#~ "polygon's lines. As long as the shape is not closed, the last point is of "
+#~ "a different color to indicate that it will be connected to the next point "
+#~ "added. After placing at least 3 points, you can close the shape by "
+#~ "clicking on the first or the last point. When the shape is closed, you "
+#~ "can not add new points. You can move a point by dragging it, or delete it "
+#~ "with a double-click. You can restart the shape by clicking on the reload "
+#~ "button. When the shape is correct, press the OK button to validate your "
+#~ "answer."
+#~ msgstr ""
+#~ "Çokgenin kenar uçlarına karşılık gelen noktaları yerleştirmek için "
+#~ "ızgaraya tıkla. Şekil henüz kapatılmamışken, son nokta, eklenecek bir "
+#~ "sonraki noktayla birleştirileceğini belirtmek amacıyla farklı bir renkte "
+#~ "görünür. En az 3 nokta yerleştirdikten sonra, ilk veya son noktaya "
+#~ "tıklayarak şekli kapatabilirsin. Şekil kapatıldığında yeni nokta "
+#~ "ekleyemezsin. Bir noktayı sürükleyerek taşıyabilir veya çift tıklayarak "
+#~ "silebilirsin. Yeniden yükleme düğmesine tıklayarak şekli baştan "
+#~ "oluşturmak olanaklıdır. Şekil doğru olduğunda, yanıtını onaylamak için OK "
+#~ "düğmesine bas."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Arrows: move the keyboard cursor in the grid, and if a point is selected "
+#~ "move it"
+#~ msgstr ""
+#~ "Oklar: Izgara içinde klavye imlecini hareket ettir ve bir nokta seçili "
+#~ "ise onu taşı"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Enter: create a point at the cursor position, or validate your answer "
+#~ "when the shape is closed"
+#~ msgstr ""
+#~ "Giriş: İmleç konumunda bir nokta oluştur veya şekil kapandığında yanıtı "
+#~ "doğrula"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Space: select or deselect the point at the cursor position"
+#~ msgstr "Boşluk: İmleç konumundaki noktayı seç veya noktanın seçimini kaldır"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Tab: select next point"
+#~ msgstr "Sekme: Sonraki noktayı seç"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Delete: delete selected point"
+#~ msgstr "Sil: Seçili noktayı sil"
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "A polygon is a closed shape made of at least 3 connected lines."
+#~ msgstr ""
+#~ "Çokgen, birbirine bağlı en az 3 doğrudan oluşan kapalı bir şekildir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid ""
+#~ "To draw a polygon, click on the grid to place the ends of the polygon's "
+#~ "lines."
+#~ msgstr ""
+#~ "Bir çokgen çizmek için çokgenin kenarlarının uç noktalarını yerleştirmek "
+#~ "üzere ızgara üzerine tıkla."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid ""
+#~ "After placing at least 3 points, you can close the shape by clicking on "
+#~ "the first or the last point."
+#~ msgstr ""
+#~ "En az 3 nokta yerleştirdikten sonra, ilk veya son noktaya tıklayarak "
+#~ "şekli kapatabilirsin."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "The points should not be all aligned."
+#~ msgstr "Noktaların hepsi aynı hizada olmamalıdır."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a polygon."
+#~ msgstr "Bir çokgen çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "A triangle is a polygon with 3 sides."
+#~ msgstr "Üçgen, 3 kenarı olan bir çokgendir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a triangle."
+#~ msgstr "Bir üçgen çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid ""
+#~ "A right triangle is a triangle in which two sides are perpendicular, "
+#~ "forming a right angle (90 degrees)."
+#~ msgstr ""
+#~ "Dik üçgen, iki kenarı birbirine dik olan ve bir dik açı (90 derece) "
+#~ "oluşturan bir üçgendir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a right triangle."
+#~ msgstr "Bir dik üçgen çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid ""
+#~ "An isosceles triangle is a triangle with two sides of equal length and "
+#~ "two angles of equal measure."
+#~ msgstr ""
+#~ "İkizkenar üçgen, iki kenarı eşit uzunlukta ve iki açısı eşit ölçüde olan "
+#~ "bir üçgendir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw an isosceles triangle."
+#~ msgstr "Bir ikizkenar üçgen çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid ""
+#~ "A quadrilateral is a four-sided polygon, having 4 sides and 4 corners."
+#~ msgstr "Dörtgen, 4 kenarı ve 4 köşesi olan dört kenarlı bir çokgendir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a quadrilateral."
+#~ msgstr "Bir dörtgen çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "A rectangle is a quadrilateral with 4 right angles."
+#~ msgstr "Dikdörtgen, dört dik açısı olan bir dörtgendir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a rectangle."
+#~ msgstr "Bir dikdörtgen çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "A square is a rectangle with 4 sides of equal length."
+#~ msgstr "Kare, dört kenarı da eşit uzunlukta olan bir dikdörtgendir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a square."
+#~ msgstr "Bir kare çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid ""
+#~ "A parallelogram is a quadrilateral with opposite sides of equal length "
+#~ "and opposite angles of equal measure."
+#~ msgstr ""
+#~ "Paralelkenar, karşılıklı kenarları eşit uzunlukta ve karşılıklı açıları "
+#~ "eşit ölçüde olan bir dörtgendir."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a parallelogram which is not a rectangle."
+#~ msgstr "Dikdörtgen olmayan bir paralelkenar çiz."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "A rhombus is a parallelogram with four sides of equal length."
+#~ msgstr ""
+#~ "Eşkenar dörtgen, dört kenarı da eşit uzunlukta olan bir paralelkenardır."
+
+#~ msgctxt "TutorialDataset|"
+#~ msgid "Draw a rhombus which is not a square."
+#~ msgstr "Kare olmayan bir eşkenar dörtgen çiz."
+
+#~ msgctxt "Reversecount|"
+#~ msgid "Dots"
+#~ msgstr "Noktalar"
+
+#~ msgctxt "Reversecount|"
+#~ msgid "Arabic numbers"
+#~ msgstr "Arap rakamları"
+
+#~ msgctxt "Reversecount|"
+#~ msgid "Roman numbers"
+#~ msgstr "Roma rakamları"
+
+#~ msgctxt "Reversecount|"
+#~ msgid "Images"
+#~ msgstr "Görseller"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "The sixteen puzzle"
+#~ msgstr "On altı yapbozu"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Slide the rows and columns to recreate the image."
+#~ msgstr "Görseli yeniden oluşturmak için satırları ve sütunları kaydır."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid ""
+#~ "Click on an arrow to slide the corresponding row or column in this "
+#~ "direction."
+#~ msgstr "İlgili satırı veya sütunu bu yönde kaydırmak için bir oka tıkla."
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Arrows: navigate to select arrow buttons."
+#~ msgstr "Oklar: Ok düğmelerini seçmek için dolaş"
+
+#~ msgctxt "ActivityInfo|"
+#~ msgid "Space or Enter: click on selected button."
+#~ msgstr "Boşluk veya Giriş: Seçili düğmeye tıkla"
+
+#~ msgctxt "Smallnumbers2|"
+#~ msgid "Dots"
+#~ msgstr "Noktalar"
+
+#~ msgctxt "Smallnumbers2|"
+#~ msgid "Arabic numbers"
+#~ msgstr "Arap rakamları"
+
+#~ msgctxt "Smallnumbers2|"
+#~ msgid "Roman numbers"
+#~ msgstr "Roma rakamları"
+
+#~ msgctxt "Smallnumbers2|"
+#~ msgid "Images"
+#~ msgstr "Görseller"
+
+#~ msgctxt "ActivityBase|"
+#~ msgid ""
+#~ "You are currently in a sequence, going back to the menu will cancel it, "
+#~ "do you confirm?"
+#~ msgstr ""
+#~ "Şu anda bir silsiledesiniz, menüye geri dönmek bunu iptal edecektir; "
+#~ "onaylıyor musunuz?"
+
+#~ msgctxt "ActivityBase|"
+#~ msgid "Yes"
+#~ msgstr "Evet"
+
+#~ msgctxt "ActivityBase|"
+#~ msgid "No"
+#~ msgstr "Hayır"
+
+#~ msgctxt "ChangeLog|"
+#~ msgid ""
+#~ "New command-line option to run a list of activities with specific "
+#~ "datasets in sequence (--with-sequence sequence.json)"
+#~ msgstr ""
+#~ "Belirli veri kümeleriyle etkinliklerin listesini sırayla çalıştırmak için "
+#~ "yeni komut satırı seçeneği (--with-sequence silsile.json)"
+
+#~ msgctxt "QObject|"
+#~ msgid "Start the sequence of activities passed in the json file."
+#~ msgstr "JSON dosyasındaki geçirilen etkinlikleri sırayla başlat"
+
+#~ msgctxt "main|"
+#~ msgid ""
+#~ "The following activities do not have any active datasets! All of their "
+#~ "datasets will be reactivated."
+#~ msgstr ""
+#~ "Aşağıdaki etkinliklerin etkin olan bir veri kümesi yoktur! Onların "
+#~ "tümünün veri kümeleri yeniden etkinleştiriliecek."
+
 #~ msgctxt "ColorSelector|"
 #~ msgid "Palette Colors"
 #~ msgstr "Palet Renkleri"
@@ -28699,124 +29493,3 @@ msgstr "Başlat"
 #~ msgctxt "Data|"
 #~ msgid "Maximum value: 500000."
 #~ msgstr "En yüksek değer: 500.000."
-
-#~ msgctxt "Data|"
-#~ msgid "Find the correct answer."
-#~ msgstr "Doğru yanıtı bul."
-
-#~ msgctxt "Data|"
-#~ msgid "What is the first number?"
-#~ msgstr "İlk sayı ne?"
-
-#~ msgctxt "Data|"
-#~ msgid "What is a color?"
-#~ msgstr "Renk nedir?"
-
-#~ msgctxt "Data|"
-#~ msgid "What are the first two numbers?"
-#~ msgstr "İlk iki sayı ne?"
-
-#~ msgctxt "Data|"
-#~ msgid "What are animals?"
-#~ msgstr "Hayvan nedir?"
-
-#~ msgctxt "Data|"
-#~ msgid "Answers always in order, select the first one"
-#~ msgstr "Her zaman sıralı olarak yanıtla, ilkini seç"
-
-#~ msgctxt "Data|"
-#~ msgid "Find the previous number."
-#~ msgstr "Önceki sayıyı bul."
-
-#~ msgctxt "Data|"
-#~ msgid "Find the in-between number."
-#~ msgstr "Arasındaki sayıyı bul."
-
-#, fuzzy
-#~| msgctxt "ActivityInfo|"
-#~| msgid ""
-#~| "Select tools and colors from the foldable panels and draw images.<br><br>"
-#~ msgctxt "ActivityInfo|"
-#~ msgid ""
-#~ "Select wheel, gear, pen's position and color from the foldable panels and "
-#~ "start the gear.<br><br>"
-#~ msgstr ""
-#~ "Katlanabilir panellerden araçlar ve renkler seç ve görseller çiz.<br><br>"
-
-#, fuzzy
-#~| msgctxt "ActivityInfo|"
-#~| msgid "Ctrl + S: save the image"
-#~ msgctxt "ActivityInfo|"
-#~ msgid "Ctrl + D: save the drawing"
-#~ msgstr "Kontrol + S: Görseli kaydet"
-
-#, fuzzy
-#~| msgctxt "FilesPanel|"
-#~| msgid "Save your image"
-#~ msgctxt "DrawingWheels|"
-#~ msgid "Save vector image (SVG)"
-#~ msgstr "Görselini kaydet"
-
-# Ozge <ozgebarbaros@gmail.com>.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Emir SARI <emir_sari@icloud.com>
-# Volkan Gezer <volkangezer@gmail.com>, 2017, 2021.
-# Filiz Alver <filizalvr@gmail.com>, 2019, 2020.
-#, fuzzy
-#~| msgid ""
-#~ msgctxt "ActivityInfo|"
-#~ msgid ""
-#~ msgstr ""
-#~ "Project-Id-Version: \n"
-#~ "POT-Creation-Date: \n"
-#~ "PO-Revision-Date: 2025-12-01 10:55+0300\n"
-#~ "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
-#~ "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
-#~ "Language: tr\n"
-#~ "MIME-Version: 1.0\n"
-#~ "Content-Type: text/plain; charset=UTF-8\n"
-#~ "Content-Transfer-Encoding: 8bit\n"
-#~ "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-#~ "X-Generator: Lokalize 25.08.2\n"
-#~ "X-Qt-Contexts: true\n"
-
-#, fuzzy
-#~| msgctxt "category_colors|"
-#~| msgid "Colors"
-#~ msgctxt "DrawingWheels|"
-#~ msgid "Color"
-#~ msgstr "Renkler"
-
-#, fuzzy
-#~| msgctxt "board9_0|"
-#~| msgid "Districto Federal"
-#~ msgctxt "DrawingWheels|"
-#~ msgid "Distance to center"
-#~ msgstr "Districto Federal"
-
-#~ msgctxt "ColorsPanel|"
-#~ msgid "Palettes"
-#~ msgstr "Paletler"
-
-#~ msgctxt "Frieze|"
-#~ msgid "What is the binary representation of %1?"
-#~ msgstr "%1 ikili sistemde nasıl gösterilir?"
-
-#~ msgctxt "grammar_analysis|"
-#~ msgid "Grammatical analysis"
-#~ msgstr "Dilbilgisi çözümlemesi"
-
-#~ msgctxt "grammar_analysis|"
-#~ msgid "Learn to identify grammatical classes."
-#~ msgstr "Dilbilgisi sınıflandırmalarını tanımlamayı öğren."
-
-#~ msgctxt "grammar_analysis|"
-#~ msgid ""
-#~ "Select a grammatical class from the list, then select the box under a "
-#~ "word and assign it the class."
-#~ msgstr ""
-#~ "Listeden bir dilbilgisi sınıfı seç, ardından bir sözcüğün altındaki "
-#~ "kutuyu seç ve sınıfı ona ata."
-
-#~ msgctxt "grammar_analysis|"
-#~ msgid "Leave the box blank if no class matches."
-#~ msgstr "Eşleşen sınıf yoksa kutuyu boş bırak."
