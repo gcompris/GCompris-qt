@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-22 00:40+0000\n"
-"PO-Revision-Date: 2026-09-16 20:01+0300\n"
+"PO-Revision-Date: 2026-11-20 14:28+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -1105,7 +1105,7 @@ msgstr "Luo rytmi napsauttamalla rumpua"
 #: activities/polygons/ActivityInfo.qml:22
 #, kde-format
 msgid "Draw the requested polygons by clicking on the grid."
-msgstr ""
+msgstr "Piirrä pyydetyt monikulmiot napsauttamalla ruudukkoa."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "positions"
 #: activities/positions/ActivityInfo.qml:18
@@ -1197,21 +1197,15 @@ msgstr "Valitse väri ja piirrä neliöillä miten haluat luodaksesi piirroksen.
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "sixteen"
 #: activities/sixteen/ActivityInfo.qml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click or drag an element next to a free space, the element will move and "
-#| "release its space. You must put all the pieces in the correct order. The "
-#| "numbers on the pieces can help you."
+#, kde-format
 msgid ""
 "Click on an arrow to slide the corresponding row or column in this "
 "direction. You must put all the pieces in the correct order. The numbers on "
 "the pieces can help you."
 msgstr ""
-"Napsauta tai vedä tyhjän tilan viereistä alkiota, niin alkio siirtyy ja "
-"vapauttaa tilansa. Palaset on pantava oikeaan järjestykseen. Niissä olevat "
-"luvut auttavat.Napsauta tai vedä tyhjän tilan viereistä alkiota, niin alkio "
-"siirtyy ja vapauttaa tilansa. Palaset on pantava oikeaan järjestykseen. "
-"Niissä olevat luvut auttavat."
+"Vedä riviä tai saraketta tähän suuntaan napsauttamalla vastaavaa nuolta. "
+"Kaikki nappulat on sijoitettava oikeaan järjestykseen. Apua saa luvuista "
+"nappuloissa."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "sketch"
 #: activities/sketch/ActivityInfo.qml:21

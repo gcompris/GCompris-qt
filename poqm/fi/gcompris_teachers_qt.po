@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-09-16 19:59+0300\n"
+"PO-Revision-Date: 2026-12-02 15:53+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -57,11 +57,16 @@ msgid ""
 "1. Also, the length of the list can not be greater than \"Sequence length\" "
 "- 2, to always have at least 2 visible numbers in the sequence."
 msgstr ""
+"”Puuttuvien lukujen sijainnissa” tulee olla luettelo lukuja, jotka vastaavat "
+"etsittävien lukujen indeksejä. Indeksiluvut alkavat 0:sta (lukujonon "
+"ensimmäinen luku) eivätkä ne saa olla suurempia kuin ”sarjan pituus” – 1. "
+"Luettelon pituus ei myöskään saa olla suurempi kuin ”lukujonon pituus” – 2, "
+"jotta lukujonosta on aina vähintään kaksi lukua näkyvillä."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:36
 msgctxt "AdjacentNumbersDataDisplay|"
 msgid "Tiles:"
-msgstr ""
+msgstr "Laattoja:"
 
 #: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:60
 msgctxt "AdjacentNumbersDataDisplay|"
@@ -101,7 +106,7 @@ msgstr "Väli lukujen välillä"
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:34
 msgctxt "AdjacentNumbersEditor|"
 msgid "Sequence length"
-msgstr "Jakson pituus"
+msgstr "Lukujonon pituus"
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:35
 msgctxt "AdjacentNumbersEditor|"
@@ -128,18 +133,18 @@ msgctxt "AdjacentNumbersEditor|"
 msgid ""
 "\"Position of missing numbers\" must contain only numbers, and not be empty."
 msgstr ""
-"”Puuttuvien lukujen sijainnin” on sisällettävä vain numeroita eikä se voi "
-"olla tyhjä."
+"”Puuttuvien lukujen sijainnin” on sisällettävä vain lukuja eikä se voi olla "
+"tyhjä."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:104
 msgctxt "AdjacentNumbersEditor|"
 msgid "\"Position of missing numbers\" contains too much numbers."
-msgstr "”Puuttuvien lukujen sijainti” sisältää liikaa lukuja."
+msgstr "”Puuttuvien lukujen sijainnissa” on liikaa lukuja."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:106
 msgctxt "AdjacentNumbersEditor|"
 msgid "\"Position of missing numbers\" contains invalid numbers."
-msgstr "”Puuttuvien lukujen sijainti” sisältää virheellisiä lukuja."
+msgstr "”Puuttuvien lukujen sijainnissa” on virheellisiä lukuja."
 
 #: server/activities/algebra_by/AlgebraDataDisplay.qml:19
 msgctxt "AlgebraDataDisplay|"
@@ -731,12 +736,12 @@ msgstr "Kaavion tyyppi"
 #: server/activities/gletters/GlettersDataDisplay.qml:36
 msgctxt "GlettersDataDisplay|"
 msgid "Domino mode:"
-msgstr ""
+msgstr "Dominotila:"
 
 #: server/activities/gletters/GlettersDataDisplay.qml:66
 msgctxt "GlettersDataDisplay|"
 msgid "Visible items:"
-msgstr ""
+msgstr "Näkyviä kohteita:"
 
 #: server/activities/gletters/GlettersDataDisplay.qml:95
 msgctxt "GlettersDataDisplay|"
@@ -746,7 +751,7 @@ msgstr "Kirjoitettu vastaus:"
 #: server/activities/gletters/GlettersDataDisplay.qml:121
 msgctxt "GlettersDataDisplay|"
 msgid "Missed item:"
-msgstr ""
+msgstr "Puuttuva kohde:"
 
 #. %1 is number of hints displayed. Example: "Hints: 1"
 #: server/activities/guess24/Guess24DataDisplay.qml:79
@@ -759,7 +764,7 @@ msgstr "Vihjeet: %1"
 #, qt-format
 msgctxt "GuessnumberDataDisplay|"
 msgid "Number between %1 and %2."
-msgstr ""
+msgstr "Luku väliltä %1–%2."
 
 #: server/activities/guessnumber/GuessnumberDataDisplay.qml:50
 msgctxt "GuessnumberDataDisplay|"
@@ -769,7 +774,7 @@ msgstr "Arvattava luku:"
 #: server/activities/guessnumber/GuessnumberDataDisplay.qml:77
 msgctxt "GuessnumberDataDisplay|"
 msgid "Steps:"
-msgstr ""
+msgstr "Askelia:"
 
 #: server/activities/guessnumber/GuessnumberEditor.qml:27
 msgctxt "GuessnumberEditor|"
@@ -1177,6 +1182,8 @@ msgid ""
 "Level %1 must contain exactly 3 integer numbers in \"Maximum number of stars"
 "\". The first entry must be between %2 and %3, the others between 0 and %3."
 msgstr ""
+"Tason %1 tulee ”tähtien enimmäismäärässä” sisältää tasan 3 kokonaislukua. "
+"Ensimmäisen kohteen tulee olla väliltä %2–%3, muiden väliltä 0–%3."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:169
 #, qt-format
@@ -1187,6 +1194,10 @@ msgid ""
 "and each number must not be larger than the corresponding number in "
 "\"Maximum number of stars\"."
 msgstr ""
+"Tason %1 tulee ”tähtien vähimmäismäärässä” sisältää tasan kolme "
+"kokonaislukua. Ensimmäisen kohteen on oltava väliltä %2–%3, muiden väliltä 0–"
+"%3, eikä yksikään luku saa olla suurempi kuin vastaava luku ”tähtien "
+"enimmäismäärässä”"
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:183
 #, qt-format
@@ -1195,6 +1206,8 @@ msgid ""
 "In Level %1, \"Maximum result per row\" must be larger than any value in "
 "\"Maximum number of stars\"."
 msgstr ""
+"Tasolla %1 ”tulosten enimmäismäärä rivillä” ei saa olla suurempi kuin mikä "
+"tahansa arvo ”tähtien enimmäismäärässä”."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:213
 #, qt-format
@@ -1216,7 +1229,7 @@ msgstr "Seuraavat virheet on korjattava:<ul>%1</ul>"
 #, qt-format
 msgctxt "StarsBar|"
 msgid "%1x"
-msgstr ""
+msgstr "%1×"
 
 #: server/activities/multiple_choice_questions/ActivityEditor.qml:15
 msgctxt "ActivityEditor|"
@@ -1368,7 +1381,7 @@ msgstr "Tila"
 #: server/activities/reversecount/ReversecountDataDisplay.qml:38
 msgctxt "ReversecountDataDisplay|"
 msgid "Domino mode:"
-msgstr ""
+msgstr "Dominotila:"
 
 #: server/activities/reversecount/ReversecountDataDisplay.qml:67
 msgctxt "ReversecountDataDisplay|"
@@ -1378,7 +1391,7 @@ msgstr "Tuxin sijainti:"
 #: server/activities/reversecount/ReversecountDataDisplay.qml:92
 msgctxt "ReversecountDataDisplay|"
 msgid "Interval:"
-msgstr ""
+msgstr "Väli:"
 
 #: server/activities/reversecount/ReversecountDataDisplay.qml:119
 msgctxt "ReversecountDataDisplay|"
@@ -1402,12 +1415,13 @@ msgid ""
 "\"Maximum number\" is the maximum number which can be entered on each side "
 "of the domino."
 msgstr ""
+"”Enimmäisluku” on suurin luku, jonka voi antaa dominon kummallekaan puolelle."
 
 #: server/activities/reversecount/ReversecountEditor.qml:29
 msgctxt "ReversecountEditor|"
 msgid ""
 "The maximum interval is the smaller of 15 and 2 × \"Domino maximum number\"."
-msgstr ""
+msgstr "Enimmäisväli on pienempi luvuista 15 ja 2 × ”dominon enimmäisluku”."
 
 #: server/activities/reversecount/ReversecountEditor.qml:31
 msgctxt "ReversecountEditor|"
@@ -1417,6 +1431,9 @@ msgid ""
 "enter several times the same number to increase the probability that it will "
 "be selected."
 msgstr ""
+"”Välien” tulee sisältää kokonaisluvut 1:stä enimmäisväliin. Luvut valitaan "
+"kuhunkin kysymykseen satunnaisesti. Saman luvun voi antaa useasti "
+"lisätäkseen sen todennäköisyyttä tulla valituksi."
 
 #: server/activities/reversecount/ReversecountEditor.qml:35
 msgctxt "ReversecountEditor|"
@@ -1426,7 +1443,7 @@ msgstr "Enintään"
 #: server/activities/reversecount/ReversecountEditor.qml:36
 msgctxt "ReversecountEditor|"
 msgid "Intervals"
-msgstr ""
+msgstr "Välit"
 
 #: server/activities/reversecount/ReversecountEditor.qml:37
 msgctxt "ReversecountEditor|"
@@ -1439,26 +1456,18 @@ msgid "Dataset is empty."
 msgstr "Tietojoukko on tyhjä."
 
 #: server/activities/reversecount/ReversecountEditor.qml:99
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "\"Numbers to find\" for level %1 must not be empty."
+#, qt-format
 msgctxt "ReversecountEditor|"
 msgid "\"Intervals\" for level %1 must not be empty."
-msgstr "”Etsittävät luvut” ei saa olla tyhjä tasolla %1."
+msgstr "”Välit” tasolla %1 ei saa olla tyhjä tasolla."
 
 #: server/activities/reversecount/ReversecountEditor.qml:112
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid ""
-#| "These values are invalid for level %1: %2. The values must be integer "
-#| "numbers between 0 and %3."
+#, qt-format
 msgctxt "ReversecountEditor|"
 msgid ""
 "These intervals are invalid for level %1: %2. Read the instructions for more "
 "details."
-msgstr ""
-"Nämä arvot ovat virheellisiä tasolle %1: %2. Arvojen on oltava "
-"kokonaislukuja väliltä 0–%3."
+msgstr "Nämä välit ovat virheellisiä tasolle %1: %2. Lue lisätietoa ohjeista."
 
 #: server/activities/reversecount/ReversecountEditor.qml:116
 #, qt-format
@@ -1474,7 +1483,7 @@ msgstr "Karkkeja:"
 #: server/activities/share/ShareDataDisplay.qml:76
 msgctxt "ShareDataDisplay|"
 msgid "Placed girls:"
-msgstr ""
+msgstr "Sijoitettuja tyttöjä:"
 
 #. Display a fraction
 #: server/activities/share/ShareDataDisplay.qml:87
@@ -1483,27 +1492,27 @@ msgstr ""
 #, qt-format
 msgctxt "ShareDataDisplay|"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: server/activities/share/ShareDataDisplay.qml:107
 msgctxt "ShareDataDisplay|"
 msgid "Placed boys:"
-msgstr ""
+msgstr "Sijoitettuja poikia:"
 
 #: server/activities/share/ShareDataDisplay.qml:137
 msgctxt "ShareDataDisplay|"
 msgid "Expected candies per child:"
-msgstr ""
+msgstr "Odotettu karkkeja/lapsi:"
 
 #: server/activities/share/ShareDataDisplay.qml:164
 msgctxt "ShareDataDisplay|"
 msgid "Candies for girls:"
-msgstr ""
+msgstr "Karkkeja tytöille:"
 
 #: server/activities/share/ShareDataDisplay.qml:195
 msgctxt "ShareDataDisplay|"
 msgid "Candies for boys:"
-msgstr ""
+msgstr "Karkkeja pojille:"
 
 #: server/activities/share/ShareDataDisplay.qml:224
 msgctxt "ShareDataDisplay|"
@@ -1523,7 +1532,7 @@ msgstr "Ei"
 #: server/activities/share/ShareDataDisplay.qml:251
 msgctxt "ShareDataDisplay|"
 msgid "Candies in the jar:"
-msgstr ""
+msgstr "Karkkeja purkissa:"
 
 #: server/activities/share/ShareEditor.qml:22
 msgctxt "ShareEditor|"
@@ -1534,7 +1543,7 @@ msgstr "Säännöt kelvollisen tietojoukon luomiseksi:"
 msgctxt "ShareEditor|"
 msgid ""
 "In general, there can not be more than 6 children, and 6 candies per child."
-msgstr ""
+msgstr "Yleisesti ottaen lapsia voi olla enintään 6 ja kullekin 6 karkkia."
 
 #: server/activities/share/ShareEditor.qml:26
 msgctxt "ShareEditor|"
@@ -1542,6 +1551,8 @@ msgid ""
 "If \"Random numbers\" is selected, the number of already placed candies per "
 "child must be defined such that not all candies are already placed."
 msgstr ""
+"Jos on valittu ”Satunnaisluvut”, jo sijoitetut karkit per lapsi täytyy "
+"määrittää niin, etteivät kaikkia karkkeja ole jo sijoitettu."
 
 #: server/activities/share/ShareEditor.qml:28
 msgctxt "ShareEditor|"
@@ -1549,6 +1560,8 @@ msgid ""
 "The \"Instruction\" field allows to give a specific instruction for each "
 "sublevel. If it is empty, a default instruction text is used."
 msgstr ""
+"”Ohje”-kenttä sallii antaa kullekin alitasolle täsmäohjeita. Jos se on "
+"tyhjä, käytetään oletusohjetekstiä."
 
 #: server/activities/share/ShareEditor.qml:33
 msgctxt "ShareEditor|"
@@ -1583,17 +1596,17 @@ msgstr "Karkkeja"
 #: server/activities/share/ShareEditor.qml:47
 msgctxt "ShareEditor|"
 msgid "Candies already placed per girl"
-msgstr ""
+msgstr "Jo sijoitettuja karkkeja per tyttö"
 
 #: server/activities/share/ShareEditor.qml:48
 msgctxt "ShareEditor|"
 msgid "Candies already placed per boy"
-msgstr ""
+msgstr "Jos sijoitettuja karkkeja per poika"
 
 #: server/activities/share/ShareEditor.qml:49
 msgctxt "ShareEditor|"
 msgid "Force showing the jar"
-msgstr ""
+msgstr "Pakota näyttämään purkki"
 
 #: server/activities/share/ShareEditor.qml:52
 msgctxt "ShareEditor|"
@@ -1613,7 +1626,7 @@ msgstr "Karkkeja enintään"
 #: server/activities/share/ShareEditor.qml:55
 msgctxt "ShareEditor|"
 msgid "Already place some candies"
-msgstr ""
+msgstr "Joitakin karkkeja on jo sijoitettu"
 
 #: server/activities/share/ShareEditor.qml:58
 msgctxt "ShareEditor|"
@@ -1642,7 +1655,7 @@ msgstr "Tason %1 alitasolla %2 lasten kokonaismäärä on 0."
 msgctxt "ShareEditor|"
 msgid ""
 "In Sublevel %2 of Level %1, the number of already placed candies is too high."
-msgstr ""
+msgstr "Tason %1 alitasolla %2 jo sijoitettujen karkkien määrä on liian suuri."
 
 #: server/activities/share/ShareEditor.qml:324
 #, qt-format
@@ -1661,6 +1674,8 @@ msgid ""
 "\"Sublevels\" defines the amount of numbers which will appear in the level. "
 "Numbers will be randomly selected from the \"Numbers\" list."
 msgstr ""
+"”Alitasot” määrittää tasolla esiintyvien lukujen määrän. Luvut valitaan "
+"satunnaisesti ”Luvut”-luettelosta."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:29
 msgctxt "SmallnumbersEditor|"
@@ -1669,6 +1684,9 @@ msgid ""
 "must contain at least two numbers. You can enter the same number several "
 "times to increase the probability that it will appear."
 msgstr ""
+"”Lukujen” tulee sisältää kokonaisluvut väliltä 0–9, ja siinä on oltava "
+"vähintään kaksi lukua. Saman luvun voi antaa useasti lisätäkseen sen "
+"todennäköisyyttä ilmestyä."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:31
 msgctxt "SmallnumbersEditor|"
@@ -1676,6 +1694,8 @@ msgid ""
 "You can enter an optional instruction sentence in the \"Instruction\" field, "
 "or leave it empty."
 msgstr ""
+"”Ohje”-kenttään voi kirjoittaa valinnaisen ohjelauseen tai jättää sen "
+"tyhjäksi."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:36
 msgctxt "SmallnumbersEditor|"
@@ -1698,27 +1718,19 @@ msgid "Dataset is empty."
 msgstr "Tietojoukko on tyhjä."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:92
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "\"Numbers to find\" for level %1 must not be empty."
+#, qt-format
 msgctxt "SmallnumbersEditor|"
 msgid "\"Numbers\" for level %1 must not be empty."
-msgstr "”Etsittävät luvut” ei saa olla tyhjä tasolla %1."
+msgstr "”Luvut” tasolla %1 ei saa olla tyhjä."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:95
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "\"Numbers to find\" for level %1 must not be empty."
+#, qt-format
 msgctxt "SmallnumbersEditor|"
 msgid "\"Numbers\" for level %1 must contain at least two entries."
-msgstr "”Etsittävät luvut” ei saa olla tyhjä tasolla %1."
+msgstr "”Lukujen” tasolla %1 tulee sisältää vähintään kaksi kohtaa."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:114
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid ""
-#| "These values are invalid for level %1: %2. The values must be integer "
-#| "numbers between 0 and %3."
+#, qt-format
 msgctxt "SmallnumbersEditor|"
 msgid ""
 "These values are invalid for level %1: %2. The values must be integer "
@@ -1728,9 +1740,7 @@ msgstr ""
 "kokonaislukuja väliltä 0–%3."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:118
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "SmallnumbersEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "Seuraavat virheet on korjattava:<ul>%1</ul>"
@@ -1742,11 +1752,14 @@ msgid ""
 "center outward. It must contain only integer numbers. Typically all values "
 "should be in descending order."
 msgstr ""
+"”Kohdearvot” määrittää kunkin kohdeympyrän pisteet keskustasta ulospäin. Se "
+"saa sisältää vain kokonaislukuja. Tyypillisesti arvot ovat laskevassa "
+"järjestyksessä."
 
 #: server/activities/target/TargetDataDisplay.qml:34
 msgctxt "TargetDataDisplay|"
 msgid "Target values:"
-msgstr ""
+msgstr "Kohdearvot:"
 
 #: server/activities/target/TargetDataDisplay.qml:64
 msgctxt "TargetDataDisplay|"
@@ -1776,7 +1789,7 @@ msgstr "Tikkoja"
 #: server/activities/target/TargetEditor.qml:29
 msgctxt "TargetEditor|"
 msgid "Target values"
-msgstr ""
+msgstr "Kohdearvot"
 
 #: server/activities/target/TargetEditor.qml:73
 msgctxt "TargetEditor|"
@@ -1784,18 +1797,16 @@ msgid "Dataset is empty."
 msgstr "Tietojoukko on tyhjä."
 
 #: server/activities/target/TargetEditor.qml:84
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "\"Numbers to find\" for level %1 must not be empty."
+#, qt-format
 msgctxt "TargetEditor|"
 msgid "\"Target values\" for level %1 must not be empty."
-msgstr "”Etsittävät luvut” ei saa olla tyhjä tasolla %1."
+msgstr "”Kohdearvot” tasolla %1 ei saa olla tyhjä."
 
 #: server/activities/target/TargetEditor.qml:90
 #, qt-format
 msgctxt "TargetEditor|"
 msgid "\"Target values\" for level %1 contains invalid entries."
-msgstr ""
+msgstr "Tason %1 ”kohdearvot” sisältää virheellisiä arvoja."
 
 #: server/activities/target/TargetEditor.qml:97
 #, qt-format
@@ -1807,7 +1818,7 @@ msgstr "Seuraavat virheet on korjattava:<ul>%1</ul>"
 #: server/activities/tens_complement_use/ActivityEditor.qml:15
 msgctxt "ActivityEditor|"
 msgid "All numbers must be positive integers"
-msgstr ""
+msgstr "Kaikkien lukujen on oltava positiivisia kokonaislukuja"
 
 #: server/activities/tens_complement_find/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1824,6 +1835,9 @@ msgid ""
 "must contain 1, 2 or 3 numbers between 1 and 9. There is one addition for "
 "each \"First operand\" number."
 msgstr ""
+"Ellei ”satunnaiskysymyksiä” ole valittu, kunkin tason ”ensimmäiset "
+"operandien” on sisällettävä 1, 2 tai 3 lukua väliltä 1–9. Kutakin "
+"ensimmäistä operandilukua on yksi yhteenlasku."
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:27
 msgctxt "TensComplementFindEditor|"
@@ -1844,13 +1858,13 @@ msgstr "Alitasot"
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:30
 msgctxt "TensComplementFindEditor|"
 msgid "Additions per sublevel"
-msgstr ""
+msgstr "Yhteenlaskuja per alitaso"
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:31
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:41
 msgctxt "TensComplementFindEditor|"
 msgid "Extra cards"
-msgstr ""
+msgstr "Lisäkortit"
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:32
 #, fuzzy
@@ -1893,7 +1907,7 @@ msgstr "Tietojoukko on tyhjä."
 #, qt-format
 msgctxt "TensComplementFindEditor|"
 msgid "Level %1 contains too many extra cards."
-msgstr ""
+msgstr "Tasolla %1 on lisäkortteja liikaa."
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:184
 #, qt-format
@@ -1911,19 +1925,19 @@ msgstr "Tason %1 alitaso %2 ei saa olla tyhjä."
 #, qt-format
 msgctxt "TensComplementFindEditor|"
 msgid "Sublevel %2 of Level %1 contains invalid First operands."
-msgstr ""
+msgstr "Tason %1 alitasolla %2 on virheellisiä ensimmäisiä operandeja."
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:210
 #, qt-format
 msgctxt "TensComplementFindEditor|"
 msgid "Sublevel %2 of Level %1 contains invalid extra cards."
-msgstr ""
+msgstr "Tason %1 alitasolla %2 on virheellisiä lisäkortteja."
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:218
 #, qt-format
 msgctxt "TensComplementFindEditor|"
 msgid "Sublevel %2 of Level %1 contains too many extra cards."
-msgstr ""
+msgstr "Tason %1 alitasolla %2 on lisäkortteja liikaa."
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:226
 #, qt-format
@@ -1939,7 +1953,7 @@ msgstr "Säännöt kelvollisen tietojoukon luomiseksi:"
 #: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:27
 msgctxt "TensComplementSwapEditor|"
 msgid "All numbers must be positive integers"
-msgstr ""
+msgstr "Kaikkien lukujen on oltava positiivisia kokonaislukuja"
 
 #: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:29
 msgctxt "TensComplementSwapEditor|"
@@ -1992,7 +2006,7 @@ msgstr ""
 #: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:44
 msgctxt "TensComplementSwapEditor|"
 msgid "Extra operand"
-msgstr ""
+msgstr "Lisäoperandi"
 
 #: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:144
 msgctxt "TensComplementSwapEditor|"
@@ -2069,13 +2083,13 @@ msgstr "Alitasot"
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:29
 msgctxt "TensComplementUseEditor|"
 msgid "Additions per sublevel"
-msgstr ""
+msgstr "Yhteenlaskuja per alitaso"
 
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:30
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:40
 msgctxt "TensComplementUseEditor|"
 msgid "Extra cards"
-msgstr ""
+msgstr "Lisäkortit"
 
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:31
 msgctxt "TensComplementUseEditor|"
@@ -2106,7 +2120,7 @@ msgstr "Tietojoukko on tyhjä."
 #, qt-format
 msgctxt "TensComplementUseEditor|"
 msgid "Level %1 contains too many extra cards."
-msgstr ""
+msgstr "Tasolla %1 on lisäkortteja liikaa."
 
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:175
 #, qt-format
@@ -2379,41 +2393,37 @@ msgstr "Tietojoukkoa <b>%1</b> ei voitu poistaa."
 #, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid "Error inserting sequence in table sequence_: <b>%1</b>."
-msgstr ""
+msgstr "Virhe lisättäessä lukujonoa taulukkoon sequence_: <b>%1</b>."
 
 #: server/controllers/database-controller.cpp:746
 #, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid "Error updating sequence in table sequence_: <b>%1</b>."
-msgstr ""
+msgstr "Virhe päivitettäessä lukujonoa taulukkoon sequence_: <b>%1</b>."
 
 #: server/controllers/database-controller.cpp:754
 #: server/controllers/database-controller.cpp:802
-#, fuzzy, qt-format
-#| msgctxt "controllers::DatabaseController|"
-#| msgid "User <b>%1</b> could not be deleted from table result_."
+#, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid ""
 "Sequence <b>%1</b> couldn't be deleted from table sequence_with_activity_."
-msgstr "Käyttäjää <b>%1</b> ei voitu poistaa taulukosta result_."
+msgstr ""
+"Lukujonoa <b>%1</b> ei voitu poistaa taulukosta sequence_with_activity_."
 
 #: server/controllers/database-controller.cpp:759
 #: server/controllers/database-controller.cpp:806
-#, fuzzy, qt-format
-#| msgctxt "controllers::DatabaseController|"
-#| msgid "User <b>%1</b> could not be deleted from table user_."
+#, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid ""
 "Sequence <b>%1</b> couldn't be deleted from table activity_with_datasets_."
-msgstr "Käyttäjää <b>%1</b> ei voitu poistaa taulukosta user_."
+msgstr ""
+"Lukujonoa <b>%1</b> ei voitu poistaa taulukosta activity_with_datasets_."
 
 #: server/controllers/database-controller.cpp:798
-#, fuzzy, qt-format
-#| msgctxt "controllers::DatabaseController|"
-#| msgid "User <b>%1</b> could not be deleted from table user_."
+#, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid "Sequence <b>%1</b> could not be deleted from table sequence_."
-msgstr "Käyttäjää <b>%1</b> ei voitu poistaa taulukosta user_."
+msgstr "Lukujonoa <b>%1</b> ei voitu poistaa taulukosta sequence_."
 
 #: server/controllers/network-controller.cpp:46
 #, qt-format
@@ -2631,7 +2641,7 @@ msgstr "Haluatko varmasti poistaa tietokannasta seuraavat oppilaat?"
 msgctxt "RemoveSequenceDialog|"
 msgid ""
 "Are you sure you want to delete the following sequence from the database?"
-msgstr "Haluatko varmasti poistaa tietokannasta seuraavan jakson?"
+msgstr "Haluatko varmasti poistaa seuraavan lukujonon tietokannasta?"
 
 #: server/dialogs/SendDatasetDialog.qml:93
 msgctxt "SendDatasetDialog|"
@@ -2660,12 +2670,12 @@ msgstr "Oppilaat"
 #: server/dialogs/SendSequenceDialog.qml:104
 msgctxt "SendSequenceDialog|"
 msgid "Do you want to send the sequence to selected pupils?"
-msgstr "Haluatko varmasti lähettää jakson valituille oppilaille?"
+msgstr "Haluatko varmasti lähettää lukujonon valituille oppilaille?"
 
 #: server/dialogs/SendSequenceDialog.qml:105
 msgctxt "SendSequenceDialog|"
 msgid "Are you sure you want to remove the sequence from selected pupils?"
-msgstr "Haluatko varmasti poistaa jakson valituilta käyttäjiltä?"
+msgstr "Haluatko varmasti poistaa lukujonon valituilta oppilailta?"
 
 #: server/dialogs/SendSequenceDialog.qml:106
 msgctxt "SendSequenceDialog|"
@@ -2673,8 +2683,8 @@ msgid ""
 "Are you sure you want to remove all the existing sequences from selected "
 "pupils?"
 msgstr ""
-"Haluatko varmasti poistaa valituilta käyttäjiltä kaikki olemassa olevat "
-"jaksot?"
+"Haluatko varmasti poistaa kaikki olemassa olevat lukujonot valituilta "
+"oppilailta?"
 
 #: server/dialogs/SendSequenceDialog.qml:140
 msgctxt "SendSequenceDialog|"
@@ -2684,22 +2694,22 @@ msgstr "Oppilaat"
 #: server/dialogs/SequenceEditorDialog.qml:50
 msgctxt "SequenceEditorDialog|"
 msgid "Create sequence"
-msgstr "Luo jakso"
+msgstr "Luo lukujono"
 
 #: server/dialogs/SequenceEditorDialog.qml:56
 msgctxt "SequenceEditorDialog|"
 msgid "Update sequence"
-msgstr "Päivitä jakso"
+msgstr "Päivitä lukujono"
 
 #: server/dialogs/SequenceEditorDialog.qml:81
 msgctxt "SequenceEditorDialog|"
 msgid "Sequence name is empty"
-msgstr "Jakson nimi on tyhjä"
+msgstr "Lukujonon nimi on tyhjä"
 
 #: server/dialogs/SequenceEditorDialog.qml:163
 msgctxt "SequenceEditorDialog|"
 msgid "Sequence name"
-msgstr "Jakson nimi"
+msgstr "Lukujonon nimi"
 
 #: server/dialogs/SequenceEditorDialog.qml:177
 msgctxt "SequenceEditorDialog|"
@@ -2779,7 +2789,7 @@ msgstr "Tietojoukot"
 #: server/panels/NavigationPanel.qml:111
 msgctxt "NavigationPanel|"
 msgid "Sequences"
-msgstr "Jaksot"
+msgstr "Lukujonot"
 
 #: server/panels/NavigationPanel.qml:119
 msgctxt "NavigationPanel|"
@@ -3283,7 +3293,7 @@ msgstr "Poista oppilaat"
 #: server/views/SequencesView.qml:67
 msgctxt "SequencesView|"
 msgid "Sequences"
-msgstr "Jaksot"
+msgstr "Lukujonot"
 
 #: server/views/SequencesView.qml:102
 msgctxt "SequencesView|"
@@ -3293,27 +3303,27 @@ msgstr "Tiedot"
 #: server/views/SequencesView.qml:169
 msgctxt "SequencesView|"
 msgid "Sequences management"
-msgstr "Jaksojen hallinnointi"
+msgstr "Lukujonojen hallinnointi"
 
 #: server/views/SequencesView.qml:187
 msgctxt "SequencesView|"
 msgid "Create sequence"
-msgstr "Luo jakso"
+msgstr "Luo lukujono"
 
 #: server/views/SequencesView.qml:195
 msgctxt "SequencesView|"
 msgid "Update sequence"
-msgstr "Päivitä jakso"
+msgstr "Päivitä lukujono"
 
 #: server/views/SequencesView.qml:204
 msgctxt "SequencesView|"
 msgid "Send sequence to clients"
-msgstr "Lähetä jakso asiakkaille"
+msgstr "Lähetä lukujono asiakkaille"
 
 #: server/views/SequencesView.qml:247
 msgctxt "SequencesView|"
 msgid "Delete sequence"
-msgstr "Poista jakso"
+msgstr "Poista lukujono"
 
 #: server/views/SettingsView.qml:65
 msgctxt "SettingsView|"
