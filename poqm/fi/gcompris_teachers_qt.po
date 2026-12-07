@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-03-04 20:38+0200\n"
+"PO-Revision-Date: 2026-12-02 15:53+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -54,11 +54,16 @@ msgid ""
 "1. Also, the length of the list can not be greater than \"Sequence length\" "
 "- 2, to always have at least 2 visible numbers in the sequence."
 msgstr ""
+"”Puuttuvien lukujen sijainnissa” tulee olla luettelo lukuja, jotka vastaavat "
+"etsittävien lukujen indeksejä. Indeksiluvut alkavat 0:sta (lukujonon "
+"ensimmäinen luku) eivätkä ne saa olla suurempia kuin ”sarjan pituus” – 1. "
+"Luettelon pituus ei myöskään saa olla suurempi kuin ”lukujonon pituus” – 2, "
+"jotta lukujonosta on aina vähintään kaksi lukua näkyvillä."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:36
 msgctxt "AdjacentNumbersDataDisplay|"
 msgid "Tiles:"
-msgstr ""
+msgstr "Laattoja:"
 
 #: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:60
 msgctxt "AdjacentNumbersDataDisplay|"
@@ -98,7 +103,7 @@ msgstr "Väli lukujen välillä"
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:34
 msgctxt "AdjacentNumbersEditor|"
 msgid "Sequence length"
-msgstr "Jakson pituus"
+msgstr "Lukujonon pituus"
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:35
 msgctxt "AdjacentNumbersEditor|"
@@ -125,18 +130,18 @@ msgctxt "AdjacentNumbersEditor|"
 msgid ""
 "\"Position of missing numbers\" must contain only numbers, and not be empty."
 msgstr ""
-"”Puuttuvien lukujen sijainnin” on sisällettävä vain numeroita eikä se voi "
-"olla tyhjä."
+"”Puuttuvien lukujen sijainnin” on sisällettävä vain lukuja eikä se voi olla "
+"tyhjä."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:104
 msgctxt "AdjacentNumbersEditor|"
 msgid "\"Position of missing numbers\" contains too much numbers."
-msgstr "”Puuttuvien lukujen sijainti” sisältää liikaa lukuja."
+msgstr "”Puuttuvien lukujen sijainnissa” on liikaa lukuja."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:106
 msgctxt "AdjacentNumbersEditor|"
 msgid "\"Position of missing numbers\" contains invalid numbers."
-msgstr "”Puuttuvien lukujen sijainti” sisältää virheellisiä lukuja."
+msgstr "”Puuttuvien lukujen sijainnissa” on virheellisiä lukuja."
 
 #: server/activities/algebra_by/AlgebraDataDisplay.qml:19
 msgctxt "AlgebraDataDisplay|"

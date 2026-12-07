@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_qt\n"
-"PO-Revision-Date: 2026-09-16 20:05+0300\n"
+"PO-Revision-Date: 2026-12-01 15:16+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -2900,44 +2900,31 @@ msgid "This activity teaches how to convert decimal numbers to binary numbers."
 msgstr "Tämä tehtävä opettaa kuinka muuntaa desimaaliluvut binääriluvuiksi."
 
 #: activities/binary_bulb/BinaryBulb.qml:99
-#, fuzzy
-#| msgctxt "binary_bulb|"
-#| msgid ""
-#| "Computers use transistors to count and transistors have only two states, "
-#| "0 and 1. Mathematically, these states are represented by 0 and 1, which "
-#| "makes up the binary system of numeration."
 msgctxt "BinaryBulb|"
 msgid ""
 "Computers use transistors to count and transistors have only two states, 0 "
 "and 1. Mathematically, these states are represented by 0 and 1, which makes "
 "up the binary system of numeration."
 msgstr ""
-"Tietokoneet käyttävät transistoreja laskemiseen ja transistoreilla on vain "
-"kaksi tilaa, 0 ja 1. Matemaattisesti näitä tiloja edustavat 0 ja 1, jotka "
-"muodostavat binaarisen numerointijärjestelmät."
+"Tietokoneet käyttävät laskemiseen transistoreja, joilla on vain kaksi tilaa, "
+"0 ja 1. Matemaattisesti näitä tiloja edustavat 0 ja 1, jotka muodostavat "
+"binaarisen numerojärjestelmän."
 
 #: activities/binary_bulb/BinaryBulb.qml:103
-#, fuzzy
-#| msgctxt "binary_bulb|"
-#| msgid "In the activity 0 and 1 are simulated by bulbs, switched on or off."
 msgctxt "BinaryBulb|"
 msgid "In the activity 0 and 1 are simulated by bulbs, switched on or off."
 msgstr ""
-"Tehtävässä 0 ja 1 simuloidaan lampuilla, jotka kytketään päälle tai pois."
+"Tehtävässä nollaa ja ykköstä simuloidaan lampuilla, jotka kytketään päälle "
+"tai pois."
 
 #: activities/binary_bulb/BinaryBulb.qml:107
-#, fuzzy
-#| msgctxt "binary_bulb|"
-#| msgid ""
-#| "Binary system uses these numbers very efficiently, allowing to count from "
-#| "0 to 255 with 8 bits only."
 msgctxt "BinaryBulb|"
 msgid ""
 "Binary system uses these numbers very efficiently, allowing to count from 0 "
 "to 255 with 8 bits only."
 msgstr ""
-"Binaarijärjestelmä käyttää näitä numeroita tehokkaasti ja laskee 0:sta 255:"
-"een vain 8 bitillä."
+"Binaarijärjestelmä käyttää näitä numeroita hyvin tehokkaasti ja laskee 0:sta "
+"255:een vain 8 bitillä."
 
 #: activities/binary_bulb/BinaryBulb.qml:111
 #, fuzzy
@@ -2960,9 +2947,6 @@ msgstr ""
 "desimaalilukuja 2^0, 2^1, 2^2, 2^3 jne."
 
 #: activities/binary_bulb/BinaryBulb.qml:115
-#, fuzzy
-#| msgctxt "binary_bulb|"
-#| msgid "To convert a decimal 5 to a binary value, 1 and 4 are added."
 msgctxt "BinaryBulb|"
 msgid "To convert a decimal 5 to a binary value, 1 and 4 are added."
 msgstr "Desimaaliluvun 5 muuntamiseksi binaariseksi summataan 1 ja 4."
@@ -2998,42 +2982,42 @@ msgstr "Mitä %1 on binaarisena?"
 #: activities/binary_bulb/resource/1/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 3 (with counter and with values visible)."
-msgstr ""
+msgstr "Laske kolmeen (laskurilla ja arvot näkyvissä)."
 
 #: activities/binary_bulb/resource/2/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 3 (without counter and with values visible)."
-msgstr ""
+msgstr "Laske kolmeen (laskuritta ja arvot näkyvissä)."
 
 #: activities/binary_bulb/resource/3/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 15 (with counter and with values visible)."
-msgstr ""
+msgstr "Laske 15:een (laskurilla ja arvot näkyvissä)."
 
 #: activities/binary_bulb/resource/4/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 15 (without counter and with values visible)."
-msgstr ""
+msgstr "Laske 15:een (laskuritta ja arvot näkyvissä)."
 
 #: activities/binary_bulb/resource/5/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 255 (with counter and with values visible)."
-msgstr ""
+msgstr "Laske 255:een (laskurilla ja arvot näkyvissä)."
 
 #: activities/binary_bulb/resource/6/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 255 (without counter and with values visible)."
-msgstr ""
+msgstr "Laske 255:een (laskuritta ja arvot näkyvissä)."
 
 #: activities/binary_bulb/resource/7/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 15 (without counter and without values visible)."
-msgstr ""
+msgstr "Laske 15:een (laskuritta ja ilman näkyviä arvoja)."
 
 #: activities/binary_bulb/resource/8/Data.qml:13
 msgctxt "Data|"
 msgid "Count up to 255 (without counter and without values visible)."
-msgstr ""
+msgstr "Laske 255:een (laskuritta ja ilman näkyviä arvoja)."
 
 #: activities/binary_bulb/resource/tutorial4.qml:31
 msgctxt "tutorial4|"
@@ -6814,12 +6798,10 @@ msgstr ""
 
 #: activities/drawing_wheels/ActivityConfig.qml:29
 #: activities/sketch/ActivityConfig.qml:29
-#, fuzzy, qt-format
-#| msgctxt "guessnumber|"
-#| msgid "Number found!"
+#, qt-format
 msgctxt "ActivityConfig|"
 msgid "Number of undo: %1"
-msgstr "Oikea luku löytyi!"
+msgstr "Kumoamisia: %1"
 
 #: activities/drawing_wheels/ActivityConfig.qml:44
 #: activities/sketch/ActivityConfig.qml:44
@@ -6828,6 +6810,8 @@ msgid ""
 "Warning: setting the number of undo too high can make the application crash "
 "if your device doesn't have enough memory."
 msgstr ""
+"Varoitus: kumoamisten määrän asettaminen liian suureksi voi kaataa "
+"sovelluksen, ellei laitteen muisti riitä."
 
 #. Activity title
 #: activities/drawing_wheels/ActivityInfo.qml:19
@@ -6901,15 +6885,12 @@ msgstr "Tiedostovalikko"
 #: activities/drawing_wheels/DrawingWheels.qml:411
 msgctxt "DrawingWheels|"
 msgid "Wheel and gear"
-msgstr ""
+msgstr "Pyörä ja ratas"
 
 #: activities/drawing_wheels/DrawingWheels.qml:435
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Piano composition"
 msgctxt "DrawingWheels|"
 msgid "Pencil size and position"
-msgstr "Pianosävellys"
+msgstr "Kynän koko ja sijainti"
 
 #: activities/drawing_wheels/DrawingWheels.qml:447
 msgctxt "DrawingWheels|"
@@ -6939,12 +6920,12 @@ msgstr "Aloita piirtäminen"
 #: activities/drawing_wheels/DrawingWheels.qml:553
 msgctxt "DrawingWheels|"
 msgid "Show wheel and gear"
-msgstr ""
+msgstr "Näytä pyörä ja ratas"
 
 #: activities/drawing_wheels/DrawingWheels.qml:553
 msgctxt "DrawingWheels|"
 msgid "Hide wheel and gear"
-msgstr ""
+msgstr "Piilota pyörä ja ratas"
 
 #: activities/drawing_wheels/DrawingWheels.qml:712
 msgctxt "DrawingWheels|"
@@ -6969,20 +6950,18 @@ msgstr "Taustaväri"
 #: activities/drawing_wheels/DrawingWheels.qml:856
 msgctxt "DrawingWheels|"
 msgid "Wheel"
-msgstr ""
+msgstr "Pyörä"
 
 #: activities/drawing_wheels/DrawingWheels.qml:923
 msgctxt "DrawingWheels|"
 msgid "Gear"
-msgstr ""
+msgstr "Ratas"
 
 #: activities/drawing_wheels/DrawingWheels.qml:986
-#, fuzzy, qt-format
-#| msgctxt "SignalGenerator|"
-#| msgid "%1 s"
+#, qt-format
 msgctxt "DrawingWheels|"
 msgid "%1 spikes"
-msgstr "%1 s"
+msgstr "%1 piikkiä"
 
 #: activities/drawing_wheels/DrawingWheels.qml:1004
 msgctxt "DrawingWheels|"
@@ -7000,12 +6979,9 @@ msgid "Fast"
 msgstr "Nopea"
 
 #: activities/drawing_wheels/DrawingWheels.qml:1083
-#, fuzzy
-#| msgctxt "ConfigurationItem|"
-#| msgid "Font size"
 msgctxt "DrawingWheels|"
 msgid "Pen size"
-msgstr "Fonttikoko"
+msgstr "Kynän koko"
 
 #: activities/drawing_wheels/DrawingWheels.qml:1120
 msgctxt "DrawingWheels|"
@@ -7272,12 +7248,9 @@ msgstr ""
 #: activities/erase_2clic/ActivityInfo.qml:20
 #: activities/erase_clic/ActivityInfo.qml:20
 #: activities/penalty/ActivityInfo.qml:20
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Fine motor coordination."
 msgctxt "ActivityInfo|"
 msgid "Develop motor coordination skills."
-msgstr "Hyvä liikekoordinaatio."
+msgstr "Harjoita liikekoordinaatiotaitoja."
 
 #. Help manual
 #: activities/erase/ActivityInfo.qml:24
@@ -7657,13 +7630,6 @@ msgstr "Chichén Itzá"
 
 # ”Well” on tässä cenote, ’osaksi veden täyttämä doliini eli […] syöpymällä syntynyt kuoppa’ (Wikipedia). En tiedä miten sen kääntää lapsille(kin) sopivasti muuten kuin vesikuopaksi :)
 #: activities/explore_monuments/resource/board/board1.qml:20
-#, fuzzy
-#| msgctxt "board1|"
-#| msgid ""
-#| "Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-#| "the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-#| "established before the period of Christopher Colombus and probably served "
-#| "as the religion center of Yucatan for a while."
 msgctxt "board1|"
 msgid ""
 "Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
@@ -7674,11 +7640,7 @@ msgstr ""
 "Chichén Itzá (’[sijaitsee] Itza-vesikuopan suulla’) on mayakaupunki "
 "Meksikossa Jukatanin niemimaalla Valladolidin ja Meridan välissä. Se "
 "perustettiin ennen Kristoffer Kolumbuksen aikoja ja toimi luultavasti "
-"aikansa Jukatanin uskonnollisena keskuksena.Chichén Itzá (’[sijaitsee] Itza-"
-"vesikuopan suulla’) on mayakaupunki Meksikossa Jukatanin niemimaalla "
-"Valladolidin ja Meridan välissä. Se perustettiin ennen Kristoffer "
-"Kolumbuksen aikoja ja toimi luultavasti aikansa Jukatanin uskonnollisena "
-"keskuksena."
+"aikansa Jukatanin uskonnollisena keskuksena."
 
 #: activities/explore_monuments/resource/board/board1.qml:30
 #: activities/explore_monuments/resource/board/board1.qml:33
@@ -8920,6 +8882,15 @@ msgid ""
 "UNESCO World Heritage Site in 2007, around 1,800 of the original 3,000 "
 "towers remain, offering insight into this unique architectural heritage."
 msgstr ""
+"Kaipingista Kiinan Guangdongin provinssista löytyvät Diaoloun tornit ovat "
+"1800–1900-lukujen vaihteessa rakennettu monikerroksinen rosvoja ja tulvia "
+"vastaan rakennettu linnoitusrakennelma. Se yhdistää läntistä (kuten "
+"romaanista ja barokki-) tyyliä perinteisiin kiinalaisiin elementteihin ja "
+"heijastaa Kiinasta meren taakse muuttaneiden vaurautta ja vaikutusvaltaa. "
+"Raudoitetusta betonista rakennetut tornit symboloivat Kiinan kulttuurista ja "
+"taloudellista muutosta maanviljelyskulttuurista. 1800 alkuperäisistä 3000 "
+"tornista on jäljellä, ja niistä tuli Unescon maailmanperintökohde tähän "
+"ainutlaatuiseen arkkitehtoniseen perinteeseen vuonna 2007."
 
 #: activities/explore_monuments/resource/board/board7.qml:85
 msgctxt "board7|"
@@ -8952,6 +8923,16 @@ msgid ""
 "centuries. The Pantheon’s harmonious proportions and historical significance "
 "make it a timeless masterpiece of classical architecture."
 msgstr ""
+"Pantheon Roomassa Italiassa on ikoninen antiikin temppeli, joka rakennettiin "
+"keisari Hadrianuksen kaudella n. 126 jaa Marcus Agrippan tilaamien aiempien "
+"rakennelmien päälle. Se tunnetaan arkkitehtonista loistostaan, johon kuuluu "
+"suuri taivasta symboloiva kupolikatto, jonka keskiaukko valaisee sisätilat. "
+"Alkuaan se oli omistettu Rooman jumalille mutta muunnettiin vuonna 609 "
+"Pyhälle Marialle ja marttyyreille omistetuksi kristilliseksi kirkoksi (Santa "
+"Maria ad Martyres). Sen maailman suurin uudelleenvahvistamaton betonikupoli "
+"on toiminut näyttänyt insinööritaidosta ja symmetriasta arkkitehdeille "
+"vuosisatoja. Pantheonin harmoniset suhteet ja historiallinen merkitys tekee "
+"siitä klassisen arkkitehtuurin ajattoman mestarinäytteen."
 
 #: activities/explore_monuments/resource/board/board8.qml:28
 #: activities/explore_monuments/resource/board/board8.qml:31
@@ -9154,6 +9135,15 @@ msgid ""
 "a solemn space for reflection, honoring the lives lost and advocating for "
 "global peace."
 msgstr ""
+"Hiroshiman rauhanpuisto symboloi rauhaa ja muistuttaa sodan tuhoisista "
+"seurauksista. Hiroshimassa Japanissa sijaitseva puisto kunnioittaa 6.8.1945 "
+"atomipommituksen uhrien muistoa. Muistossa on useita muistomerkkejä kuten "
+"ikoninen alkuaan hallintorakennukseen kuulunut atomipommikupoli, joka nyt on "
+"Unescon maailmanperintökohde. Puistossa on myös Hiroshiman rauhanmuseo, joka "
+"kertoo vierailijoille pommitukseen liittyvistä tapahtumista ja edistää "
+"rauhan, väkivallattomuuden ja ydinaseriisunnan tärkeyden asiaa. Se toimii "
+"hartaana pohdiskelun tilana, kunnioittaa menehtyneiden muistoa ja ajaa "
+"maailmanrauhan asiaa."
 
 #: activities/explore_monuments/resource/board/board9.qml:39
 #: activities/explore_monuments/resource/board/board9.qml:42
@@ -9206,6 +9196,18 @@ msgid ""
 "much of the castle was lost in a fire in 2019, but efforts to restore it are "
 "ongoing, reflecting its enduring importance to Okinawa's heritage."
 msgstr ""
+"Nahassa (Okinawassa Japanissa) sijaitseva Shurin linna on Unescon "
+"maailmanperintökohde ja Ryukyu-kuningaskunnan rikkaan kulttuurihistorian "
+"vertauskuva. Linna rakennettiin alkuaan 1300-luvulla palvelemaan "
+"vuosisadoiksi kuningaskunnan poliittisena, taloudellisena ja kulttuurisena "
+"keskuksena. Kiinalaisen ja japanilaisen arkkitehtuurityylin omaleimaisesta "
+"yhdistelmästä tunnettu punaiseksi lakattu Shurin linna tunnetaan "
+"yksityiskohtaisista koristeluistaan ja hallitsevasta sijainnista kukkulan "
+"huipulla. Se rakennettiin huolella uudelleen sen tuhouduttua toisessa "
+"maailmansodassa, ja siitä on tullut tärkeä matkailunähtävyys. Suuri osa "
+"linnasta menetettiin traagisesti tulipalossa vuonna 2019, mutta restaurointi "
+"työ on meneillään, mikä heijastelee linnan tärkeää asemaa Okinawan "
+"perinnölle."
 
 #: activities/explore_monuments/resource/board/board9.qml:63
 msgctxt "board9|"
@@ -9213,12 +9215,9 @@ msgid "Monuments of Japan"
 msgstr "Japanin muistomerkit"
 
 #: activities/explore_monuments/resource/board/board9.qml:66
-#, fuzzy
-#| msgctxt "board1|"
-#| msgid "Click on the location of the given monument."
 msgctxt "board9|"
 msgid "Click on the location of the given monument."
-msgstr "Napsauta paikkaa, missä annettu nähtävyys sijaitsee."
+msgstr "Napsauta annetun nähtävyyden sijaintia."
 
 #. Activity title
 #: activities/explore_world_animals/ActivityInfo.qml:19
@@ -9380,18 +9379,13 @@ msgid "Polar bear"
 msgstr "Jääkarhu"
 
 #: activities/explore_world_animals/resource/board/board2.qml:31
-#, fuzzy
-#| msgctxt "board2|"
-#| msgid ""
-#| "The polar bear is one of the world's largest predatory mammals. It "
-#| "weights up to a ton and can be as long as 3 meters!"
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
 "to a ton and can be as long as 3 meters!"
 msgstr ""
-"Jääkarhu on yks maailman suurimmista pedoista. Se painaa jopa tonnin ja voi "
-"olla jopa kolmimetrinen!"
+"Jääkarhu on yks maailman suurimmista nisäkäspedoista. Se painaa jopa tonnin "
+"ja voi olla jopa kolmimetrinen!"
 
 #: activities/explore_world_animals/resource/board/board2.qml:41
 #: activities/explore_world_animals/resource/board/board2.qml:44
@@ -10010,13 +10004,6 @@ msgstr "Lukeminen, hiiren liikuttaminen ja sillä napsauttaminen."
 
 #. Help manual
 #: activities/family_find_relative/ActivityInfo.qml:24
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid ""
-#| "A family tree is shown, with some instructions.\n"
-#| "The circles are linked with lines to mark the relations. Married couples "
-#| "are marked with a ring on the link.\n"
-#| "Click on a pair of family members which corresponds to the given relation."
 msgctxt "ActivityInfo|"
 msgid ""
 "A family tree is shown, with some instructions.\n"
@@ -10024,9 +10011,9 @@ msgid ""
 "are marked with a ring on the link.\n"
 "Click on a pair of family members which have the given relationship."
 msgstr ""
-"Sukupuu näytetään ohjeineen.\n"
+"Näet sukupuun ohjeineen.\n"
 "Ympyrät on linkitetty viivoilla, jotka merkitsevät suhteita. Avioparit on "
-"merkitty renkaalla linkissä.\n"
+"merkitty linkissä renkaalla.\n"
 "Napsauta annettua suhdetta vastaavaa perheenjäsenparia."
 
 #. Activity title
@@ -10452,36 +10439,24 @@ msgid "Select one square and one-quarter of a square."
 msgstr "Valitse neliöstä neliö ja neljännes."
 
 #: activities/fractions_create/resource/2/Data.qml:61
-#, fuzzy
-#| msgctxt "calendar_dataset|"
-#| msgid "Select the fifth Thursday of the given month"
 msgctxt "Data|"
 msgid "Select one square and two-fifths of a square."
-msgstr "Valitse annetun kuun viides torstai"
+msgstr "Valitse yksi neliö ja toisesta kaksi viidesosaa."
 
 #: activities/fractions_create/resource/2/Data.qml:67
-#, fuzzy
-#| msgctxt "calendar_dataset|"
-#| msgid "Select the fifth Thursday of the given month"
 msgctxt "Data|"
 msgid "Select one square and one-third of a square."
-msgstr "Valitse annetun kuun viides torstai"
+msgstr "Valitse yksi neliö ja toisesta yksi kolmasosa."
 
 #: activities/fractions_create/resource/2/Data.qml:73
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Select the butterfly of the correct color."
 msgctxt "Data|"
 msgid "Select one square and one half of a square."
-msgstr "Valitse oikeanvärinen perhonen."
+msgstr "Valitse yksi neliö ja toisesta puolet."
 
 #: activities/fractions_create/resource/2/Data.qml:79
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Select the butterfly of the correct color."
 msgctxt "Data|"
 msgid "Select one square and three-quarters of a square."
-msgstr "Valitse oikeanvärinen perhonen."
+msgstr "Valitse yksi neliö ja toisesta kolme neljäsosaa."
 
 #: activities/fractions_create/resource/3/Data.qml:9
 msgctxt "Data|"
@@ -10489,12 +10464,9 @@ msgid "Non-simplified fractions with a pie."
 msgstr "Sieventämättömät murtoluvut piirakalla."
 
 #: activities/fractions_create/resource/3/Data.qml:79
-#, fuzzy
-#| msgctxt "calendar_dataset|"
-#| msgid "Select the fifth Thursday of the given month"
 msgctxt "Data|"
 msgid "Select three-fifths of the pie."
-msgstr "Valitse annetun kuun viides torstai"
+msgstr "Valitse piirakasta kolme viidesosaa."
 
 #: activities/fractions_create/resource/4/Data.qml:9
 msgctxt "Data|"
@@ -10502,12 +10474,9 @@ msgid "Non-simplified fractions with a square."
 msgstr "Sieventämättömät murtoluvut neliöllä."
 
 #: activities/fractions_create/resource/4/Data.qml:79
-#, fuzzy
-#| msgctxt "calendar_dataset|"
-#| msgid "Select the fifth Thursday of the given month"
 msgctxt "Data|"
 msgid "Select three-fifths of the square."
-msgstr "Valitse annetun kuun viides torstai"
+msgstr "Valitse neliöstä kolme viidesosaa."
 
 #: activities/fractions_create/resource/5/Data.qml:9
 msgctxt "Data|"
@@ -10676,13 +10645,10 @@ msgstr "Etsi oikea päivämäärä ja valitse se kalenterista."
 
 #. Help goal
 #: activities/fractions_find/ActivityInfo.qml:19
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Click on a pair corresponding to the given relation."
 msgctxt "ActivityInfo|"
 msgid ""
 "Learn to write a fraction corresponding to a given fractional representation."
-msgstr "Napsauta annettua relaatiota vastaavaa paria."
+msgstr "Opi kirjoittamaan annettua murto-osakuvaa vastaava murtoluku."
 
 #. Help manual
 #: activities/fractions_find/ActivityInfo.qml:22
@@ -10693,6 +10659,9 @@ msgid ""
 "denominator. Then count the number of selected parts, and set it as the "
 "numerator."
 msgstr ""
+"Kirjoita murtoluku murtolukumuodossa. Laske ensin kuvion osien kokonaismäärä "
+"ja aseta se nimittäjäksi. Laske sitten valittujen osien määrä ja aseta se "
+"osoittajaksi."
 
 #: activities/fractions_find/resource/1/Data.qml:19
 msgctxt "Data|"
@@ -10732,21 +10701,15 @@ msgstr "Friisi"
 
 #. Help title
 #: activities/frieze/ActivityInfo.qml:16
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Reproduce the given tower."
 msgctxt "ActivityInfo|"
 msgid "Reproduce and complete the frieze."
-msgstr "Tee uudelleen annettu torni."
+msgstr "Jäljennä ja täydennä friisi."
 
 #. Help goal
 #: activities/frieze/ActivityInfo.qml:19
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Learn digits"
 msgctxt "ActivityInfo|"
 msgid "Learn algorithms."
-msgstr "Opi numerot"
+msgstr "Opi algoritmeja."
 
 #. Help manual
 #: activities/frieze/ActivityInfo.qml:22
@@ -10755,54 +10718,38 @@ msgid ""
 "Reproduce the frieze on top. On some levels, you may have to complete the "
 "frieze or to reproduce it after you've memorized it."
 msgstr ""
+"Jäljennä yläosan friisi. Joillakin tasoilla friisi pitää täydentää tai "
+"jäljentää se muistiin painamisen jälkeen."
 
 #: activities/frieze/ActivityInfo.qml:24
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left and Right arrows: select a symbol button"
 msgctxt "ActivityInfo|"
 msgid "Left and right arrows: select a token"
-msgstr "Vasen ja oikea nuolinäppäin: valitse symbolipainike"
+msgstr "Vasen ja oikea nuolinäppäin: valitse merkki"
 
 #: activities/frieze/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space: select an item"
 msgctxt "ActivityInfo|"
 msgid "Space: add selected token to the frieze"
-msgstr "Välilyönti: valitse kohde"
+msgstr "Välilyönti: lisää friisiin valittu merkki"
 
 #: activities/frieze/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Backspace or Delete: undo"
 msgctxt "ActivityInfo|"
 msgid "Backspace or Delete: remove last token from the frieze"
-msgstr "Askelpalautin tai Del: kumoa"
+msgstr "Askelpalautin tai Del: poista friisistä viimeisin merkki"
 
 #: activities/frieze/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answer"
-msgstr "Vahvista vastausksesi"
+msgstr "Enter: tarkista vastaus"
 
 #: activities/frieze/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space: switch between invisible and visible modes"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch between editing the frieze and viewing the model"
-msgstr "Väilyönti: vaihda näkymättömän ja näkyvän tilan välillä"
+msgstr "Sarkain: vaihda friisin muokkauksen ja mallin katselun välillä"
 
 #: activities/frieze/Frieze.qml:287
-#, fuzzy
-#| msgctxt "ReadyButton|"
-#| msgid "I am Ready"
 msgctxt "Frieze|"
 msgid "I am Ready"
-msgstr "Olen valmis"
+msgstr "Valmis"
 
 #: activities/frieze/resource/1/Data.qml:28
 msgctxt "Data|"
@@ -10840,6 +10787,8 @@ msgid ""
 "Copy and complete this frieze: patterns between 4 and 7, any combination of "
 "shapes, colors/signs and sizes."
 msgstr ""
+"Kopioi ja täydennä tämä friisi: 4–7 kuviota, mikä tahansa yhdistelmä "
+"kuvioita, värejä tai merkkejä ja kokoja."
 
 #: activities/frieze/resource/11/Data.qml:16
 #: activities/frieze/resource/13/Data.qml:16
@@ -10849,7 +10798,7 @@ msgstr ""
 #: activities/frieze/resource/9/Data.qml:17
 msgctxt "Data|"
 msgid "Copy and complete this frieze."
-msgstr ""
+msgstr "Kopioi ja täydennä tämä friisi."
 
 #: activities/frieze/resource/12/Data.qml:13
 msgctxt "Data|"
@@ -10857,6 +10806,8 @@ msgid ""
 "Remember and copy this frieze: patterns between 4 and 7, any combination of "
 "shapes, colors/signs and sizes."
 msgstr ""
+"Muista ja kopioi tämä friisi: kuvioita 4–7, mikä tahansa yhdistelmä "
+"kuvioita, värejä tai merkkejä ja kokoja."
 
 #: activities/frieze/resource/13/Data.qml:13
 msgctxt "Data|"
@@ -10864,6 +10815,8 @@ msgid ""
 "Copy and complete this frieze: patterns between 6 and 8, any combination of "
 "shapes, colors/signs and sizes."
 msgstr ""
+"Kopioi ja täydennä tämä friisi: 6–8 kuviota, mikä tahansa yhdistelmä "
+"kuvioita, värejä tai merkkejä ja kokoja."
 
 #: activities/frieze/resource/14/Data.qml:13
 msgctxt "Data|"
@@ -10871,21 +10824,23 @@ msgid ""
 "Remember and copy this frieze: patterns between 6 and 8, any combination of "
 "shapes, colors/signs and sizes."
 msgstr ""
+"Muista ja kopioi tämä friisi: 6–8 kuviota, mikä tahansa yhdistelmä kuvioita, "
+"värejä tai merkkejä ja kokoja."
 
 #: activities/frieze/resource/2/Data.qml:14
 msgctxt "Data|"
 msgid "Copy and complete this frieze: 2 shapes with different colors/signs."
-msgstr ""
+msgstr "Kopioi ja täydennä tämä friisi: kaksi kuviota eri värein tai merkein."
 
 #: activities/frieze/resource/3/Data.qml:14
 msgctxt "Data|"
 msgid "Remember and copy this frieze: 2 shapes with different colors/signs."
-msgstr ""
+msgstr "Muista ja kopioi tämä friisi: kaksi kuvioita eri värein tai merkein."
 
 #: activities/frieze/resource/4/Data.qml:14
 msgctxt "Data|"
 msgid "Copy this frieze: 3 or 4 shapes with different colors/signs."
-msgstr ""
+msgstr "Kopioi tämä friisi: kolme tai neljä kuviota eri värein tai merkein."
 
 #: activities/frieze/resource/5/Data.qml:14
 msgctxt "Data|"
@@ -10893,6 +10848,8 @@ msgid ""
 "Copy this frieze: 3 or 4 shapes with 2 sizes and potentially same colors/"
 "signs."
 msgstr ""
+"Kopioi tämä friisi: kolme tai neljä kuviota kahdessa koossa ja mahdollisesti "
+"samat värit tai merkit"
 
 #: activities/frieze/resource/6/Data.qml:14
 msgctxt "Data|"
@@ -10900,6 +10857,8 @@ msgid ""
 "Copy and complete this frieze: 3 or 4 shapes with 2 sizes and potentially "
 "same colors/signs."
 msgstr ""
+"Kopioi ja täydennä tämä friisi: kolme tai neljä kuvioita kahdessa koossa ja "
+"mahdollisesti samat värit tai merkit."
 
 #: activities/frieze/resource/7/Data.qml:14
 msgctxt "Data|"
@@ -10907,6 +10866,8 @@ msgid ""
 "Copy this frieze: patterns between 12 and 15, any combination of shapes, "
 "colors/signs and sizes."
 msgstr ""
+"Kopioi tämä friisi: 12–15 kuviota ja mikä tahansa yhdistelmä kuvioita, "
+"värejä tai merkkejä ja kokoja."
 
 #: activities/frieze/resource/8/Data.qml:14
 msgctxt "Data|"
@@ -10914,6 +10875,8 @@ msgid ""
 "Copy and complete this frieze: patterns between 10 and 12, any combination "
 "of shapes, colors/signs and sizes."
 msgstr ""
+"Kopioi ja täydennä tämä friisi: 10–12 kuviota, mikä tahansa yhdistelmä "
+"kuvioita, värejä tai merkkejä ja kokoja."
 
 #: activities/frieze/resource/9/Data.qml:14
 msgctxt "Data|"
@@ -10921,6 +10884,8 @@ msgid ""
 "Copy and complete this frieze: patterns between 16 and 20, any combination "
 "of shapes, colors/signs and sizes."
 msgstr ""
+"Kopioi ja täydennä tämä friisi: 16–20 kuviota, mikä tahansa yhdistelmä "
+"kuvioita, värejä tai merkkejä ja kokoja."
 
 #. Activity title
 #: activities/geo-country/ActivityInfo.qml:19
@@ -10930,32 +10895,23 @@ msgstr "Paikanna alue"
 
 #. Help title
 #: activities/geo-country/ActivityInfo.qml:21
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Drag and Drop the regions to complete the country maps."
 msgctxt "ActivityInfo|"
 msgid "Place the regions on the country maps."
-msgstr "Vedä ja pudota alueita täydentääksesi maakarttoja."
+msgstr "Sijoita alueet maiden kartoille."
 
 #. Help goal
 #: activities/geo-country/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid "Learn to locate and place the regions of countries."
-msgstr ""
+msgstr "Opi etsimään ja sijoittamaan maiden alueita."
 
 #. Help manual
 #: activities/geo-country/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid ""
-#| "Drag and drop the map pieces to their correct locations to complete the "
-#| "map."
 msgctxt "ActivityInfo|"
 msgid ""
 "Drag and drop the regions to their correct location to complete the map."
 msgstr ""
-"Viimeistele kartta vetämällä ja pudottamalla karttapalat oikeisiin "
-"paikkoihinsa."
+"Täydennä kartta vetämällä ja pudottamalla alueet oikeisiin paikkoihinsa."
 
 #: activities/geo-country/resource/1/Data.qml:13
 msgctxt "Data|"
@@ -13738,32 +13694,24 @@ msgstr "Etsi maat"
 
 #. Help title
 #: activities/geography/ActivityInfo.qml:21
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Reproduce the tower on the right in the empty space on the left"
 msgctxt "ActivityInfo|"
 msgid "Place the continents and countries on the world map."
-msgstr "Tee uudelleen oikealla oleva torni vasemmalla olevaan tyhjään tilaan"
+msgstr "Sijoita manteret ja maat maailmankartalle."
 
 #. Help goal
 #: activities/geography/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid ""
 "Learn to locate and place the continents and many countries on the world map."
-msgstr ""
+msgstr "Opi etsimään ja sijoittamaan mantereita ja maita maailmankartalle."
 
 #. Help manual
 #: activities/geography/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid ""
-#| "Drag and drop the map pieces to their correct locations to complete the "
-#| "map."
 msgctxt "ActivityInfo|"
 msgid ""
 "Drag and drop the map pieces to their correct location to complete the map."
 msgstr ""
-"Viimeistele kartta vetämällä ja pudottamalla karttapalat oikeisiin "
+"Täydennä kartta vetämällä ja pudottamalla karttapalaset oikeisiin "
 "paikkoihinsa."
 
 #: activities/geography/resource/board/board10_0.qml:15
@@ -14885,16 +14833,14 @@ msgstr "Syötä putoavat kirjaimet näppäimistöltä ennen kuin ne osuvat maaha
 #: activities/gletters/ActivityInfo.qml:20
 msgctxt "ActivityInfo|"
 msgid "Match letters on the keyboard with letters on the screen."
-msgstr ""
+msgstr "Yhdistä näppäimistön kirjaimet näytön kirjaimiin."
 
 #. Help manual
 #: activities/gletters/ActivityInfo.qml:23
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Type the falling letters before they reach the ground."
 msgctxt "ActivityInfo|"
 msgid "Type the falling letters on the keyboard before they reach the ground."
-msgstr "Syötä putoavat kirjaimet näppäimistöltä ennen kuin ne osuvat maahan."
+msgstr ""
+"Kirjoita putoavat kirjaimet näppäimistöltä ennen kuin ne osuvat maahan."
 
 #. Activity title
 #: activities/gnumch-equality/ActivityInfo.qml:15
@@ -15029,16 +14975,15 @@ msgstr "1 ei ole alkuluku."
 #, qt-format
 msgctxt "Warning|"
 msgid "%1 is a non-prime number, its divisors are: %2"
-msgstr ""
+msgstr "%1 ei ole alkuluku, sen tekijät ovat: %2"
 
 #. %1 is the number to find, %2 and %3 are two multiples of the number, %4 is a wrong number and %5 is the number to find.
 #: activities/gnumch-equality/Warning.qml:67
-#, fuzzy, qt-format
-#| msgctxt "Warning|"
-#| msgid "but %1 is not a multiple of %2."
+#, qt-format
 msgctxt "Warning|"
 msgid "Multiples of %1 include %2 or %3 but %4 is not a multiple of %5."
-msgstr "mutta %1 ei ole %2:n kerrannainen."
+msgstr ""
+"%1:n kerrannaisiin kuuluvat %2 tai %3, mutta %4 ei ole %5:n kerrannainen."
 
 #. the first argument corresponds to a number and the second argument corresponds to its divisors formatted as an unordered html format (<ul><li>number 1</li>...</ul>
 #: activities/gnumch-equality/Warning.qml:82
@@ -15287,12 +15232,9 @@ msgid "(variable boundaries)"
 msgstr ""
 
 #: activities/graduated_line_read/GraduatedLineRead.qml:17
-#, fuzzy
-#| msgctxt "advanced_colors|"
-#| msgid "Find the rust butterfly"
 msgctxt "GraduatedLineRead|"
 msgid "Find the requested number."
-msgstr "Etsi ruosteenvärinen perhonen"
+msgstr "Etsi pyydetty luku."
 
 #: activities/graduated_line_read/resource/1/Data.qml:21
 msgctxt "Data|"
@@ -15301,12 +15243,9 @@ msgstr "Etsittävä luku väliltä 1–5."
 
 #: activities/graduated_line_read/resource/10/Data.qml:9
 #: activities/graduated_line_use/resource/10/Data.qml:9
-#, fuzzy
-#| msgctxt "Data|"
-#| msgid "Number to find between 0 and 20."
 msgctxt "Data|"
 msgid "Decimal number to find between 0 and 4."
-msgstr "Etsittävä luku väliltä 0–20."
+msgstr "Etsittävä desimaaliluku väliltä 0–4."
 
 #: activities/graduated_line_read/resource/2/Data.qml:9
 msgctxt "Data|"
@@ -15378,12 +15317,9 @@ msgid ""
 msgstr ""
 
 #: activities/graduated_line_use/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left and Right arrows: move the spaceship"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: move the cursor"
-msgstr "Vasen ja oikea nuoli: liikuta avaruusalusta"
+msgstr "Vasen ja oikea nuoli: liikuta kohdistinta"
 
 #: activities/graduated_line_use/GraduatedLineUse.qml:10
 msgctxt "GraduatedLineUse|"
@@ -15501,12 +15437,9 @@ msgstr "Nuoli ylös/alas ja sarkain: vaihda luokkien ja sanojen välillä"
 
 #: activities/grammar_analysis/ActivityInfo.qml:31
 #: activities/grammar_classes/ActivityInfo.qml:31
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left and Right arrows: turn left and right"
 msgctxt "ActivityInfo|"
 msgid "Left and right arrows: select items in classes or words"
-msgstr "Vasen ja oikea nuolinäppäin: liiku vasemmalle ja oikealle"
+msgstr "Vasen ja oikea nuolinäppäin: valitse kohteita luokista tai sanoista"
 
 #: activities/grammar_analysis/ActivityInfo.qml:32
 #: activities/grammar_classes/ActivityInfo.qml:32
@@ -15539,20 +15472,11 @@ msgid "Learn to identify grammatical classes."
 msgstr "Opi tunnistamaan kieliopillisia luokkia."
 
 #: activities/grammar_analysis/GrammarAnalysis.qml:28
-#, fuzzy
-#| msgctxt "grammar_analysis|"
-#| msgid ""
-#| "Find all the words corresponding to the requested grammatical classes."
 msgctxt "GrammarAnalysis|"
 msgid "Find all the words corresponding to the requested grammatical classes."
-msgstr "Etsi kaikki pyydettyä kieliopillista luokkaa vastaavat sanat."
+msgstr "Etsi kaikki pyydettyjä kieliopillisia luokkia vastaavat sanat."
 
 #: activities/grammar_analysis/GrammarAnalysis.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid ""
-#| "Select a grammatical class from the list, then select the box under a "
-#| "word and assign it the class."
 msgctxt "GrammarAnalysis|"
 msgid ""
 "Select a grammatical class from the list, then select the box under a word "
@@ -15562,9 +15486,6 @@ msgstr ""
 "sanan alla oleva laatikko."
 
 #: activities/grammar_analysis/GrammarAnalysis.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Leave the box blank if no class matches."
 msgctxt "GrammarAnalysis|"
 msgid "Leave the box blank if no class matches."
 msgstr "Jätä laatikko tyhjäksi, ellei mikään luokka täsmää."
@@ -15601,9 +15522,6 @@ msgid "Grammatical classes"
 msgstr "Kieliopilliset luokat"
 
 #: activities/grammar_classes/GrammarClasses.qml:16
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Learn to identify grammatical classes."
 msgctxt "GrammarClasses|"
 msgid "Learn to identify grammatical classes."
 msgstr "Opi tunnistamaan kieliopillisia luokkia."
@@ -15631,9 +15549,6 @@ msgstr ""
 "sanan alla oleva laatikko."
 
 #: activities/grammar_classes/GrammarClasses.qml:19
-#, fuzzy
-#| msgctxt "grammar_analysis|"
-#| msgid "Leave the box blank if the class doesn't match."
 msgctxt "GrammarClasses|"
 msgid "Leave the box blank if the class doesn't match."
 msgstr "Jätä laatikko tyhjäksi, ellei luokka täsmää."
@@ -15805,12 +15720,9 @@ msgstr "Laske löytääksesi luvun 24."
 
 #. Help goal
 #: activities/guess24/ActivityInfo.qml:19
-#, fuzzy
-#| msgctxt "Data|"
-#| msgid "Practice algebraic calculations with four operators."
 msgctxt "ActivityInfo|"
 msgid "Learn to calculate using the four operators."
-msgstr "Harjoittele algebrallisia laskelmia neljällä operaattorilla."
+msgstr "Opi laskemaan neljällä operaattorilla."
 
 #. Help prerequisite
 #: activities/guess24/ActivityInfo.qml:21
@@ -27219,12 +27131,9 @@ msgid "Maximum value: 500."
 msgstr "Enimmäisarvo: 500."
 
 #: activities/target/resource/4/Data.qml:14
-#, fuzzy
-#| msgctxt "Data|"
-#| msgid "Maximum value: 50000."
 msgctxt "Data|"
 msgid "Maximum value: 5000."
-msgstr "Enimmäisarvo: 50 000."
+msgstr "Enimmäisarvo: 5000."
 
 #: activities/target/resource/5/Data.qml:14
 msgctxt "Data|"
@@ -27517,12 +27426,9 @@ msgstr ""
 
 #. Activity title
 #: activities/vertical_addition/ActivityInfo.qml:15
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Practice additions."
 msgctxt "ActivityInfo|"
 msgid "Vertical addition"
-msgstr "Harjoittele yhteenlaskua."
+msgstr "Yhteenlasku allekkain"
 
 #. Help title
 #: activities/vertical_addition/ActivityInfo.qml:17
@@ -27532,12 +27438,9 @@ msgstr "Ratkaise annettu yhteenlasku."
 
 #. Help goal
 #: activities/vertical_addition/ActivityInfo.qml:20
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Practice divisions."
 msgctxt "ActivityInfo|"
 msgid "Learn to solve vertical additions."
-msgstr "Harjoittele jakolaskua."
+msgstr "Opi ratkaisemaan yhteenlaskuja allekkain."
 
 #. Help prerequisite
 #: activities/vertical_addition/ActivityInfo.qml:22
@@ -27626,12 +27529,9 @@ msgstr "Ratkaise yhteenlasku, 4 lukua, 2 riviä."
 
 #. Activity title
 #: activities/vertical_subtraction/ActivityInfo.qml:15
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Practice subtractions."
 msgctxt "ActivityInfo|"
 msgid "Vertical subtraction"
-msgstr "Harjoittele vähennyslaskua."
+msgstr "Vähennyslasku allekkain"
 
 #. Help title
 #: activities/vertical_subtraction/ActivityInfo.qml:17
@@ -27793,12 +27693,9 @@ msgstr ""
 
 #. Activity title
 #: activities/vertical_subtraction_compensation/ActivityInfo.qml:15
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Practice the subtraction operation."
 msgctxt "ActivityInfo|"
 msgid "Vertical subtraction (compensation)"
-msgstr "Harjoittele vähennyslaskua."
+msgstr "Vähennyslasku allekkain (kompensointi)"
 
 #. Help goal
 #: activities/vertical_subtraction_compensation/ActivityInfo.qml:20
