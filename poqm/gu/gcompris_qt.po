@@ -199,6 +199,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -235,6 +239,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5046,7 +5051,7 @@ msgstr "સ્પેસ: એક વસ્તુ પસંદ કરો"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "ટેબ: પ્રશ્ન ફરીથી સાંભળો"
@@ -5527,7 +5532,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "ગુલાબી બતકને શોધો"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5536,12 +5541,12 @@ msgstr ""
 "આ પ્રવૃત્તિ માટે અવાજ જરૂરી છે, તેથી મુખ્ય સેટિંગ્સમાં વૉઇસ અથવા ઇફેક્ટ્સ બંધ હોય તો પણ તે "
 "અવાજ વગાડશે."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "બહાર નીકળો"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "ચાલુ રાખો"
@@ -7498,7 +7503,51 @@ msgstr ""
 "ત્રીજા સ્તરમાં, એક રેન્ડમ ટેક્સ્ટ પ્રોમ્પ્ટ પ્રદર્શિત થાય છે અને તમારે લખાણને અનુરૂપ પ્રાણી પર "
 "ક્લિક કરવાનું રહેશે."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "એરો: પસંદ કરેલી વસ્તુને ખસેડો"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "સ્પેસ: પસંદ કરેલ ટોકનને ફ્રીઝમાં ઉમેરો"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "ટેબ: સંકેત જુઓ (માત્ર જ્યારે સંકેત આયકન દેખાય ત્યારે)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "એન્ટર: જ્યારે OK બટન દેખાય ત્યારે તમારો જવાબ સાચો છે કે નહીં તે તપાસો"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7507,12 +7556,12 @@ msgstr ""
 "આ પ્રવૃત્તિ માટે અવાજની જરૂર છે, તેથી જો મુખ્ય સેટિંગ્સમાં ઓડિયો અથવા ઇફેક્ટ્સ બંધ હોય તો પણ "
 "તે અવાજ વગાડશે."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "બહાર નીકળો"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "ચાલુ રાખો"
@@ -7539,29 +7588,10 @@ msgstr "આ પ્રાણીને એક ખરીવાળા પગ હો�
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "મરઘી"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"મરઘી 'કૂકડે કૂક' (અથવા ક્લક) કરે છે. પાળતુ મરઘીઓને પાંખો હોય છે, પરંતુ તે લાંબા અંતર સુધી "
-"ઉડી શકતી નથી. તેમના માથા પર કલગી હોય છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "આ પ્રાણીના માથા પર કલગી હોય છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "ગાય"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7572,10 +7602,29 @@ msgstr ""
 "વિકસિત હોય છે, જેમાં લગભગ 20,000 સ્વાદની કળીઓ હોય છે. તેઓ 8 કિમી દૂરથી ગંધ પારખી શકે "
 "છે."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "આ પ્રાણીમાં લગભગ 20,000 સ્વાદની કળીઓ હોય છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "ઘુવડ"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"ઘુવડ 'હૂ' કરે છે. ઘુવડ નિશાચર પક્ષીઓ છે, તેમની પાસે રાત્રે જોવાની અને સાંભળવાની ઉત્તમ શક્તિ "
+"હોય છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "આ પ્રાણી નિશાચર પક્ષી છે."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7617,65 +7666,10 @@ msgstr "આ પ્રાણી તેના શરીરના તાપમા�
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "બતક"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:82
-msgctxt "board1|"
-msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
-msgstr ""
-"બતક 'ક્વેક' કરે છે. બતક મુખ્યત્વે જળચર પક્ષીઓ છે. તેમને વોટરપ્રૂફ પીંછા અને જાળીદાર પગ હોય છે "
-"જે તેમને પાણીમાં તરવા દે છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:85
-msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr "આ પ્રાણીને જાળીદાર પગ હોય છે અને તે પાણીમાં તરી શકે છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "ઘુવડ"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"ઘુવડ 'હૂ' કરે છે. ઘુવડ નિશાચર પક્ષીઓ છે, તેમની પાસે રાત્રે જોવાની અને સાંભળવાની ઉત્તમ શક્તિ "
-"હોય છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "આ પ્રાણી નિશાચર પક્ષી છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "કૂતરો"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr "કૂતરો 'ભસે' છે. કૂતરા કદાચ સૌથી જૂની પાળતુ પ્રજાતિ છે. તેઓ વરુના વંશજ છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "આ પ્રાણી વરુનો વંશજ છે."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:117
-msgctxt "board1|"
 msgid "Sheep"
 msgstr "ઘેટું"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:118
+#: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
 "The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
@@ -7684,10 +7678,65 @@ msgstr ""
 "ઘેટું 'બેં બેં' બોલે છે. ઘેટાંની મોટાભાગની જાતિઓ ઉન ધરાવે છે. આ ઉન કાપીને તેમાંથી કપડાં "
 "બનાવવામાં આવે છે."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:121
+#: activities/explore_farm_animals/resource/board/board1.qml:85
 msgctxt "board1|"
 msgid "This animal produces wool."
 msgstr "આ પ્રાણી ઉન આપે છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "કૂતરો"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr "કૂતરો 'ભસે' છે. કૂતરા કદાચ સૌથી જૂની પાળતુ પ્રજાતિ છે. તેઓ વરુના વંશજ છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "આ પ્રાણી વરુનો વંશજ છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "બતક"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+"બતક 'ક્વેક' કરે છે. બતક મુખ્યત્વે જળચર પક્ષીઓ છે. તેમને વોટરપ્રૂફ પીંછા અને જાળીદાર પગ હોય છે "
+"જે તેમને પાણીમાં તરવા દે છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr "આ પ્રાણીને જાળીદાર પગ હોય છે અને તે પાણીમાં તરી શકે છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:117
+msgctxt "board1|"
+msgid "Chicken"
+msgstr "મરઘી"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:118
+msgctxt "board1|"
+msgid ""
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
+msgstr ""
+"મરઘી 'કૂકડે કૂક' (અથવા ક્લક) કરે છે. પાળતુ મરઘીઓને પાંખો હોય છે, પરંતુ તે લાંબા અંતર સુધી "
+"ઉડી શકતી નથી. તેમના માથા પર કલગી હોય છે."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:121
+msgctxt "board1|"
+msgid "This animal has a comb on its head."
+msgstr "આ પ્રાણીના માથા પર કલગી હોય છે."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -7738,7 +7787,7 @@ msgid ""
 "map."
 msgstr "સ્મારકો વિશે જાણવા માટે ટપકાંઓ પર ક્લિક કરો અને પછી તેમને નકશા પર શોધો."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "વિકિપીડિયા પરથી લીધેલા ફોટા."
@@ -7746,28 +7795,10 @@ msgstr "વિકિપીડિયા પરથી લીધેલા ફોટ
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "ચિચેન ઇત્ઝા"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"ચિચેન ઇત્ઝા, જેનો અર્થ 'ઇત્ઝાના કૂવાના મુખ પર' થાય છે, તે મેક્સિકોના યુકાટન દ્વીપકલ્પમાં "
-"વલાડોલિડ અને મેરિડાની વચ્ચે સ્થિત એક માયાન શહેર છે. તેની સ્થાપના કોલંબસના સમય પહેલા થઈ "
-"હતી અને તે યુકાટનનું મુખ્ય ધાર્મિક કેન્દ્ર હતું"
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "કોલોસીયમ"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -7781,30 +7812,13 @@ msgstr ""
 "પછી પણ, અને સદીઓ સુધી આ ઇમારતનો ઉપયોગ બાંધકામ સામગ્રી માટે થતો હોવા છતાં, તે આજના "
 "સ્ટેડિયમ માટે એક ક્લાસિક નમૂના તરીકે ઓળખાય છે. તે રોમમાં બનેલું પ્રથમ કાયમી એમ્ફીથિયેટર હતું."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "ક્રાઈસ્ટ ધ રિડીમર"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"ક્રાઈસ્ટ ધ રિડીમર એ બ્રાઝિલના રિયો ડી જાનેરોમાં ઈસુ ખ્રિસ્તની આર્ટ ડેકો પ્રતિમા છે. "
-"વિશ્વભરમાં ખ્રિસ્તી ધર્મના પ્રતીક તરીકે, આ પ્રતિમા રિયો ડી જાનેરો અને બ્રાઝિલ બંને માટે "
-"સાંસ્કૃતિક ચિહ્ન બની ગઈ છે."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "ચીનની મહાન દીવાલ"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -7816,13 +7830,71 @@ msgstr ""
 "આવી હતી. એક વિશાળ ડ્રેગનની જેમ, તે રણ, ઘાસના મેદાનો, પર્વતો અને ઉચ્ચપ્રદેશોમાં આશરે "
 "21196 કિલોમીટર સુધી ફેલાયેલી છે."
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "પેટ્રા"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"પેટ્રા એ દક્ષિણ જોર્ડનનું એક ઐતિહાસિક અને પુરાતત્વીય શહેર છે, જે પથ્થરોમાં કોતરેલા સ્થાપત્ય "
+"અને તેની જટિલ જળ વ્યવસ્થા માટે પ્રખ્યાત છે. ઈ.સ. પૂર્વે ૩૧૨માં આરબ નાબાતિયનોની રાજધાની "
+"તરીકે સ્થપાયેલ આ શહેર જોર્ડનનું પ્રતીક છે અને ત્યાંનું સૌથી લોકપ્રિય પ્રવાસી આકર્ષણ છે."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "તાજમહેલ, ભારત"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"તાજમહેલ એ ભારતના આગ્રા શહેરમાં યમુના નદીના કિનારે આવેલો સફેદ આરસપહાણનો મકબરો છે. તે "
+"મુઘલ બાદશાહ શાહજહાં દ્વારા તેમની પત્ની મુમતાઝ મહેલની યાદમાં બનાવવામાં આવ્યો હતો."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "તાજમહેલ"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "ચિચેન ઇત્ઝા"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"ચિચેન ઇત્ઝા, જેનો અર્થ 'ઇત્ઝાના કૂવાના મુખ પર' થાય છે, તે મેક્સિકોના યુકાટન દ્વીપકલ્પમાં "
+"વલાડોલિડ અને મેરિડાની વચ્ચે સ્થિત એક માયાન શહેર છે. તેની સ્થાપના કોલંબસના સમય પહેલા થઈ "
+"હતી અને તે યુકાટનનું મુખ્ય ધાર્મિક કેન્દ્ર હતું"
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "માચુ પિચ્ચુ"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -7839,45 +7911,22 @@ msgstr ""
 "પૂર્વીય ઢોળાવ પર સ્થિત આ સ્થળ એમેઝોન બેસિનની વનસ્પતિ અને પ્રાણીસૃષ્ટિની વિવિધતાથી ઘેરાયેલું "
 "છે."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "પેટ્રા"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"પેટ્રા એ દક્ષિણ જોર્ડનનું એક ઐતિહાસિક અને પુરાતત્વીય શહેર છે, જે પથ્થરોમાં કોતરેલા સ્થાપત્ય "
-"અને તેની જટિલ જળ વ્યવસ્થા માટે પ્રખ્યાત છે. ઈ.સ. પૂર્વે ૩૧૨માં આરબ નાબાતિયનોની રાજધાની "
-"તરીકે સ્થપાયેલ આ શહેર જોર્ડનનું પ્રતીક છે અને ત્યાંનું સૌથી લોકપ્રિય પ્રવાસી આકર્ષણ છે."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "તાજમહેલ, ભારત"
+msgid "Christ the Redeemer"
+msgstr "ક્રાઈસ્ટ ધ રિડીમર"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"તાજમહેલ એ ભારતના આગ્રા શહેરમાં યમુના નદીના કિનારે આવેલો સફેદ આરસપહાણનો મકબરો છે. તે "
-"મુઘલ બાદશાહ શાહજહાં દ્વારા તેમની પત્ની મુમતાઝ મહેલની યાદમાં બનાવવામાં આવ્યો હતો."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "તાજમહેલ"
+"ક્રાઈસ્ટ ધ રિડીમર એ બ્રાઝિલના રિયો ડી જાનેરોમાં ઈસુ ખ્રિસ્તની આર્ટ ડેકો પ્રતિમા છે. "
+"વિશ્વભરમાં ખ્રિસ્તી ધર્મના પ્રતીક તરીકે, આ પ્રતિમા રિયો ડી જાનેરો અને બ્રાઝિલ બંને માટે "
+"સાંસ્કૃતિક ચિહ્ન બની ગઈ છે."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -7909,10 +7958,45 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "કુતુબ મિનાર"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"કુતુબ મિનાર 74 મીટર ઊંચો છે અને તે વિશ્વનો સૌથી ઊંચો ઈંટોનો મિનારો છે. તે દિલ્હીના "
+"મહેરાઉલી વિસ્તારમાં લાલ પથ્થર અને આરસપહાણથી બનેલો છે."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "રંગ ઘર"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"રંગ ઘર એ અસમમાં અહોમ રાજાઓના સમયનું એક બે માળનું ભવન છે, જ્યાંથી રાજાઓ અને ખાનદાની લોકો "
+"રમતગમતનો આનંદ માણતા હતા."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "હવા મહેલ"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -7924,32 +8008,13 @@ msgstr ""
 "હવા મહેલ એ જયપુર, ભારતનો એક મહેલ છે. તે એવી રીતે બનાવવામાં આવ્યો હતો જેથી શાહી "
 "પરિવારની સ્ત્રીઓ રસ્તાના ઉત્સવો જોઈ શકે પરંતુ બહારથી કોઈ તેમને જોઈ ન શકે."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "ગેટવે ઓફ ઈન્ડિયા"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"ગેટવે ઓફ ઈન્ડિયા એ મુંબઈમાં આવેલું ભારતનું સૌથી અનોખું સીમાચિહ્ન છે. 1924 માં નિર્મિત આ ભવ્ય "
-"માળખું અરબી સમુદ્રના કિનારે આવેલું છે."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "સાંચીનો સ્તૂપ"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -7961,13 +8026,30 @@ msgstr ""
 "સાંચીનો મહાન સ્તૂપ ભારતમાં સૌથી જૂનું પથ્થરનું માળખું છે, જે સમ્રાટ અશોક દ્વારા બનાવવામાં આવ્યું "
 "હતું. તેમાં ભગવાન બુદ્ધના અવશેષો રાખવામાં આવ્યા છે."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "વિક્ટોરિયા મેમોરિયલ"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"વિક્ટોરિયા મેમોરિયલનું નિર્માણ ભારતમાં બ્રિટિશ સામ્રાજ્યની યાદમાં કરવામાં આવ્યું હતું. તે "
+"કોલકાતામાં સફેદ આરસપહાણથી બનેલું ભવ્ય સ્મારક છે."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "અજંતાની ગુફાઓ"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -7981,13 +8063,13 @@ msgstr ""
 "અજંતાની ગુફાઓ મહારાષ્ટ્રના ઔરંગાબાદ જિલ્લામાં આવેલી છે. અહીંની ગુફાઓમાં પ્રાચીન ભારતીય "
 "કલાના શ્રેષ્ઠ નમૂનાઓ અને સુંદર ચિત્રો જોવા મળે છે. 1983 થી આ યુનેસ્કો વર્લ્ડ હેરિટેજ સાઇટ છે."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "કોણાર્ક સૂર્ય મંદિર"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -7997,29 +8079,32 @@ msgstr ""
 "કોણાર્ક સૂર્ય મંદિર 13મી સદીનું હિન્દુ મંદિર છે, જે સૂર્ય ભગવાનને સમર્પિત છે. તે એક વિશાળ રથ "
 "જેવું દેખાય છે."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "મૈસુર મહેલ"
+msgid "Gateway of India"
+msgstr "ગેટવે ઓફ ઈન્ડિયા"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"મૈસુર મહેલ એ ભારતના સૌથી ભવ્ય સ્મારકોમાંનું એક છે. તેને અંબા વિલાસ તરીકે પણ ઓળખવામાં આવે છે."
+"ગેટવે ઓફ ઈન્ડિયા એ મુંબઈમાં આવેલું ભારતનું સૌથી અનોખું સીમાચિહ્ન છે. 1924 માં નિર્મિત આ ભવ્ય "
+"માળખું અરબી સમુદ્રના કિનારે આવેલું છે."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "ચારમિનાર"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8031,57 +8116,21 @@ msgstr ""
 "હૈદરાબાદમાં ચારમિનારનું નિર્માણ 1591 માં મોહમ્મદ કુલી કુતુબ શાહ દ્વારા કરવામાં આવ્યું હતું. તે "
 "ચાર મિનારા ધરાવતી એક વિશાળ અને પ્રભાવશાળી રચના છે."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "વિક્ટોરિયા મેમોરિયલ"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"વિક્ટોરિયા મેમોરિયલનું નિર્માણ ભારતમાં બ્રિટિશ સામ્રાજ્યની યાદમાં કરવામાં આવ્યું હતું. તે "
-"કોલકાતામાં સફેદ આરસપહાણથી બનેલું ભવ્ય સ્મારક છે."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "રંગ ઘર"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"રંગ ઘર એ અસમમાં અહોમ રાજાઓના સમયનું એક બે માળનું ભવન છે, જ્યાંથી રાજાઓ અને ખાનદાની લોકો "
-"રમતગમતનો આનંદ માણતા હતા."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "કુતુબ મિનાર"
+msgid "Mysore Palace"
+msgstr "મૈસુર મહેલ"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"કુતુબ મિનાર 74 મીટર ઊંચો છે અને તે વિશ્વનો સૌથી ઊંચો ઈંટોનો મિનારો છે. તે દિલ્હીના "
-"મહેરાઉલી વિસ્તારમાં લાલ પથ્થર અને આરસપહાણથી બનેલો છે."
+"મૈસુર મહેલ એ ભારતના સૌથી ભવ્ય સ્મારકોમાંનું એક છે. તેને અંબા વિલાસ તરીકે પણ ઓળખવામાં આવે છે."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8096,10 +8145,28 @@ msgstr "આપેલ સ્મારકના સ્થાન પર ક્લ�
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
+msgid "Reims Cathedral"
+msgstr "રીમ્સ કેથેડ્રલ"
+
+#: activities/explore_monuments/resource/board/board3.qml:19
+msgctxt "board3|"
+msgid ""
+"By size, Reims Cathedral is quite an extraordinary construction: designed to "
+"accommodate huge crowds, its gigantic dimensions include a surface area of "
+"6650 m2 and a length of 122m. A Gothic art masterpiece and the coronation "
+"site of the Kings of France, it has been listed as a UNESCO World Heritage "
+"Site since 1991. The Mecca for tourists in the Champagne region welcomes "
+"1500000 visitors every year."
+msgstr ""
+"રીમ્સ કેથેડ્રલ ગોથિક કલાની શ્રેષ્ઠ કૃતિ છે. અહીં ફ્રાન્સના રાજાઓનો રાજ્યાભિષેક થતો હતો."
+
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
 msgid "Mont-Saint-Michel"
 msgstr "મોન્ટ-સેન્ટ-મિશેલ"
 
-#: activities/explore_monuments/resource/board/board3.qml:19
+#: activities/explore_monuments/resource/board/board3.qml:30
 msgctxt "board3|"
 msgid ""
 "Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
@@ -8112,81 +8179,29 @@ msgstr ""
 "મોન્ટ સેન્ટ-મિશેલ એ નોર્મેન્ડીમાં આવેલો એક ખડકાળ ટાપુ છે. આ ટાપુની ખાસિયત એ છે કે તે પાણીથી "
 "ઘેરાયેલો છે અને માત્ર ઓટના સમયે જ ત્યાં પહોંચી શકાય છે."
 
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "સિટી ડે કાર્કાસોન"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"કાર્કાસોન એ મધ્યયુગીન સ્થાપત્યનું એક અદભૂત પ્રદર્શન છે. 1997 થી તે યુનેસ્કો વર્લ્ડ હેરિટેજ સાઇટ "
-"છે."
-
 #: activities/explore_monuments/resource/board/board3.qml:40
 #: activities/explore_monuments/resource/board/board3.qml:43
 msgctxt "board3|"
-msgid "Reims Cathedral"
-msgstr "રીમ્સ કેથેડ્રલ"
+msgid "Eiffel Tower"
+msgstr "એફિલ ટાવર"
 
 #: activities/explore_monuments/resource/board/board3.qml:41
 msgctxt "board3|"
 msgid ""
-"By size, Reims Cathedral is quite an extraordinary construction: designed to "
-"accommodate huge crowds, its gigantic dimensions include a surface area of "
-"6650 m2 and a length of 122m. A Gothic art masterpiece and the coronation "
-"site of the Kings of France, it has been listed as a UNESCO World Heritage "
-"Site since 1991. The Mecca for tourists in the Champagne region welcomes "
-"1500000 visitors every year."
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
 msgstr ""
-"રીમ્સ કેથેડ્રલ ગોથિક કલાની શ્રેષ્ઠ કૃતિ છે. અહીં ફ્રાન્સના રાજાઓનો રાજ્યાભિષેક થતો હતો."
+"વિશ્વવિખ્યાત એફિલ ટાવર 1889 માં પેરિસ પ્રદર્શન માટે બનાવવામાં આવ્યો હતો. તે સમયે તે "
+"વિશ્વનું સૌથી ઊંચું સ્મારક હતું."
 
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
 msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "પોન્ટ ડુ ગાર્ડ"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"પોન્ટ ડુ ગાર્ડ એ રોમન સ્થાપત્ય અને એન્જિનિયરિંગનો એક અદભૂત નમૂનો છે, જે એક વિશાળ પુલ છે."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "આર્લેસ એમ્ફીથિયેટર"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr "આ રોમન એમ્ફીથિયેટર પ્રથમ સદીનું છે, જ્યાં પ્રાચીન સમયમાં ગ્લેડીયેટર લડાઈઓ થતી હતી."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
-msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "ચેâteau ડી ચેમ્બોર્ડ"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8198,13 +8213,32 @@ msgstr ""
 "ચેમ્બોર્ડનો મહેલ લોયર વેલીનો સૌથી મોટો અને ભવ્ય મહેલ છે. તે એક રાજાનું સ્વપ્ન છે જે "
 "વાસ્તવિકતામાં ફેરવાઈ ગયું છે."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "ચેâteau ડી ચેનોનસો"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"આ મહેલને 'લેડીઝ કેસલ' તરીકે પણ ઓળખવામાં આવે છે, કારણ કે તેના નિર્માણમાં ઘણી સ્ત્રીઓનો "
+"પ્રભાવ રહ્યો છે."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "રોકામાદૌર"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8215,6 +8249,23 @@ msgid ""
 "on the rock”."
 msgstr ""
 "રોકામાદૌર એ યુરોપના સૌથી પ્રખ્યાત ગામોમાંનું એક છે, જે ખડકોની ઉપર ખૂબ જ સુંદર રીતે વસેલું છે."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "પોન્ટ ડુ ગાર્ડ"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"પોન્ટ ડુ ગાર્ડ એ રોમન સ્થાપત્ય અને એન્જિનિયરિંગનો એક અદભૂત નમૂનો છે, જે એક વિશાળ પુલ છે."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8234,37 +8285,35 @@ msgstr "એવિગ્નનનો આ મહેલ યુરોપની સ�
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "ચેâteau ડી ચેનોનસો"
+msgid "Arles Amphitheatre"
+msgstr "આર્લેસ એમ્ફીથિયેટર"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
-msgstr ""
-"આ મહેલને 'લેડીઝ કેસલ' તરીકે પણ ઓળખવામાં આવે છે, કારણ કે તેના નિર્માણમાં ઘણી સ્ત્રીઓનો "
-"પ્રભાવ રહ્યો છે."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
+msgstr "આ રોમન એમ્ફીથિયેટર પ્રથમ સદીનું છે, જ્યાં પ્રાચીન સમયમાં ગ્લેડીયેટર લડાઈઓ થતી હતી."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "એફિલ ટાવર"
+msgid "Cité de Carcassonne"
+msgstr "સિટી ડે કાર્કાસોન"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"વિશ્વવિખ્યાત એફિલ ટાવર 1889 માં પેરિસ પ્રદર્શન માટે બનાવવામાં આવ્યો હતો. તે સમયે તે "
-"વિશ્વનું સૌથી ઊંચું સ્મારક હતું."
+"કાર્કાસોન એ મધ્યયુગીન સ્થાપત્યનું એક અદભૂત પ્રદર્શન છે. 1997 થી તે યુનેસ્કો વર્લ્ડ હેરિટેજ સાઇટ "
+"છે."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8279,36 +8328,31 @@ msgstr "આપેલ સ્મારકના સ્થાન પર ક્લ�
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "ન્યુસ્વાનસ્ટીન કેસલ"
+msgid "Schwerin Palace"
+msgstr "સ્વેરીન પેલેસ"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
-msgstr ""
-"ન્યુસ્વાનસ્ટીન એ એક અદભૂત પરીકથા જેવો મહેલ છે. તે ડિઝનીલેન્ડમાં સ્લીપિંગ બ્યુટી કેસલ માટે "
-"પ્રેરણા સ્ત્રોત હતો."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
+msgstr "આ મહેલ સુંદર તળાવની વચ્ચે આવેલો છે અને તે 1857 માં પૂર્ણ થયો હતો."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "ટ્રાયર ઇમ્પિરિયલ બાથ્સ"
+msgid "Berlin Cathedral"
+msgstr "બર્લિન કેથેડ્રલ"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
-msgstr "આ ટ્રાયર, જર્મનીમાં સ્થિત એક મોટો રોમન સ્નાન સંકુલ છે."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
+msgstr "બર્લિન કેથેડ્રલ એ શહેરનું સૌથી મોટું ચર્ચ છે, જે દર વર્ષે હજારો પ્રવાસીઓને આકર્ષે છે."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8332,39 +8376,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "બર્લિન કેથેડ્રલ"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr "બર્લિન કેથેડ્રલ એ શહેરનું સૌથી મોટું ચર્ચ છે, જે દર વર્ષે હજારો પ્રવાસીઓને આકર્ષે છે."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "સ્વેરીન પેલેસ"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr "આ મહેલ સુંદર તળાવની વચ્ચે આવેલો છે અને તે 1857 માં પૂર્ણ થયો હતો."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "ઓલા પેલેટિના"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8373,13 +8388,13 @@ msgid ""
 "was converted into a tower to accommodate the Archbishop of Trier."
 msgstr "આ ઇમારત રોમન સમ્રાટનો સિંહાસન હોલ હતો."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "વોર્મ્સ કેથેડ્રલ"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8387,6 +8402,40 @@ msgid ""
 "distinctive conical towers, Worms Cathedral was constructed in phases "
 "throughout the twelfth century and mostly completed by 1181."
 msgstr "વોર્મ્સ કેથેડ્રલ એ જર્મનીના વોર્મ્સ શહેરમાં આવેલું એક સુંદર રોમનેસ્ક કેથેડ્રલ છે."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "ટ્રાયર ઇમ્પિરિયલ બાથ્સ"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr "આ ટ્રાયર, જર્મનીમાં સ્થિત એક મોટો રોમન સ્નાન સંકુલ છે."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "ન્યુસ્વાનસ્ટીન કેસલ"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"ન્યુસ્વાનસ્ટીન એ એક અદભૂત પરીકથા જેવો મહેલ છે. તે ડિઝનીલેન્ડમાં સ્લીપિંગ બ્યુટી કેસલ માટે "
+"પ્રેરણા સ્ત્રોત હતો."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8401,65 +8450,28 @@ msgstr "આપેલ સ્મારકના સ્થાન પર ક્લ�
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "કેબ્રિલો"
+msgid "Statue of Liberty"
+msgstr "સ્ટેચ્યુ ઓફ લિબર્ટી"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"કેબ્રિલો નેશનલ મોન્યુમેન્ટ એ પ્રથમ યુરોપિયન શોધક જુઆન રોડ્રિગ્ઝ કેબ્રિલોની યાદમાં બનાવવામાં "
-"આવ્યું છે."
+"યુનાઇટેડ સ્ટેટ્સનું સૌથી જાણીતું પ્રતીક સ્ટેચ્યુ ઓફ લિબર્ટી છે, જે ન્યૂયોર્ક શહેરમાં એક નાના ટાપુ "
+"પર સ્થિત છે. આ પ્રતિમા ફ્રાન્સના લોકો તરફથી મળેલી ભેટ હતી અને તેને ૧૮૮૬માં સ્થાપિત "
+"કરવામાં આવી હતી."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "કેન્યોન ડી ચેલી"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"કેન્યોન ડી ચેલી એ એરિઝોનામાં આવેલું એક સુંદર રાષ્ટ્રીય સ્મારક છે, જે તેના કુદરતી પથ્થરોના "
-"આકારો માટે જાણીતું છે."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "કેસ્ટિલો ડી સાન માર્કોસ"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"આ ફ્લોરિડામાં આવેલો દેશનો સૌથી જૂનો પથ્થરનો કિલ્લો છે, જે 1695 માં બનાવવામાં આવ્યો હતો."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "કેસલ ક્લિન્ટન"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8471,30 +8483,34 @@ msgstr ""
 "આ કિલ્લો ન્યૂયોર્ક શહેરને બચાવવા માટે બનાવવામાં આવ્યો હતો અને તે પ્રથમ યુ.એસ. ઇમિગ્રેશન "
 "ચેકપોઈન્ટ તરીકે પણ જાણીતો છે."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "જ્યોર્જ વોશિંગ્ટન જન્મસ્થળ"
+msgid "Mount Rushmore"
+msgstr "માઉન્ટ રશમોર"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"આ વર્જિનિયામાં આવેલું જ્યોર્જ વોશિંગ્ટનનું જન્મસ્થળ છે, જે રાષ્ટ્રીય સ્મારક તરીકે સુરક્ષિત છે."
+"માઉન્ટ રશમોર લોકશાહીના મંદિર તરીકે ઓળખાય છે. તે જ્યોર્જ વોશિંગ્ટન અને આ દેશના જન્મ, "
+"વિકાસ અને આદર્શોનું સ્મારક છે. માઉન્ટ રશમોર તેના નેતાઓની મહાનતા દ્વારા આ રાષ્ટ્રની "
+"મહાનતાનું પ્રતીક છે. આ અદભૂત શિલ્પમાં ચાર અમેરિકન પ્રમુખોના ચહેરા છે, જે આ રાષ્ટ્રનો સમૃદ્ધ "
+"ઇતિહાસ અને મક્કમ નિર્ધાર દર્શાવે છે."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "લિન્કન મેમોરિયલ"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8511,34 +8527,13 @@ msgstr ""
 "અવસ્થામાં બેઠા છે. તેની બંને બાજુએ લિન્કનના બીજા ઉદ્ઘાટન પ્રવચન અને તેમના સૌથી પ્રખ્યાત "
 "ગેટિસબર્ગ સરનામાના લખાણો કોતરેલા છે."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "માઉન્ટ રશમોર"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"માઉન્ટ રશમોર લોકશાહીના મંદિર તરીકે ઓળખાય છે. તે જ્યોર્જ વોશિંગ્ટન અને આ દેશના જન્મ, "
-"વિકાસ અને આદર્શોનું સ્મારક છે. માઉન્ટ રશમોર તેના નેતાઓની મહાનતા દ્વારા આ રાષ્ટ્રની "
-"મહાનતાનું પ્રતીક છે. આ અદભૂત શિલ્પમાં ચાર અમેરિકન પ્રમુખોના ચહેરા છે, જે આ રાષ્ટ્રનો સમૃદ્ધ "
-"ઇતિહાસ અને મક્કમ નિર્ધાર દર્શાવે છે."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "નાવાહો"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -8557,31 +8552,69 @@ msgstr ""
 "ઇન્સ્ક્રિપ્શન હાઉસ. આ સ્મારક શોન્ટો ઉચ્ચપ્રદેશ પર આવેલું છે. અહીં મુલાકાતીઓ માટે એક મ્યુઝિયમ, "
 "ટ્રેઇલ્સ અને પિકનિક એરિયા છે. રેન્જર્સ અહીં મફત ટૂર પણ આપે છે."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "સ્ટેચ્યુ ઓફ લિબર્ટી"
+msgid "George Washington Birthplace"
+msgstr "જ્યોર્જ વોશિંગ્ટન જન્મસ્થળ"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"યુનાઇટેડ સ્ટેટ્સનું સૌથી જાણીતું પ્રતીક સ્ટેચ્યુ ઓફ લિબર્ટી છે, જે ન્યૂયોર્ક શહેરમાં એક નાના ટાપુ "
-"પર સ્થિત છે. આ પ્રતિમા ફ્રાન્સના લોકો તરફથી મળેલી ભેટ હતી અને તેને ૧૮૮૬માં સ્થાપિત "
-"કરવામાં આવી હતી."
+"આ વર્જિનિયામાં આવેલું જ્યોર્જ વોશિંગ્ટનનું જન્મસ્થળ છે, જે રાષ્ટ્રીય સ્મારક તરીકે સુરક્ષિત છે."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "કેન્યોન ડી ચેલી"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"કેન્યોન ડી ચેલી એ એરિઝોનામાં આવેલું એક સુંદર રાષ્ટ્રીય સ્મારક છે, જે તેના કુદરતી પથ્થરોના "
+"આકારો માટે જાણીતું છે."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "કેબ્રિલો"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"કેબ્રિલો નેશનલ મોન્યુમેન્ટ એ પ્રથમ યુરોપિયન શોધક જુઆન રોડ્રિગ્ઝ કેબ્રિલોની યાદમાં બનાવવામાં "
+"આવ્યું છે."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "ફોર્ટ સમ્ટર"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -8593,6 +8626,22 @@ msgstr ""
 "૧૮૧૨ના યુદ્ધ પછી રક્ષણાત્મક માળખા તરીકે બનેલું, સાઉથ કેરોલિનાના ચાર્લસ્ટન હાર્બરમાં આ તે "
 "કિલ્લો છે જ્યાંથી ગૃહ યુદ્ધનો પ્રથમ ગોળીબાર થયો હતો. ફોર્ટ સમ્ટરની અંદર અનેક પ્રદર્શનો યુએસ "
 "ઇતિહાસ વિશે સમજ આપે છે, ખાસ કરીને ઉત્તર અને દક્ષિણ વચ્ચેના ભાગલા વિશે."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "કેસ્ટિલો ડી સાન માર્કોસ"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"આ ફ્લોરિડામાં આવેલો દેશનો સૌથી જૂનો પથ્થરનો કિલ્લો છે, જે 1695 માં બનાવવામાં આવ્યો હતો."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -8655,10 +8704,31 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "લાલ પિરામિડ"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"લાલ પિરામિડ એ ફારુન સ્નેફેરુ દ્વારા બનાવવામાં આવેલો વિશ્વનો પ્રથમ લીસો પિરામિડ હતો. "
+"તેની ઊંચાઈ ૧૦૪ મીટર છે, જે તેને વિશ્વનો ચોથો સૌથી મોટો પિરામિડ બનાવે છે. આ પિરામિડ "
+"લાલ ચૂનાના પથ્થરોથી બનેલો હોવાથી તેનું નામ લાલ પિરામિડ પડ્યું છે. સ્થાનિક લોકો તેને 'બેટ "
+"પિરામિડ' પણ કહે છે."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "મેઇદુમનો પિરામિડ"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -8674,27 +8744,6 @@ msgstr ""
 "રાજવંશના ફારુન સ્નેફેરુના શાસન દરમિયાન બનાવવામાં આવ્યો હતો. આ પિરામિડના નિર્માણ "
 "દરમિયાન તેના પગથિયાઓને ચૂનાના પત્થરોથી ભરવામાં આવ્યા હતા, જે સાચા પિરામિડ બનાવવાનો "
 "પ્રાચીન ઇજિપ્તવાસીઓનો પ્રથમ પ્રયાસ હતો."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "લાલ પિરામિડ"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"લાલ પિરામિડ એ ફારુન સ્નેફેરુ દ્વારા બનાવવામાં આવેલો વિશ્વનો પ્રથમ લીસો પિરામિડ હતો. "
-"તેની ઊંચાઈ ૧૦૪ મીટર છે, જે તેને વિશ્વનો ચોથો સૌથી મોટો પિરામિડ બનાવે છે. આ પિરામિડ "
-"લાલ ચૂનાના પથ્થરોથી બનેલો હોવાથી તેનું નામ લાલ પિરામિડ પડ્યું છે. સ્થાનિક લોકો તેને 'બેટ "
-"પિરામિડ' પણ કહે છે."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -8732,10 +8781,30 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "ટેરાકોટા આર્મી"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"ટેરાકોટા આર્મી એ હજારો માટીના સૈનિકો, ઘોડાઓ અને રથોનો સંગ્રહ છે જે ચીનના પ્રથમ સમ્રાટ "
+"ક્િન શી હુઆંગ સાથે દફનાવવામાં આવ્યા હતા. ૧૯૭૪માં મળી આવેલા આ આંકડાઓ ઇ.સ. પૂર્વે ૨૧૦ના "
+"સમયના છે."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "લેશાન જાયન્ટ બુદ્ધા"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -8753,13 +8822,13 @@ msgstr ""
 "ભવિષ્યના બુદ્ધ મૈત્રેયનું પ્રતિનિધિત્વ કરે છે. તે સ્થાનિક નદીઓના તોફાની પાણીને શાંત કરવા માટે "
 "બનાવવામાં આવી હતી."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "પોટાલા પેલેસ"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -8775,26 +8844,6 @@ msgstr ""
 "તિબેટના લ્હાસામાં આવેલો પોટાલા પેલેસ તિબેટીયન સંસ્કૃતિનું પ્રતીક છે. તે દલાઈ લામાનું શિયાળુ "
 "નિવાસસ્થાન હતું. આ મહેલ ૧૩ માળ ઊંચો છે અને તેમાં ૧,૦૦૦થી વધુ રૂમ છે. તે સફેદ મહેલ અને લાલ "
 "મહેલમાં વિભાજિત છે. આ મહેલ તિબેટના આધ્યાત્મિક અને ઐતિહાસિક વારસાનો પુરાવો છે."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "ટેરાકોટા આર્મી"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"ટેરાકોટા આર્મી એ હજારો માટીના સૈનિકો, ઘોડાઓ અને રથોનો સંગ્રહ છે જે ચીનના પ્રથમ સમ્રાટ "
-"ક્િન શી હુઆંગ સાથે દફનાવવામાં આવ્યા હતા. ૧૯૭૪માં મળી આવેલા આ આંકડાઓ ઇ.સ. પૂર્વે ૨૧૦ના "
-"સમયના છે."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -8854,35 +8903,10 @@ msgstr "આપેલા સ્મારકના સ્થાન પર ક્�
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
-msgid "The Pantheon"
-msgstr "પેન્થિઓન"
-
-#: activities/explore_monuments/resource/board/board8.qml:18
-msgctxt "board8|"
-msgid ""
-"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
-"during Emperor Hadrian's reign, on the site of earlier structures "
-"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
-"it features a massive domed roof with a central oculus, symbolizing the "
-"heavens, allowing natural light to illuminate the interior. Originally "
-"dedicated to all Roman gods, it was later converted into a Christian church, "
-"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
-"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
-"showcases remarkable engineering and symmetry, inspiring architects for "
-"centuries. The Pantheon’s harmonious proportions and historical significance "
-"make it a timeless masterpiece of classical architecture."
-msgstr ""
-"રોમમાં આવેલું પેન્થિઓન ૧૨૬ એડીમાં બનેલું એક પ્રાચીન મંદિર છે. તે તેની વિશાળ ડોમવાળી છત માટે "
-"જાણીતું છે, જેમાં કેન્દ્રમાં એક કાણું છે જેમાંથી પ્રકાશ અંદર આવે છે. આ ઇમારત તેની સપ્રમાણતા માટે "
-"પ્રખ્યાત છે અને તે ક્લાસિકલ આર્કિટેક્ચરનું માસ્ટરપીસ છે."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
 msgid "Duomo Di Milano"
 msgstr "ડુઓમો ડી મિલાનો"
 
-#: activities/explore_monuments/resource/board/board8.qml:29
+#: activities/explore_monuments/resource/board/board8.qml:18
 msgctxt "board8|"
 msgid ""
 "The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
@@ -8898,58 +8922,13 @@ msgstr ""
 "મિલાન કેથેડ્રલ તરીકે ઓળખાતું ડુઓમો ડી મિલાનો એક ગોથિક માસ્ટરપીસ છે. તે છ સદીઓ સુધી બનતું "
 "રહ્યું હતું. તે તેની અદભૂત નકશીકામ કરેલી મૂર્તિઓ અને સુંદર કાચની બારીઓ માટે જાણીતું છે."
 
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "ફ્લોરેન્સ કેથેડ્રલ"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"ફ્લોરેન્સ કેથેડ્રલ તેની વિશાળ લાલ-ટાઇલ્ડ ડોમ માટે પ્રખ્યાત છે જે ફિલિપો બ્રુનેલેસ્કી દ્વારા "
-"ડિઝાઇન કરવામાં આવી હતી. તે ઇટાલીના પુનરુજ્જીવન કાળના સ્થાપત્યનું એક ઉત્કૃષ્ટ ઉદાહરણ છે."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "પીસાનો ઝુકતો મિનારો"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"પીસાનો ઝુકતો મિનારો તેના અચાનક નમેલા આકાર માટે વિશ્વભરમાં પ્રખ્યાત છે. તે ૧૧૭૩માં "
-"બાંધવાનું શરૂ થયું હતું. તે યુનેસ્કો વર્લ્ડ હેરિટેજ સાઇટ છે અને સ્થિતિસ્થાપકતાનું પ્રતીક છે."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
 msgctxt "board8|"
 msgid "St Mark's Basilica"
 msgstr "સેન્ટ માર્કસ બેસિલિકા"
 
-#: activities/explore_monuments/resource/board/board8.qml:62
+#: activities/explore_monuments/resource/board/board8.qml:29
 msgctxt "board8|"
 msgid ""
 "St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
@@ -8972,6 +8951,76 @@ msgstr ""
 "અને આરસપહાણના ભોંયતળિયાથી સમૃદ્ધપણે શણગારેલું છે, જે વેનિસ ગણરાજ્યની સંપત્તિ અને શક્તિ દર્શાવે "
 "છે. સેન્ટ માર્કસ સ્ક્વેરની બાજુમાં આવેલી આ ઇમારત વેનિસના ઐતિહાસિક, સાંસ્કૃતિક અને ધાર્મિક "
 "વારસાનું પ્રતીક બની રહી છે."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "પીસાનો ઝુકતો મિનારો"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"પીસાનો ઝુકતો મિનારો તેના અચાનક નમેલા આકાર માટે વિશ્વભરમાં પ્રખ્યાત છે. તે ૧૧૭૩માં "
+"બાંધવાનું શરૂ થયું હતું. તે યુનેસ્કો વર્લ્ડ હેરિટેજ સાઇટ છે અને સ્થિતિસ્થાપકતાનું પ્રતીક છે."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "ફ્લોરેન્સ કેથેડ્રલ"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"ફ્લોરેન્સ કેથેડ્રલ તેની વિશાળ લાલ-ટાઇલ્ડ ડોમ માટે પ્રખ્યાત છે જે ફિલિપો બ્રુનેલેસ્કી દ્વારા "
+"ડિઝાઇન કરવામાં આવી હતી. તે ઇટાલીના પુનરુજ્જીવન કાળના સ્થાપત્યનું એક ઉત્કૃષ્ટ ઉદાહરણ છે."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
+msgid "The Pantheon"
+msgstr "પેન્થિઓન"
+
+#: activities/explore_monuments/resource/board/board8.qml:62
+msgctxt "board8|"
+msgid ""
+"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
+"during Emperor Hadrian's reign, on the site of earlier structures "
+"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
+"it features a massive domed roof with a central oculus, symbolizing the "
+"heavens, allowing natural light to illuminate the interior. Originally "
+"dedicated to all Roman gods, it was later converted into a Christian church, "
+"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
+"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
+"showcases remarkable engineering and symmetry, inspiring architects for "
+"centuries. The Pantheon’s harmonious proportions and historical significance "
+"make it a timeless masterpiece of classical architecture."
+msgstr ""
+"રોમમાં આવેલું પેન્થિઓન ૧૨૬ એડીમાં બનેલું એક પ્રાચીન મંદિર છે. તે તેની વિશાળ ડોમવાળી છત માટે "
+"જાણીતું છે, જેમાં કેન્દ્રમાં એક કાણું છે જેમાંથી પ્રકાશ અંદર આવે છે. આ ઇમારત તેની સપ્રમાણતા માટે "
+"પ્રખ્યાત છે અને તે ક્લાસિકલ આર્કિટેક્ચરનું માસ્ટરપીસ છે."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9009,53 +9058,10 @@ msgstr "આપેલા સ્મારકના સ્થાન પર ક્�
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "હિમેજી કિલ્લો"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"હિમેજી-જો એ ૧૭મી સદીના જાપાનીઝ કિલ્લાનું સ્થાપત્ય છે. તે સફેદ દીવાલો અને લાકડાના મજબૂત "
-"માળખા માટે જાણીતું છે."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "હિરોશિમા પીસ મેમોરિયલ પાર્ક"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"હિરોશિમા પીસ મેમોરિયલ પાર્ક શાંતિનું પ્રતીક છે. તે પરમાણુ બોમ્બ ધડાકાના પીડિતોની યાદમાં "
-"બનાવવામાં આવ્યો છે. તે અહિંસા અને વૈશ્વિક શાંતિનો સંદેશ આપે છે."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "અરાકુરા ફુજી સેન્જેન મંદિર"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9071,6 +9077,49 @@ msgid ""
 msgstr ""
 "આ મંદિર ૭૦૫માં સ્થપાયું હતું. તે માઉન્ટ ફુજીના દ્રશ્ય માટે જાણીતું છે અને લોકો અહીં સુખ અને શાંતિ "
 "માટે પ્રાર્થના કરવા આવે છે."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "હિમેજી કિલ્લો"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"હિમેજી-જો એ ૧૭મી સદીના જાપાનીઝ કિલ્લાનું સ્થાપત્ય છે. તે સફેદ દીવાલો અને લાકડાના મજબૂત "
+"માળખા માટે જાણીતું છે."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "હિરોશિમા પીસ મેમોરિયલ પાર્ક"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"હિરોશિમા પીસ મેમોરિયલ પાર્ક શાંતિનું પ્રતીક છે. તે પરમાણુ બોમ્બ ધડાકાના પીડિતોની યાદમાં "
+"બનાવવામાં આવ્યો છે. તે અહિંસા અને વૈશ્વિક શાંતિનો સંદેશ આપે છે."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9152,16 +9201,17 @@ msgstr "બીજા સ્તરમાં, એક ટેક્સ્ટ આવ�
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "જગ્ગ્વાર"
+msgid "Narwhal"
+msgstr "નારવ્હલ"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"જગ્ગ્વારનું જડબું ખૂબ મજબૂત હોય છે. તે એટલું શક્તિશાળી હોય છે કે કાચબાના કવચને પણ તોડી શકે છે!"
+"નારવ્હલ આર્કટિક મહાસાગરમાં રહેતી વ્હેલ છે. તેના લાંબા દાંત એક કાલ્પનિક યુનિકોર્નના શિંગડા "
+"જેવા લાગે છે."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9182,25 +9232,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "જિરાફ"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"જિરાફ આફ્રિકામાં રહે છે અને તે વિશ્વનું સૌથી ઊંચું પ્રાણી છે. ફક્ત તેના પગ જ ૧.૮ મીટર લાંબા "
-"હોય છે!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "બાઇસન"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9209,20 +9244,34 @@ msgid ""
 "hunting by indigenous peoples."
 msgstr ""
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "જિરાફ"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"જિરાફ આફ્રિકામાં રહે છે અને તે વિશ્વનું સૌથી ઊંચું પ્રાણી છે. ફક્ત તેના પગ જ ૧.૮ મીટર લાંબા "
+"હોય છે!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "નારવ્હલ"
+msgid "Jaguar"
+msgstr "જગ્ગ્વાર"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"નારવ્હલ આર્કટિક મહાસાગરમાં રહેતી વ્હેલ છે. તેના લાંબા દાંત એક કાલ્પનિક યુનિકોર્નના શિંગડા "
-"જેવા લાગે છે."
+"જગ્ગ્વારનું જડબું ખૂબ મજબૂત હોય છે. તે એટલું શક્તિશાળી હોય છે કે કાચબાના કવચને પણ તોડી શકે છે!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9237,25 +9286,10 @@ msgstr "આપેલ પ્રાણી જ્યાં રહે છે તે 
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "કાચિંડો"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"કાચિંડો આફ્રિકા અને મેડાગાસ્કરમાં રહે છે. તે ગણતરીની સેકન્ડોમાં તેની ત્વચાનો રંગ બદલવા માટે "
-"જાણીતો છે."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "ધ્રુવીય રીંછ"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9264,43 +9298,13 @@ msgstr ""
 "ધ્રુવીય રીંછ વિશ્વના સૌથી મોટા શિકારી પ્રાણીઓમાંનું એક છે. તેનું વજન એક ટન જેટલું હોઈ શકે છે "
 "અને તે ૩ મીટર લાંબું હોઈ શકે છે!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "કાંગારૂ"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"કાંગારૂ ઓસ્ટ્રેલિયામાં રહે છે અને તેના પેટ પર રહેલી કોથળી માટે જાણીતું છે, જેનો ઉપયોગ તે "
-"પોતાના બચ્ચાને રાખવા માટે કરે છે."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "સ્કારલેટ મેકૉ"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"સ્કારલેટ મેકૉ દક્ષિણ અમેરિકામાં રહે છે. આ એક ખૂબ જ તેજસ્વી રંગનો પોપટ છે જે ૧૦૦ શબ્દો સુધી "
-"શીખી શકે છે!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "મૂઝ"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9309,6 +9313,51 @@ msgid ""
 msgstr ""
 "મૂઝ એ હરણની પ્રજાતિમાં સૌથી મોટું છે. તે દિવસમાં ૨૫ કિલો જેટલો ખોરાક ખાય છે. ક્યારેક ઊંચી "
 "ડાળીઓ સુધી પહોંચવા માટે તેને પાછળના પગ પર ઊભા રહેવું પડે છે."
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "સ્કારલેટ મેકૉ"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"સ્કારલેટ મેકૉ દક્ષિણ અમેરિકામાં રહે છે. આ એક ખૂબ જ તેજસ્વી રંગનો પોપટ છે જે ૧૦૦ શબ્દો સુધી "
+"શીખી શકે છે!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "કાચિંડો"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"કાચિંડો આફ્રિકા અને મેડાગાસ્કરમાં રહે છે. તે ગણતરીની સેકન્ડોમાં તેની ત્વચાનો રંગ બદલવા માટે "
+"જાણીતો છે."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "કાંગારૂ"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"કાંગારૂ ઓસ્ટ્રેલિયામાં રહે છે અને તેના પેટ પર રહેલી કોથળી માટે જાણીતું છે, જેનો ઉપયોગ તે "
+"પોતાના બચ્ચાને રાખવા માટે કરે છે."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9323,10 +9372,25 @@ msgstr "આપેલ પ્રાણી જ્યાં રહે છે તે 
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "પાંડા"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"પાંડા એક સફેદ અને કાળા ફરવાળું રીંછ છે જે મધ્ય ચીનના પહાડોમાં રહે છે. પાંડા મુખ્યત્વે વાંસ ખાય "
+"છે."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "મગર"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9335,13 +9399,13 @@ msgstr ""
 "મગર એક મોટું ઉભયજીવી પ્રાણી છે. તે મુખ્યત્વે મોટી નદીઓમાં રહે છે અને શિકાર કરવા માટે ઘાત "
 "લગાવીને બેસે છે."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "કોમોડો ડ્રેગન"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -9349,19 +9413,6 @@ msgid ""
 msgstr ""
 "કોમોડો ડ્રેગન એ વિશ્વની સૌથી મોટી ગરોળી છે (૩ મીટર સુધી). તે ઇન્ડોનેશિયાના ટાપુઓ પર "
 "રહે છે."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "કોઆલા"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr "કોઆલા એ શાકાહારી પ્રાણી છે જે પૂર્વ ઓસ્ટ્રેલિયાના યુકેલિપ્ટસના જંગલોમાં રહે છે."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9381,17 +9432,15 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "પાંડા"
+msgid "Koala"
+msgstr "કોઆલા"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
-msgstr ""
-"પાંડા એક સફેદ અને કાળા ફરવાળું રીંછ છે જે મધ્ય ચીનના પહાડોમાં રહે છે. પાંડા મુખ્યત્વે વાંસ ખાય "
-"છે."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
+msgstr "કોઆલા એ શાકાહારી પ્રાણી છે જે પૂર્વ ઓસ્ટ્રેલિયાના યુકેલિપ્ટસના જંગલોમાં રહે છે."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -9456,7 +9505,7 @@ msgid ""
 "description on the screen."
 msgstr "ત્રીજા સ્તરમાં, તમારે સ્ક્રીન પર આપેલા લખાણ સાથે મેળ ખાતું સ્થાન પસંદ કરવાનું રહેશે."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr "છબીઓ https://commons.wikimedia.org/wiki, https://archive.org પરથી"
@@ -9464,75 +9513,10 @@ msgstr "છબીઓ https://commons.wikimedia.org/wiki, https://archive.org પ
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "ઓસ્ટ્રેલિયા"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"એબોરિજિનલ લોકો ઓસ્ટ્રેલિયામાં રહેનારા પ્રથમ લોકો હતા. તેઓ ગાય છે અને ડિજરીડૂ જેવા વાદ્યો "
-"વગાડે છે. તે લાકડાના થડમાંથી બને છે અને પાંચ મીટર સુધી લાંબુ હોઈ શકે છે!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "આફ્રિકા"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"આફ્રિકામાં સંગીત રોજિંદા જીવનનો એક ભાગ છે. આફ્રિકન સંગીતમાં વિવિધ પ્રકારના ડ્રમ્સનો "
-"સમાવેશ થાય છે, અને તેઓ માને છે કે તે એક પવિત્ર અને જાદુઈ વાદ્ય છે."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "મધ્ય પૂર્વ"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"મધ્ય પૂર્વીય સંસ્કૃતિમાં સંગીત ખૂબ જ મહત્વપૂર્ણ છે. નમાજ માટે બોલાવવા માટે ખાસ ગીતો "
-"વગાડવામાં આવે છે. લ્યુટ (વીણા જેવું વાદ્ય) હજારો વર્ષ પહેલાં શોધાયેલું વાદ્ય છે અને આજે પણ "
-"વપરાય છે."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "જાપાન"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"તાઈકો ડ્રમિંગ જાપાનથી આવ્યું છે. આ પ્રકારના ડ્રમિંગનો ઉપયોગ મૂળરૂપે યુદ્ધમાં દુશ્મનોને ડરાવવા "
-"માટે થતો હતો. તે ખૂબ જ જોરદાર હોય છે, અને લોકોની ચીસો અને વાદકોના ઉત્સાહ સાથે પ્રદર્શન "
-"ખૂબ જ રોમાંચક હોય છે!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "સ્કોટલેન્ડ અને આયર્લેન્ડ"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -9543,13 +9527,43 @@ msgstr ""
 "વાર્તાનો સમાવેશ થાય છે. સામાન્ય વાદ્યોમાં બેગપાઈપ, ફિડલ, વાંસળી, હાર્પ અને એકોર્ડિયનનો "
 "સમાવેશ થાય છે."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "યુરોપિયન શાસ્ત્રીય સંગીત"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"યુરોપ શાસ્ત્રીય સંગીતનું ઘર છે. બાચ, બીથોવન અને મોઝાર્ટ જેવા પ્રખ્યાત સંગીતકારોએ સંગીતના "
+"ઇતિહાસને હંમેશ માટે બદલી નાખ્યો."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "યુનાઈટેડ સ્ટેટ્સ ઓફ અમેરિકા"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"યુએસએમાં પણ સંગીતની વિવિધ શૈલીઓ છે, પરંતુ કદાચ તે રોક એન રોલ સંગીત માટે સૌથી પ્રખ્યાત છે. "
+"આ સંગીતમાં ગાયકો, ગિટાર અને ડ્રમ્સ હોય છે."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "ઈટાલી"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -9560,28 +9574,47 @@ msgstr ""
 "ગીતો દ્વારા વાર્તા કહે છે. ઓપેરા ગાયકો, સ્ત્રી અને પુરુષ બંને, ઓપેરા ગાવા માટે વિશેષ તકનીકો "
 "શીખે છે."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "યુરોપિયન શાસ્ત્રીય સંગીત"
+msgid "Japan"
+msgstr "જાપાન"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"યુરોપ શાસ્ત્રીય સંગીતનું ઘર છે. બાચ, બીથોવન અને મોઝાર્ટ જેવા પ્રખ્યાત સંગીતકારોએ સંગીતના "
-"ઇતિહાસને હંમેશ માટે બદલી નાખ્યો."
+"તાઈકો ડ્રમિંગ જાપાનથી આવ્યું છે. આ પ્રકારના ડ્રમિંગનો ઉપયોગ મૂળરૂપે યુદ્ધમાં દુશ્મનોને ડરાવવા "
+"માટે થતો હતો. તે ખૂબ જ જોરદાર હોય છે, અને લોકોની ચીસો અને વાદકોના ઉત્સાહ સાથે પ્રદર્શન "
+"ખૂબ જ રોમાંચક હોય છે!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "મધ્ય પૂર્વ"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"મધ્ય પૂર્વીય સંસ્કૃતિમાં સંગીત ખૂબ જ મહત્વપૂર્ણ છે. નમાજ માટે બોલાવવા માટે ખાસ ગીતો "
+"વગાડવામાં આવે છે. લ્યુટ (વીણા જેવું વાદ્ય) હજારો વર્ષ પહેલાં શોધાયેલું વાદ્ય છે અને આજે પણ "
+"વપરાય છે."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "મેક્સિકો"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -9591,20 +9624,36 @@ msgstr ""
 "મેરિયાચી એ મેક્સિકન સંગીતનો એક પ્રખ્યાત પ્રકાર છે. તેમાં ગિટાર, ટ્રમ્પેટ અને વાયોલિનનો "
 "સમાવેશ થાય છે. આ બેન્ડ લગ્ન અને પાર્ટીઓ સહિતના ઘણા પ્રસંગો માટે વગાડે છે."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "આફ્રિકા"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"આફ્રિકામાં સંગીત રોજિંદા જીવનનો એક ભાગ છે. આફ્રિકન સંગીતમાં વિવિધ પ્રકારના ડ્રમ્સનો "
+"સમાવેશ થાય છે, અને તેઓ માને છે કે તે એક પવિત્ર અને જાદુઈ વાદ્ય છે."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "યુનાઈટેડ સ્ટેટ્સ ઓફ અમેરિકા"
+msgid "Australia"
+msgstr "ઓસ્ટ્રેલિયા"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"યુએસએમાં પણ સંગીતની વિવિધ શૈલીઓ છે, પરંતુ કદાચ તે રોક એન રોલ સંગીત માટે સૌથી પ્રખ્યાત છે. "
-"આ સંગીતમાં ગાયકો, ગિટાર અને ડ્રમ્સ હોય છે."
+"એબોરિજિનલ લોકો ઓસ્ટ્રેલિયામાં રહેનારા પ્રથમ લોકો હતા. તેઓ ગાય છે અને ડિજરીડૂ જેવા વાદ્યો "
+"વગાડે છે. તે લાકડાના થડમાંથી બને છે અને પાંચ મીટર સુધી લાંબુ હોઈ શકે છે!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -17568,12 +17617,12 @@ msgstr ""
 "પ્લેન સાથે જોડાયેલ ધ્વજ પર એક અક્ષર દેખાય છે. યાદીમાં જે શબ્દોમાં આ અક્ષર હોય તે બધા પસંદ "
 "કરો અને પછી OK બટન દબાવો."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "માફ કરશો, અમારી પાસે હજુ સુધી તમારી ભાષા માટે અનુવાદ નથી."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -17583,7 +17632,7 @@ msgstr ""
 "GCompris એ KDE સમુદાય દ્વારા વિકસાવવામાં આવ્યું છે, તમે <a href=\"%2\">%2</a> પર "
 "અનુવાદ ટીમમાં જોડાઈને GCompris નો અનુવાદ કરી શકો છો"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18209,7 +18258,15 @@ msgstr ""
 "વાગતો ધ્વનિ ક્રમ સાંભળો, અને ઝાયલોફોનના સળિયા પર ક્લિક કરીને તેને ફરીથી બનાવો. તમે "
 "રિપીટ બટન પર ક્લિક કરીને ધ્વનિ ક્રમ ફરી સાંભળી શકો છો."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "અંકો: 1 થી 6 સંબંધિત ટપકાં પસંદ/નાપસંદ કરે છે"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18218,12 +18275,12 @@ msgstr ""
 "આ પ્રવૃત્તિ માટે અવાજ જરૂરી છે, તેથી મુખ્ય રૂપરેખાંકનમાં ઓડિયો વૉઇસ અથવા ઇફેક્ટ્સ નિષ્ક્રિય "
 "હોવા છતાં પણ તે કેટલાક અવાજો વગાડશે."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "બહાર નીકળો"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "ચાલુ રાખો"

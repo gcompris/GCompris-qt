@@ -199,6 +199,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -235,6 +239,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5087,7 +5092,7 @@ msgstr "സ്പെയ്സ്: ഒരിനം തിരഞ്ഞെടുക
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "ടാബ്: ചോദ്യം ആവർത്തിക്കാൻ"
@@ -5573,7 +5578,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "പിങ്ക് താറാവിനെ കണ്ടെത്തൂ"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5582,12 +5587,12 @@ msgstr ""
 "ഈ പ്രവർത്തനത്തിന് ശബ്ദം ആവശ്യമുണ്ട്, അതുകൊണ്ട് പ്രധാന കോൺഫിഗറേഷനിൽ ഓഡിയൊ ശബ്ദങ്ങളോ എഫക്റ്റുകളോ "
 "അസാധുവാക്കിയെന്നിരുന്നാലും ഇവിടെ ചില ശബ്ദങ്ങൾ പ്ലേ ചെയ്യും."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "നിർത്തുക"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "തുടരുക"
@@ -7683,7 +7688,51 @@ msgstr ""
 "മൂന്നാം ഘട്ടത്തിൽ, ഏതെങ്കിലും ഒരു വാചകം കാണിക്കും അതിനു യോജിക്കുന്ന മൃഗത്തിൽ നിങ്ങൾ ക്ലിക്കു "
 "ചെയ്യണം."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "ആരോകൾ: തിരഞ്ഞെടുത്ത ഇനത്തെ നീക്കാൻ"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "സ്പെയ്സ്: തിരഞ്ഞെടുത്ത ഇനം ഉത്തരത്തിൽ ചേർക്കാൻ"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "ടാബ്: സൂചന കാണാൻ (സൂചനയുടെ ഐക്കൺ ലഭ്യമാണെങ്കിൽ മാത്രം)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "എന്റർ: ഒകെ ബട്ടൺ ഉള്ളപ്പോൾ നിങ്ങളുടെ ഉത്തരം സ്ഥിരീകരിക്കാൻ"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7692,12 +7741,12 @@ msgstr ""
 "ഈ പ്രവർത്തനത്തിന് ശബ്ദം ആവശ്യമുണ്ട്, അതുകൊണ്ട് പ്രധാന കോൺഫിഗറേഷനിൽ ഓഡിയൊ ശബ്ദങ്ങളോ എഫക്റ്റുകളോ "
 "അസാധുവാക്കിയെന്നിരുന്നാലും ഇവിടെ ചില ശബ്ദങ്ങൾ പ്ലേ ചെയ്യും."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "നിർത്തുക"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "തുടരുക"
@@ -7724,29 +7773,10 @@ msgstr "ഈ ജീവിക്ക് ഒറ്റ വിരലുള്ള ക�
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "പിടക്കോഴി"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"പിടക്കോഴി 'കൊക്ക്, കൊക്ക് ' എന്ന് കൊക്കി വിളിക്കുന്നു. വളർത്തു കോഴികൾക്ക് ചിറകുകളുണ്ട്, എങ്കിലും "
-"ദീർഘദൂരം പറക്കാൻ കഴിയുകയില്ല. അവയുടെ തലയിൽ ഒരു പൂവുണ്ട്."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "ഈ ജീവിയുടെ തലയിൽ ഒരു പൂവുണ്ട്."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "പശു"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7757,10 +7787,29 @@ msgstr ""
 "രസമുകുളങ്ങളുള്ള ഈ ജീവികൾക്ക് മികച്ച രുചിബോധമുണ്ട്. 8 കിലോമീറ്റർ അകലെയുള്ള മണം വരെ അവയ്ക്കു "
 "തിരിച്ചറിയാൻ കഴിയും."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "ഈ ജീവിയ്ക്ക് ഏകദേശം 20,000 രസമുകുളങ്ങളുണ്ട്."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "മൂങ്ങ"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"മൂങ്ങ 'ഊ. ഊ.' എന്നു മൂളുന്നു. മൂങ്ങകൾ രാത്രികാല പക്ഷികളാണ്. അവയ്ക്ക് രാത്രിയിൽ മികച്ച കാഴ്ചയും "
+"കേൾവിയും ഉണ്ട്."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "ഈ ജീവി ഒരു രാത്രികാല പക്ഷിയാണ്."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7804,10 +7853,48 @@ msgstr "ശരീരോഷ്മാവ് നിയന്ത്രിക്ക�
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
+msgid "Sheep"
+msgstr "ചെമ്മരിയാട്"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:82
+msgctxt "board1|"
+msgid ""
+"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
+"can be sheared and used to produce textile fibre."
+msgstr ""
+"ചെമ്മരിയാട് 'ബാ ബാ' എന്നു കരയുന്നു. മിക്ക ചെമ്മരിയാടു വർഗത്തിനും കമ്പിളി രോമങ്ങളുണ്ട്. ഈ "
+"കമ്പിളി രോമം മുറിച്ചെടുത്ത് തുണി നിർമിക്കാൻ കഴിയും."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:85
+msgctxt "board1|"
+msgid "This animal produces wool."
+msgstr "ഈ ജീവി കമ്പിളി ഉത്പാദിപ്പിക്കുന്നു."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "നായ"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"നായ 'ബൗ! ബൗ!' എന്നു കുരയ്ക്കുന്നു. നായ്ക്കൾ ആയിരിക്കാം ഏറ്റവു പഴയ വളർത്തുമൃഗങ്ങൾ. അവ "
+"ചെന്നായകളുടെ പിൻഗാമികളാണ്."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "ഈ ജീവി ചെന്നായയുടെ പിൻഗാമിയാണ്."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
 msgid "Duck"
 msgstr "താറാവ്"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:82
+#: activities/explore_farm_animals/resource/board/board1.qml:106
 msgctxt "board1|"
 msgid ""
 "The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
@@ -7817,69 +7904,31 @@ msgstr ""
 "വെള്ളം കയറാത്ത തൂവലുകളും തൊലികൊണ്ടു ബന്ധിപ്പിച്ചിരിക്കുന്ന കാൽപാദങ്ങളുമുണ്ട്. ഈ പ്രത്യേകതകളാണ് "
 "അവയെ വെള്ളത്തിൽ നീന്താൻ പ്രാപ്തരാക്കുന്നത്."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:85
+#: activities/explore_farm_animals/resource/board/board1.qml:109
 msgctxt "board1|"
 msgid "This animal has webbed feet and can swim on the water."
 msgstr ""
 "ഈ ജീവിക്ക് തൊലി കൊണ്ടു ബന്ധിപ്പിച്ചിരിക്കുന്ന കാൽപാദങ്ങളുണ്ട്, മാത്രമല്ല ഇവയ്ക്ക് വെള്ളത്തിൽ "
 "നീന്താൻ കഴിയും. "
 
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "മൂങ്ങ"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"മൂങ്ങ 'ഊ. ഊ.' എന്നു മൂളുന്നു. മൂങ്ങകൾ രാത്രികാല പക്ഷികളാണ്. അവയ്ക്ക് രാത്രിയിൽ മികച്ച കാഴ്ചയും "
-"കേൾവിയും ഉണ്ട്."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "ഈ ജീവി ഒരു രാത്രികാല പക്ഷിയാണ്."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "നായ"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"നായ 'ബൗ! ബൗ!' എന്നു കുരയ്ക്കുന്നു. നായ്ക്കൾ ആയിരിക്കാം ഏറ്റവു പഴയ വളർത്തുമൃഗങ്ങൾ. അവ "
-"ചെന്നായകളുടെ പിൻഗാമികളാണ്."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "ഈ ജീവി ചെന്നായയുടെ പിൻഗാമിയാണ്."
-
 #: activities/explore_farm_animals/resource/board/board1.qml:117
 msgctxt "board1|"
-msgid "Sheep"
-msgstr "ചെമ്മരിയാട്"
+msgid "Chicken"
+msgstr "പിടക്കോഴി"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:118
 msgctxt "board1|"
 msgid ""
-"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
-"can be sheared and used to produce textile fibre."
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
 msgstr ""
-"ചെമ്മരിയാട് 'ബാ ബാ' എന്നു കരയുന്നു. മിക്ക ചെമ്മരിയാടു വർഗത്തിനും കമ്പിളി രോമങ്ങളുണ്ട്. ഈ "
-"കമ്പിളി രോമം മുറിച്ചെടുത്ത് തുണി നിർമിക്കാൻ കഴിയും."
+"പിടക്കോഴി 'കൊക്ക്, കൊക്ക് ' എന്ന് കൊക്കി വിളിക്കുന്നു. വളർത്തു കോഴികൾക്ക് ചിറകുകളുണ്ട്, എങ്കിലും "
+"ദീർഘദൂരം പറക്കാൻ കഴിയുകയില്ല. അവയുടെ തലയിൽ ഒരു പൂവുണ്ട്."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:121
 msgctxt "board1|"
-msgid "This animal produces wool."
-msgstr "ഈ ജീവി കമ്പിളി ഉത്പാദിപ്പിക്കുന്നു."
+msgid "This animal has a comb on its head."
+msgstr "ഈ ജീവിയുടെ തലയിൽ ഒരു പൂവുണ്ട്."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -7931,7 +7980,7 @@ msgid ""
 "map."
 msgstr "സ്മാരകങ്ങളെ കുറിച്ചും അവയുടെ ഭൂപടത്തിലെ സ്ഥാനവും പഠിക്കാൻ കുത്തുകളിൽ ക്ലിക്കു ചെയ്യുക."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "വിക്കിപീഡിയയിൽ നിന്നുള്ള ചിത്രങ്ങൾ."
@@ -7939,29 +7988,10 @@ msgstr "വിക്കിപീഡിയയിൽ നിന്നുള്ള �
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "ചിചെൻ ഇറ്റ്സ"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"ചിചെൻ ഇറ്റ്സ, എന്നു വെച്ചാൽ “ഇറ്റ്സ കിണറിന്റെ വായിൽ”. ഇത് മെക്സിക്കോയിലെ യൂകാതൻ "
-"പെനിൻസുലയിലെ വല്ലാദൊലീദയ്ക്കും മെരീദയ്ക്കും ഇടയിലുള്ള ഒരു മായൻ നഗരമാണ്. ക്രിസ്റ്റഫർ "
-"കൊളംബസിനു മുൻപുള്ള കാലഘട്ടത്തിലാണ് ഇതു സ്ഥാപിച്ചത്. കുറച്ചുകാലത്തേക്ക് ഇത് യൂകാതനിലെ "
-"മതകേന്ദ്രമായി പ്രവർത്തിച്ചിരുന്നിരിക്കാം."
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "കൊളോസിയോം"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -7978,30 +8008,13 @@ msgstr ""
 "റോമിൽ ഉണ്ടായിട്ടുള്ള ആദ്യത്തെ സുസ്ഥിര ആംഫിതീയറ്ററും ക്ലാസിക്കൽ ലോകം കണ്ടതിൽ വെച്ച് ഏറ്റവും "
 "മതിപ്പുളവാക്കുന്ന പോർക്കളവും ആയിരുന്നു ഇത്."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "ക്രൈസ്റ്റ് ദി റെഡീമർ"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"ക്രൈസ്റ്റ് ദി റെഡീമർ (രക്ഷകനായ ക്രിസ്തു) ബ്രസീലിലെ റിയോ ഡി ജനീറോയിലുള്ള യേശു ക്രിസ്തുവിന്റെ "
-"ആർട്ട് ഡെക്കോ പ്രതിമയാണ്. ഇത് ലോകത്തെമ്പാടുമുള്ള ക്രിസ്തുമതത്തിന്റെ ചിഹ്നമായും റിയോ ഡി "
-"ജനീറോയുടെയും ബ്രസീലിന്റെയും സാംസ്കാരിക ബിംബമായും നിലകൊള്ളുന്നു."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "ചൈനയിലെ വൻമതിൽ"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -8014,13 +8027,75 @@ msgstr ""
 "പീഠഭൂമികളിലൂടെയും ചൈനയുടെ കിഴക്കു നിന്നും പടിഞ്ഞാറു വരെ ഏകദേശം 13170 മൈലുകൾ (21196 കിലോ "
 "മീറ്റർ) ഇതു നീണ്ടു കിടക്കുന്നു."
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "പെട്ര"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"‌ചരിത്രപരമായി പ്രാധാന്യമുള്ളതും വാസ്തുവിദ്യയ്ക്കും ജലഗതാഗത വ്യവസ്ഥയ്ക്കും പേരുകേട്ടതുമായ പാറയിൽ "
+"കൊത്തിയുണ്ടാക്കിയ ദക്ഷിണ ജോർദാനിലെ മാ'അൻ ഗവർണറേറ്റിൽ സ്ഥിതി ചെയ്യുന്ന പുരാതന നഗരമാണ് "
+"പെട്ര. ഏകദേശം 312 ബിസിയിൽ അറബ് നബാത്തിയന്മാരുടെ തലസ്ഥാനമായാകാം ഇത് സ്ഥാപിതമായത്. ഇത് "
+"ജോർദാനിന്റെ പ്രതീകമായും ജോർദാനിലെ ഏറ്റവും സന്ദർശിക്കപ്പെട്ട വിനോദ സഞ്ചാര ആകർഷണമായും നില "
+"കൊള്ളുന്നു."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "താജ് മഹൽ, ഇന്ത്യ"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"ഇന്ത്യൻ നഗരമായ ആഗ്രയിൽ യമുന നദിയുടെ ദക്ഷിണ തീരത്ത് സ്ഥിതി ചെയ്യുന്ന വെള്ള നിറമുള്ള മാർബിൾ "
+"ശവകുടീരമാണ് താജ് മഹൽ. 1632-ൽ മുഗൾ ചക്രവർത്തിയായ ഷാ ജഹാൻ തന്റെ മൂന്ന് പത്നിമാരിൽ "
+"പ്രിയപ്പെട്ട മുംതാസ് മഹലിന്റെ സ്മരണയ്ക്കായി  ഇതു നിർമ്മിക്കാൻ ചുമതലപ്പെടുത്തി."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "താജ് മഹൽ"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "ചിചെൻ ഇറ്റ്സ"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"ചിചെൻ ഇറ്റ്സ, എന്നു വെച്ചാൽ “ഇറ്റ്സ കിണറിന്റെ വായിൽ”. ഇത് മെക്സിക്കോയിലെ യൂകാതൻ "
+"പെനിൻസുലയിലെ വല്ലാദൊലീദയ്ക്കും മെരീദയ്ക്കും ഇടയിലുള്ള ഒരു മായൻ നഗരമാണ്. ക്രിസ്റ്റഫർ "
+"കൊളംബസിനു മുൻപുള്ള കാലഘട്ടത്തിലാണ് ഇതു സ്ഥാപിച്ചത്. കുറച്ചുകാലത്തേക്ക് ഇത് യൂകാതനിലെ "
+"മതകേന്ദ്രമായി പ്രവർത്തിച്ചിരുന്നിരിക്കാം."
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "മാച്ചു പിക്ച്ചു"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8038,48 +8113,22 @@ msgstr ""
 "ആന്തേസിന്റെ കിഴക്കൻ ചെരിവുകളിലുള്ള ഈ പ്രകൃതിദത്ത ഘടന, വിപുലമായ സസ്യജീവജാലങ്ങളുടെ "
 "വൈവിധ്യത്തോടുകൂടിയ മുകൾ ആമസോൺ തടം ഉൾക്കൊള്ളുന്നു."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "പെട്ര"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"‌ചരിത്രപരമായി പ്രാധാന്യമുള്ളതും വാസ്തുവിദ്യയ്ക്കും ജലഗതാഗത വ്യവസ്ഥയ്ക്കും പേരുകേട്ടതുമായ പാറയിൽ "
-"കൊത്തിയുണ്ടാക്കിയ ദക്ഷിണ ജോർദാനിലെ മാ'അൻ ഗവർണറേറ്റിൽ സ്ഥിതി ചെയ്യുന്ന പുരാതന നഗരമാണ് "
-"പെട്ര. ഏകദേശം 312 ബിസിയിൽ അറബ് നബാത്തിയന്മാരുടെ തലസ്ഥാനമായാകാം ഇത് സ്ഥാപിതമായത്. ഇത് "
-"ജോർദാനിന്റെ പ്രതീകമായും ജോർദാനിലെ ഏറ്റവും സന്ദർശിക്കപ്പെട്ട വിനോദ സഞ്ചാര ആകർഷണമായും നില "
-"കൊള്ളുന്നു."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "താജ് മഹൽ, ഇന്ത്യ"
+msgid "Christ the Redeemer"
+msgstr "ക്രൈസ്റ്റ് ദി റെഡീമർ"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"ഇന്ത്യൻ നഗരമായ ആഗ്രയിൽ യമുന നദിയുടെ ദക്ഷിണ തീരത്ത് സ്ഥിതി ചെയ്യുന്ന വെള്ള നിറമുള്ള മാർബിൾ "
-"ശവകുടീരമാണ് താജ് മഹൽ. 1632-ൽ മുഗൾ ചക്രവർത്തിയായ ഷാ ജഹാൻ തന്റെ മൂന്ന് പത്നിമാരിൽ "
-"പ്രിയപ്പെട്ട മുംതാസ് മഹലിന്റെ സ്മരണയ്ക്കായി  ഇതു നിർമ്മിക്കാൻ ചുമതലപ്പെടുത്തി."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "താജ് മഹൽ"
+"ക്രൈസ്റ്റ് ദി റെഡീമർ (രക്ഷകനായ ക്രിസ്തു) ബ്രസീലിലെ റിയോ ഡി ജനീറോയിലുള്ള യേശു ക്രിസ്തുവിന്റെ "
+"ആർട്ട് ഡെക്കോ പ്രതിമയാണ്. ഇത് ലോകത്തെമ്പാടുമുള്ള ക്രിസ്തുമതത്തിന്റെ ചിഹ്നമായും റിയോ ഡി "
+"ജനീറോയുടെയും ബ്രസീലിന്റെയും സാംസ്കാരിക ബിംബമായും നിലകൊള്ളുന്നു."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8113,10 +8162,49 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "കുത്തുബ് മിനാർ"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"കുത്തുബ് മിനാർ, 74 മീറ്റർ ഉയരമുള്ള ലോകത്തിലെ ഏറ്റവും ഉയരം കൂടിയ ഇഷ്ടിക മിനാരവും "
+"മൊഹാലിയിലെ ഫത്തേഹ് ബുർജിനു ശേഷം ഇന്ത്യയിലെ രണ്ടാമത്തെ നീളം കൂടിയ മിനാരവും ആണ്. ഇതിനു "
+"ചുറ്റുമുള്ള പുരാതന മധ്യകാല സ്മാരകങ്ങളൊക്കെ കൂടിചേർന്ന കുത്തബ് കോംപ്ലക്സ്, യുനെസ്കോയുടെ ലോക "
+"പൈതൃകകേന്ദ്രങ്ങളിലൊന്നാണ്. ദില്ലിയിലെ മെഹ്‌റോളിയിൽ സ്ഥിതി ചെയ്യുന്ന ഈ കെട്ടിടം ചുവന്ന മണൽ "
+"കല്ലുകൊണ്ടും മാർബിൾകൊണ്ടുമാണ് നിർമ്മിച്ചിരിക്കുന്നത്."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "രംഗ് ഘർ"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"അഹോം രാജാക്കന്മാരെയും പ്രഭുക്കന്മാരെയും കാണികളാക്കി കാളപ്പോരും അതു പോലുള്ള മറ്റ് കായിക "
+"ഇനങ്ങളും നടത്തിപ്പോന്ന രണ്ട് നിലയുള്ള രാജ കായിക-മണ്ഡപമായിരുന്നു രൂപാഹി പത്ഥറിലെ രംഗ് ഘർ. "
+"പ്രധാനമായും റോങ്കാലി ബിഹു ഉത്സവസമയത്ത് അഹോം തലസ്ഥാനമായ രംഗ്പൂരിലാണ് ഈ കളികൾ നടന്നു പോന്നത്. "
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "ഹവ മഹൽ"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8131,36 +8219,13 @@ msgstr ""
 "പണിതിരിക്കുന്ന ഈ മാളിക സിറ്റി പാലസിന്റെ അരികിലായാണ് സ്ഥിതിചെയ്യുന്നത്, മാത്രമല്ല ഇത് സെനാന "
 "അല്ലെങ്കിൽ സ്ത്രീകളുടെ അന്തഃപുരത്തിലേക്കും വ്യാപിക്കുന്നു."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "ഗേറ്റ്‍വേ ഓഫ് ഇന്ത്യ"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"മുംബൈ നഗരത്തിൽ സ്ഥിതിചെയ്യുന്ന ഇന്ത്യയിലെ ഏറ്റവും സവിശേഷമായ ലാൻഡ്‌മാർക്കുകളിൽ ഒന്നാണ് ഗേറ്റ് "
-"വേ ഓഫ് ഇന്ത്യ. 1924-ലാണ് ഈ ഭീമൻ കെട്ടിടം നിർമ്മിക്കപ്പെട്ടത്. അപ്പോളോ ബന്ദറിന്റെ മുനമ്പിൽ "
-"സ്ഥിതിചെയ്യുന്ന ഈ ഗേറ്റ്‌വേ, അറബിക്കടലിനോട് അതിർത്തി പങ്കിടുന്ന കൊളാബ ജില്ലയിലെ മുംബൈ "
-"തുറമുഖത്തെ ഉയരത്തിൽ നിന്നും ഉറ്റു നോക്കുന്നു. ഇന്ത്യയുടെ പ്രധാന തുറമുഖങ്ങളെ അടയാളപ്പെടുത്തുന്ന ഒരു "
-"സ്മാരകമാണ് ഗേറ്റ്‌വേ ഓഫ് ഇന്ത്യ, കൂടാതെ ആദ്യമായി ഇന്ത്യയിലെത്തുന്ന സന്ദർശകരുടെ പ്രധാന വിനോദ "
-"സഞ്ചാര കേന്ദ്രവുമാണിത്."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "മഹാ സ്തൂപം"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8175,13 +8240,32 @@ msgstr ""
 "ബഹുമാനിക്കാനും സംരക്ഷിക്കാനുമായി ഉയർന്ന പദവിയുടെ പ്രതീകമായി കുട പോലുള്ള ഘടനയായ ഛത്ര "
 "ഇതിന്റെ ശിഖരത്തിൽ നിലകൊള്ളുന്നു."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "വിക്ടോറിയ മെമ്മോറിയൽ"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"ഇന്ത്യയിലെ ബ്രിട്ടീഷ് സാമ്രാജ്യത്തിന്റെ മൂർധന്യം വിസ്മരിക്കാനായി നിർമ്മിച്ചതാണ് വിക്ടോറിയ "
+"മെമ്മോറിയൽ. ബ്രിട്ടീഷ്-മുഗൾ വാസ്തുവിദ്യകൾ മെച്ചപ്പെട്ട രീതിയിൽ കൂട്ടിച്ചേർത്ത്, കൊൽക്കത്ത "
+"നഗരത്തിന്റെ വാസ്തുവിദ്യയുടെ പരകോടിയെ ഇതു പ്രതിനിധാനം ചെയ്യുന്നു. വെളുത്ത മക്രാന മാർബിൾ "
+"ഉപയോഗിച്ചാണ് വിക്ടോറിയ മെമ്മോറിയൽ ഹാൾ നിർമ്മിച്ചിരിക്കുന്നത്."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "അജന്ത ഗുഹകൾ"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8199,13 +8283,13 @@ msgstr ""
 "ആംഗ്യം, ഭാവം, രൂപം എന്നിവയിലൂടെ വികാരം പ്രകടിപ്പിക്കുന്ന എക്സ്‌പ്രസീവ് പെയിന്റിങ്ങുകൾ. 1983 "
 "മുതൽ അജന്ത ഗുഹകളെ യുനെസ്കോയുടെ ലോകപൈതൃകകേന്ദ്രങ്ങളിൽ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "കൊണാർക്ക് സൂര്യ ക്ഷേത്രം"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8216,32 +8300,36 @@ msgstr ""
 "കൊണാർക്ക് സൂര്യ ക്ഷേത്രം‌ (കൊണാരക്ക് എന്നും പറയാറുണ്ട്). ഒരു വലിയ രഥത്തിന്റെ മാതൃകയിലുള്ള ഈ "
 "ക്ഷേത്രം കെട്ടിടത്തിൽ മുഴുവൻ മൂടികിടക്കന്ന  മനോഹരമായ ശില്പകലയ്ക്ക് പ്രസിദ്ധമാണ്."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "മൈസൂർ കൊട്ടാരം"
+msgid "Gateway of India"
+msgstr "ഗേറ്റ്‍വേ ഓഫ് ഇന്ത്യ"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"മൈസൂർ കൊട്ടാരം അഥവാ മൈസൂർ മഹാരാജ കൊട്ടാരം ഇന്ത്യയിലെ ഏറ്റവും വലുതും മനോഹരവുമായ "
-"സ്മാരകങ്ങളിലൊന്നാണ്. അംബ വിലാസ് എന്നും അറിയപ്പെടുന്ന ഈ കൊട്ടാരം മൈസൂർ നഗരത്തിന്റെ "
-"ഹൃദയഭാഗത്തായി സ്ഥിതിചെയ്യുന്നു. പതിനാലാം നൂറ്റാണ്ടിൽ വാഡിയാർ രാജാക്കന്മാരാണ് ഈ കൊട്ടാരം "
-"ആദ്യമായി പണികഴിപ്പിച്ചത്."
+"മുംബൈ നഗരത്തിൽ സ്ഥിതിചെയ്യുന്ന ഇന്ത്യയിലെ ഏറ്റവും സവിശേഷമായ ലാൻഡ്‌മാർക്കുകളിൽ ഒന്നാണ് ഗേറ്റ് "
+"വേ ഓഫ് ഇന്ത്യ. 1924-ലാണ് ഈ ഭീമൻ കെട്ടിടം നിർമ്മിക്കപ്പെട്ടത്. അപ്പോളോ ബന്ദറിന്റെ മുനമ്പിൽ "
+"സ്ഥിതിചെയ്യുന്ന ഈ ഗേറ്റ്‌വേ, അറബിക്കടലിനോട് അതിർത്തി പങ്കിടുന്ന കൊളാബ ജില്ലയിലെ മുംബൈ "
+"തുറമുഖത്തെ ഉയരത്തിൽ നിന്നും ഉറ്റു നോക്കുന്നു. ഇന്ത്യയുടെ പ്രധാന തുറമുഖങ്ങളെ അടയാളപ്പെടുത്തുന്ന ഒരു "
+"സ്മാരകമാണ് ഗേറ്റ്‌വേ ഓഫ് ഇന്ത്യ, കൂടാതെ ആദ്യമായി ഇന്ത്യയിലെത്തുന്ന സന്ദർശകരുടെ പ്രധാന വിനോദ "
+"സഞ്ചാര കേന്ദ്രവുമാണിത്."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "ചാർമിനാർ"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8256,63 +8344,24 @@ msgstr ""
 "പര്യായമായി തന്നെ മാറി. നാല് മിനാരങ്ങളുള്ള വിശാലമായതും മതിപ്പുളവാക്കുന്നതുമായ ഒരു കെട്ടിടമാണ് "
 "ചാർമിനാർ."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "വിക്ടോറിയ മെമ്മോറിയൽ"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"ഇന്ത്യയിലെ ബ്രിട്ടീഷ് സാമ്രാജ്യത്തിന്റെ മൂർധന്യം വിസ്മരിക്കാനായി നിർമ്മിച്ചതാണ് വിക്ടോറിയ "
-"മെമ്മോറിയൽ. ബ്രിട്ടീഷ്-മുഗൾ വാസ്തുവിദ്യകൾ മെച്ചപ്പെട്ട രീതിയിൽ കൂട്ടിച്ചേർത്ത്, കൊൽക്കത്ത "
-"നഗരത്തിന്റെ വാസ്തുവിദ്യയുടെ പരകോടിയെ ഇതു പ്രതിനിധാനം ചെയ്യുന്നു. വെളുത്ത മക്രാന മാർബിൾ "
-"ഉപയോഗിച്ചാണ് വിക്ടോറിയ മെമ്മോറിയൽ ഹാൾ നിർമ്മിച്ചിരിക്കുന്നത്."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "രംഗ് ഘർ"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"അഹോം രാജാക്കന്മാരെയും പ്രഭുക്കന്മാരെയും കാണികളാക്കി കാളപ്പോരും അതു പോലുള്ള മറ്റ് കായിക "
-"ഇനങ്ങളും നടത്തിപ്പോന്ന രണ്ട് നിലയുള്ള രാജ കായിക-മണ്ഡപമായിരുന്നു രൂപാഹി പത്ഥറിലെ രംഗ് ഘർ. "
-"പ്രധാനമായും റോങ്കാലി ബിഹു ഉത്സവസമയത്ത് അഹോം തലസ്ഥാനമായ രംഗ്പൂരിലാണ് ഈ കളികൾ നടന്നു പോന്നത്. "
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "കുത്തുബ് മിനാർ"
+msgid "Mysore Palace"
+msgstr "മൈസൂർ കൊട്ടാരം"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"കുത്തുബ് മിനാർ, 74 മീറ്റർ ഉയരമുള്ള ലോകത്തിലെ ഏറ്റവും ഉയരം കൂടിയ ഇഷ്ടിക മിനാരവും "
-"മൊഹാലിയിലെ ഫത്തേഹ് ബുർജിനു ശേഷം ഇന്ത്യയിലെ രണ്ടാമത്തെ നീളം കൂടിയ മിനാരവും ആണ്. ഇതിനു "
-"ചുറ്റുമുള്ള പുരാതന മധ്യകാല സ്മാരകങ്ങളൊക്കെ കൂടിചേർന്ന കുത്തബ് കോംപ്ലക്സ്, യുനെസ്കോയുടെ ലോക "
-"പൈതൃകകേന്ദ്രങ്ങളിലൊന്നാണ്. ദില്ലിയിലെ മെഹ്‌റോളിയിൽ സ്ഥിതി ചെയ്യുന്ന ഈ കെട്ടിടം ചുവന്ന മണൽ "
-"കല്ലുകൊണ്ടും മാർബിൾകൊണ്ടുമാണ് നിർമ്മിച്ചിരിക്കുന്നത്."
+"മൈസൂർ കൊട്ടാരം അഥവാ മൈസൂർ മഹാരാജ കൊട്ടാരം ഇന്ത്യയിലെ ഏറ്റവും വലുതും മനോഹരവുമായ "
+"സ്മാരകങ്ങളിലൊന്നാണ്. അംബ വിലാസ് എന്നും അറിയപ്പെടുന്ന ഈ കൊട്ടാരം മൈസൂർ നഗരത്തിന്റെ "
+"ഹൃദയഭാഗത്തായി സ്ഥിതിചെയ്യുന്നു. പതിനാലാം നൂറ്റാണ്ടിൽ വാഡിയാർ രാജാക്കന്മാരാണ് ഈ കൊട്ടാരം "
+"ആദ്യമായി പണികഴിപ്പിച്ചത്."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8327,54 +8376,10 @@ msgstr "തന്നിരിക്കുന്ന സ്മാരകം സ്�
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "മോണ്ട്-സന്റ്-മിഷേൽ"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"മോണ്ട്-സന്റ്-മിഷേൽ മല, അവ്രോൻഷ് നഗരത്തിനടുത്ത്, ക്വെനോ നദിയുടെ വായയിൽ, നോർമോന്തിയിൽ "
-"സ്ഥിതിചെയ്യുന്ന പാറക്കെട്ടുകളോടു കൂടിയ വേലിയേറ്റവും ഇറക്കവും ഉള്ള ഒരു ദ്വീപാണ്. ഈ ദ്വീപിന്റെ "
-"ഏറ്റവും ഉയരം കൂടിയ ഭാഗം, അവിടത്തെ ക്രിസ്തീയ മഠത്തിന്റെ മണിമേടയുടെ മുകളിൽ സമുദ്ര "
-"നിരപ്പിൽനിന്നും 170 മീറ്റർ ഉയരത്തിലുള്ള ശിഖരമാണ്. ഇപ്പോൾ 50-ൽ താഴെ ജനങ്ങൾ മാത്രമേ ഇവിടെ "
-"താമസിക്കുന്നുള്ളൂ. മോണ്ട്-സന്റ്-മിഷേൽ മലയുടെ പ്രധാന സവിശേഷത, അതു പൂർണമായും വെള്ളത്താൽ "
-"ചുറ്റപ്പെട്ടു കിടക്കുന്നതിനാൽ വേലി ഇറക്ക സമയത്തു മാത്രമേ ഇവിടേക്കു കടക്കാൻ സാധിക്കൂ."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "സിറ്റെ ദൊ കാർക്കസോൺ"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"ഓരോ വർഷവും 4 ദശലക്ഷത്തിലധികം സന്ദർശകരുള്ള കാർകസോൺ, സന്റ്-മിഷേൽ മലയ്ക്കും പാരീസിലെ നോത്ര-"
-"ദാമിനും ഒപ്പത്തിനൊപ്പം ആദരിക്കപ്പെട്ട ഫ്രാൻസിലെ പ്രധാന വിനോദസഞ്ചാര കേന്ദ്രമാണ്. 1997-ൽ "
-"യുനെസ്കോയുടെ ലോകപൈതൃകങ്ങളിലൊന്നായി സ്ഥാനം പിടിച്ച കാർകസോൺ, മധ്യകാല വാസ്തുവിദ്യയുടെ നാടകീയ "
-"പ്രതിരൂപമായി പാറക്കെട്ടുകൾക്കിടയിൽ ഓദ് നദിയുടെ മുകളിൽ, ന്യൂ ടൗണിനു തെക്കുകിഴക്കായി തലയുയർത്തി "
-"നിൽക്കുന്നു."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "റാസ് കത്തീഡ്രൽ"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8391,52 +8396,54 @@ msgstr ""
 "പ്രദേശത്തെ വിനോദസഞ്ചാരികളുടെ മെക്കയായ റാസ് കത്തീഡ്രൽ ഓരോ വർഷവും 1500000 സന്ദർശകരെ "
 "സ്വാഗതം ചെയ്യുന്നു."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "മോണ്ട്-സന്റ്-മിഷേൽ"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"മോണ്ട്-സന്റ്-മിഷേൽ മല, അവ്രോൻഷ് നഗരത്തിനടുത്ത്, ക്വെനോ നദിയുടെ വായയിൽ, നോർമോന്തിയിൽ "
+"സ്ഥിതിചെയ്യുന്ന പാറക്കെട്ടുകളോടു കൂടിയ വേലിയേറ്റവും ഇറക്കവും ഉള്ള ഒരു ദ്വീപാണ്. ഈ ദ്വീപിന്റെ "
+"ഏറ്റവും ഉയരം കൂടിയ ഭാഗം, അവിടത്തെ ക്രിസ്തീയ മഠത്തിന്റെ മണിമേടയുടെ മുകളിൽ സമുദ്ര "
+"നിരപ്പിൽനിന്നും 170 മീറ്റർ ഉയരത്തിലുള്ള ശിഖരമാണ്. ഇപ്പോൾ 50-ൽ താഴെ ജനങ്ങൾ മാത്രമേ ഇവിടെ "
+"താമസിക്കുന്നുള്ളൂ. മോണ്ട്-സന്റ്-മിഷേൽ മലയുടെ പ്രധാന സവിശേഷത, അതു പൂർണമായും വെള്ളത്താൽ "
+"ചുറ്റപ്പെട്ടു കിടക്കുന്നതിനാൽ വേലി ഇറക്ക സമയത്തു മാത്രമേ ഇവിടേക്കു കടക്കാൻ സാധിക്കൂ."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "ഈഫെൽ ടവർ"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"ഫ്രാൻസിലെ പാരീസിൽ സ്ഥിതിചെയ്യുന്ന ഇരുമ്പു ടവറാണ് ഈഫെൽ. 1889 മുതൽ 1931 വരെ ലോകത്തെ ഏറ്റവും "
+"ഉയരം കൂടിയ മനുഷ്യനിർമ്മിത വസ്തു എന്ന ബഹുമതി ഈ കെട്ടിടത്തിനു സ്വന്തമായിരുന്നു. 1889-ൽ ഫ്രഞ്ച് "
+"വിപ്ലവത്തിന്റെ നൂറാം വാർഷികാഘോഷങ്ങളോടനുബന്ധിച്ച് നടത്തിയ പ്രദർശനത്തിലാണ്‌ ടവർ ഉദ്ഘാടനം "
+"ചെയ്യപ്പെട്ടത്."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "പോൻ ദ്യു ഗാർ"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"പോൻ ദ്യു ഗാർ, നീമിലെ കനാലിന് (ഏകദേശം 50 കി.മീ. നീളം) ഗാർദോ നദി കടക്കുവാനായി "
-"ക്രിസ്ത്യൻ കാലഘട്ടത്തിനു തൊട്ടുമുൻപ് പണികഴിപ്പിച്ചതാണ്. റോമൻ വാസ്തുശില്പികളും ഹൈഡ്രോളിക് "
-"എൻജിനീയർമാരും കൂടിയാണ് ഈ പാലം രൂപകല്പന ചെയ്തത്. ഏകദേശം 50 മീറ്റർ ഉയരത്തിൽ മൂന്ന് "
-"നിലകളിലായി - ഏറ്റവും നീളം കൂടിയ അളവ് 275 മീറ്റർ - നിർമ്മിച്ചിരിക്കുന്ന ഈ പാലം "
-"സാങ്കേതികമായും കലാപരമായും മികച്ച ഒരു സൃഷ്ടിയാണ്. "
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "അർള് ആംഫിതീയറ്റർ"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"ഈ റോമൻ ആംഫിതീയറ്റർ ബിസി ഒന്നാം നൂറ്റാണ്ടിൽ സ്ഥാപിതമായതാണ്. പുരാതനകാലത്ത് മല്ലയുദ്ധങ്ങൾക്കും "
-"രഥ മത്സരയോട്ടങ്ങൾക്കും ഉള്ള വേദിയായാണ് ഇതു നിർമ്മിച്ചത്. പലതവണ പരിഷ്കരിച്ചു, അവസാനം പുതുക്കി "
-"പണിതത് 19-ാം നൂറ്റാണ്ടിലാണ്."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "ഷാറ്റോ ദൊ ഷോംബോർ"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8451,13 +8458,35 @@ msgstr ""
 "കൊട്ടാരത്തിനുമപ്പുറമാണ്: യാഥാർത്ഥ്യത്തിലേക്കു പരിവർത്തനം ചെയ്യപ്പെട്ട ഒരു രാജാവിന്റെ "
 "സ്വപ്നമാണിത്."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "ഷാറ്റൊ ദൊ ഷൊനോൻസൊ"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"ഷൊനോൻസൊ കൊട്ടാരം, അത്ഭുതകരമായ വാസ്തുവിദ്യ കൊണ്ടും ചരിത്രപരമായ പ്രാധാന്യം കൊണ്ടും "
+"പ്രൗഢിയോടെ ലോകമെമ്പാടുമുള്ള ആയിരക്കണക്കിനു വിനോദസഞ്ചാരികളെ ആകർഷിക്കുന്ന ല്വാർ താഴ്‌വരയിലെ "
+"അനേകം കൊട്ടാരങ്ങളിൽ ഒന്നാണ്. ചില ചരിത്രകാരന്മാർ ഇതിനെ സ്ത്രീകളുടെ കൊട്ടാരം എന്നും "
+"വിളിക്കാറുണ്ട് കാരണം ഈ ഫ്രഞ്ച് കൊട്ടാരത്തിന്റെ നിർമ്മാണത്തിനും പരിഷ്കരണത്തിനും നൂറ്റാണ്ടുകളോളം "
+"സ്ത്രീകളുടെ വലിയ സ്വാധീനം ഉണ്ടായിരുന്നു."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "റോക്കാമദൂർ"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8473,6 +8502,27 @@ msgstr ""
 "ഗ്രാമങ്ങളിൽ ഒന്നാണ്. തലചുറ്റിക്കുന്ന വിശ്വാസത്തിന്റെ കോട്ടയായ ഇതിനെ ഒരു പഴഞ്ചൊല്ലിൽ ഏറ്റവും "
 "നന്നായി സംക്ഷേപിക്കാം: “വീടുകൾ പുഴയ്ക്ക് മുകളിൽ, പള്ളികൾ വീടുകൾക്കു മുകളിൽ, പാറകൾ പള്ളികൾക്കു "
 "മുകളിൽ, കൊട്ടാരം പാറയ്ക്കു മുകളിൽ”."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "പോൻ ദ്യു ഗാർ"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"പോൻ ദ്യു ഗാർ, നീമിലെ കനാലിന് (ഏകദേശം 50 കി.മീ. നീളം) ഗാർദോ നദി കടക്കുവാനായി "
+"ക്രിസ്ത്യൻ കാലഘട്ടത്തിനു തൊട്ടുമുൻപ് പണികഴിപ്പിച്ചതാണ്. റോമൻ വാസ്തുശില്പികളും ഹൈഡ്രോളിക് "
+"എൻജിനീയർമാരും കൂടിയാണ് ഈ പാലം രൂപകല്പന ചെയ്തത്. ഏകദേശം 50 മീറ്റർ ഉയരത്തിൽ മൂന്ന് "
+"നിലകളിലായി - ഏറ്റവും നീളം കൂടിയ അളവ് 275 മീറ്റർ - നിർമ്മിച്ചിരിക്കുന്ന ഈ പാലം "
+"സാങ്കേതികമായും കലാപരമായും മികച്ച ഒരു സൃഷ്ടിയാണ്. "
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8495,42 +8545,41 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "ഷാറ്റൊ ദൊ ഷൊനോൻസൊ"
+msgid "Arles Amphitheatre"
+msgstr "അർള് ആംഫിതീയറ്റർ"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"ഷൊനോൻസൊ കൊട്ടാരം, അത്ഭുതകരമായ വാസ്തുവിദ്യ കൊണ്ടും ചരിത്രപരമായ പ്രാധാന്യം കൊണ്ടും "
-"പ്രൗഢിയോടെ ലോകമെമ്പാടുമുള്ള ആയിരക്കണക്കിനു വിനോദസഞ്ചാരികളെ ആകർഷിക്കുന്ന ല്വാർ താഴ്‌വരയിലെ "
-"അനേകം കൊട്ടാരങ്ങളിൽ ഒന്നാണ്. ചില ചരിത്രകാരന്മാർ ഇതിനെ സ്ത്രീകളുടെ കൊട്ടാരം എന്നും "
-"വിളിക്കാറുണ്ട് കാരണം ഈ ഫ്രഞ്ച് കൊട്ടാരത്തിന്റെ നിർമ്മാണത്തിനും പരിഷ്കരണത്തിനും നൂറ്റാണ്ടുകളോളം "
-"സ്ത്രീകളുടെ വലിയ സ്വാധീനം ഉണ്ടായിരുന്നു."
+"ഈ റോമൻ ആംഫിതീയറ്റർ ബിസി ഒന്നാം നൂറ്റാണ്ടിൽ സ്ഥാപിതമായതാണ്. പുരാതനകാലത്ത് മല്ലയുദ്ധങ്ങൾക്കും "
+"രഥ മത്സരയോട്ടങ്ങൾക്കും ഉള്ള വേദിയായാണ് ഇതു നിർമ്മിച്ചത്. പലതവണ പരിഷ്കരിച്ചു, അവസാനം പുതുക്കി "
+"പണിതത് 19-ാം നൂറ്റാണ്ടിലാണ്."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "ഈഫെൽ ടവർ"
+msgid "Cité de Carcassonne"
+msgstr "സിറ്റെ ദൊ കാർക്കസോൺ"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"ഫ്രാൻസിലെ പാരീസിൽ സ്ഥിതിചെയ്യുന്ന ഇരുമ്പു ടവറാണ് ഈഫെൽ. 1889 മുതൽ 1931 വരെ ലോകത്തെ ഏറ്റവും "
-"ഉയരം കൂടിയ മനുഷ്യനിർമ്മിത വസ്തു എന്ന ബഹുമതി ഈ കെട്ടിടത്തിനു സ്വന്തമായിരുന്നു. 1889-ൽ ഫ്രഞ്ച് "
-"വിപ്ലവത്തിന്റെ നൂറാം വാർഷികാഘോഷങ്ങളോടനുബന്ധിച്ച് നടത്തിയ പ്രദർശനത്തിലാണ്‌ ടവർ ഉദ്ഘാടനം "
-"ചെയ്യപ്പെട്ടത്."
+"ഓരോ വർഷവും 4 ദശലക്ഷത്തിലധികം സന്ദർശകരുള്ള കാർകസോൺ, സന്റ്-മിഷേൽ മലയ്ക്കും പാരീസിലെ നോത്ര-"
+"ദാമിനും ഒപ്പത്തിനൊപ്പം ആദരിക്കപ്പെട്ട ഫ്രാൻസിലെ പ്രധാന വിനോദസഞ്ചാര കേന്ദ്രമാണ്. 1997-ൽ "
+"യുനെസ്കോയുടെ ലോകപൈതൃകങ്ങളിലൊന്നായി സ്ഥാനം പിടിച്ച കാർകസോൺ, മധ്യകാല വാസ്തുവിദ്യയുടെ നാടകീയ "
+"പ്രതിരൂപമായി പാറക്കെട്ടുകൾക്കിടയിൽ ഓദ് നദിയുടെ മുകളിൽ, ന്യൂ ടൗണിനു തെക്കുകിഴക്കായി തലയുയർത്തി "
+"നിൽക്കുന്നു."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8545,44 +8594,37 @@ msgstr "തന്നിരിക്കുന്ന സ്മാരകം സ്�
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "നൊയ്ഷ്വാൻസ്റ്റൈൻ കാസിൽ"
+msgid "Schwerin Palace"
+msgstr "ഷ്വെറിൻ പാലസ്"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"ആത്യന്തികമായ കെട്ടുകഥ കൊട്ടാരമെന്നു തോന്നിക്കുന്ന നൊയ്ഷ്വാൻഷ്റ്റൈൻ, തെക്കുപടിഞ്ഞാറൻ ബവേറിയയിലെ "
-"ഫ്യൂസ്സന് അടുത്തുള്ള നിരപ്പില്ലാത്ത ഒരു കുന്നിൻ മുകളിലാണ് സ്ഥിതിചെയ്യുന്നത്. ഇത് ഡിസ്നിലാന്റ് "
-"പാർക്കുകളിലെ ഉറങ്ങുന്ന സുന്ദരിയുടെ കൊട്ടാരത്തിന് പ്രചോദനമായി. ബവേറിയയുടെ ലൂഡ്വിഗ് II രാജാവാണ് "
-"ഇത് പണികഴിപ്പിക്കാൻ ഏർപ്പാടാക്കിയത്. 1886-ൽ കൊട്ടാരം ഏകദേശം പൂർണമായ സമയത്ത്, രാജാവിന് "
-"ബുദ്ധിഭ്രമമാണെന്ന് പ്രഖ്യാപിക്കപ്പെടുകയും കുറച്ചു ദിവസങ്ങൾക്കു ശേഷം മരിച്ചതായി കാണപ്പെടുകയും "
-"ചെയ്തു. നൊയ്ഷ്വാൻഷ്റ്റൈൻ ആണ് ജർമനിയിലെ ഏറ്റവും കൂടുതൽ ഫോട്ടോ എടുക്കപ്പെട്ട കെട്ടിടം, രാജ്യത്തെ "
-"ഏറ്റവും പ്രസിദ്ധമായ വിനോദസഞ്ചാര ആകർഷണവും ഇതുതന്നെ."
+"എല്ലാ തൂണുകളും ഡോമുകളും ചിറകുകളും ഷ്വെറിൻ തടാകത്തിൽ പ്രതിഫലിപ്പിച്ച് നില്ക്കുന്ന, കാല്പനികമായ "
+"കെട്ടുകഥകളുടെ കോട്ട. 1857-ൽ പൂർത്തിയായ ഈ കെട്ടിടം, സ്ഥാപകനായ ഫ്രീഡ്രിക്ക് ഫ്രൻസ് II-ന്റെ "
+"പ്രബലമായ വാഴ്ചയെ പ്രതിനിധാനം ചെയ്യുന്നു."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "ട്രിയർ ഇംപീരിയൽ ബാത്തുകൾ"
+msgid "Berlin Cathedral"
+msgstr "ബെർളിൻ കത്തീഡ്രൽ"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"ട്രിയർ ഇംപീരിയൽ ബാത്തുകൾ, ജർമനിയിലെ ട്രിയറിലെ വലിയ റോമൻ കുളിമുറികളുടെ കെട്ടിടമാണ്. ഇത് "
-"യുനെസ്കോയുടെ ലോകപൈതൃക പട്ടികയിൽ സെയിന്റ് പീറ്റർ കത്തീഡ്രലിന്റെയും ട്രിയറിലെ ഔർ ലേഡി "
-"പള്ളിയുടെയും ഒപ്പം റോമൻ സ്മാരകകെട്ടിടങ്ങളുടെ വിഭാഗത്തിലാണ്."
+"ബെർളിൻ കത്തീഡ്രൽ നഗരത്തിലെ ഏറ്റവും വലിയ പള്ളിയും ജർമനിയിലെ പ്രൊട്ടസ്റ്റന്റ് പള്ളിയുടെ "
+"സുപ്രധാന കേന്ദ്രവുമാണ്. പള്ളിഇടവകയുടെയും ബെർളിന്റെയും അതിരുകൾക്കപ്പുറം, ഈ കത്തീഡ്രൽ "
+"ആയിരക്കണക്കിനു സന്ദർശകരെ ആകർഷിക്കുന്നു."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8610,45 +8652,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "ബെർളിൻ കത്തീഡ്രൽ"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"ബെർളിൻ കത്തീഡ്രൽ നഗരത്തിലെ ഏറ്റവും വലിയ പള്ളിയും ജർമനിയിലെ പ്രൊട്ടസ്റ്റന്റ് പള്ളിയുടെ "
-"സുപ്രധാന കേന്ദ്രവുമാണ്. പള്ളിഇടവകയുടെയും ബെർളിന്റെയും അതിരുകൾക്കപ്പുറം, ഈ കത്തീഡ്രൽ "
-"ആയിരക്കണക്കിനു സന്ദർശകരെ ആകർഷിക്കുന്നു."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "ഷ്വെറിൻ പാലസ്"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"എല്ലാ തൂണുകളും ഡോമുകളും ചിറകുകളും ഷ്വെറിൻ തടാകത്തിൽ പ്രതിഫലിപ്പിച്ച് നില്ക്കുന്ന, കാല്പനികമായ "
-"കെട്ടുകഥകളുടെ കോട്ട. 1857-ൽ പൂർത്തിയായ ഈ കെട്ടിടം, സ്ഥാപകനായ ഫ്രീഡ്രിക്ക് ഫ്രൻസ് II-ന്റെ "
-"പ്രബലമായ വാഴ്ചയെ പ്രതിനിധാനം ചെയ്യുന്നു."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "ഔല പാലറ്റിന"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8661,13 +8668,13 @@ msgstr ""
 "മേൽക്കൂരയില്ലാത്ത അവശിഷ്ടങ്ങൾക്കുള്ളിൽ കുടിയേറി താമസിച്ചു. 12-ാം നൂറ്റാണ്ടിൽ, ആപ്സെ ട്രിയറിലെ "
 "ആർച്ച്‌ബിഷപ്പിനു താമസിക്കുവാനുള്ള ഗോപുരമാക്കി മാറ്റി."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "വോമ്സ് കത്തീഡ്രൽ"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8679,6 +8686,48 @@ msgstr ""
 "റോമനെസ്ക് കത്തീഡ്രൽ ജർമൻ നഗരമായ വോമ്സിൽ സ്ഥിതിചെയ്യുന്നു. കോണാകൃതിയുള്ള സവിശേഷ ഗോപുരങ്ങളോടു "
 "കൂടിയ ഈ മണൽക്കല്ല് കെട്ടിടം പന്ത്രണ്ടാം നൂറ്റാണ്ടിൽ ഉടനീളം ഘട്ടംഘട്ടമായി പണിത് 1181-ൽ "
 "ഏകദേശം പൂർത്തിയായി."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "ട്രിയർ ഇംപീരിയൽ ബാത്തുകൾ"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"ട്രിയർ ഇംപീരിയൽ ബാത്തുകൾ, ജർമനിയിലെ ട്രിയറിലെ വലിയ റോമൻ കുളിമുറികളുടെ കെട്ടിടമാണ്. ഇത് "
+"യുനെസ്കോയുടെ ലോകപൈതൃക പട്ടികയിൽ സെയിന്റ് പീറ്റർ കത്തീഡ്രലിന്റെയും ട്രിയറിലെ ഔർ ലേഡി "
+"പള്ളിയുടെയും ഒപ്പം റോമൻ സ്മാരകകെട്ടിടങ്ങളുടെ വിഭാഗത്തിലാണ്."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "നൊയ്ഷ്വാൻസ്റ്റൈൻ കാസിൽ"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"ആത്യന്തികമായ കെട്ടുകഥ കൊട്ടാരമെന്നു തോന്നിക്കുന്ന നൊയ്ഷ്വാൻഷ്റ്റൈൻ, തെക്കുപടിഞ്ഞാറൻ ബവേറിയയിലെ "
+"ഫ്യൂസ്സന് അടുത്തുള്ള നിരപ്പില്ലാത്ത ഒരു കുന്നിൻ മുകളിലാണ് സ്ഥിതിചെയ്യുന്നത്. ഇത് ഡിസ്നിലാന്റ് "
+"പാർക്കുകളിലെ ഉറങ്ങുന്ന സുന്ദരിയുടെ കൊട്ടാരത്തിന് പ്രചോദനമായി. ബവേറിയയുടെ ലൂഡ്വിഗ് II രാജാവാണ് "
+"ഇത് പണികഴിപ്പിക്കാൻ ഏർപ്പാടാക്കിയത്. 1886-ൽ കൊട്ടാരം ഏകദേശം പൂർണമായ സമയത്ത്, രാജാവിന് "
+"ബുദ്ധിഭ്രമമാണെന്ന് പ്രഖ്യാപിക്കപ്പെടുകയും കുറച്ചു ദിവസങ്ങൾക്കു ശേഷം മരിച്ചതായി കാണപ്പെടുകയും "
+"ചെയ്തു. നൊയ്ഷ്വാൻഷ്റ്റൈൻ ആണ് ജർമനിയിലെ ഏറ്റവും കൂടുതൽ ഫോട്ടോ എടുക്കപ്പെട്ട കെട്ടിടം, രാജ്യത്തെ "
+"ഏറ്റവും പ്രസിദ്ധമായ വിനോദസഞ്ചാര ആകർഷണവും ഇതുതന്നെ."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8693,76 +8742,28 @@ msgstr "തന്നിരിക്കുന്ന സ്മാരകം സ്�
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "കാബ്രീയൊ"
+msgid "Statue of Liberty"
+msgstr "സ്റ്റാച്ച്യൂ ഓഫ് ലിബർട്ടി"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"കാലിഫോർണിയയിലെ സാൻ ഡിയാഗോയിലെ പോയിന്റ് ലോമയിൽ സ്ഥിതിചെയ്യുന്ന കാബ്രീയൊ ദേശീയ "
-"സ്മാരകം, യുണൈറ്റഡ് സ്റ്റേറ്റ്സിന്റെ പടിഞ്ഞാറൻ തീരത്ത് ആദ്യമായി എത്തിയ യൂറോപ്യനായ ഹ്വാൻ "
-"റോദ്രീഗസ് കാബ്രീയോയുടെ സ്മരണയ്ക്കായി നിലനില്ക്കുന്നു. ജന്മം കൊണ്ട് പോർച്ചുഗീസുകാരനായ കാബ്രീയൊ, "
-"സ്പാനിഷ് പതാകയുമായാണ് പുതിയ ലോകം കീഴടക്കിയത്. മെക്സിക്കോയുടെ പടിഞ്ഞാറൻ തീരമായ ബാരാ ദെ "
-"നവീദയിൽ നിന്നും പുറപ്പെട്ട് മൂന്നു മാസത്തിനു ശേഷം, 1542 സെപ്റ്റംബറിലാണ് അയാൾ സാൻ ഡിയാഗോ "
-"ഉൾക്കടലിൽ എത്തിയത്."
+"ഏറ്റവും കൂടുതൽ അറിയപ്പെടുന്ന സ്മാരകവും യുണൈറ്റഡ് സ്റ്റേറ്റ്സിന്റെ പ്രതീകവുമാണ് സ്റ്റാച്ച്യൂ ഓഫ് "
+"ലിബർട്ടി, ഇത് അതിന്റെ തന്നെ ഒരു ചെറിയ ദ്വീപിൽ ന്യൂ യോർക്ക് നഗരത്തിൽ സ്ഥിതിചെയ്യുന്നു. "
+"ഫ്രാൻസിലെ ജനങ്ങളുടെ സമ്മാനമായി 1886 ഒക്ടോബറിലാണ് ഇത് സമർപ്പിച്ചത്."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "കാന്യോൺ ദൊ ഷെയി"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"വടക്കുകിഴക്കൻ അരിസോണയിലെ കാന്യോൺ ദൊ ഷെയിയുടെ ചുവന്ന അവശിഷ്ടങ്ങൾ നാഷണൽ പാർക്ക് "
-"സർവീസിന്റെയും നവാഹൊ ദേശത്തിന്റെയും ഭാഗമാണ്. 1931-ൽ ഇത് ദേശീയ സ്മാരകമായി "
-"അംഗീകരിക്കപ്പെട്ടു. 84000 ഏക്കറോളം വരുന്ന പാർക്കിൽ കുറേയധികം ആദ്യകാല നേറ്റീവ് "
-"അമേരിക്കക്കാരുടെ സ്ഥലങ്ങൾ സംരക്ഷിക്കപ്പെട്ടിട്ടുണ്ട്. കാന്യോൺ ദൊ ഷെയിൽ ഒരു കൂട്ടം "
-"തെക്കുപടിഞ്ഞാറൻ ഭൂമിശാസ്ത്ര രൂപീകരണങ്ങളും കാണാം. കാന്യോൺ നിലത്തുനിന്നും സുന്ദരമായി ഉയർന്നു വന്ന "
-"800 അടി ഉയരമുള്ള മണൽക്കല്ലു ശിഖരമായ സ്പൈഡർ റോക്ക് ഇതിൽ പെടുന്നു.   "
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "കാസ്റ്റിലോ ദേ സാൻ മാർക്കോസ്"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"ഫ്ലോറിഡയിലെ സെയിന്റ് ഓഗസ്റ്റനിൽ 20 ഏക്കറിലധികം പരന്നുകിടക്കുന്ന കാസ്റ്റിലോ ദേ സാൻ "
-"മാർക്കോസ്, ഫ്ലോറിഡ സ്പാനിഷ് അധീനപ്രദേശമായിരുന്ന കാലത്ത്, 1695-ൽ നഗരത്തിന്റെ "
-"പ്രതിരോധത്തിനായുള്ള കോട്ടയായി പണികഴിപ്പിക്കപ്പെട്ടു. അപൂർവമായ കൊക്കീന ചുണ്ണാമ്പു കല്ലിലാണ് ഇത് "
-"പണിതിരിക്കുന്നത്. നക്ഷത്ര ആകൃതിയുള്ള കാസ്റ്റിലോ, രാജ്യത്തെ ഏറ്റവും പഴയ കല്പണിയുള്ള കോട്ടയാണ്."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "കാസിൽ ക്ലിന്റൺ"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8776,33 +8777,36 @@ msgstr ""
 "അധിനിവേശ സമയത്ത് ന്യൂ യോർക്കിനെ സംരക്ഷിക്കാനായാണ് കാസിൽ ക്ലിന്റൺ (nps.gov/cacl) കോട്ട "
 "നിർമ്മിച്ചത്. 1946-ൽ ഇതൊരു ദേശീയ സ്മാരകമായി."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "ജോർജ് വാഷിങ്ടണിന്റെ ജന്മസ്ഥലം"
+msgid "Mount Rushmore"
+msgstr "മൗണ്ട് റഷ്മോർ"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"ജോർജ് വാഷിങ്ടൺ ജനനസ്ഥല ദേശീയ സ്മാരകം യുണൈറ്റഡ് സ്റ്റേറ്റ്സിലെ വിർജീനിയയിൽ വെസ്റ്റ്മോർലാൻഡ് "
-"കൗണ്ടിയിലാണ്. ജോർജ് വാഷിങ്ടണിന്റെ മുതു-മുത്തശ്ശനായ ജോൺ വാഷിങ്ടണിന്റേതായിരുന്ന ഈ സ്ഥലത്ത്, "
-"1732 ഫെബ്രുവരി 22-ന് ജോർജ് വാഷിങ്ടൺ ജനിച്ചു. മൂന്നാം വയസുവരെ അവിടെ ജീവിച്ച്, "
-"കൗമാരപ്രായത്തിൽ ഇവിടേക്കു തിരിച്ചുവന്നു."
+"മൗണ്ട് റഷ്മോർ ജനാധിപത്യത്തിന്റെ ശ്രീകോവിലായും ഒരു സ്മാരകമായും ജോർജ് വാഷിങ്ടണിന്റെയും "
+"രാജ്യത്തിന്റെ ജനനത്തിന്റെയും വളർച്ചയുടെയും ആശയങ്ങളുടെയും സ്മരണയായും നിലകൊള്ളുന്നു. മൗണ്ട് റഷ്മോർ, "
+"രാജ്യത്തിന്റെ മഹത്ത്വം അതിന്റെ നേതാക്കന്മാരുടെ മഹത്ത്വത്തിലൂടെ സൂചിപ്പിക്കുന്നു. ശ്രേഷ്ടരായ നാല് "
+"അമേരിക്കൻ പ്രസിഡണ്ടുമാരുടെ മുഖങ്ങൾ ചിത്രീകരിക്കുന്ന മൗണ്ട് റഷ്മോറിലെ ഐതിഹാസികമായ പ്രതിമ ഈ "
+"രാജ്യത്തിന്റെ ശ്രേഷ്ടമായ ചരിത്രവും ദുർഘടമായ ദൃഢനിശ്ചയവും ശാശ്വതമായ നേട്ടങ്ങളും "
+"പ്രതിനിധീകരിക്കുന്നു."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "ലിങ്കൺ മെമ്മോറിയൽ"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8820,36 +8824,13 @@ msgstr ""
 "അധികാര പ്രസംഗവും അദ്ദേഹത്തിന്റെ ഏറ്റവും പ്രസിദ്ധമായ പ്രഭാഷണമെന്ന വാദമുള്ള ഗെറ്റിസ്ബർഗ് "
 "പ്രസംഗവും കല്ലിൽ കൊത്തിയതോടുകൂടി സ്ഥിതിചെയ്യുന്നു."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "മൗണ്ട് റഷ്മോർ"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"മൗണ്ട് റഷ്മോർ ജനാധിപത്യത്തിന്റെ ശ്രീകോവിലായും ഒരു സ്മാരകമായും ജോർജ് വാഷിങ്ടണിന്റെയും "
-"രാജ്യത്തിന്റെ ജനനത്തിന്റെയും വളർച്ചയുടെയും ആശയങ്ങളുടെയും സ്മരണയായും നിലകൊള്ളുന്നു. മൗണ്ട് റഷ്മോർ, "
-"രാജ്യത്തിന്റെ മഹത്ത്വം അതിന്റെ നേതാക്കന്മാരുടെ മഹത്ത്വത്തിലൂടെ സൂചിപ്പിക്കുന്നു. ശ്രേഷ്ടരായ നാല് "
-"അമേരിക്കൻ പ്രസിഡണ്ടുമാരുടെ മുഖങ്ങൾ ചിത്രീകരിക്കുന്ന മൗണ്ട് റഷ്മോറിലെ ഐതിഹാസികമായ പ്രതിമ ഈ "
-"രാജ്യത്തിന്റെ ശ്രേഷ്ടമായ ചരിത്രവും ദുർഘടമായ ദൃഢനിശ്ചയവും ശാശ്വതമായ നേട്ടങ്ങളും "
-"പ്രതിനിധീകരിക്കുന്നു."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "നവാഹൊ"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -8874,31 +8855,80 @@ msgstr ""
 "സന്ദർശനത്തിൽ റേഞ്ചേർസ് ഗൈഡഡ് ടൂർ സാധ്യമാണ്. കുറച്ചു കൂടി പടിഞ്ഞാറുള്ള, ഇൻസ്ക്രിപ്ഷൻ ഹൗസ് "
 "പൊതുജനങ്ങൾക്കായി ഇന്നും തുറന്നിട്ടില്ല."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "സ്റ്റാച്ച്യൂ ഓഫ് ലിബർട്ടി"
+msgid "George Washington Birthplace"
+msgstr "ജോർജ് വാഷിങ്ടണിന്റെ ജന്മസ്ഥലം"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"ഏറ്റവും കൂടുതൽ അറിയപ്പെടുന്ന സ്മാരകവും യുണൈറ്റഡ് സ്റ്റേറ്റ്സിന്റെ പ്രതീകവുമാണ് സ്റ്റാച്ച്യൂ ഓഫ് "
-"ലിബർട്ടി, ഇത് അതിന്റെ തന്നെ ഒരു ചെറിയ ദ്വീപിൽ ന്യൂ യോർക്ക് നഗരത്തിൽ സ്ഥിതിചെയ്യുന്നു. "
-"ഫ്രാൻസിലെ ജനങ്ങളുടെ സമ്മാനമായി 1886 ഒക്ടോബറിലാണ് ഇത് സമർപ്പിച്ചത്."
+"ജോർജ് വാഷിങ്ടൺ ജനനസ്ഥല ദേശീയ സ്മാരകം യുണൈറ്റഡ് സ്റ്റേറ്റ്സിലെ വിർജീനിയയിൽ വെസ്റ്റ്മോർലാൻഡ് "
+"കൗണ്ടിയിലാണ്. ജോർജ് വാഷിങ്ടണിന്റെ മുതു-മുത്തശ്ശനായ ജോൺ വാഷിങ്ടണിന്റേതായിരുന്ന ഈ സ്ഥലത്ത്, "
+"1732 ഫെബ്രുവരി 22-ന് ജോർജ് വാഷിങ്ടൺ ജനിച്ചു. മൂന്നാം വയസുവരെ അവിടെ ജീവിച്ച്, "
+"കൗമാരപ്രായത്തിൽ ഇവിടേക്കു തിരിച്ചുവന്നു."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "കാന്യോൺ ദൊ ഷെയി"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"വടക്കുകിഴക്കൻ അരിസോണയിലെ കാന്യോൺ ദൊ ഷെയിയുടെ ചുവന്ന അവശിഷ്ടങ്ങൾ നാഷണൽ പാർക്ക് "
+"സർവീസിന്റെയും നവാഹൊ ദേശത്തിന്റെയും ഭാഗമാണ്. 1931-ൽ ഇത് ദേശീയ സ്മാരകമായി "
+"അംഗീകരിക്കപ്പെട്ടു. 84000 ഏക്കറോളം വരുന്ന പാർക്കിൽ കുറേയധികം ആദ്യകാല നേറ്റീവ് "
+"അമേരിക്കക്കാരുടെ സ്ഥലങ്ങൾ സംരക്ഷിക്കപ്പെട്ടിട്ടുണ്ട്. കാന്യോൺ ദൊ ഷെയിൽ ഒരു കൂട്ടം "
+"തെക്കുപടിഞ്ഞാറൻ ഭൂമിശാസ്ത്ര രൂപീകരണങ്ങളും കാണാം. കാന്യോൺ നിലത്തുനിന്നും സുന്ദരമായി ഉയർന്നു വന്ന "
+"800 അടി ഉയരമുള്ള മണൽക്കല്ലു ശിഖരമായ സ്പൈഡർ റോക്ക് ഇതിൽ പെടുന്നു.   "
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "കാബ്രീയൊ"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"കാലിഫോർണിയയിലെ സാൻ ഡിയാഗോയിലെ പോയിന്റ് ലോമയിൽ സ്ഥിതിചെയ്യുന്ന കാബ്രീയൊ ദേശീയ "
+"സ്മാരകം, യുണൈറ്റഡ് സ്റ്റേറ്റ്സിന്റെ പടിഞ്ഞാറൻ തീരത്ത് ആദ്യമായി എത്തിയ യൂറോപ്യനായ ഹ്വാൻ "
+"റോദ്രീഗസ് കാബ്രീയോയുടെ സ്മരണയ്ക്കായി നിലനില്ക്കുന്നു. ജന്മം കൊണ്ട് പോർച്ചുഗീസുകാരനായ കാബ്രീയൊ, "
+"സ്പാനിഷ് പതാകയുമായാണ് പുതിയ ലോകം കീഴടക്കിയത്. മെക്സിക്കോയുടെ പടിഞ്ഞാറൻ തീരമായ ബാരാ ദെ "
+"നവീദയിൽ നിന്നും പുറപ്പെട്ട് മൂന്നു മാസത്തിനു ശേഷം, 1542 സെപ്റ്റംബറിലാണ് അയാൾ സാൻ ഡിയാഗോ "
+"ഉൾക്കടലിൽ എത്തിയത്."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "സംറ്റർ കോട്ട"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -8912,6 +8942,25 @@ msgstr ""
 "ആദ്യ വെടികൾ വെച്ചത്. സംറ്റർ കോട്ടയ്ക്കുള്ളിലെ പല പ്രദർശനങ്ങളും യു.എസ്. ചരിത്രത്തെ കുറിച്ചുള്ള "
 "കാഴ്ചപ്പാടുണ്ടാക്കുന്നതാണ്, പ്രത്യേകിച്ച് വടക്കും തെക്കും തമ്മിലുള്ള വേർതിരിവും തുടർന്നുണ്ടായ "
 "യുദ്ധത്തെയും കുറിച്ചുള്ളവ."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "കാസ്റ്റിലോ ദേ സാൻ മാർക്കോസ്"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"ഫ്ലോറിഡയിലെ സെയിന്റ് ഓഗസ്റ്റനിൽ 20 ഏക്കറിലധികം പരന്നുകിടക്കുന്ന കാസ്റ്റിലോ ദേ സാൻ "
+"മാർക്കോസ്, ഫ്ലോറിഡ സ്പാനിഷ് അധീനപ്രദേശമായിരുന്ന കാലത്ത്, 1695-ൽ നഗരത്തിന്റെ "
+"പ്രതിരോധത്തിനായുള്ള കോട്ടയായി പണികഴിപ്പിക്കപ്പെട്ടു. അപൂർവമായ കൊക്കീന ചുണ്ണാമ്പു കല്ലിലാണ് ഇത് "
+"പണിതിരിക്കുന്നത്. നക്ഷത്ര ആകൃതിയുള്ള കാസ്റ്റിലോ, രാജ്യത്തെ ഏറ്റവും പഴയ കല്പണിയുള്ള കോട്ടയാണ്."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -8978,10 +9027,32 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "ചുവന്ന പിരമിഡ്"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"പുരാതന ഈജിപ്ത് കാലഘട്ടത്തിൽ, ലോകത്തിലെ ആദ്യത്തെ മിനുസമുള്ള വശങ്ങളുള്ള പിരമിഡ് ഉണ്ടാക്കുവാനുള്ള "
+"ശ്രമങ്ങളിൽ ഏറ്റവും മികച്ചതും വിജയകരവുമായ ഉദ്യമം ആണ് ഫറവോ സ്നെഫെറ്യുവിന്റെ ചുവന്ന പിരമിഡ്. "
+"104 മീറ്റർ ഉയരമുള്ള ഈ പിരമിഡ് ലോകത്തിലെ 4-ാമത്തെ വലിയ പിരമിഡാണ്. ചുവന്ന ചുണ്ണാമ്പു "
+"കല്ലുകൊണ്ടു നിർമ്മിച്ചതു കൊണ്ടാണ് ഈ പേരു വന്നത്. ഈജിപ്തിലെ തദ്ദേശ വാസികൾ ഇതിനെ വവ്വാൽ "
+"പിരമിഡ് എന്നർത്ഥത്തിൽ എൽ-ഹാരം എൽ-വതാവാത് എന്നു വിളിക്കുന്നു. "
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "പിരമിഡ് ഓഫ് മേയ്ഡം"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -8999,28 +9070,6 @@ msgstr ""
 "പണി തുടങ്ങിയത് എന്നും ചിലർ വിശ്വസിക്കുന്നു. ഇതിന്റെ നിർമ്മിതിക്കിടയിൽ എപ്പൊഴോ പിരമിഡിന്റെ "
 "ചുവടുകൾ ചുണ്ണാമ്പു കല്ലുകൊണ്ട് നിറച്ചിരിക്കുന്നത് പുരാതന ഈജിപ്തുകാരുടെ യഥാർത്ഥ പിരമിഡ് "
 "നിർമ്മിക്കുവാനുള്ള ആദ്യ ശ്രമമായി കണക്കാക്കുന്നു."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "ചുവന്ന പിരമിഡ്"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"പുരാതന ഈജിപ്ത് കാലഘട്ടത്തിൽ, ലോകത്തിലെ ആദ്യത്തെ മിനുസമുള്ള വശങ്ങളുള്ള പിരമിഡ് ഉണ്ടാക്കുവാനുള്ള "
-"ശ്രമങ്ങളിൽ ഏറ്റവും മികച്ചതും വിജയകരവുമായ ഉദ്യമം ആണ് ഫറവോ സ്നെഫെറ്യുവിന്റെ ചുവന്ന പിരമിഡ്. "
-"104 മീറ്റർ ഉയരമുള്ള ഈ പിരമിഡ് ലോകത്തിലെ 4-ാമത്തെ വലിയ പിരമിഡാണ്. ചുവന്ന ചുണ്ണാമ്പു "
-"കല്ലുകൊണ്ടു നിർമ്മിച്ചതു കൊണ്ടാണ് ഈ പേരു വന്നത്. ഈജിപ്തിലെ തദ്ദേശ വാസികൾ ഇതിനെ വവ്വാൽ "
-"പിരമിഡ് എന്നർത്ഥത്തിൽ എൽ-ഹാരം എൽ-വതാവാത് എന്നു വിളിക്കുന്നു. "
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9063,10 +9112,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "കളിമൺ സേന"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"ചൈനയുടെ ആദ്യ ചക്രവർത്തിയായ ചിൻ ഷി ഹ്വാങ്ങിനൊപ്പം അദ്ദേഹത്തിന്റെ മരണാനന്തര ജീവിതത്തിൽ "
+"അകമ്പടി സേവിക്കാനായി അടക്കം ചെയ്ത കളിമൺ പടയാളികൾ, കുതിരകൾ, രഥങ്ങൾ എന്നിവയുടെ ഒരു "
+"ശേഖരമാണ് കളിമൺ സേന. 1974-ൽ ശിയാനിനടുത്ത് കണ്ടെടുക്കപ്പെട്ടു ഈ രൂപങ്ങൾ ഏകദേശം ക്രി.മു 210 "
+"വരെ പഴക്കമുള്ളതാണ്. പുരാതന ചൈനീസ് സേനയിലെ വിവിധ പദവികളെയും ഉദ്യോഗങ്ങളെയും "
+"പ്രതിനിധീകരിക്കുന്ന ഓരോ യോദ്ധാവിനെയും അദ്വിതീയമായി രൂപകല്പന ചെയ്തിട്ടുള്ള ഈ സൃഷ്ടി, ഇതിന്റെ "
+"അവിശ്വസനീയമായ വിശദാംശങ്ങളാൽ ആഘോഷിക്കപ്പെടുന്നു."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "ലെഷാനിലെ ബൃഹത് ബുദ്ധൻ"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9089,13 +9161,13 @@ msgstr ""
 "ശാന്തമായ ഭാവവും സങ്കീർണമായ കരകൗശലവും ഇതിനെ ആത്മീയവും കലാപരവുമായ നേട്ടത്തിന്റെ "
 "പ്രതീകമാക്കുന്നു."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "പൊടാല കൊട്ടാരം"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9116,29 +9188,6 @@ msgstr ""
 "സമന്വയിപ്പിച്ചിരിക്കുന്നു. ഇതിനെ, ഭവന ഭരണ മേഖലയ്ക്കായുള്ള വൈറ്റ് പാലസ്, മതപഠനങ്ങൾക്കും "
 "പ്രാർത്ഥനകൾക്കുമായുള്ള റെഡ് പാലസ് എന്നിങ്ങനെ വിഭജിച്ചിരിക്കുന്നു. ടിബറ്റിന്റെ ആത്മീയവും "
 "ചരിത്രപരവുമായ പൈതൃകത്തിന്റെ തെളിവായി പൊടാല കൊട്ടാരം നിലകൊള്ളുന്നു."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "കളിമൺ സേന"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"ചൈനയുടെ ആദ്യ ചക്രവർത്തിയായ ചിൻ ഷി ഹ്വാങ്ങിനൊപ്പം അദ്ദേഹത്തിന്റെ മരണാനന്തര ജീവിതത്തിൽ "
-"അകമ്പടി സേവിക്കാനായി അടക്കം ചെയ്ത കളിമൺ പടയാളികൾ, കുതിരകൾ, രഥങ്ങൾ എന്നിവയുടെ ഒരു "
-"ശേഖരമാണ് കളിമൺ സേന. 1974-ൽ ശിയാനിനടുത്ത് കണ്ടെടുക്കപ്പെട്ടു ഈ രൂപങ്ങൾ ഏകദേശം ക്രി.മു 210 "
-"വരെ പഴക്കമുള്ളതാണ്. പുരാതന ചൈനീസ് സേനയിലെ വിവിധ പദവികളെയും ഉദ്യോഗങ്ങളെയും "
-"പ്രതിനിധീകരിക്കുന്ന ഓരോ യോദ്ധാവിനെയും അദ്വിതീയമായി രൂപകല്പന ചെയ്തിട്ടുള്ള ഈ സൃഷ്ടി, ഇതിന്റെ "
-"അവിശ്വസനീയമായ വിശദാംശങ്ങളാൽ ആഘോഷിക്കപ്പെടുന്നു."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -9211,10 +9260,128 @@ msgstr "തന്നിരിക്കുന്ന സ്മാരകം സ്�
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
+msgid "Duomo Di Milano"
+msgstr "മിലൻ കത്തീഡ്രൽ"
+
+#: activities/explore_monuments/resource/board/board8.qml:18
+msgctxt "board8|"
+msgid ""
+"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
+"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
+"six centuries, it is one of the largest cathedrals in the world and a symbol "
+"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
+"with countless statues, spires, and gargoyles, reflecting the grandeur of "
+"Gothic architecture. Visitors can explore its stunning interiors, featuring "
+"beautiful stained glass windows and intricate marble details, or ascend to "
+"the rooftop for breathtaking views of the city and the Alps. The Duomo "
+"stands as a testament to Italy's rich history and architectural brilliance."
+msgstr ""
+"ഡ്വോമോ ഡി മിലാനോ എന്നും അറിയപ്പെടുന്ന മിലൻ കത്തീഡ്രൽ, ഇറ്റലിയിലെ മിലന്റെ കേന്ദ്രത്തിൽ "
+"സ്ഥിതിചെയ്യുന്ന ഒരു ഗോതിക് മാസ്റ്റർപീസ് ആണ്. ഏകദേശം ആറ് നൂറ്റാണ്ടുകൾ കൊണ്ട് നിർമ്മിച്ച ഈ "
+"കെട്ടിടം ലോകത്തിലെ ഏറ്റവും വലിയ കത്തീഡ്രലുകളിൽ ഒന്നും മിലന്റെ കലാ സാംസ്കാരിക പൈതൃകത്തിന്റെ "
+"പ്രതീകവുമാണ്. ഗോതിക് വാസ്തുവിദ്യയുടെ മഹത്വം പ്രതിഫലിപ്പിക്കുന്ന അതിന്റെ സങ്കീർണ്ണമായ പൂമുഖം, "
+"എണ്ണമറ്റ പ്രതിമകൾ, ഗോപുരങ്ങൾ, ഗാർഗോയിലുകൾ എന്നിവയാൽ അലങ്കരിച്ചിരിക്കുന്നു. സന്ദർശകർക്ക് "
+"സ്റ്റെയിൻഡ് ഗ്ലാസുകൊണ്ടുള്ള മനോഹരമായ ജനാലകളും സങ്കീർണമായ മാർബിൾ രൂപങ്ങളും ഉള്ള അതിമനോഹരമായ "
+"ഉൾഭാഗം ആസ്വദിക്കുകയോ മേൽക്കൂരയിൽ കയറി നഗരത്തിന്റെയും ആൽപ്സിന്റെയും വിസ്മയകരമായ "
+"കാഴ്ചകാണുകയോ ചെയ്യാം. ഇറ്റലിയുടെ സമ്പന്നമായ ചരിത്രത്തിന്റെയും വാസ്തുവിദ്യ വൈഭവത്തിന്റെയും "
+"സാക്ഷ്യമായി ഡ്വോമോ നിലകൊള്ളുന്നു."
+
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "വിശുദ്ധ മാർക്കിന്റെ ബാസിലിക്ക"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"ഇറ്റലിയിലെ വെനീസിൽ സ്ഥിതി ചെയ്യുന്ന വിശുദ്ധ മാർക്കിന്റെ ബാസിലിക്ക, ബൈസന്റൈൻ വാസ്തുവിദ്യയുടെ "
+"ഒരു മാസ്റ്റർപീസും നഗരത്തിലെ ഏറ്റവും പ്രശസ്തമായ ലാൻഡ്‌മാർക്കുകളിലൊന്നുമാണ്. സുവിശേഷകനായ വിശുദ്ധ "
+"മാർക്കിന്റെ തിരുശേഷിപ്പുകൾ സൂക്ഷിക്കുന്നതിനായി 828-ൽ നിർമ്മിച്ച ഈ കെട്ടിടം പതിനൊന്നാം "
+"നൂറ്റാണ്ടിൽ നിലവിലുള്ള രൂപത്തിൽ പുനർനിർമ്മിച്ചു. ആഡംബരപൂർണ്ണമായ രൂപകൽപ്പനയ്ക്ക് പേരുകേട്ട ഈ "
+"ബാസിലിക്കയുടെ, അഞ്ച് താഴികക്കുടങ്ങൾ, സങ്കീർണ്ണമായ മൊസൈക്കുകൾ, പ്രതിമകളും കൊത്തുപണികളും കൊണ്ട് "
+"അലങ്കരിച്ച പൂമുഖം എന്നിവയിൽ  കിഴക്കൻ, പാശ്ചാത്യ സ്വാധീനങ്ങളുടെ സമന്വയം പ്രകടമാണ്. സ്വർണ്ണ "
+"മൊസൈക്കുകളും മാർബിൾ നിലവും കൊണ്ട് അലങ്കരിച്ചിരിക്കുന്ന ഉൾഭാഗം വെനീഷ്യൻ റിപ്പബ്ലിക്കിന്റെ "
+"സമ്പത്തും ശക്തിയും പ്രകടമാക്കുന്നു. വിശുദ്ധ മാർക്കിന്റെ സ്ക്വയറിനോട് ചേർന്നുള്ള ഈ നിർമിതി "
+"വെനീസിന്റെ ചരിത്രപരവും സാംസ്കാരികവും മതപരവുമായ പൈതൃകത്തിന്റെ പ്രതീകമായി നിലനിൽക്കുന്നു."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "പിസയിലെ ചരിഞ്ഞ ഗോപുരം"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"ഇറ്റാലിയൻ നഗരമായ പിസയിൽ സ്ഥിതി ചെയ്യുന്ന പിസയിലെ ചരിഞ്ഞ ഗോപുരം ആഗോളതലത്തിൽ "
+"അറിയപ്പെടുന്ന ഒരു വാസ്തുവിദ്യാ വിസ്മയമാണ്. നഗരത്തിലെ കത്തീഡ്രലിന്റെ സ്വതന്ത്രമായി നില്ക്കുന്ന "
+"മണി ഗോപുരമായി നിർമ്മിച്ച ഈ കെട്ടിടം, അസ്ഥിരമായ അടിത്തറ മണ്ണ് മൂലമുണ്ടാകുന്ന ചരിവിന് "
+"പേരുകേട്ടതാണ്. 1173-ൽ ആരംഭിച്ച ഗോപുരത്തിന്റെ നിർമ്മാണം ഏകദേശം 200 വർഷത്തോളം നീണ്ടുനിന്നു. "
+"ഈ സമയത്ത് അതിന്റെ ചായ്‌വ് സ്ഥിരപ്പെടുത്താനുള്ള ശ്രമങ്ങൾ നടന്നു. ഏകദേശം 56 മീറ്റർ (183 അടി) "
+"ഉയരത്തിൽ നിൽക്കുന്ന ഗോപുരത്തിന്റെ റോമനെസ്ക് ഡിസൈനിൽ, സങ്കീർണ്ണമായ കൊത്തുപണികളുള്ള നിരകളും "
+"കമാനങ്ങളും കൊണ്ട് അലങ്കരിച്ചിരിക്കുന്ന ഒരു മണി അറ ഉൾപ്പെടെ, എട്ട് നിലകൾ ഉൾക്കൊള്ളുന്നു. "
+"യുനെസ്‌കോയുടെ ലോക പൈതൃക സ്ഥാനമായി അംഗീകരിക്കപ്പെട്ട ഈ ഗോപുരം പ്രതിരോധത്തിന്റെയും "
+"ചാതുര്യത്തിന്റെയും പ്രതീകമായി നിലകൊള്ളുന്നു."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "ഫ്ലോറൻസ് കത്തീഡ്രൽ"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"ഇറ്റലിയിലെ ഫ്ലോറൻസിൽ സ്ഥിതി ചെയ്യുന്ന, ഔദ്യോഗികമായി കാത്തേഡ്രാൽ ഡി സാന്താ മരിയ ഡെൽ "
+"ഫിയോരെ എന്നറിയപ്പെടുന്ന, ഗോതിക്, നവോത്ഥാന വാസ്തുവിദ്യയുടെ പ്രശസ്തമായ ഒരു മാസ്റ്റർപീസ് ആണ് "
+"ഫ്ലോറൻസ് കത്തീഡ്രൽ. 1436-ൽ പൂർത്തിയാക്കിയ ഈ നിർമിതി, ഫിലിപ്പോ ബ്രൂനെല്ലെസ്കി രൂപകൽപ്പന "
+"ചെയ്ത കൂറ്റൻ ചുവന്ന ടൈൽ താഴികക്കുടത്തിന് പേരുകേട്ടതാണ്. ഇത് ഇന്നും ഒരു എഞ്ചിനീയറിംഗ് അത്ഭുതമായും "
+"നഗരത്തിന്റെ പ്രതീകമായും തുടരുന്നു. പത്തൊൻപതാം നൂറ്റാണ്ടിൽ കൂട്ടിച്ചേർത്ത കത്തീഡ്രലിന്റെ "
+"സങ്കീർണ്ണമായ മാർബിൾ പൂമുഖം, സമൃദ്ധമായി അലങ്കരിച്ച ഉൾഭാഗത്തിന്റെയും കലാപരമായ നിധികളുടെയും "
+"പൂരകമാകുന്നു. ജിയോട്ടോയും കാമ്പാനൈലിനും സെന്റ് ജോണിന്റെ ബാപ്റ്റിസ്റ്റെറിയ്ക്കും ഒപ്പം ഈ കത്തീഡ്രൽ "
+"യുനെസ്കോയുടെ ലോക പൈതൃകസ്ഥാനത്തിന്റെ ഭാഗമാണ്. ചരിത്രപരവും സാംസ്‌കാരികവും വാസ്തുവിദ്യാപരവുമായ "
+"ഇതിന്റെ പ്രാധാന്യം കൊണ്ടുതന്നെ വർഷം തോറും ദശലക്ഷക്കണക്കിന് സന്ദർശകരാണ് ഇവിടെ എത്തിച്ചേരുന്നത്."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
 msgid "The Pantheon"
 msgstr "പാന്തയോൺ"
 
-#: activities/explore_monuments/resource/board/board8.qml:18
+#: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
 "The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
@@ -9240,124 +9407,6 @@ msgstr ""
 "എഞ്ചിനീയറിങ്ങും സമമിതിയും കാഴ്ചവെച്ചുകൊണ്ട്, നൂറ്റാണ്ടുകളായി ആർക്കിടെക്റ്റുകൾക്ക് പ്രചോദനമായി "
 "നിലകൊള്ളുന്നു. പാന്തയോണിന്റെ സന്തുലിതമായ അനുപാതങ്ങളും ചരിത്രപരമായ പ്രാധാന്യവും അതിനെ "
 "ക്ലാസിക്കൽ വാസ്തുവിദ്യയുടെ കാലാതീതമായ മാസ്റ്റർപീസാക്കി മാറ്റുന്നു."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
-msgid "Duomo Di Milano"
-msgstr "മിലൻ കത്തീഡ്രൽ"
-
-#: activities/explore_monuments/resource/board/board8.qml:29
-msgctxt "board8|"
-msgid ""
-"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
-"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
-"six centuries, it is one of the largest cathedrals in the world and a symbol "
-"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
-"with countless statues, spires, and gargoyles, reflecting the grandeur of "
-"Gothic architecture. Visitors can explore its stunning interiors, featuring "
-"beautiful stained glass windows and intricate marble details, or ascend to "
-"the rooftop for breathtaking views of the city and the Alps. The Duomo "
-"stands as a testament to Italy's rich history and architectural brilliance."
-msgstr ""
-"ഡ്വോമോ ഡി മിലാനോ എന്നും അറിയപ്പെടുന്ന മിലൻ കത്തീഡ്രൽ, ഇറ്റലിയിലെ മിലന്റെ കേന്ദ്രത്തിൽ "
-"സ്ഥിതിചെയ്യുന്ന ഒരു ഗോതിക് മാസ്റ്റർപീസ് ആണ്. ഏകദേശം ആറ് നൂറ്റാണ്ടുകൾ കൊണ്ട് നിർമ്മിച്ച ഈ "
-"കെട്ടിടം ലോകത്തിലെ ഏറ്റവും വലിയ കത്തീഡ്രലുകളിൽ ഒന്നും മിലന്റെ കലാ സാംസ്കാരിക പൈതൃകത്തിന്റെ "
-"പ്രതീകവുമാണ്. ഗോതിക് വാസ്തുവിദ്യയുടെ മഹത്വം പ്രതിഫലിപ്പിക്കുന്ന അതിന്റെ സങ്കീർണ്ണമായ പൂമുഖം, "
-"എണ്ണമറ്റ പ്രതിമകൾ, ഗോപുരങ്ങൾ, ഗാർഗോയിലുകൾ എന്നിവയാൽ അലങ്കരിച്ചിരിക്കുന്നു. സന്ദർശകർക്ക് "
-"സ്റ്റെയിൻഡ് ഗ്ലാസുകൊണ്ടുള്ള മനോഹരമായ ജനാലകളും സങ്കീർണമായ മാർബിൾ രൂപങ്ങളും ഉള്ള അതിമനോഹരമായ "
-"ഉൾഭാഗം ആസ്വദിക്കുകയോ മേൽക്കൂരയിൽ കയറി നഗരത്തിന്റെയും ആൽപ്സിന്റെയും വിസ്മയകരമായ "
-"കാഴ്ചകാണുകയോ ചെയ്യാം. ഇറ്റലിയുടെ സമ്പന്നമായ ചരിത്രത്തിന്റെയും വാസ്തുവിദ്യ വൈഭവത്തിന്റെയും "
-"സാക്ഷ്യമായി ഡ്വോമോ നിലകൊള്ളുന്നു."
-
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "ഫ്ലോറൻസ് കത്തീഡ്രൽ"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"ഇറ്റലിയിലെ ഫ്ലോറൻസിൽ സ്ഥിതി ചെയ്യുന്ന, ഔദ്യോഗികമായി കാത്തേഡ്രാൽ ഡി സാന്താ മരിയ ഡെൽ "
-"ഫിയോരെ എന്നറിയപ്പെടുന്ന, ഗോതിക്, നവോത്ഥാന വാസ്തുവിദ്യയുടെ പ്രശസ്തമായ ഒരു മാസ്റ്റർപീസ് ആണ് "
-"ഫ്ലോറൻസ് കത്തീഡ്രൽ. 1436-ൽ പൂർത്തിയാക്കിയ ഈ നിർമിതി, ഫിലിപ്പോ ബ്രൂനെല്ലെസ്കി രൂപകൽപ്പന "
-"ചെയ്ത കൂറ്റൻ ചുവന്ന ടൈൽ താഴികക്കുടത്തിന് പേരുകേട്ടതാണ്. ഇത് ഇന്നും ഒരു എഞ്ചിനീയറിംഗ് അത്ഭുതമായും "
-"നഗരത്തിന്റെ പ്രതീകമായും തുടരുന്നു. പത്തൊൻപതാം നൂറ്റാണ്ടിൽ കൂട്ടിച്ചേർത്ത കത്തീഡ്രലിന്റെ "
-"സങ്കീർണ്ണമായ മാർബിൾ പൂമുഖം, സമൃദ്ധമായി അലങ്കരിച്ച ഉൾഭാഗത്തിന്റെയും കലാപരമായ നിധികളുടെയും "
-"പൂരകമാകുന്നു. ജിയോട്ടോയും കാമ്പാനൈലിനും സെന്റ് ജോണിന്റെ ബാപ്റ്റിസ്റ്റെറിയ്ക്കും ഒപ്പം ഈ കത്തീഡ്രൽ "
-"യുനെസ്കോയുടെ ലോക പൈതൃകസ്ഥാനത്തിന്റെ ഭാഗമാണ്. ചരിത്രപരവും സാംസ്‌കാരികവും വാസ്തുവിദ്യാപരവുമായ "
-"ഇതിന്റെ പ്രാധാന്യം കൊണ്ടുതന്നെ വർഷം തോറും ദശലക്ഷക്കണക്കിന് സന്ദർശകരാണ് ഇവിടെ എത്തിച്ചേരുന്നത്."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "പിസയിലെ ചരിഞ്ഞ ഗോപുരം"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"ഇറ്റാലിയൻ നഗരമായ പിസയിൽ സ്ഥിതി ചെയ്യുന്ന പിസയിലെ ചരിഞ്ഞ ഗോപുരം ആഗോളതലത്തിൽ "
-"അറിയപ്പെടുന്ന ഒരു വാസ്തുവിദ്യാ വിസ്മയമാണ്. നഗരത്തിലെ കത്തീഡ്രലിന്റെ സ്വതന്ത്രമായി നില്ക്കുന്ന "
-"മണി ഗോപുരമായി നിർമ്മിച്ച ഈ കെട്ടിടം, അസ്ഥിരമായ അടിത്തറ മണ്ണ് മൂലമുണ്ടാകുന്ന ചരിവിന് "
-"പേരുകേട്ടതാണ്. 1173-ൽ ആരംഭിച്ച ഗോപുരത്തിന്റെ നിർമ്മാണം ഏകദേശം 200 വർഷത്തോളം നീണ്ടുനിന്നു. "
-"ഈ സമയത്ത് അതിന്റെ ചായ്‌വ് സ്ഥിരപ്പെടുത്താനുള്ള ശ്രമങ്ങൾ നടന്നു. ഏകദേശം 56 മീറ്റർ (183 അടി) "
-"ഉയരത്തിൽ നിൽക്കുന്ന ഗോപുരത്തിന്റെ റോമനെസ്ക് ഡിസൈനിൽ, സങ്കീർണ്ണമായ കൊത്തുപണികളുള്ള നിരകളും "
-"കമാനങ്ങളും കൊണ്ട് അലങ്കരിച്ചിരിക്കുന്ന ഒരു മണി അറ ഉൾപ്പെടെ, എട്ട് നിലകൾ ഉൾക്കൊള്ളുന്നു. "
-"യുനെസ്‌കോയുടെ ലോക പൈതൃക സ്ഥാനമായി അംഗീകരിക്കപ്പെട്ട ഈ ഗോപുരം പ്രതിരോധത്തിന്റെയും "
-"ചാതുര്യത്തിന്റെയും പ്രതീകമായി നിലകൊള്ളുന്നു."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
-msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "വിശുദ്ധ മാർക്കിന്റെ ബാസിലിക്ക"
-
-#: activities/explore_monuments/resource/board/board8.qml:62
-msgctxt "board8|"
-msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
-msgstr ""
-"ഇറ്റലിയിലെ വെനീസിൽ സ്ഥിതി ചെയ്യുന്ന വിശുദ്ധ മാർക്കിന്റെ ബാസിലിക്ക, ബൈസന്റൈൻ വാസ്തുവിദ്യയുടെ "
-"ഒരു മാസ്റ്റർപീസും നഗരത്തിലെ ഏറ്റവും പ്രശസ്തമായ ലാൻഡ്‌മാർക്കുകളിലൊന്നുമാണ്. സുവിശേഷകനായ വിശുദ്ധ "
-"മാർക്കിന്റെ തിരുശേഷിപ്പുകൾ സൂക്ഷിക്കുന്നതിനായി 828-ൽ നിർമ്മിച്ച ഈ കെട്ടിടം പതിനൊന്നാം "
-"നൂറ്റാണ്ടിൽ നിലവിലുള്ള രൂപത്തിൽ പുനർനിർമ്മിച്ചു. ആഡംബരപൂർണ്ണമായ രൂപകൽപ്പനയ്ക്ക് പേരുകേട്ട ഈ "
-"ബാസിലിക്കയുടെ, അഞ്ച് താഴികക്കുടങ്ങൾ, സങ്കീർണ്ണമായ മൊസൈക്കുകൾ, പ്രതിമകളും കൊത്തുപണികളും കൊണ്ട് "
-"അലങ്കരിച്ച പൂമുഖം എന്നിവയിൽ  കിഴക്കൻ, പാശ്ചാത്യ സ്വാധീനങ്ങളുടെ സമന്വയം പ്രകടമാണ്. സ്വർണ്ണ "
-"മൊസൈക്കുകളും മാർബിൾ നിലവും കൊണ്ട് അലങ്കരിച്ചിരിക്കുന്ന ഉൾഭാഗം വെനീഷ്യൻ റിപ്പബ്ലിക്കിന്റെ "
-"സമ്പത്തും ശക്തിയും പ്രകടമാക്കുന്നു. വിശുദ്ധ മാർക്കിന്റെ സ്ക്വയറിനോട് ചേർന്നുള്ള ഈ നിർമിതി "
-"വെനീസിന്റെ ചരിത്രപരവും സാംസ്കാരികവും മതപരവുമായ പൈതൃകത്തിന്റെ പ്രതീകമായി നിലനിൽക്കുന്നു."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9402,64 +9451,10 @@ msgstr "തന്നിരിക്കുന്ന സ്മാരകം സ്�
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "ഹിമെജി കാസിൽ"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"17-ആം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിലുള്ള ജാപ്പനീസ് കാസിൽ വാസ്തുവിദ്യയുടെ ഏറ്റവും മികച്ച ഉദാഹരണമാണ് "
-"ഹിമെജി-ജോ. ഷോഗൺ കാലഘട്ടത്തിന്റെ ആരംഭം മുതലുള്ള വികസിതമായ പ്രതിരോധ സംവിധാനങ്ങളും "
-"കൗശലപൂർവമായ സംരക്ഷണ ഉപകരണങ്ങളും ഉള്ള 83 കെട്ടിടങ്ങൾ ഇതിൽ ഉൾപ്പെടുന്നു. വെളുത്ത പ്ലാസ്റ്ററിട്ട "
-"മൺഭിത്തികളാൽ ഏകീകരിക്കപ്പെട്ട രൂപത്തിലും, കെട്ടിടത്തിന്റെ താഴെയുള്ള ഭാഗവും മേൽക്കൂര പാളികളും "
-"തമ്മിലുള്ള ബന്ധത്തിന്റെ സൂക്ഷ്മതയിലും, സൗന്ദര്യാത്മകയും പ്രവർത്തനക്ഷമതയും സമന്വയിപ്പിക്കുന്ന "
-"മരംകൊണ്ടുള്ള നിർമിതകളിലെ ഒരു മാസ്റ്റർപീസ് ആണ് ഇത്."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "ഹിരോഷിമാ പീസ് മെമ്മോറിയൽ പാർക്ക്"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"ഹിരോഷിമ പീസ് മെമ്മോറിയൽ പാർക്ക് സമാധാനത്തിന്റെ പ്രതീകവും യുദ്ധത്തിന്റെ വിനാശകരമായ "
-"അനന്തരഫലങ്ങളുടെ ഓർമ്മപ്പെടുത്തലുമാണ്. ജപ്പാനിലെ ഹിരോഷിമയിൽ സ്ഥിതി ചെയ്യുന്ന ഈ പാർക്ക്, 1945 "
-"ആഗസ്റ്റ് 6-ലെ അണുബോംബ് സ്‌ഫോടനത്തെ തുടർന്ന് മരണമടഞ്ഞ ആളുകളെ അനുസ്മരിക്കുന്നു. ഒരു കാലത്ത് സർക്കാർ "
-"കെട്ടിടമായിരുന്ന, ഇപ്പോൾ യുനെസ്‌കോയുടെ ലോക പൈതൃക സ്ഥാനമായി നിലകൊള്ളുന്ന അറ്റോമിക് ബോംബ് ഡോം "
-"ഉൾപ്പെടെ നിരവധി സ്മാരകങ്ങ ഈ പാർക്കിലുണ്ട്. ഹിരോഷിമ പീസ് മെമ്മോറിയൽ മ്യൂസിയവും പാർക്കിലുണ്ട്, "
-"ഇത് ബോംബാക്രമണത്തെ ചുറ്റിപ്പറ്റിയുള്ള സംഭവങ്ങളെക്കുറിച്ച് സന്ദർശകരെ ബോധവൽക്കരിക്കുകയും സമാധാനം, "
-"അഹിംസ, ആണവ നിരായുധീകരണത്തിന്റെ പ്രാധാന്യം എന്നിവയുടെ സന്ദേശം പ്രോത്സാഹിപ്പിക്കുകയും "
-"ചെയ്യുന്നു. ഇത് പരിചിന്തനത്തിനും നഷ്ടപ്പെട്ട ജീവിതങ്ങളെ ആദരിക്കുന്നതിനും ആഗോള സമാധാനത്തിനായി "
-"വാദിക്കുന്നതിനുമുള്ള ഒരു മഹത്തായ ഇടമായി വർത്തിക്കുന്നു."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "അരകുര ഫുജി സെങ്കൻ ദേവാലയം"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9483,6 +9478,60 @@ msgstr ""
 "വേണ്ടി പ്രാർത്ഥിക്കുന്നതിനായി നാട്ടുകാരും ദൂരെയുള്ളവരും ദേവാലയം സന്ദർശിക്കുന്നു. വസന്തകാലത്ത്, "
 "ചെറി മരങ്ങൾ പൂക്കുകയും ഫുജി പർവതത്തിന്റെ അതിശയകരമായ കാഴ്ച ആസ്വദിക്കാൻ ജനക്കൂട്ടം ഒത്തുകൂടുകയും "
 "ചെയ്യുന്നു."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "ഹിമെജി കാസിൽ"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"17-ആം നൂറ്റാണ്ടിന്റെ തുടക്കത്തിലുള്ള ജാപ്പനീസ് കാസിൽ വാസ്തുവിദ്യയുടെ ഏറ്റവും മികച്ച ഉദാഹരണമാണ് "
+"ഹിമെജി-ജോ. ഷോഗൺ കാലഘട്ടത്തിന്റെ ആരംഭം മുതലുള്ള വികസിതമായ പ്രതിരോധ സംവിധാനങ്ങളും "
+"കൗശലപൂർവമായ സംരക്ഷണ ഉപകരണങ്ങളും ഉള്ള 83 കെട്ടിടങ്ങൾ ഇതിൽ ഉൾപ്പെടുന്നു. വെളുത്ത പ്ലാസ്റ്ററിട്ട "
+"മൺഭിത്തികളാൽ ഏകീകരിക്കപ്പെട്ട രൂപത്തിലും, കെട്ടിടത്തിന്റെ താഴെയുള്ള ഭാഗവും മേൽക്കൂര പാളികളും "
+"തമ്മിലുള്ള ബന്ധത്തിന്റെ സൂക്ഷ്മതയിലും, സൗന്ദര്യാത്മകയും പ്രവർത്തനക്ഷമതയും സമന്വയിപ്പിക്കുന്ന "
+"മരംകൊണ്ടുള്ള നിർമിതകളിലെ ഒരു മാസ്റ്റർപീസ് ആണ് ഇത്."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "ഹിരോഷിമാ പീസ് മെമ്മോറിയൽ പാർക്ക്"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"ഹിരോഷിമ പീസ് മെമ്മോറിയൽ പാർക്ക് സമാധാനത്തിന്റെ പ്രതീകവും യുദ്ധത്തിന്റെ വിനാശകരമായ "
+"അനന്തരഫലങ്ങളുടെ ഓർമ്മപ്പെടുത്തലുമാണ്. ജപ്പാനിലെ ഹിരോഷിമയിൽ സ്ഥിതി ചെയ്യുന്ന ഈ പാർക്ക്, 1945 "
+"ആഗസ്റ്റ് 6-ലെ അണുബോംബ് സ്‌ഫോടനത്തെ തുടർന്ന് മരണമടഞ്ഞ ആളുകളെ അനുസ്മരിക്കുന്നു. ഒരു കാലത്ത് സർക്കാർ "
+"കെട്ടിടമായിരുന്ന, ഇപ്പോൾ യുനെസ്‌കോയുടെ ലോക പൈതൃക സ്ഥാനമായി നിലകൊള്ളുന്ന അറ്റോമിക് ബോംബ് ഡോം "
+"ഉൾപ്പെടെ നിരവധി സ്മാരകങ്ങ ഈ പാർക്കിലുണ്ട്. ഹിരോഷിമ പീസ് മെമ്മോറിയൽ മ്യൂസിയവും പാർക്കിലുണ്ട്, "
+"ഇത് ബോംബാക്രമണത്തെ ചുറ്റിപ്പറ്റിയുള്ള സംഭവങ്ങളെക്കുറിച്ച് സന്ദർശകരെ ബോധവൽക്കരിക്കുകയും സമാധാനം, "
+"അഹിംസ, ആണവ നിരായുധീകരണത്തിന്റെ പ്രാധാന്യം എന്നിവയുടെ സന്ദേശം പ്രോത്സാഹിപ്പിക്കുകയും "
+"ചെയ്യുന്നു. ഇത് പരിചിന്തനത്തിനും നഷ്ടപ്പെട്ട ജീവിതങ്ങളെ ആദരിക്കുന്നതിനും ആഗോള സമാധാനത്തിനായി "
+"വാദിക്കുന്നതിനുമുള്ള ഒരു മഹത്തായ ഇടമായി വർത്തിക്കുന്നു."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9578,17 +9627,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "ജാഗ്വാർ"
+msgid "Narwhal"
+msgstr "നാർവാൽ"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"നന്നായി വികസിച്ചതാണ് ജാഗ്വാറിന്റെ താടിയെല്ല്. ഇതു കാരണം, പൂച്ച വർഗത്തിൽ ഏറ്റവും ശക്തിയേറിയ "
-"കടി ഇതിന്റേതാണ്. ആമത്തോട് വരെ പൊട്ടിക്കാൻ കഴിയുന്നത്ര ശക്തി!"
+"നാർവാലുകൾ നീളമുള്ള കൊമ്പുള്ള ആർക്ടിക് മഹാസമുദ്രത്തിൽ ജീവിക്കുന്ന തിമിംഗലങ്ങളാണ്. അവയുടെ കൊമ്പ് "
+"പലരെയും ഐതിഹാസികമായ യൂണികോണിന്റെ കൊമ്പ് ഓർമിപ്പിക്കാറുണ്ട്."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9611,25 +9660,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "ജിറാഫ്"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"ആഫ്രിക്കയിൽ ജീവിക്കുന്ന ലോകത്തിലെ ഏറ്റവും നീളമുള്ള സസ്തനിയാണ് ജിറാഫ്. അവയുടെ കാലുകൾക്കു മാത്രം "
-"സാധാരണയായി 1.8 മീറ്റർ നീളമുണ്ട്, അതായത് മിക്കവാറുമുള്ള മനുഷ്യരേക്കാളും നീളം!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "ബൈസൺ"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9638,20 +9672,35 @@ msgid ""
 "hunting by indigenous peoples."
 msgstr ""
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "ജിറാഫ്"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"ആഫ്രിക്കയിൽ ജീവിക്കുന്ന ലോകത്തിലെ ഏറ്റവും നീളമുള്ള സസ്തനിയാണ് ജിറാഫ്. അവയുടെ കാലുകൾക്കു മാത്രം "
+"സാധാരണയായി 1.8 മീറ്റർ നീളമുണ്ട്, അതായത് മിക്കവാറുമുള്ള മനുഷ്യരേക്കാളും നീളം!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "നാർവാൽ"
+msgid "Jaguar"
+msgstr "ജാഗ്വാർ"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"നാർവാലുകൾ നീളമുള്ള കൊമ്പുള്ള ആർക്ടിക് മഹാസമുദ്രത്തിൽ ജീവിക്കുന്ന തിമിംഗലങ്ങളാണ്. അവയുടെ കൊമ്പ് "
-"പലരെയും ഐതിഹാസികമായ യൂണികോണിന്റെ കൊമ്പ് ഓർമിപ്പിക്കാറുണ്ട്."
+"നന്നായി വികസിച്ചതാണ് ജാഗ്വാറിന്റെ താടിയെല്ല്. ഇതു കാരണം, പൂച്ച വർഗത്തിൽ ഏറ്റവും ശക്തിയേറിയ "
+"കടി ഇതിന്റേതാണ്. ആമത്തോട് വരെ പൊട്ടിക്കാൻ കഴിയുന്നത്ര ശക്തി!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9666,25 +9715,10 @@ msgstr "തന്നിരിക്കുന്ന മൃഗം ജീവിക�
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "കമീലിയൊൺ"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"കമീലിയൊൺ ജീവിക്കുന്നത് ആഫ്രിക്കയിലും മഡഗാസ്ക്കറിലുമാണ്. സെക്കന്റുകൾക്കകം തൊലിയുടെ നിറം "
-"മാറാനുള്ള ഇവയുടെ കഴിവ് പ്രസിദ്ധമാണ്."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "ധ്രുവ കരടി"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9693,43 +9727,13 @@ msgstr ""
 "ഇരപിടിക്കുന്ന സസ്തനികളിൽ ലോകത്തിൽ ഏറ്റവും വലിയവയിൽ ഒന്നാണ് ധ്രുവക്കരടി. ഇതിന് ഒരു ടണ്ണോളം "
 "തൂക്കവും 3 മീറ്ററോളം നീളവും കാണും!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "കങ്കാരു"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"കങ്കാരു ഓസ്ട്രേലിയയിലാണ് ജീവിക്കുന്നത്. കങ്കാരുക്കുഞ്ഞുങ്ങൾക്ക് കിടക്കാനുള്ള അവയുടെ ഉദര സഞ്ചി "
-"പ്രസിദ്ധമാണ്."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "സ്കാർലറ്റ് മാകോ"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"സ്കാർലറ്റ് മാകോ തെക്കേ അമേരിക്കയിൽ ജീവിക്കുന്നു. അവ വലുതും തിളങ്ങുന്ന നിറമുള്ളതും 100 വാക്കുകൾ "
-"വരെ പഠിക്കാൻ കഴിയുന്നതുമായ തത്തയാണ്."
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "മൂസ്"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9739,6 +9743,51 @@ msgstr ""
 "മാനുകളിൽ ഏറ്റവും വലുതാണ് മൂസ്. ഇവ 25 കി.ഗ്രാം വരെ ഒരു ദിവസം ഭക്ഷിക്കുന്നു. എന്നിരുന്നാലും, "
 "അതത്ര എളുപ്പമല്ല, ചില സമയത്ത് പിൻകാലുകളിൽ നിന്ന് 4 മീറ്റർ ഉയരത്തിലുള്ള ചില്ലകൾ വരെ ഇവയ്ക്ക് "
 "എത്തിപ്പിടിക്കേണ്ടിവരാറുണ്ട്!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "സ്കാർലറ്റ് മാകോ"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"സ്കാർലറ്റ് മാകോ തെക്കേ അമേരിക്കയിൽ ജീവിക്കുന്നു. അവ വലുതും തിളങ്ങുന്ന നിറമുള്ളതും 100 വാക്കുകൾ "
+"വരെ പഠിക്കാൻ കഴിയുന്നതുമായ തത്തയാണ്."
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "കമീലിയൊൺ"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"കമീലിയൊൺ ജീവിക്കുന്നത് ആഫ്രിക്കയിലും മഡഗാസ്ക്കറിലുമാണ്. സെക്കന്റുകൾക്കകം തൊലിയുടെ നിറം "
+"മാറാനുള്ള ഇവയുടെ കഴിവ് പ്രസിദ്ധമാണ്."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "കങ്കാരു"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"കങ്കാരു ഓസ്ട്രേലിയയിലാണ് ജീവിക്കുന്നത്. കങ്കാരുക്കുഞ്ഞുങ്ങൾക്ക് കിടക്കാനുള്ള അവയുടെ ഉദര സഞ്ചി "
+"പ്രസിദ്ധമാണ്."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9753,10 +9802,25 @@ msgstr "തന്നിരിക്കുന്ന മൃഗം ജീവിക�
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "പാണ്ട"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"കറുപ്പും വെളുപ്പും രോമാവരണമുള്ള കരടിയായ പാണ്ട മധ്യ ചൈനയിലെ ചില മലനിരകളിൽ ജീവിക്കുന്നു. "
+"പാണ്ടകൾ മുളയാണ് കൂടുതലായും ഭക്ഷിക്കുന്നത്."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "മുതല"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9765,13 +9829,13 @@ msgstr ""
 "മുതല ഏറ്റവും വലിയ ഉഭയജീവിയായ ഇഴജന്തുവാണ്. മിക്കവാറും വലിയ ഉഷ്ണമേഖല നദികളിൽ ജീവിക്കുന്ന "
 "ഇവ പതിയിരുന്ന് ആക്രമിച്ച് ഇര പിടിച്ചു തിന്നുന്ന ജീവികളാണ്."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "കൊമോഡോ ഡ്രാഗൺ"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -9779,20 +9843,6 @@ msgid ""
 msgstr ""
 "കൊമോഡോ ഡ്രാഗൺ ജീവിച്ചിരിക്കുന്നതിൽ ഏറ്റവും വലിയ പല്ലിയാണ് (3 മീറ്റർ വരെ). ഇന്തോനേഷ്യൻ "
 "ദ്വീപുകളിലാണ് ഇവയുടെ വാസം."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "കൊയാല"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"കിഴക്കേ ഓസ്ട്രേലിയയിലെ യൂകാലിപ്റ്റസ് കാടുകളിൽ ജീവിക്കുന്ന സസ്യഭുക്കായ സഞ്ചിമൃഗമാണ് കൊയാലകൾ."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9812,17 +9862,16 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "പാണ്ട"
+msgid "Koala"
+msgstr "കൊയാല"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"കറുപ്പും വെളുപ്പും രോമാവരണമുള്ള കരടിയായ പാണ്ട മധ്യ ചൈനയിലെ ചില മലനിരകളിൽ ജീവിക്കുന്നു. "
-"പാണ്ടകൾ മുളയാണ് കൂടുതലായും ഭക്ഷിക്കുന്നത്."
+"കിഴക്കേ ഓസ്ട്രേലിയയിലെ യൂകാലിപ്റ്റസ് കാടുകളിൽ ജീവിക്കുന്ന സസ്യഭുക്കായ സഞ്ചിമൃഗമാണ് കൊയാലകൾ."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -9889,7 +9938,7 @@ msgstr ""
 "മൂന്നാം ഘട്ടത്തിൽ, സ്ക്രീനിൽ കാണിക്കുന്ന വിവരണത്തിനു യോജിച്ച സ്ഥാനം ഭൂപടത്തിൽ നിന്നും "
 "തിരഞ്ഞെടുക്കണം."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr ""
@@ -9899,76 +9948,10 @@ msgstr ""
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "ഓസ്ട്രേലിയ"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"ഓസ്ട്രേലിയയിൽ ആദ്യം ജീവിച്ചിരുന്ന ജനങ്ങൾ ആദിവാസികൾ ആയിരുന്നു. അവർ പാടുകയും ഡിഡ്ജെരിഡൂ "
-"പോലുള്ള സംഗീതോപകരണങ്ങൾ വായിക്കുകയും ചെയ്തിരുന്നു. ഒരുതരം തടിയിൽ നിന്നുമാണ് ഇതുണ്ടാക്കുന്നത്. "
-"ഇതിന് അഞ്ച് മീറ്റർ വരെ നീളമുണ്ടാകാം!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "ആഫ്രിക്ക"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"ആഫ്രിക്കയിലെ ദൈനംദിന ജീവിതത്തിന്റെ ഭാഗമാണ് സംഗീതം. ആഫ്രിക്കൻ സംഗീതത്തിന്റെ സവിശേഷതയാണ് "
-"വിവിധ തരത്തിലുള്ള ചെണ്ടകൾ. ഇത് പവിത്രവും മാന്ത്രികവുമായ ഉപകരണമാണെന്നാണ് അവരുടെ വിശ്വാസം."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "മിഡിൽ ഈസ്റ്റ്"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"മധ്യ കിഴക്കൻ സംസ്കാരത്തിലെ സുപ്രധാന ഭാഗമാണ് സംഗീതം. ആരാധകരെ പ്രാർത്ഥനയ്ക്ക് വിളിക്കാനായി "
-"പ്രത്യേക പാട്ടുകൾ വെക്കാറുണ്ട്. ല്യൂട്ട് (ഒരു കമ്പിവാദ്യം) ആയിരക്കണക്കിനു വർഷങ്ങൾക്കു മുൻപ് "
-"കണ്ടെത്തിയ ഒരു സംഗീതോപകരണമാണ്, അത് ഇന്നും ഉപയോഗിക്കുന്നു."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "ജപ്പാൻ"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"ടായ്ക്കൊ കൊട്ടൽ ജപ്പാനിൽ ഉണ്ടായതാണ്. തുടക്കത്തിൽ ഈ തരം കൊട്ടൽ യുദ്ധത്തിലെ ശത്രുക്കളെ "
-"പേടിപ്പിക്കാനായിരുന്നു ഉപയോഗിച്ചിരുന്നത്. ഇത് വളരെ ഉച്ചത്തിലാണ്, മാത്രമല്ല ഇതിന്റെ അവതരണം "
-"കാണികളുടെ ഹർഷാരവവും അവതാരകരുടെ ആർപ്പും കൊണ്ട് ആവേശമുണർത്തുന്നതും ആണ്!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "സ്കോട്‍ലന്റും അയർലന്റും"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -9980,13 +9963,43 @@ msgstr ""
 "കിന്നരങ്ങളും (ഹാർപ്) കൈകിന്നരങ്ങളും (അക്കോർഡിയോൺ) ഒക്കെ സാധാരണയായി ഉപയോഗിക്കുന്ന "
 "സംഗീതോപകരണങ്ങളിൽ ഉൾപ്പെടുന്നു."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "യൂറോപ്യൻ ക്ലാസിക്കൽ സംഗീതം"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"ക്ലാസിക്കൽ സംഗീതത്തിന്റെ സ്വദേശമാണ് യൂറോപ്പ്. ബാഹ്, ബേഥോഫൻ, മൊസാർട്ട് തുടങ്ങിയ സുപ്രസിദ്ധ "
+"സംഗീതജ്ഞർ സംഗീത ചരിത്രം തന്നെ എന്നന്നേക്കുമായി മാറ്റി എഴുതി."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "അമേരിക്കൻ ഐക്യനാടുകൾ"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"യു.എസ്.എ.യ്ക്കും വൈവിധ്യമാർന്ന കുറേ സംഗീത വിഭാഗങ്ങൾ ഉണ്ട്. ഒരു പക്ഷേ, ഏറ്റവും പ്രസിദ്ധമായത് "
+"റോക്ക് ആന്റ് റോൾ സംഗീതമാണ്. ഗായകരും ഗിറ്റാറുകളും ഡ്രമ്മുകളും ഇതിന്റെ ഭാഗമാണ്."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "ഇറ്റലി"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -9997,28 +10010,47 @@ msgstr ""
 "കഥാപാത്രങ്ങൾ പാട്ട് പാടി അഭിനയിക്കുന്നു. ഓപ്പറ പാട്ടുകാർ, ആണും പെണ്ണും, ഓപ്പറ പാടാനായി "
 "പ്രത്യേക വിദ്യകൾ പഠിക്കുന്നു."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "യൂറോപ്യൻ ക്ലാസിക്കൽ സംഗീതം"
+msgid "Japan"
+msgstr "ജപ്പാൻ"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"ക്ലാസിക്കൽ സംഗീതത്തിന്റെ സ്വദേശമാണ് യൂറോപ്പ്. ബാഹ്, ബേഥോഫൻ, മൊസാർട്ട് തുടങ്ങിയ സുപ്രസിദ്ധ "
-"സംഗീതജ്ഞർ സംഗീത ചരിത്രം തന്നെ എന്നന്നേക്കുമായി മാറ്റി എഴുതി."
+"ടായ്ക്കൊ കൊട്ടൽ ജപ്പാനിൽ ഉണ്ടായതാണ്. തുടക്കത്തിൽ ഈ തരം കൊട്ടൽ യുദ്ധത്തിലെ ശത്രുക്കളെ "
+"പേടിപ്പിക്കാനായിരുന്നു ഉപയോഗിച്ചിരുന്നത്. ഇത് വളരെ ഉച്ചത്തിലാണ്, മാത്രമല്ല ഇതിന്റെ അവതരണം "
+"കാണികളുടെ ഹർഷാരവവും അവതാരകരുടെ ആർപ്പും കൊണ്ട് ആവേശമുണർത്തുന്നതും ആണ്!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "മിഡിൽ ഈസ്റ്റ്"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"മധ്യ കിഴക്കൻ സംസ്കാരത്തിലെ സുപ്രധാന ഭാഗമാണ് സംഗീതം. ആരാധകരെ പ്രാർത്ഥനയ്ക്ക് വിളിക്കാനായി "
+"പ്രത്യേക പാട്ടുകൾ വെക്കാറുണ്ട്. ല്യൂട്ട് (ഒരു കമ്പിവാദ്യം) ആയിരക്കണക്കിനു വർഷങ്ങൾക്കു മുൻപ് "
+"കണ്ടെത്തിയ ഒരു സംഗീതോപകരണമാണ്, അത് ഇന്നും ഉപയോഗിക്കുന്നു."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "മെക്സിക്കോ"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10029,20 +10061,37 @@ msgstr ""
 "ഇതിന്റെ ഭാഗമാണ്. ഈ ഗായകസംഘങ്ങൾ കല്യാണം, പാർട്ടികൾ തുടങ്ങിയ പല സന്ദർഭങ്ങളിലും അവതരണം "
 "നടത്താറുണ്ട്."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "ആഫ്രിക്ക"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"ആഫ്രിക്കയിലെ ദൈനംദിന ജീവിതത്തിന്റെ ഭാഗമാണ് സംഗീതം. ആഫ്രിക്കൻ സംഗീതത്തിന്റെ സവിശേഷതയാണ് "
+"വിവിധ തരത്തിലുള്ള ചെണ്ടകൾ. ഇത് പവിത്രവും മാന്ത്രികവുമായ ഉപകരണമാണെന്നാണ് അവരുടെ വിശ്വാസം."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "അമേരിക്കൻ ഐക്യനാടുകൾ"
+msgid "Australia"
+msgstr "ഓസ്ട്രേലിയ"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"യു.എസ്.എ.യ്ക്കും വൈവിധ്യമാർന്ന കുറേ സംഗീത വിഭാഗങ്ങൾ ഉണ്ട്. ഒരു പക്ഷേ, ഏറ്റവും പ്രസിദ്ധമായത് "
-"റോക്ക് ആന്റ് റോൾ സംഗീതമാണ്. ഗായകരും ഗിറ്റാറുകളും ഡ്രമ്മുകളും ഇതിന്റെ ഭാഗമാണ്."
+"ഓസ്ട്രേലിയയിൽ ആദ്യം ജീവിച്ചിരുന്ന ജനങ്ങൾ ആദിവാസികൾ ആയിരുന്നു. അവർ പാടുകയും ഡിഡ്ജെരിഡൂ "
+"പോലുള്ള സംഗീതോപകരണങ്ങൾ വായിക്കുകയും ചെയ്തിരുന്നു. ഒരുതരം തടിയിൽ നിന്നുമാണ് ഇതുണ്ടാക്കുന്നത്. "
+"ഇതിന് അഞ്ച് മീറ്റർ വരെ നീളമുണ്ടാകാം!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18057,12 +18106,12 @@ msgstr ""
 "വിമാനത്തോട് ബന്ധിപ്പിച്ചിരിക്കുന്ന കൊടിയിൽ ഒരു അക്ഷരം കാണാം. തന്നിരിക്കുന്ന വാക്കുകളുടെ "
 "പട്ടികയിൽ, ആ അക്ഷരമുള്ള വാക്കുകൾ തിരഞ്ഞെടുത്ത് ഒകെ ബട്ടൺ അമർത്തുക."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "ക്ഷമിക്കണം, നിങ്ങളുടെ ഭാഷയ്ക്ക് തർജ്ജിമ ഇതുവരെ ഇല്ല."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18072,7 +18121,7 @@ msgstr ""
 "കെഡിഇ കൂട്ടായ്മയാണ് ജികോംപ്രി ഡെവലപ് ചെയ്തത്, ഒരു തർജ്ജിമ സംഘത്തിൽ ചേർന്നാൽ നിങ്ങൾക്ക് "
 "ജികോംപ്രി തർജ്ജിമ ചെയ്യാൻ കഴിയും <a href=\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18711,7 +18760,15 @@ msgstr ""
 "പ്ലേ ചെയ്യുന്ന ശബ്ദ ശ്രേണി ശ്രദ്ധിച്ചു കേൾക്കൂ, എന്നിട്ട് സൈലോഫോണിന്റെ ബാറുകളിൽ ക്ലിക്ക് ചെയ്ത് അത് "
 "ആവർത്തിക്കൂ. വീണ്ടും കേൾക്കാൻ വായുടെ ചിഹ്നമുള്ള ബട്ടണിൽ ക്ലിക്ക് ചെയ്താൽ മതി."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "അക്കങ്ങൾ‌: 1 മുതൽ 6 വരെയുള്ള കുത്തുകൾ തിരഞ്ഞെടുക്കുക/തിരഞ്ഞെടുത്തത് മാറ്റുക"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18720,12 +18777,12 @@ msgstr ""
 "ഈ പ്രവർത്തനത്തിന് ശബ്ദം ആവശ്യമുണ്ട്, അതുകൊണ്ട് പ്രധാന കോൺഫിഗറേഷനിൽ ഓഡിയൊ ശബ്ദങ്ങളോ എഫക്റ്റുകളോ "
 "അസാധുവാക്കിയെന്നിരുന്നാലും ഇവിടെ ചില ശബ്ദങ്ങൾ പ്ലേ ചെയ്യും."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "നിർത്തുക"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "തുടരുക"

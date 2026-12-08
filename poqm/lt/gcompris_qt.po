@@ -221,6 +221,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -257,6 +261,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5174,7 +5179,7 @@ msgstr "Tarpas: pasirinkti elementą"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Tab: pakartoja klausimą"
@@ -5668,7 +5673,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Surask rausvą antį"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5678,12 +5683,12 @@ msgstr ""
 "nustatymai „Leisti pamokėles su garsu“ ar „Leisti audio efektus“ bus "
 "išjungti."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Baigti"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Tęsti"
@@ -7839,7 +7844,51 @@ msgstr ""
 "Trečioje dalyje parodomas gyvūno aprašymas. Paspausk ant gyvūno, kurio "
 "aprašymas jį atitinka."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Rodyklės: perkelia pasirinktą elementą"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "Tarpas: papildyti ornamentą pasirinktu elementu"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Tab: pasinaudok pagalba (kai matai pagalbos mygtuką)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Enter: patvirtink savo atsakymą, kai pasirodo OK mygtukas"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7849,12 +7898,12 @@ msgstr ""
 "nustatymai „Leisti pamokėles su garsu“ ar „Leisti audio efektus“ bus "
 "išjungti."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Baigti"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Tęsti"
@@ -7881,29 +7930,10 @@ msgstr "Šis gyvūnas yra vienakanopis."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Viščiukas"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"Višta kudakuoja. Naminės vištos turi sparnus, bet negali toli skristi. Jos "
-"turi skiauterę."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "Šis gyvūnas turi skiauterę."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "Karvė"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7914,10 +7944,29 @@ msgstr ""
 "pojūtis – turi apie 20 000 skonio receptorių. Jos gali užuosti kvapus 8 km "
 "atstumu."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Šis gyvūnas turi apie 20 000 skonio receptorių."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "Pelėda"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"Pelėda ūksi. Pelėdos yra naktiniai paukščiai, turi puikų regėjimą naktį ir "
+"klausą."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Šis gyvūnas yra naktinis paukštis."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7959,68 +8008,10 @@ msgstr "Šis gyvūnas voliojasi purve, kad kontroliuotų kūno temperatūrą."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "Antis"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:82
-msgctxt "board1|"
-msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
-msgstr ""
-"Antis kvaksi. Antys yra vandens paukščiai. Jos turi vandeniui atsparias "
-"plunksnas ir kojas su plėvele tarp pirštų, todėl jos greitai plaukioja."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:85
-msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr ""
-"Šis gyvūnas turi kojas su plėvele tarp pirštų, todėl jis greitai plaukioja."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "Pelėda"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"Pelėda ūksi. Pelėdos yra naktiniai paukščiai, turi puikų regėjimą naktį ir "
-"klausą."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Šis gyvūnas yra naktinis paukštis."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "Šuo"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"Šuo loja. Šunys yra bene seniausiai prijaukinti gyvūnai. Jie yra vilkų "
-"palikuonys."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Šis gyvūnas yra vilkų palikuonis."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:117
-msgctxt "board1|"
 msgid "Sheep"
 msgstr "Avis"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:118
+#: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
 "The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
@@ -8029,10 +8020,68 @@ msgstr ""
 "Avis bliauna. Dauguma avių veislių turi gauruotą vilną. Vilna kerpama "
 "tekstilės gaminiams gaminti."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:121
+#: activities/explore_farm_animals/resource/board/board1.qml:85
 msgctxt "board1|"
 msgid "This animal produces wool."
 msgstr "Šis gyvūnas augina vilną."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "Šuo"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"Šuo loja. Šunys yra bene seniausiai prijaukinti gyvūnai. Jie yra vilkų "
+"palikuonys."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Šis gyvūnas yra vilkų palikuonis."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "Antis"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+"Antis kvaksi. Antys yra vandens paukščiai. Jos turi vandeniui atsparias "
+"plunksnas ir kojas su plėvele tarp pirštų, todėl jos greitai plaukioja."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr ""
+"Šis gyvūnas turi kojas su plėvele tarp pirštų, todėl jis greitai plaukioja."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:117
+msgctxt "board1|"
+msgid "Chicken"
+msgstr "Viščiukas"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:118
+msgctxt "board1|"
+msgid ""
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
+msgstr ""
+"Višta kudakuoja. Naminės vištos turi sparnus, bet negali toli skristi. Jos "
+"turi skiauterę."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:121
+msgctxt "board1|"
+msgid "This animal has a comb on its head."
+msgstr "Šis gyvūnas turi skiauterę."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -8087,7 +8136,7 @@ msgstr ""
 "Paspausk ant taškų žemėlapyje, kad sužinotum daugiau apie paminklus ir po to "
 "surask paminklo vietą žemėlapyje."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "Nuotraukos iš Vikipedijos."
@@ -8095,29 +8144,10 @@ msgstr "Nuotraukos iš Vikipedijos."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "Čičen Ica"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"Čičen Ica, kuri reiškia „Prie Icos šulinio žiočių“ yra majų miestas Jukatano "
-"pusiasalyje, Meksikoje, tarp Valadolido ir Meridos. Jis buvo įkurtas dar iki "
-"Kristupo Kolumbo laikų ir greičiausiai kurį laiką buvo laikomas Jukatano "
-"religiniu centru."
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "Koliziejus"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -8134,30 +8164,13 @@ msgstr ""
 "Koliziejus buvo pirmasis ilgalaikis, Romoje pastatytas amfiteatras ir tuo "
 "pačiu įspūdingiausia arena, kurią kada nors regėjo klasikinis pasaulis."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "Kristus Atpirkėjas"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"Atpirkėjas Kristus yra moderniosios architektūros Jėzaus Kristaus statula "
-"Rio de Žaneire, Brazilijoje. Kaip viso pasaulio krikščionybės simbolis, "
-"statula yra patapusi Rio de Žaneiro bei visos Brazilijos kultūrine ikona."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "Didžioji kinų siena"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -8170,13 +8183,75 @@ msgstr ""
 "pievas, kalnus ir plokštumas maždaug 13170 mylių (21196 kilometrus) nuo "
 "rytinės iki vakarinės Kinijos."
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "Petra"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"Petra yra istorinis ir archeologinis miestas pietinėje Jordanijos Ma'ano "
+"gubernijoje, garsus savo uolėta architektūra bei vandens rezervuarais. "
+"Įkurtas greičiausiai dar 312 pr. Kr. kaip arabų nabatėjų sostinė, jis yra "
+"Jordanijos simbolis bei labiausiai turistų lankoma Jordano vieta."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "Tadž Mahalas, Indija"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"Tadž Mahalas yra balto marmuro mauzoliejus, esantis pietiniame Jamunos upės "
+"krante, Agros mieste, Indijoje. 1632 metais jo statybą pradėjo mogolų "
+"imperatorius Šahdžahanas, kuris įsakė pastatyti mauzoliejų savo mylimiausiai "
+"iš trijų žmonų, Mumtaz Mahal."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "Tadž Mahalas"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "Čičen Ica"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"Čičen Ica, kuri reiškia „Prie Icos šulinio žiočių“ yra majų miestas Jukatano "
+"pusiasalyje, Meksikoje, tarp Valadolido ir Meridos. Jis buvo įkurtas dar iki "
+"Kristupo Kolumbo laikų ir greičiausiai kurį laiką buvo laikomas Jukatano "
+"religiniu centru."
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "Maču Pikču"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8194,48 +8269,22 @@ msgstr ""
 "šlaituose. Gamtinis kraštovaizdis rytinių Andų šlaituose jungia aukštutinį "
 "Amazonės baseiną kartu su turtinga floros ir faunos įvairove."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "Petra"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"Petra yra istorinis ir archeologinis miestas pietinėje Jordanijos Ma'ano "
-"gubernijoje, garsus savo uolėta architektūra bei vandens rezervuarais. "
-"Įkurtas greičiausiai dar 312 pr. Kr. kaip arabų nabatėjų sostinė, jis yra "
-"Jordanijos simbolis bei labiausiai turistų lankoma Jordano vieta."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "Tadž Mahalas, Indija"
+msgid "Christ the Redeemer"
+msgstr "Kristus Atpirkėjas"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"Tadž Mahalas yra balto marmuro mauzoliejus, esantis pietiniame Jamunos upės "
-"krante, Agros mieste, Indijoje. 1632 metais jo statybą pradėjo mogolų "
-"imperatorius Šahdžahanas, kuris įsakė pastatyti mauzoliejų savo mylimiausiai "
-"iš trijų žmonų, Mumtaz Mahal."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "Tadž Mahalas"
+"Atpirkėjas Kristus yra moderniosios architektūros Jėzaus Kristaus statula "
+"Rio de Žaneire, Brazilijoje. Kaip viso pasaulio krikščionybės simbolis, "
+"statula yra patapusi Rio de Žaneiro bei visos Brazilijos kultūrine ikona."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8269,10 +8318,51 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Kutbo minaretas"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"74 metrų Kutbo minaras yra aukščiausias mūrinis minaretas pasaulyje, antras "
+"pagal dydį minaretas Indijoje, po Fateh Burj minareto Mohali mieste. "
+"Minaretas, kartu su jį supančiais senovės bei viduramžių paminklais, sudaro "
+"Kutbo kompleksą, kuris yra įtrauktas į UNESCO Pasaulio paveldo objektų "
+"sąrašą. Mehraulio rajone Delyje esantis bokštas pastatytas iš raudono "
+"smiltainio ir marmuro."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Rang Gharas"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"Rang Gharas yra dviejų aukštų pastatas, kadaise tarnavęs kaip karališkasis "
+"sporto paviljonas, kuriame Ahomo dinastijos karaliai bei didikai rinkdavosi "
+"stebėti bulių kovų bei kitų sporto šakų Rupahi Patar vietovėje, o ypatingai "
+"Rongali Bihu festivalio metu Ahomo karalių Rangpūro sostinėje ."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Hawa Mahalas"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8287,36 +8377,13 @@ msgstr ""
 "ir rausvų smiltainių rūmų komplekso statiniai išsidėstę Miesto Rūmų "
 "pakraštyje ir jungiasi su moterų gyvenamosiomis patalpomis."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "Indijos vartai"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"Indijos vartai yra vieni unikaliausių Indijos vietovės objektų Mumbajaus "
-"mieste. Milžiniškas statinys buvo pastatytas 1924 metais. Apolo pylimo "
-"smaigalyje vartai atsiveria į Mumbajaus uostą, kuris ribojasi su Arabijos "
-"jūra Kolabos regione. Indijos vartai – tai paminklas, kuris garsėja "
-"svarbiausiais Indijos uostais ir yra pagrindinė turistų traukos vieta "
-"atvykstantiems į Indiją pirmą kartą."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Didžioji Sančio stupa"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8332,13 +8399,32 @@ msgstr ""
 "simbolizuojanti aukštą rangą, kuriuo buvo ketinama pagerbti ir suteikti "
 "prieglobstį relikvijoms."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Viktorijos memorialas"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Viktorijos memorialas buvo pastatytas Britų imperijos valdymo aukso amžiui "
+"Indijoje paminėti. Jis yra Kalkutos miesto architektūros viršūnė, jungianti "
+"geriausius britų ir mogolų architektūros bruožus. Viktorijos memorialo menė "
+"buvo pastatyta iš balto Makranos marmuro."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Adžantos olos"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8357,13 +8443,13 @@ msgstr ""
 "emociją per judesį, pozą ir formą. Nuo 1983 metų olos yra įtrauktos į UNESCO "
 "Pasaulio paveldo objektų sąrašą."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Konarko saulės šventykla"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8375,32 +8461,36 @@ msgstr ""
 "šventykla garsėja savo dailiais akmeniniais raižiniais, kurie puošia visą "
 "statinį."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Mysore rūmai"
+msgid "Gateway of India"
+msgstr "Indijos vartai"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"Maisūro Rūmai arba Maisūro Maharadžios rūmai yra vieni didžiausių ir "
-"įspūdingiausių paminklų Indijoje. Taip pat vadinami Amba Vilas vardu, rūmai "
-"dunkso Maisūro miesto šerdyje. Pradžioje rūmus pastatė Vadijos dinastijos "
-"karaliai 14 amžiuje."
+"Indijos vartai yra vieni unikaliausių Indijos vietovės objektų Mumbajaus "
+"mieste. Milžiniškas statinys buvo pastatytas 1924 metais. Apolo pylimo "
+"smaigalyje vartai atsiveria į Mumbajaus uostą, kuris ribojasi su Arabijos "
+"jūra Kolabos regione. Indijos vartai – tai paminklas, kuris garsėja "
+"svarbiausiais Indijos uostais ir yra pagrindinė turistų traukos vieta "
+"atvykstantiems į Indiją pirmą kartą."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Čarminaras"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8414,65 +8504,24 @@ msgstr ""
 "Čarminarui, Hyderabado miestas siejamas išimtinai su šiuo paminklu. "
 "Čarminaras yra masyvus ir įspūdingas statinys, turintis keturis minaretus."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Viktorijos memorialas"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Viktorijos memorialas buvo pastatytas Britų imperijos valdymo aukso amžiui "
-"Indijoje paminėti. Jis yra Kalkutos miesto architektūros viršūnė, jungianti "
-"geriausius britų ir mogolų architektūros bruožus. Viktorijos memorialo menė "
-"buvo pastatyta iš balto Makranos marmuro."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Rang Gharas"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"Rang Gharas yra dviejų aukštų pastatas, kadaise tarnavęs kaip karališkasis "
-"sporto paviljonas, kuriame Ahomo dinastijos karaliai bei didikai rinkdavosi "
-"stebėti bulių kovų bei kitų sporto šakų Rupahi Patar vietovėje, o ypatingai "
-"Rongali Bihu festivalio metu Ahomo karalių Rangpūro sostinėje ."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Kutbo minaretas"
+msgid "Mysore Palace"
+msgstr "Mysore rūmai"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"74 metrų Kutbo minaras yra aukščiausias mūrinis minaretas pasaulyje, antras "
-"pagal dydį minaretas Indijoje, po Fateh Burj minareto Mohali mieste. "
-"Minaretas, kartu su jį supančiais senovės bei viduramžių paminklais, sudaro "
-"Kutbo kompleksą, kuris yra įtrauktas į UNESCO Pasaulio paveldo objektų "
-"sąrašą. Mehraulio rajone Delyje esantis bokštas pastatytas iš raudono "
-"smiltainio ir marmuro."
+"Maisūro Rūmai arba Maisūro Maharadžios rūmai yra vieni didžiausių ir "
+"įspūdingiausių paminklų Indijoje. Taip pat vadinami Amba Vilas vardu, rūmai "
+"dunkso Maisūro miesto šerdyje. Pradžioje rūmus pastatė Vadijos dinastijos "
+"karaliai 14 amžiuje."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8487,55 +8536,10 @@ msgstr "Spustelk ant vietos, kurioje stovi nurodytas paminklas."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Sen Mišelio kalnas"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"Sen Mišelio kalnas yra uolėta potvynių ir atoslūgių skalaujama sala "
-"Normandijoje, prie Couesnon upės žiočių, netoli Avaranšo miesto. "
-"Aukščiausias salos taškas yra vienuolyno varpinės bokšto smaigalys, iškilęs "
-"170 metrų virš jūros lygio. Šiuo metu saloje gyvena mažiau nei 50 žmonių. "
-"Išskirtinis Sen Mišelio kalno bruožas yra tas, jog sala yra iš visų pusių "
-"apsupta vandens ir ją galima pasiekti tik pakankamai nuslūgus vandeniui."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "Karkasono miestas"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"Pritraukdamas daugiau nei 4 milijonus lankytojų kasmet, Karkasonas patenka "
-"tarp prestižiškiausių turistų lankomų vietų Prancūzijoje, kartu su Sen "
-"Mišelio kalnu bei Paryžiaus Dievo Motinos katedra. Nuo 1997 m. įtrauktas į "
-"UNESCO Pasaulio paveldo objektų sąrašą, Karkasono tvirtovė yra jaudinantis "
-"viduramžių architektūros vaizdas uolingo kalno atšakoje, virš Odo upės, "
-"naujojo miesto pietryčiuose."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "Reimso katedra"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8552,52 +8556,53 @@ msgstr ""
 "1991m. Champagne regione esanti turistų Meka sulaukia 1.500.000 lankytojų "
 "kasmet."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Sen Mišelio kalnas"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"Sen Mišelio kalnas yra uolėta potvynių ir atoslūgių skalaujama sala "
+"Normandijoje, prie Couesnon upės žiočių, netoli Avaranšo miesto. "
+"Aukščiausias salos taškas yra vienuolyno varpinės bokšto smaigalys, iškilęs "
+"170 metrų virš jūros lygio. Šiuo metu saloje gyvena mažiau nei 50 žmonių. "
+"Išskirtinis Sen Mišelio kalno bruožas yra tas, jog sala yra iš visų pusių "
+"apsupta vandens ir ją galima pasiekti tik pakankamai nuslūgus vandeniui."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "Eifelio bokštas"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"Pasaulinio garso metalinis bokštas buvo pastatytas tarptautinei Paryžiaus "
+"parodai 1889 metais, prancūzų revoliucijos šimtmečio sukakčiai paminėti. Tuo "
+"metu jis buvo aukščiausias pasaulio paminklas."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Gardo tiltas"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"Gardo tiltas buvo pastatytas prieš pat krikščionybės eros pradžią tam, kad "
-"Nimo akvedukas (apytiksliai 50 km ilgio) kirstų Gardono upę. Romėnų "
-"architektai bei hidraulikos inžinieriai, kurie sukonstravo šį beveik 50 "
-"metrų aukščio tiltą, kurį sudaro trys skirtingos pakopos, (kurių "
-"aukščiausioji siekia 275 metrus), sukūrė tikrą techninį bei meninį šedevrą."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Arlio amfiteatras"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Romėnų amfiteatras pastatytas pirmame amžiuje pr. Kr ir iš pradžių buvo "
-"gladiatorių kovų bei kovinių vežimų lenktynių vieta Antikos laikais. Daug "
-"kartų perkonstruotas, jis galiausiai atnaujintas 19 amžiuje."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Šamboro pilis"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8612,13 +8617,35 @@ msgstr ""
 "architektūrinis šedevras yra be abejonės daugiau nei vien pilis: tai "
 "karaliaus svajonė, virtusi realybe."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Šenonso pilis"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"Šenonso pilis patenka tarp daugybės Luaro slėnio pilių, garsėjančių savo "
+"nepaprasta architektūra bei istorine reikšme, bei pritraukia tūkstančius "
+"turistų iš viso pasaulio. Kai kurie istorikai Šenonso pilį kartais vadina "
+"Moterų pilimi, nes amžiams bėgant įvairios įžymios moterys reikšmingai "
+"įtakojo šios prancūziškos pilies statymą bei tobulinimą."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Rokamadūro komuna"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8633,6 +8660,27 @@ msgstr ""
 "Rakamadūras akivaizdžiai paneigia gravitacijos dėsnį. Svaiginančią Tikėjimo "
 "Citadelę geriausiai apibūdina senas vietinis posakis: „Namai ant upės, "
 "bažnyčios ant namų, uolos ant bažnyčių, pilis ant uolos“."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Gardo tiltas"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"Gardo tiltas buvo pastatytas prieš pat krikščionybės eros pradžią tam, kad "
+"Nimo akvedukas (apytiksliai 50 km ilgio) kirstų Gardono upę. Romėnų "
+"architektai bei hidraulikos inžinieriai, kurie sukonstravo šį beveik 50 "
+"metrų aukščio tiltą, kurį sudaro trys skirtingos pakopos, (kurių "
+"aukščiausioji siekia 275 metrus), sukūrė tikrą techninį bei meninį šedevrą."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8655,41 +8703,42 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Šenonso pilis"
+msgid "Arles Amphitheatre"
+msgstr "Arlio amfiteatras"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"Šenonso pilis patenka tarp daugybės Luaro slėnio pilių, garsėjančių savo "
-"nepaprasta architektūra bei istorine reikšme, bei pritraukia tūkstančius "
-"turistų iš viso pasaulio. Kai kurie istorikai Šenonso pilį kartais vadina "
-"Moterų pilimi, nes amžiams bėgant įvairios įžymios moterys reikšmingai "
-"įtakojo šios prancūziškos pilies statymą bei tobulinimą."
+"Romėnų amfiteatras pastatytas pirmame amžiuje pr. Kr ir iš pradžių buvo "
+"gladiatorių kovų bei kovinių vežimų lenktynių vieta Antikos laikais. Daug "
+"kartų perkonstruotas, jis galiausiai atnaujintas 19 amžiuje."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "Eifelio bokštas"
+msgid "Cité de Carcassonne"
+msgstr "Karkasono miestas"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"Pasaulinio garso metalinis bokštas buvo pastatytas tarptautinei Paryžiaus "
-"parodai 1889 metais, prancūzų revoliucijos šimtmečio sukakčiai paminėti. Tuo "
-"metu jis buvo aukščiausias pasaulio paminklas."
+"Pritraukdamas daugiau nei 4 milijonus lankytojų kasmet, Karkasonas patenka "
+"tarp prestižiškiausių turistų lankomų vietų Prancūzijoje, kartu su Sen "
+"Mišelio kalnu bei Paryžiaus Dievo Motinos katedra. Nuo 1997 m. įtrauktas į "
+"UNESCO Pasaulio paveldo objektų sąrašą, Karkasono tvirtovė yra jaudinantis "
+"viduramžių architektūros vaizdas uolingo kalno atšakoje, virš Odo upės, "
+"naujojo miesto pietryčiuose."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8704,45 +8753,38 @@ msgstr "Spustelk ant vietos, kurioje stovi nurodytas paminklas."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Noišvanšteino pilis"
+msgid "Schwerin Palace"
+msgstr "Švėrino rūmai"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"Didžiausia pasakiška pilis, Noišvanšteino pilis, yra įsikūrusi ant "
-"atšiaurios kalvos, netoli Fiuseno miesto pietvakarių Bavarijoje. Ji įkvėpė "
-"Miegančiosios gražuolės pilių statybą Disneylando parkuose. Pilies statybą "
-"pradėjo Bavarijos karalius Liudvikas II, kuris buvo paskelbtas psichiškai "
-"neįgaliu, kuomet pilis buvo beveik baigta 1886 metais ir rastas negyvas po "
-"keleto dienų. Noišvanšteinas yra labiausiai fotografuojamas pastatas ir "
-"vienas populiariausių turistų traukos centrų Vokietijoje."
+"Ši romantiška pasakiška tvirtovė, su daugybe bokštų, kupolų bei priestatų "
+"atsispindi Šverino ežero vandenyse. Tvirtovė baigta statyti 1857 metais ir "
+"simbolizavo galingą įkūrėjo Frydricho Franco II-jo dinastiją."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Triero imperatoriškosios pirtys"
+msgid "Berlin Cathedral"
+msgstr "Berlyno katedra"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"Triero imperatoriškosios pirtys – tai platus romėniškų pirčių kompleksas "
-"Triero mieste, Vokietijoje. Jos laikomos romėnų paminklų dalimi, kartu su "
-"Šv. Petro Katedra ir Mūsų Motinos bažnyčia, Triero UNESCO Pasaulio paveldo "
-"objektų sąraše."
+"Berlyno katedra yra didžiausia miesto bažnyčia bei svarbiausias Vokietijos "
+"protestantų bažnyčios centras. Peržengianti parapijos bei paties Berlyno "
+"ribas, katedra pritraukia tūkstančius vietinių bei užsienio lankytojų "
+"kiekvienais metais."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8769,46 +8811,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "Berlyno katedra"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"Berlyno katedra yra didžiausia miesto bažnyčia bei svarbiausias Vokietijos "
-"protestantų bažnyčios centras. Peržengianti parapijos bei paties Berlyno "
-"ribas, katedra pritraukia tūkstančius vietinių bei užsienio lankytojų "
-"kiekvienais metais."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Švėrino rūmai"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Ši romantiška pasakiška tvirtovė, su daugybe bokštų, kupolų bei priestatų "
-"atsispindi Šverino ežero vandenyse. Tvirtovė baigta statyti 1857 metais ir "
-"simbolizavo galingą įkūrėjo Frydricho Franco II-jo dinastiją."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "Aula Palatina, Konstantino bazilika"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8821,13 +8827,13 @@ msgstr ""
 "užkariautojai pastatė gyvenvietę. 12 amžiuje apsidė buvo paversta bokštu, "
 "kuriame apgyvendintas Triero arkivyskupas."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "Vormso Šv. Petro katedra"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8839,6 +8845,49 @@ msgstr ""
 "romaniškoji katedra vokiškame Wormso mieste. Wormso katedra, smiltainio "
 "pastatas su išskirtiniais kūgio formos bokštais, buvo statoma įvairiais "
 "tarpsniais dvyliktame amžiuje ir galutinai užbaigta 1181 m."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Triero imperatoriškosios pirtys"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"Triero imperatoriškosios pirtys – tai platus romėniškų pirčių kompleksas "
+"Triero mieste, Vokietijoje. Jos laikomos romėnų paminklų dalimi, kartu su "
+"Šv. Petro Katedra ir Mūsų Motinos bažnyčia, Triero UNESCO Pasaulio paveldo "
+"objektų sąraše."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Noišvanšteino pilis"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"Didžiausia pasakiška pilis, Noišvanšteino pilis, yra įsikūrusi ant "
+"atšiaurios kalvos, netoli Fiuseno miesto pietvakarių Bavarijoje. Ji įkvėpė "
+"Miegančiosios gražuolės pilių statybą Disneylando parkuose. Pilies statybą "
+"pradėjo Bavarijos karalius Liudvikas II, kuris buvo paskelbtas psichiškai "
+"neįgaliu, kuomet pilis buvo beveik baigta 1886 metais ir rastas negyvas po "
+"keleto dienų. Noišvanšteinas yra labiausiai fotografuojamas pastatas ir "
+"vienas populiariausių turistų traukos centrų Vokietijoje."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8853,77 +8902,28 @@ msgstr "Spustelk ant vietos, kurioje stovi nurodytas paminklas."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Cabrillo nacionalinis paminklas"
+msgid "Statue of Liberty"
+msgstr "Laisvės statula"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"Įsikūręs Point Lomos pusiasalyje, San Diego mieste, Kalifornijoje, Cabriljo "
-"nacionalinis paminklas žymi pirmąjį europietį, Huan Rodrigą Cabriljo, "
-"išlipusį Jungtinių Valstijų vakarinėje pakrantėje. Portugalas pagal kilmę, "
-"Cabriljo nešė Ispanijos vėliavą, siekdamas užkariauti Naująjį Pasaulį. Jis "
-"atvyko į San Diego įlanką 1542 metų rugsėjį, praėjus trims mėnesiams nuo "
-"tada, kai paliko Barr de Navidad miestą vakarinėje Meksikos pakrantėje."
+"Galbūt žinomiausias Jungtinių valstijų paminklas ir simbolis yra Laisvės "
+"statula Niujorko miesto saloje. Statulą padovanojo Prancūzijos žmonės ir ji "
+"buvo atidengta 1886 metų spalį."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "De Chelly kanjono nacionalinis paminklas"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"Stoiški raudonieji Šelio kanjono griuvėsiai šiaurės rytų Arizonoje yra "
-"Nacionalinio parko serviso bei Navajo (Navaho) genties dalis, tapę "
-"nacionaliniu paminklu 1931 metais. Keletas svarbių ankstyvųjų čionykščių "
-"Amerikos vietovių yra saugiai aptvertos 84000 akrų parko teritorijoje, o "
-"Šelio kanjonas byloja apie daugybę pietvakarinių geologinių darinių, "
-"įskaitant Voro Uolą, 800 pėdų aukščio smiltainio smaigalį, grėsmingai "
-"iškilusį virš kanjono papėdės."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "San Marcos pilis"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"Apimantis daugiau nei 20 akrų Šv. Augustino mieste, Floridoje, Castillo de "
-"San Marcos, gynybinis miesto fortas buvo baigtas statyti 1695 metas, kuomet "
-"Florida vis dar priklausė ispanams. Pastatytas iš reto kokinos kalkakmenio, "
-"žvaigždės formos Castillo fortas yra seniausias mūrinis fortas šalyje."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Klintono pilis"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8938,34 +8938,36 @@ msgstr ""
 "cacl) buvo pastatyta kaip tvirtovė, apsauganti Niujorko miestą nuo britų "
 "antplūdžio per 1812 metų karą, o 1946 metais tapo nacionaliniu paminklu."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "Džordžo Vašingtono Gimtinė"
+msgid "Mount Rushmore"
+msgstr "Rušmoro kalnas"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"Džordžo Vašingtono gimtinės Nacionalinis paminklas yra Westmoreland "
-"grafystėje, Virdžinijos valstijoje, Jungtinėse Valstijose. Iš pradžių čia "
-"apsigyveno Džonas Vašingtonas, Džordžo Vašingtono prosenelis, o paskui gimė "
-"ir pats Džordžas Vašingtonas 1732 metais vasario mėn. 22d. Čia jis gyveno "
-"iki kol jam sukako treji, paskui vėl sugrįžo į gimtinę būdamas paauglys."
+"Rašmoro kalno nacionalinis paminklas yra demokratijos šventovė, paminklas ir "
+"atminimas, skirtas Džordžui Vašingtonui, šios šalies gimimui, vystymuisi bei "
+"idealams. Rašmoro kalnas simbolizuoja šios tautos didybę per jos vedlių "
+"didybę. Ši epinė Rašmoro kalno skulptūra vaizduoja keturis iškilius Amerikos "
+"prezidentų veidus, kurie simbolizuoja turtingą šios tautos istoriją, tvirtą "
+"ryžtą ir ilgalaikius pasiekimus."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Linkolno memorialas"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8984,36 +8986,13 @@ msgstr ""
 "ertmės su jose iškalta Linkolno antrosios inauguracijos kalba. Greta "
 "iškalta, be abejonės, ir jo garsiausia Getisburgo kalba."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Rušmoro kalnas"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"Rašmoro kalno nacionalinis paminklas yra demokratijos šventovė, paminklas ir "
-"atminimas, skirtas Džordžui Vašingtonui, šios šalies gimimui, vystymuisi bei "
-"idealams. Rašmoro kalnas simbolizuoja šios tautos didybę per jos vedlių "
-"didybę. Ši epinė Rašmoro kalno skulptūra vaizduoja keturis iškilius Amerikos "
-"prezidentų veidus, kurie simbolizuoja turtingą šios tautos istoriją, tvirtą "
-"ryžtą ir ilgalaikius pasiekimus."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Navajo"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -9039,31 +9018,82 @@ msgstr ""
 "Įrašų namo (Inscription House) miestelis, esantis atokiau vakaruose, šiuo "
 "metu turistams yra neprieinamas."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "Laisvės statula"
+msgid "George Washington Birthplace"
+msgstr "Džordžo Vašingtono Gimtinė"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"Galbūt žinomiausias Jungtinių valstijų paminklas ir simbolis yra Laisvės "
-"statula Niujorko miesto saloje. Statulą padovanojo Prancūzijos žmonės ir ji "
-"buvo atidengta 1886 metų spalį."
+"Džordžo Vašingtono gimtinės Nacionalinis paminklas yra Westmoreland "
+"grafystėje, Virdžinijos valstijoje, Jungtinėse Valstijose. Iš pradžių čia "
+"apsigyveno Džonas Vašingtonas, Džordžo Vašingtono prosenelis, o paskui gimė "
+"ir pats Džordžas Vašingtonas 1732 metais vasario mėn. 22d. Čia jis gyveno "
+"iki kol jam sukako treji, paskui vėl sugrįžo į gimtinę būdamas paauglys."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "De Chelly kanjono nacionalinis paminklas"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"Stoiški raudonieji Šelio kanjono griuvėsiai šiaurės rytų Arizonoje yra "
+"Nacionalinio parko serviso bei Navajo (Navaho) genties dalis, tapę "
+"nacionaliniu paminklu 1931 metais. Keletas svarbių ankstyvųjų čionykščių "
+"Amerikos vietovių yra saugiai aptvertos 84000 akrų parko teritorijoje, o "
+"Šelio kanjonas byloja apie daugybę pietvakarinių geologinių darinių, "
+"įskaitant Voro Uolą, 800 pėdų aukščio smiltainio smaigalį, grėsmingai "
+"iškilusį virš kanjono papėdės."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Cabrillo nacionalinis paminklas"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"Įsikūręs Point Lomos pusiasalyje, San Diego mieste, Kalifornijoje, Cabriljo "
+"nacionalinis paminklas žymi pirmąjį europietį, Huan Rodrigą Cabriljo, "
+"išlipusį Jungtinių Valstijų vakarinėje pakrantėje. Portugalas pagal kilmę, "
+"Cabriljo nešė Ispanijos vėliavą, siekdamas užkariauti Naująjį Pasaulį. Jis "
+"atvyko į San Diego įlanką 1542 metų rugsėjį, praėjus trims mėnesiams nuo "
+"tada, kai paliko Barr de Navidad miestą vakarinėje Meksikos pakrantėje."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Samterio fortas"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9077,6 +9107,25 @@ msgstr ""
 "nuaidėjo pirmieji civilinio karo šūviai. Samterio forto viduje keletas "
 "eksponatų byloja apie Jungtinių valstijų istoriją, ypač padalijimus tarp "
 "Šiaurės ir Pietų, kurie galiausiai privedė prie karo."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "San Marcos pilis"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"Apimantis daugiau nei 20 akrų Šv. Augustino mieste, Floridoje, Castillo de "
+"San Marcos, gynybinis miesto fortas buvo baigtas statyti 1695 metas, kuomet "
+"Florida vis dar priklausė ispanams. Pastatytas iš reto kokinos kalkakmenio, "
+"žvaigždės formos Castillo fortas yra seniausias mūrinis fortas šalyje."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9145,10 +9194,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "Raudonoji piramidė"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"Raudonoji piramidė buvo viena dailiausių ir sėkmingiausių faraono Sneferu "
+"bandymų statant pirmą pasaulinę lygiašonę piramidę Antikos Egipto periode. "
+"Piramidės aukštis yra 104 metrai ir ji yra 4 -toji didžiausia Egipto "
+"piramidė. Piramidė pastatyta iš raudojo kalkakmenio luitų ir todėl pavadinta "
+"tokiu vardu. Vietiniai egiptiečiai pavadino ją el-heram el-watwaat, "
+"Šikšnosparnių piramide."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "Meidumo piramidė"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9167,29 +9239,6 @@ msgstr ""
 "pirmtakas, vardu Huni. Kažkuriame statybų etape piramidės laiptai buvo "
 "suformuoti iš smiltainio, tai buvo pirmas antikos egiptiečių bandymas "
 "pastatyti tikslią piramidę."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "Raudonoji piramidė"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"Raudonoji piramidė buvo viena dailiausių ir sėkmingiausių faraono Sneferu "
-"bandymų statant pirmą pasaulinę lygiašonę piramidę Antikos Egipto periode. "
-"Piramidės aukštis yra 104 metrai ir ji yra 4 -toji didžiausia Egipto "
-"piramidė. Piramidė pastatyta iš raudojo kalkakmenio luitų ir todėl pavadinta "
-"tokiu vardu. Vietiniai egiptiečiai pavadino ją el-heram el-watwaat, "
-"Šikšnosparnių piramide."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9233,10 +9282,34 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "Terakotos armija"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"Terakotinė armija – tai tūkstančių natūralaus dydžio molinių kareivių, "
+"arklių ir vežimų rinkinys, palaidotas kartu su pirmuoju Kinijos "
+"imperatoriumi Čin Ši Huangu, skirtas lydėti ir saugoti jį pomirtiniame "
+"gyvenime. 1974 m. netoli Siano atrastos figūrėlės datuojamos maždaug 210 m. "
+"pr. Kr. ir yra garsėjančios neįtikėtinu išsamumu – kiekvienas karys yra "
+"unikaliai sukurtas taip, kad atspindėtų įvairius senovės Kinijos armijos "
+"rangus ir vaidmenis."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "Didysis Lešano Buda"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9260,13 +9333,13 @@ msgstr ""
 "iškalimo, Didysis Lešano Buda laikomas dvasinių ir meninių pasiekimų "
 "simboliu."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Potala rūmai"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9287,30 +9360,6 @@ msgstr ""
 "šventos relikvijos. Jie padalinti į Baltuosius rūmus, kuriuose yra "
 "administracinės zonos, ir Raudonuosius rūmus, skirtus religinėms studijoms "
 "ir maldai. Potalos rūmai yra Tibeto dvasinis ir istorinis palikimas."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "Terakotos armija"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"Terakotinė armija – tai tūkstančių natūralaus dydžio molinių kareivių, "
-"arklių ir vežimų rinkinys, palaidotas kartu su pirmuoju Kinijos "
-"imperatoriumi Čin Ši Huangu, skirtas lydėti ir saugoti jį pomirtiniame "
-"gyvenime. 1974 m. netoli Siano atrastos figūrėlės datuojamos maždaug 210 m. "
-"pr. Kr. ir yra garsėjančios neįtikėtinu išsamumu – kiekvienas karys yra "
-"unikaliai sukurtas taip, kad atspindėtų įvairius senovės Kinijos armijos "
-"rangus ir vaidmenis."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -9384,10 +9433,129 @@ msgstr "Spustelk ant vietos, kurioje stovi nurodytas paminklas."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
+msgid "Duomo Di Milano"
+msgstr "Milano katedra"
+
+#: activities/explore_monuments/resource/board/board8.qml:18
+msgctxt "board8|"
+msgid ""
+"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
+"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
+"six centuries, it is one of the largest cathedrals in the world and a symbol "
+"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
+"with countless statues, spires, and gargoyles, reflecting the grandeur of "
+"Gothic architecture. Visitors can explore its stunning interiors, featuring "
+"beautiful stained glass windows and intricate marble details, or ascend to "
+"the rooftop for breathtaking views of the city and the Alps. The Duomo "
+"stands as a testament to Italy's rich history and architectural brilliance."
+msgstr ""
+"Milano katedra yra gotikos šedevras, esantis pačioje Milano širdyje, "
+"Italijoje. Statyta beveik šešis šimtmečius, ji yra viena didžiausių katedrų "
+"pasaulyje ir Milano meno bei kultūros paveldo simbolis. Jos sudėtingą fasadą "
+"puošia daugybė statulų, bokštų ir gargolų, atspindinčių gotikos "
+"architektūros didybę. Lankytojai gali apžiūrėti nuostabų interjerą su "
+"gražiais vitražais ir įmantriomis marmuro detalėmis arba pakilti ant stogo, "
+"nuo kurio atsiveria kvapą gniaužiantys miesto ir Alpių vaizdai. Milano "
+"katedra yra turtingos Italijos istorijos ir architektūrinio spindesio "
+"įrodymas."
+
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "Šv. Morkaus bazilika"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"Šv. Morkaus bazilika, esanti Venecijoje, Italijoje, yra Bizantijos "
+"architektūros šedevras ir vienas garsiausių miesto objektų. Pastatyta 828 "
+"m., Šv. evangelisto Morkaus relikvijoms laikyti, ji buvo atstatyta dabartine "
+"forma XI amžiuje. Žinoma dėl savo prabangaus dizaino, bazilika pasižymi Rytų "
+"ir Vakarų įtakų mišiniu, akivaizdžiai matomu jos penkiuose kupoluose, "
+"sudėtingose ​​mozaikose ir puošniame fasade, papuoštame statulomis ir "
+"raižiniais. Interjeras yra gausiai dekoruotas aukso mozaikomis ir "
+"marmurinėmis grindimis, atspindinčiomis Venecijos respublikos turtus ir "
+"galią. Greta Šv. Morkaus aikštės šv. Morkaus bazilika tebėra Venecijos "
+"istorinio, kultūrinio ir religinio paveldo simbolis."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "Pizos pasviręs bokštas"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"Pizos bokštas, esantis Italijos mieste Pizoje, yra visame pasaulyje žinomas "
+"architektūros stebuklas. Pastatytas kaip miesto katedros varpinė, jis "
+"garsėja pasvirimu, kurį sukėlė nestabilus pamatų gruntas. Bokšto statyba "
+"buvo pradėta 1173 m. ir truko beveik 200 metų, per kuriuos buvo dedamos "
+"pastangos stabilizuoti jo pasvirimą. Maždaug 56 metrų (183 pėdų) aukščio "
+"romaninio stiliaus bokštas yra aštuonių aukštų, įskaitant varpinę, papuoštą "
+"įmantriai raižytomis kolonomis ir arkomis. Pripažintas UNESCO pasaulio "
+"paveldo objektu, Pizos bokštas tebėra atsparumo ir išradingumo simbolis."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "Florencijos katedra"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"Florencijos katedra, oficialiai žinoma kaip Švč. Mergelės Marijos Gėlių "
+"katedra, yra garsus gotikos ir renesanso architektūros šedevras, esantis "
+"Florencijoje, Italijoje. Baigta statyti 1436 m., ji garsėja masyviu raudonų "
+"čerpių kupolu, kurį suprojektavo Filipas Bruneleskis ir kuris tebėra "
+"inžinerijos stebuklas bei miesto simbolis. Sudėtingas marmurinis katedros "
+"fasadas, pridėtas XIX a., papildo gausiai dekoruotą interjerą ir meno "
+"lobius. Kartu su Džoto di Bondonė varpine ir Šv. Jono krikštykla, "
+"Florencijos katedra yra UNESCO pasaulio paveldo objekto dalis, kasmet "
+"pritraukianti milijonus lankytojų dėl savo istorinės, kultūrinės ir "
+"architektūrinės reikšmės."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
 msgid "The Pantheon"
 msgstr "Panteonas"
 
-#: activities/explore_monuments/resource/board/board8.qml:18
+#: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
 "The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
@@ -9413,125 +9581,6 @@ msgstr ""
 "nuostabia inžinerija ir simetrija, kuri šimtmečius įkvepia architektus. "
 "Harmoningos Panteono proporcijos ir istorinė reikšmė daro jį nesenstančiu "
 "klasikinės architektūros šedevru."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
-msgid "Duomo Di Milano"
-msgstr "Milano katedra"
-
-#: activities/explore_monuments/resource/board/board8.qml:29
-msgctxt "board8|"
-msgid ""
-"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
-"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
-"six centuries, it is one of the largest cathedrals in the world and a symbol "
-"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
-"with countless statues, spires, and gargoyles, reflecting the grandeur of "
-"Gothic architecture. Visitors can explore its stunning interiors, featuring "
-"beautiful stained glass windows and intricate marble details, or ascend to "
-"the rooftop for breathtaking views of the city and the Alps. The Duomo "
-"stands as a testament to Italy's rich history and architectural brilliance."
-msgstr ""
-"Milano katedra yra gotikos šedevras, esantis pačioje Milano širdyje, "
-"Italijoje. Statyta beveik šešis šimtmečius, ji yra viena didžiausių katedrų "
-"pasaulyje ir Milano meno bei kultūros paveldo simbolis. Jos sudėtingą fasadą "
-"puošia daugybė statulų, bokštų ir gargolų, atspindinčių gotikos "
-"architektūros didybę. Lankytojai gali apžiūrėti nuostabų interjerą su "
-"gražiais vitražais ir įmantriomis marmuro detalėmis arba pakilti ant stogo, "
-"nuo kurio atsiveria kvapą gniaužiantys miesto ir Alpių vaizdai. Milano "
-"katedra yra turtingos Italijos istorijos ir architektūrinio spindesio "
-"įrodymas."
-
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "Florencijos katedra"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"Florencijos katedra, oficialiai žinoma kaip Švč. Mergelės Marijos Gėlių "
-"katedra, yra garsus gotikos ir renesanso architektūros šedevras, esantis "
-"Florencijoje, Italijoje. Baigta statyti 1436 m., ji garsėja masyviu raudonų "
-"čerpių kupolu, kurį suprojektavo Filipas Bruneleskis ir kuris tebėra "
-"inžinerijos stebuklas bei miesto simbolis. Sudėtingas marmurinis katedros "
-"fasadas, pridėtas XIX a., papildo gausiai dekoruotą interjerą ir meno "
-"lobius. Kartu su Džoto di Bondonė varpine ir Šv. Jono krikštykla, "
-"Florencijos katedra yra UNESCO pasaulio paveldo objekto dalis, kasmet "
-"pritraukianti milijonus lankytojų dėl savo istorinės, kultūrinės ir "
-"architektūrinės reikšmės."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "Pizos pasviręs bokštas"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"Pizos bokštas, esantis Italijos mieste Pizoje, yra visame pasaulyje žinomas "
-"architektūros stebuklas. Pastatytas kaip miesto katedros varpinė, jis "
-"garsėja pasvirimu, kurį sukėlė nestabilus pamatų gruntas. Bokšto statyba "
-"buvo pradėta 1173 m. ir truko beveik 200 metų, per kuriuos buvo dedamos "
-"pastangos stabilizuoti jo pasvirimą. Maždaug 56 metrų (183 pėdų) aukščio "
-"romaninio stiliaus bokštas yra aštuonių aukštų, įskaitant varpinę, papuoštą "
-"įmantriai raižytomis kolonomis ir arkomis. Pripažintas UNESCO pasaulio "
-"paveldo objektu, Pizos bokštas tebėra atsparumo ir išradingumo simbolis."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
-msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "Šv. Morkaus bazilika"
-
-#: activities/explore_monuments/resource/board/board8.qml:62
-msgctxt "board8|"
-msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
-msgstr ""
-"Šv. Morkaus bazilika, esanti Venecijoje, Italijoje, yra Bizantijos "
-"architektūros šedevras ir vienas garsiausių miesto objektų. Pastatyta 828 "
-"m., Šv. evangelisto Morkaus relikvijoms laikyti, ji buvo atstatyta dabartine "
-"forma XI amžiuje. Žinoma dėl savo prabangaus dizaino, bazilika pasižymi Rytų "
-"ir Vakarų įtakų mišiniu, akivaizdžiai matomu jos penkiuose kupoluose, "
-"sudėtingose ​​mozaikose ir puošniame fasade, papuoštame statulomis ir "
-"raižiniais. Interjeras yra gausiai dekoruotas aukso mozaikomis ir "
-"marmurinėmis grindimis, atspindinčiomis Venecijos respublikos turtus ir "
-"galią. Greta Šv. Morkaus aikštės šv. Morkaus bazilika tebėra Venecijos "
-"istorinio, kultūrinio ir religinio paveldo simbolis."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9577,66 +9626,10 @@ msgstr "Spustelk ant vietos, kurioje stovi nurodytas paminklas."
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Himedžio pilis"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"Himedžio pilis yra geriausias išlikęs XVII a. pradžios japonų pilių "
-"architektūros pavyzdys. Pilį sudaro 83 pastatai su itin išvystyta gynybos "
-"sistema ir išradingais apsaugos įrenginiais, datuojamais Šiogūnų laikotarpio "
-"pradžia. Tai medinės konstrukcijos šedevras, derinantis funkciją su "
-"estetiniu patrauklumu, kuris pasižymi tiek elegantiška išvaizda, kurią "
-"vienija baltos tinkuotos molinės sienos, tiek subtiliais pastato formų ir "
-"kelių stogo sluoksnių deriniais."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "Hirošimos taikos memorialinis parkas"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"Hirošimos taikos memorialinis parkas yra taikos simbolis ir priminimas apie "
-"niokojančias karo pasekmes. Parkas, įsikūręs Hirošimoje, Japonijoje, skirtas "
-"pagerbti 1945 m. rugpjūčio 6 d. atominio bombardavimo aukas. Parke yra "
-"keletas paminklų, įskaitant legendinį Atominės bombos kupolą, kuris kadaise "
-"buvo vyriausybės pastatas, o dabar yra UNESCO pasaulio paveldo objektas. "
-"Parke taip pat yra Hirošimos taikos memorialinis muziejus, kuris supažindina "
-"lankytojus su bombardavimo įvykiais ir skelbia taikos, nesmurtinio "
-"pasipriešinimo bei branduolinio nusiginklavimo svarbą. Šis muziejus tarnauja "
-"kaip iškilminga apmąstymų erdvė, pagerbianti prarastas gyvybes ir "
-"pasisakanti už pasaulinę taiką."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "Arakuros Fuji Sengen šventykla"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9660,6 +9653,62 @@ msgstr ""
 "iš toli lanko šventovę, kad apsisaugotų nuo blogio bei melstųsi už šeimos "
 "laimę ir saugų gimdymą. Pavasarį, kai žydi sakuros, minios susirenka "
 "pasigrožėti nuostabiu Fudži kalno vaizdu."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Himedžio pilis"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"Himedžio pilis yra geriausias išlikęs XVII a. pradžios japonų pilių "
+"architektūros pavyzdys. Pilį sudaro 83 pastatai su itin išvystyta gynybos "
+"sistema ir išradingais apsaugos įrenginiais, datuojamais Šiogūnų laikotarpio "
+"pradžia. Tai medinės konstrukcijos šedevras, derinantis funkciją su "
+"estetiniu patrauklumu, kuris pasižymi tiek elegantiška išvaizda, kurią "
+"vienija baltos tinkuotos molinės sienos, tiek subtiliais pastato formų ir "
+"kelių stogo sluoksnių deriniais."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "Hirošimos taikos memorialinis parkas"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"Hirošimos taikos memorialinis parkas yra taikos simbolis ir priminimas apie "
+"niokojančias karo pasekmes. Parkas, įsikūręs Hirošimoje, Japonijoje, skirtas "
+"pagerbti 1945 m. rugpjūčio 6 d. atominio bombardavimo aukas. Parke yra "
+"keletas paminklų, įskaitant legendinį Atominės bombos kupolą, kuris kadaise "
+"buvo vyriausybės pastatas, o dabar yra UNESCO pasaulio paveldo objektas. "
+"Parke taip pat yra Hirošimos taikos memorialinis muziejus, kuris supažindina "
+"lankytojus su bombardavimo įvykiais ir skelbia taikos, nesmurtinio "
+"pasipriešinimo bei branduolinio nusiginklavimo svarbą. Šis muziejus tarnauja "
+"kaip iškilminga apmąstymų erdvė, pagerbianti prarastas gyvybes ir "
+"pasisakanti už pasaulinę taiką."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9758,18 +9807,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Jaguaras"
+msgid "Narwhal"
+msgstr "Vienaragis"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"Jaguaro žandikaulis yra gerai išsivystęs. Dėl gerai išsivysčiusio "
-"žandikaulio jis kanda stipriausiai iš visų kačių šeimos žinduolių. Jaguaras "
-"gali perkąsti net vėžlio kiautą!"
+"Vienaragiai yra banginiai, kurie gyvena arkties vandenyne ir turi ilgas "
+"iltis. Šios iltys daugeliui žmonių primena mitinio vienaragio ragą."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9791,10 +9839,25 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
+msgid "Bison"
+msgstr "Bizonas"
+
+#: activities/explore_world_animals/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Bisons live on the plains of North America and were hunted by the Native "
+"Americans for food. However, their near-extinction is due to the fact that "
+"the colonizers massacred them for sport and to clear land, rather than to "
+"hunting by indigenous peoples."
+msgstr ""
+
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
 msgid "Giraffe"
 msgstr "Žirafa"
 
-#: activities/explore_world_animals/resource/board/board1.qml:42
+#: activities/explore_world_animals/resource/board/board1.qml:53
 msgctxt "board1|"
 msgid ""
 "The giraffe lives in Africa and is the tallest mammal in the world. Just "
@@ -9804,35 +9867,21 @@ msgstr ""
 "kojos, kurios paprastai yra 1.8 metro ilgio, yra aukštesnės nei dauguma "
 "žmonių!"
 
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
-msgid "Bison"
-msgstr "Bizonas"
-
-#: activities/explore_world_animals/resource/board/board1.qml:53
-msgctxt "board1|"
-msgid ""
-"Bisons live on the plains of North America and were hunted by the Native "
-"Americans for food. However, their near-extinction is due to the fact that "
-"the colonizers massacred them for sport and to clear land, rather than to "
-"hunting by indigenous peoples."
-msgstr ""
-
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Vienaragis"
+msgid "Jaguar"
+msgstr "Jaguaras"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"Vienaragiai yra banginiai, kurie gyvena arkties vandenyne ir turi ilgas "
-"iltis. Šios iltys daugeliui žmonių primena mitinio vienaragio ragą."
+"Jaguaro žandikaulis yra gerai išsivystęs. Dėl gerai išsivysčiusio "
+"žandikaulio jis kanda stipriausiai iš visų kačių šeimos žinduolių. Jaguaras "
+"gali perkąsti net vėžlio kiautą!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9847,25 +9896,10 @@ msgstr "Spustelk ant vietos, kurioje gyvena nurodytas gyvūnas."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Chameleonas"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"Chameleonas gyvena Afrikoje ir Madagaskare ir yra žinomas dėl gebėjimo "
-"keisti odos spalvą per keletą sekundžių."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "Baltasis lokys"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9874,43 +9908,13 @@ msgstr ""
 "Baltasis lokys yra vienas didžiausių pasaulio plėšrūnų. Jis gali sverti iki "
 "tonos ir užaugti net iki 3 metrų!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Kengūra"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"Kengūros gyvena Australijoje ir yra žinomos dėl savo sterblės papilvėje, "
-"kurioje sūpuoja savo jauniklius."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "Raudonoji ara"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"Raudonoji ara gyvena Pietų Amerikoje ir yra didelė ryškiaspalvė papūga, kuri "
-"gali išmokti iki 100 žodžių!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "Briedis"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9920,6 +9924,51 @@ msgstr ""
 "Būdamas didžiausias iš visų elnių, briedis sužiaumoja apie 25 kg maisto per "
 "dieną. Tai nėra lengva, taigi kartais briedis turi atsistoti ant užpakalinių "
 "kojų, kad pasiektų 4 metrų aukštyje esančias medžių šakas!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "Raudonoji ara"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"Raudonoji ara gyvena Pietų Amerikoje ir yra didelė ryškiaspalvė papūga, kuri "
+"gali išmokti iki 100 žodžių!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Chameleonas"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"Chameleonas gyvena Afrikoje ir Madagaskare ir yra žinomas dėl gebėjimo "
+"keisti odos spalvą per keletą sekundžių."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Kengūra"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"Kengūros gyvena Australijoje ir yra žinomos dėl savo sterblės papilvėje, "
+"kurioje sūpuoja savo jauniklius."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9934,10 +9983,25 @@ msgstr "Spustelk ant vietos, kur gyvena nurodytas gyvūnas."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Panda"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"Panda yra meška juodu ir baltu kailiu, kuri aptinkama kai kuriuose centrinės "
+"Kinijos kalnuose. Pandos daugiausia minta bambukais."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Krokodilas"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9946,13 +10010,13 @@ msgstr ""
 "Krokodilas yra didelis vandens ir sausumos driežas. Gyvena daugiausiai "
 "didelėse tropinėse upėse ir yra pasalūniškas grobuonis."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "Komodo varanas"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -9960,21 +10024,6 @@ msgid ""
 msgstr ""
 "Komodo varanas yra didžiausias išlikęs driežas (jo ilgis siekia iki 3 "
 "metrų). Jis gyvena Indonezijos salose."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Koala"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"Koalos yra žolėdžiai sterbliniai gyvūnai, kurie gyvena rytinės Australijos "
-"eukaliptų miškuose."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9994,17 +10043,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Panda"
+msgid "Koala"
+msgstr "Koala"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"Panda yra meška juodu ir baltu kailiu, kuri aptinkama kai kuriuose centrinės "
-"Kinijos kalnuose. Pandos daugiausia minta bambukais."
+"Koalos yra žolėdžiai sterbliniai gyvūnai, kurie gyvena rytinės Australijos "
+"eukaliptų miškuose."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -10073,7 +10122,7 @@ msgstr ""
 "Trečiame lygyje tau reikės pasirinkti regioną, kuris atitinka tekstinį "
 "aprašymą ekrane."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr ""
@@ -10083,77 +10132,10 @@ msgstr ""
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Australija"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"Aborigenai buvo pirmieji žmonės, kurie gyveno Australijoje. Jie dainuoja ir "
-"groja instrumentais, tokiais kaip didgeridu. Jis padarytas iš rąsto ir gali "
-"būti net penkių metrų ilgio!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "Afrika"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"Muzika yra kasdienio afrikietiško gyvenimo dalis. Afrikietiška muzika "
-"išsiskiria būgnų įvairove. Tikima, kad būgnai yra šventas ir magiškas "
-"instrumentas."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "Vidurio Rytai"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"Muzika yra labai svarbi Vidurio rytų kultūros dalis. Specifinės dainos yra "
-"grojamos tam, kad maldininkai išgirstų kvietimą maldai. Liuta yra prieš "
-"tūkstančius metų išrastas instrumentas, kuris vis dar naudojamas šiandien."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "Japonija"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"Taiko būgnai kilę iš Japonijos. Šio tipo būgnai iš pradžių buvo naudojami "
-"priešų gąsdinimui mūšyje. Ši muzika yra labai garsi, pasirodymai su būgnais "
-"kelia jaudulį, yra lydimi džiūgaujančių minių ir šūkaujančių atlikėjų!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "Škotija ir Airija"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -10164,13 +10146,43 @@ msgstr ""
 "baladės ar įvairūs pasakojimai. Įprastiniai instrumentai yra dūdmaišiai, "
 "smuikai, fleitos, arfos ir akordeonai."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "Europos klasikinė muzika"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"Europa yra klasikinės muzikos namai. Žymūs kompozitoriai, tokie kaip Bachas, "
+"Bethovenas ir Mocartas, visiems laikams pakeitė muzikos istoriją."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "Jungtinės Valstijos"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"JAV garsėja daugybe įvairių muzikinių žanrų, bet turbūt žinomiausia dėl rock "
+"n' roll muzikos. Šis muzika susideda iš vokalistų, gitarų ir būgnų."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "Italija"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -10181,28 +10193,47 @@ msgstr ""
 "aktoriai pasakoja istoriją vaidindami ir dainuodami. Operos dainininkai, "
 "vyrai ir moterys, mokosi specialios technikos operai atlikti."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Europos klasikinė muzika"
+msgid "Japan"
+msgstr "Japonija"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"Europa yra klasikinės muzikos namai. Žymūs kompozitoriai, tokie kaip Bachas, "
-"Bethovenas ir Mocartas, visiems laikams pakeitė muzikos istoriją."
+"Taiko būgnai kilę iš Japonijos. Šio tipo būgnai iš pradžių buvo naudojami "
+"priešų gąsdinimui mūšyje. Ši muzika yra labai garsi, pasirodymai su būgnais "
+"kelia jaudulį, yra lydimi džiūgaujančių minių ir šūkaujančių atlikėjų!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "Vidurio Rytai"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"Muzika yra labai svarbi Vidurio rytų kultūros dalis. Specifinės dainos yra "
+"grojamos tam, kad maldininkai išgirstų kvietimą maldai. Liuta yra prieš "
+"tūkstančius metų išrastas instrumentas, kuris vis dar naudojamas šiandien."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "Meksika"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10213,20 +10244,38 @@ msgstr ""
 "ir smuikai. Šios grupės groja per įvairias progas, pavyzdžiui, vestuvėse ir "
 "vakarėliuose."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Afrika"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"Muzika yra kasdienio afrikietiško gyvenimo dalis. Afrikietiška muzika "
+"išsiskiria būgnų įvairove. Tikima, kad būgnai yra šventas ir magiškas "
+"instrumentas."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "Jungtinės Valstijos"
+msgid "Australia"
+msgstr "Australija"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"JAV garsėja daugybe įvairių muzikinių žanrų, bet turbūt žinomiausia dėl rock "
-"n' roll muzikos. Šis muzika susideda iš vokalistų, gitarų ir būgnų."
+"Aborigenai buvo pirmieji žmonės, kurie gyveno Australijoje. Jie dainuoja ir "
+"groja instrumentais, tokiais kaip didgeridu. Jis padarytas iš rąsto ir gali "
+"būti net penkių metrų ilgio!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18304,12 +18353,12 @@ msgstr ""
 "Raidė matosi ant vėliavėlės, kurią tempia lėktuvas. Pasirink visus žodžius "
 "(daiktus), kurie turi tą raidę ir tada paspausk mygtuką OK."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "Atsiprašome, mes dar neturime vertimo į tavo kalbą."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18320,7 +18369,7 @@ msgstr ""
 "pagerinti GCompris vertimą, prisijungdamas prie vertėjų komandos <a href="
 "\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18969,7 +19018,15 @@ msgstr ""
 "(ksilofono) plokštelių. Gali dar sykį išklausyti melodiją paspausdamas "
 "pakartojimo mygtuką."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "Skaitmenys: nuo 1 iki 6 pažymėk / panaikink atitinkamus taškus"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18979,12 +19036,12 @@ msgstr ""
 "nustatymai „Leisti pamokėles su garsu“ ar „Leisti audio efektus“ bus "
 "išjungti."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Baigti"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Tęsti"

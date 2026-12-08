@@ -208,6 +208,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -244,6 +248,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5011,7 +5016,7 @@ msgstr "רווח: לבחור פריט"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "‏Tab: לחזור על השאלה"
@@ -5493,7 +5498,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "יש למצוא את הברווז הוורוד"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5502,12 +5507,12 @@ msgstr ""
 "פעילות זו דורשת צלילים, היא תנגן צלילים אפילו אם הגדרות הקול או האפקטים "
 "מבוטלות בהגדרות המרכזיות."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "לצאת"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "להמשיך"
@@ -7436,7 +7441,51 @@ msgid ""
 "animal that matches the text."
 msgstr "בשלב השלישי, מופיע כיתוב אקראי ויש להקיש על החיה שמתאימה לכיתוב."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selection cursor through the pegs"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "חיצים: להעביר את סמן הבחירה בין הנעצים"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "רווח: לבחור את האסימון הנבחר לרצף"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "‏Tab: לצפות ברמז (רק כאשר סמל הרמז מוצג)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "‏Enter: לאשר את התשובה שלך כאשר הכפתור OK מופיע"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7445,12 +7494,12 @@ msgstr ""
 "פעילות זו דורשת צלילים, היא תנגן צלילים אפילו אם הגדרות הקול או האפקטים "
 "מבוטלות בהגדרות המרכזיות."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "לצאת"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "להמשיך"
@@ -7477,29 +7526,10 @@ msgstr "חיה זו שייכת לסדרת מפריטי הפרסה."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "תרנגולת"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"התרנגולת מקרקרת „קַד-קַדָּה”. לתרנגולות הבית יש כנפיים אך הן אינן מסוגלות לשאת "
-"אותן למרחקים. יש להן כרבולת על הראש."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "לחיה הזאת יש „מסרק” על הראש."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "פרה"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7509,10 +7539,28 @@ msgstr ""
 "הפרה גוֹעה „מוּוּ”. לפרות יש שדה ראיה רחב של 330°. יש להן חוש טעם מפותח וכ־"
 "20,000 פקעיות טעם. הן יכולות לזהות ריח ממרחק של 8 קילומטרים."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "לחיה הזאת יש כ־20,000 בלוטות טעם."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "ינשוף"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"הינשוף נושף „הוּוּט”. ינשוף הוא ציפור לילית, יש לו ראיה ושמיעה מצוינות בלילה."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "חיה זו היא ציפור לילה."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7554,47 +7602,28 @@ msgstr "החיה הזו מתגוללת בבוץ כדי לשמור על חום ג
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "ברווז"
+msgid "Sheep"
+msgstr "כבשה"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
+"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
+"can be sheared and used to produce textile fibre."
 msgstr ""
-"הברווז מגעגע „גַּע-גַּע”. ברווזים הם בעיקר ציפורי מים, יש להם נוצות חסינות למים "
-"וכפות רגלים עם קרומים שמאפשרים לשחות על המים."
+"הכבשה פועה „בֶּה”. לרוב מיני הכבשים יש צמר. הצמר יכול להיגזז ולשמש להכנת בגדים."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:85
 msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr "לחיה זו יש קרומי שחיה בכף הרגל והיא יכולה לשחות על המים."
+msgid "This animal produces wool."
+msgstr "החיה הזאת מפיקה צמר."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "ינשוף"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"הינשוף נושף „הוּוּט”. ינשוף הוא ציפור לילית, יש לו ראיה ושמיעה מצוינות בלילה."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "חיה זו היא ציפור לילה."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
 msgctxt "board1|"
 msgid "Dog"
 msgstr "כלב"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:106
+#: activities/explore_farm_animals/resource/board/board1.qml:94
 msgctxt "board1|"
 msgid ""
 "The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
@@ -7603,28 +7632,48 @@ msgstr ""
 "הכלב נובח „האוּ-האוּ”. ככל הנראה כלבים הם המין המבוּיָית העתיק ביותר. הם צאצאים "
 "של הזאב."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:109
+#: activities/explore_farm_animals/resource/board/board1.qml:97
 msgctxt "board1|"
 msgid "This animal is a descendant of the wolf."
 msgstr "החיה הזו היא צאצא של הזאב."
 
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "ברווז"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+"הברווז מגעגע „גַּע-גַּע”. ברווזים הם בעיקר ציפורי מים, יש להם נוצות חסינות למים "
+"וכפות רגלים עם קרומים שמאפשרים לשחות על המים."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr "לחיה זו יש קרומי שחיה בכף הרגל והיא יכולה לשחות על המים."
+
 #: activities/explore_farm_animals/resource/board/board1.qml:117
 msgctxt "board1|"
-msgid "Sheep"
-msgstr "כבשה"
+msgid "Chicken"
+msgstr "תרנגולת"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:118
 msgctxt "board1|"
 msgid ""
-"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
-"can be sheared and used to produce textile fibre."
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
 msgstr ""
-"הכבשה פועה „בֶּה”. לרוב מיני הכבשים יש צמר. הצמר יכול להיגזז ולשמש להכנת בגדים."
+"התרנגולת מקרקרת „קַד-קַדָּה”. לתרנגולות הבית יש כנפיים אך הן אינן מסוגלות לשאת "
+"אותן למרחקים. יש להן כרבולת על הראש."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:121
 msgctxt "board1|"
-msgid "This animal produces wool."
-msgstr "החיה הזאת מפיקה צמר."
+msgid "This animal has a comb on its head."
+msgstr "לחיה הזאת יש „מסרק” על הראש."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -7677,7 +7726,7 @@ msgstr ""
 "נא ללחוץ על הנקודות כדי ללמוד על אתרי המורשת ואז לזהות היכן הם נמצאים על "
 "המפה."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "התמונה נלקחה מוויקיפדיה."
@@ -7685,28 +7734,10 @@ msgstr "התמונה נלקחה מוויקיפדיה."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "צ׳יצֵ׳ן איצָה"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"צ׳יצֵ׳ן איצָה, שפירושו „בפה של באר איצה” הוא עיר של עם המאיה בחצי האי יוקטאן "
-"במקסיקו, בין וולאדוליד ומרידה. היא נוסדה לפני תקופתו של כריסטופר קולומבוס "
-"וככל הנראה שימשה כמרכז הדתי של יוקטאן למשך זמן מה."
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "קולוסאום"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -7721,29 +7752,13 @@ msgstr ""
 "מזוהה מיידית כתבנית הקלסית של אצטדיון בימינו. זהו האמפיתאטרון הקבוע הראשון "
 "שהוקם ברומא, והזירה המרשימה ביותר שהעולם העתיק ראה."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "ישוע הגואל"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"ישוע הגואל הוא פסל ארט־דקו של ישוע בריוֹ דה ז׳ניירו, ברזיל. הוא סמל של הנצרות "
-"ברחבי העולם, הפסל הפך גם לסמל תרבותי של ריו דה ז׳ניירו וברזיל."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "החומה הגדולה של סין"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -7755,13 +7770,73 @@ msgstr ""
 "ענקי, היא מתפתלת לרוחב מדבריות, שדות, הרים ומישורים, משתרעת לאורך של 21,196 "
 "קילומטרים ממזרח סין למערבה."
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "פֵּטרה"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"פטרה היא עיר היסטורית וארכיאולוגית בנפת מעאן, הנמצאת בדרום ירדן, המפורסמת "
+"באדריכלות חיתוך האבן ומערכת הובלת המים שלה. נוסדה כנראה כבר ב־312 לפני "
+"הספירה כעיר הבירה של הנָבַּטים, היא סמל של ירדן וגם מוקד המשיכה העיקרי לתיירים "
+"בירדן."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "טאג׳ מהאל, הודו"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"הטאג׳ מהאל הוא מבנה קבר (מָאוּזוֹלֵאוֹם) משיש שנמצא על הגדה הדרומית של נהר יאמוּנה "
+"בעיר ההודית אגרה. הוא הוקם ב־1632 על־ידי הקיסר המוגולי שאה ג׳האן לזכרה של "
+"אשתו האהובה מבין השלוש, מומתאז מהאל."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "טאג׳ מהאל"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "צ׳יצֵ׳ן איצָה"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"צ׳יצֵ׳ן איצָה, שפירושו „בפה של באר איצה” הוא עיר של עם המאיה בחצי האי יוקטאן "
+"במקסיקו, בין וולאדוליד ומרידה. היא נוסדה לפני תקופתו של כריסטופר קולומבוס "
+"וככל הנראה שימשה כמרכז הדתי של יוקטאן למשך זמן מה."
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "מאצ׳ו פּיצ׳ו"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -7779,47 +7854,21 @@ msgstr ""
 "האנדים, מאכלסות את אגן הניקוז העליון של האמזונס עם מגוון החי והצומח העשיר "
 "שבו."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "פֵּטרה"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"פטרה היא עיר היסטורית וארכיאולוגית בנפת מעאן, הנמצאת בדרום ירדן, המפורסמת "
-"באדריכלות חיתוך האבן ומערכת הובלת המים שלה. נוסדה כנראה כבר ב־312 לפני "
-"הספירה כעיר הבירה של הנָבַּטים, היא סמל של ירדן וגם מוקד המשיכה העיקרי לתיירים "
-"בירדן."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "טאג׳ מהאל, הודו"
+msgid "Christ the Redeemer"
+msgstr "ישוע הגואל"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"הטאג׳ מהאל הוא מבנה קבר (מָאוּזוֹלֵאוֹם) משיש שנמצא על הגדה הדרומית של נהר יאמוּנה "
-"בעיר ההודית אגרה. הוא הוקם ב־1632 על־ידי הקיסר המוגולי שאה ג׳האן לזכרה של "
-"אשתו האהובה מבין השלוש, מומתאז מהאל."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "טאג׳ מהאל"
+"ישוע הגואל הוא פסל ארט־דקו של ישוע בריוֹ דה ז׳ניירו, ברזיל. הוא סמל של הנצרות "
+"ברחבי העולם, הפסל הפך גם לסמל תרבותי של ריו דה ז׳ניירו וברזיל."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -7852,10 +7901,49 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "קוּטובּ מינאר"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"קוּטוּבּ מינאר, המתנשא לגובה של 72.5 מטרים, הוא המינרט הבנוי מלבנים הגבוה ביותר "
+"בעולם והמינאר השני הכי גבוה בהודו אחרי פאתח בורג׳ במוהאלי. בצירוף המונומנטים "
+"העתיקים ומימי תקופת הביניים שמקיפים אותו הם יוצרים את מתחם קוטוב שהוא אתר "
+"מורשת עולמי של אונסק״ו. המגדל, שממוקם באזור מהראולי שבדלהי, נוצר מאבני חול "
+"אדום ומשיש."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "ראנג גאהר"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"ראנג גאהר הוא בניין בגובה שתי קומות ששימש בעבר כמועדון הספורט המלכותי שבו "
+"מלכי אהום ואצילים צפו במשחקים כמו קרבות תאו ותחרויות נוספות ברופאהי פָּטְהָר - "
+"במיוחד בזמן פסטיבל רונגלי בּיהוּ באהום, בירת רנגפּוּר."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "האוּה מאהל"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -7869,34 +7957,13 @@ msgstr ""
 "חול אדומה ורודה, ארמון זה נמצא בקצהו של ארמון העיר, ונמשך עד הזֵנָנה או אגף "
 "הנשים."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "השער להודו"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"השער להודו הוא אחד מהאתרים המיוחדים ביותר בהודו הממוקם בעיר מומבאי. המבנה "
-"הענקי נבנה ב־1924, ניצב בקצה אפּולו בּוּנדר, המעבר המשקיף על נמל מומבאי, גובל "
-"בים הערבי במחוז קולובה. השער להודו הוא אתר מורשת המסמל את הנמלים העיקריים של "
-"הודו והוא אטרקציה תיירותית למבקרים המגיעים להודו בפעם הראשונה."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "הסטופּה הגדולה"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -7910,13 +7977,31 @@ msgstr ""
 "פשוט שנבנה על גבי שרידי בודהה. היא כותרה על ידי הצ׳טרה, מבנה דמוי שמשייה "
 "המייצג דרגה גבוהה ויועד לכבד ולהגן על השרידים."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "מצבת וויקטוריה"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"מצבת וויקטוריה נבנתה כדי לציין את שיא האימפריה הבריטית בהודו. היא מייצגת את "
+"שיא הארכיטקטורה של העיר קולקטה ומערבבת את הארכיטקטורה הבריטית והמואהלית "
+"באופן הטוב ביותר. אולם מצבת וויקטוריה נבנה בעזרת שיש מראקנה לבן."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "מערות אגֵ׳אנטה"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -7934,13 +8019,13 @@ msgstr ""
 "ציורים אקספרסיביים המציגים רגש באמצעות תנועות, תנוחות וצורה. מאז שנת 1983, "
 "המערות הן אתר מורשת עולמית של אונסק״ו."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "מקדש השמש של קונארק"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -7950,31 +8035,34 @@ msgstr ""
 "מקדש השמש של קונארק הוא מקדש הינדי מהמאה ה-13 המוקדש לאל השמש. מעוצב ככרכרה "
 "ענקית, המקדש ידוע בסיתותי האבן המופלאים המכסים את כל המבנה."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "ארמון מיסורה"
+msgid "Gateway of India"
+msgstr "השער להודו"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"ארמון מיסורה או ארמון מאהרג׳ה מיסורה הוא אחד מאתרי המורשת המרהיבים והגדולים "
-"בהודו. ידוע גם כאמבה ווילָס, ממוקם בליבה של העיר מיסורה. הארמון נבנה בהתחלה "
-"על ידי מלכי וּוֹדיאָר במאה ה־14."
+"השער להודו הוא אחד מהאתרים המיוחדים ביותר בהודו הממוקם בעיר מומבאי. המבנה "
+"הענקי נבנה ב־1924, ניצב בקצה אפּולו בּוּנדר, המעבר המשקיף על נמל מומבאי, גובל "
+"בים הערבי במחוז קולובה. השער להודו הוא אתר מורשת המסמל את הנמלים העיקריים של "
+"הודו והוא אטרקציה תיירותית למבקרים המגיעים להודו בפעם הראשונה."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "צ׳אר מינאר"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -7988,62 +8076,23 @@ msgstr ""
 "העיר הידראבאד הפכה לכמעט שם נרדף לאתר הזה. הצ׳אר מינאר הוא מבנה עצום ומרשים "
 "עם ארבעה מינרטים."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "מצבת וויקטוריה"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"מצבת וויקטוריה נבנתה כדי לציין את שיא האימפריה הבריטית בהודו. היא מייצגת את "
-"שיא הארכיטקטורה של העיר קולקטה ומערבבת את הארכיטקטורה הבריטית והמואהלית "
-"באופן הטוב ביותר. אולם מצבת וויקטוריה נבנה בעזרת שיש מראקנה לבן."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "ראנג גאהר"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"ראנג גאהר הוא בניין בגובה שתי קומות ששימש בעבר כמועדון הספורט המלכותי שבו "
-"מלכי אהום ואצילים צפו במשחקים כמו קרבות תאו ותחרויות נוספות ברופאהי פָּטְהָר - "
-"במיוחד בזמן פסטיבל רונגלי בּיהוּ באהום, בירת רנגפּוּר."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "קוּטובּ מינאר"
+msgid "Mysore Palace"
+msgstr "ארמון מיסורה"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"קוּטוּבּ מינאר, המתנשא לגובה של 72.5 מטרים, הוא המינרט הבנוי מלבנים הגבוה ביותר "
-"בעולם והמינאר השני הכי גבוה בהודו אחרי פאתח בורג׳ במוהאלי. בצירוף המונומנטים "
-"העתיקים ומימי תקופת הביניים שמקיפים אותו הם יוצרים את מתחם קוטוב שהוא אתר "
-"מורשת עולמי של אונסק״ו. המגדל, שממוקם באזור מהראולי שבדלהי, נוצר מאבני חול "
-"אדום ומשיש."
+"ארמון מיסורה או ארמון מאהרג׳ה מיסורה הוא אחד מאתרי המורשת המרהיבים והגדולים "
+"בהודו. ידוע גם כאמבה ווילָס, ממוקם בליבה של העיר מיסורה. הארמון נבנה בהתחלה "
+"על ידי מלכי וּוֹדיאָר במאה ה־14."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8058,51 +8107,10 @@ msgstr "נא ללחוץ על מקום אתר המורשת הנתון."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "מון-סינט-מישל"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"מונט-סנט-מישל הוא אי גאות סלעי הממוקם בנורמאנדי, בפיו של נהר הקואֵסון, ליד "
-"העיר אווראנצ׳ס. הנקודה הגבוהה ביותר באי היא הכיפה בראש מגדל הפעמונים של "
-"הטירה, 170 מטרים מעל פני הים. כרגע חיים פחות מ־50 אנשים על האי. המאפיין "
-"הייחודי של מון סנט מישל הוא שהאי מוקף כולו במים וניתן לגשת אליו רק בזמן שפל."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "סיטה דה קרקאסון"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"עם יותר מ־4 מיליון מבקרים בכל שנה, קרקסון הוא מיעדי התיירות הנחשבים ביותר "
-"בצרפת, יחד עם מון-סן-מישל ונוטרדם של פריז. זהו אתר מורשת עולמי של אונסק״ו "
-"מאז 1997, קרקסון הוא ייצוג דרמתי של ארכיטקטורת ימי הביניים הממוקם על צוק "
-"האבן מעל נהר האוד, דרומית מזרחית לעיר החדשה."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "קתדרלת רֵיימס"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8117,51 +8125,50 @@ msgstr ""
 "גותית ומקום ההכתרה של מלכי צרפת, זהו אתר מורשת עולמית של אונסק״ו מאז 1991. "
 "מוקד עלייה מרכזי של התיירים בחבל שמפיין, מארח מיליון וחצי מבקרים בכל שנה."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "מון-סינט-מישל"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"מונט-סנט-מישל הוא אי גאות סלעי הממוקם בנורמאנדי, בפיו של נהר הקואֵסון, ליד "
+"העיר אווראנצ׳ס. הנקודה הגבוהה ביותר באי היא הכיפה בראש מגדל הפעמונים של "
+"הטירה, 170 מטרים מעל פני הים. כרגע חיים פחות מ־50 אנשים על האי. המאפיין "
+"הייחודי של מון סנט מישל הוא שהאי מוקף כולו במים וניתן לגשת אליו רק בזמן שפל."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "מגדל אייפל"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"מגדל המתכת המפורסם בעולם כולו נבנה לתערכוה העולמית בפריז ב־1889 לציון מאה "
+"שנה למהפכה הצרפתית. בזמן הקמתו, היה זה אתר המורשת הגבוה בעולם."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "פּוֹן דוּ גאר"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"פּוֹן דוּ גאר נבנה מעט אחרי התקופה הצלבנית כדי לאפשר לאמת המים של נים (Nîmes - "
-"שאורכה כמעט 50 ק״מ) לחצות את נהר הגארדון. האדריכלים הרומאים ומהנדסי המים "
-"שתכננו את הגשר הזה, שגובהו כמעט 50 מ׳ ובנוי בשלושה מפלסים שהארוך מביניהם "
-"מגיע ל־275 מ׳, יצרו יצירת מופת של תכנון הנדסי ואומנותי."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "אמפיתאטרון ארלס"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"אמפיתאטרון רומאי זה מתוארך למאה הראשונה לפני הספירה והיה בראשיתו אתר לקרבות "
-"גלדיאטורים ומרוצי כרכרות בתקופה העתיקה. שונה פעמים רבות, השיפוץ האחרון שלו "
-"נערך במהלך המאה ה־19."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "טירת שאמבורד"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8175,13 +8182,34 @@ msgstr ""
 "מולשמת לאלו שיהיו ברי מזל מספיק כדי לסייר בה. פיסת ארכיטקטורה יוצאת דופן זו "
 "היא בהחלט יותר מרק טירה: היא חלום של מלך, שהפכה למציאות."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "טירת שנונסו"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"טירת שנונסו היא אחת מהטירות הרבות בעמק הלורי המציגה ארכיטקטורה והיסטוריה "
+"משמעותית ומושכת אלפי תיירים מכל רחבי העולם. טירת שנונסו נקראת לעיתים ‚טירת "
+"הגבירות’ על ידי היסטוריונים בגלל הדמויות הנשיות שהשפיעו רבות על הבניה "
+"והפיתוח של הטירה הצרפתית (château) הזו לאורך המאות."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "רוסאמאדור"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8195,6 +8223,26 @@ msgstr ""
 "קניון אלזו. אחד הכפרים המפורסמים באירופה, רוסאמאדור לכאורה מפירה את חוקי "
 "המשיכה. ניתן לסכם על מצודת האמונה המסחררת באמצעות הפתגם הישן: „בתים על הנהר, "
 "כנסיות על הבתים, סלעים על הכנסיות, מצודה על הסלעים”."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "פּוֹן דוּ גאר"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"פּוֹן דוּ גאר נבנה מעט אחרי התקופה הצלבנית כדי לאפשר לאמת המים של נים (Nîmes - "
+"שאורכה כמעט 50 ק״מ) לחצות את נהר הגארדון. האדריכלים הרומאים ומהנדסי המים "
+"שתכננו את הגשר הזה, שגובהו כמעט 50 מ׳ ובנוי בשלושה מפלסים שהארוך מביניהם "
+"מגיע ל־275 מ׳, יצרו יצירת מופת של תכנון הנדסי ואומנותי."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8217,39 +8265,40 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "טירת שנונסו"
+msgid "Arles Amphitheatre"
+msgstr "אמפיתאטרון ארלס"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"טירת שנונסו היא אחת מהטירות הרבות בעמק הלורי המציגה ארכיטקטורה והיסטוריה "
-"משמעותית ומושכת אלפי תיירים מכל רחבי העולם. טירת שנונסו נקראת לעיתים ‚טירת "
-"הגבירות’ על ידי היסטוריונים בגלל הדמויות הנשיות שהשפיעו רבות על הבניה "
-"והפיתוח של הטירה הצרפתית (château) הזו לאורך המאות."
+"אמפיתאטרון רומאי זה מתוארך למאה הראשונה לפני הספירה והיה בראשיתו אתר לקרבות "
+"גלדיאטורים ומרוצי כרכרות בתקופה העתיקה. שונה פעמים רבות, השיפוץ האחרון שלו "
+"נערך במהלך המאה ה־19."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "מגדל אייפל"
+msgid "Cité de Carcassonne"
+msgstr "סיטה דה קרקאסון"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"מגדל המתכת המפורסם בעולם כולו נבנה לתערכוה העולמית בפריז ב־1889 לציון מאה "
-"שנה למהפכה הצרפתית. בזמן הקמתו, היה זה אתר המורשת הגבוה בעולם."
+"עם יותר מ־4 מיליון מבקרים בכל שנה, קרקסון הוא מיעדי התיירות הנחשבים ביותר "
+"בצרפת, יחד עם מון-סן-מישל ונוטרדם של פריז. זהו אתר מורשת עולמי של אונסק״ו "
+"מאז 1997, קרקסון הוא ייצוג דרמתי של ארכיטקטורת ימי הביניים הממוקם על צוק "
+"האבן מעל נהר האוד, דרומית מזרחית לעיר החדשה."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8264,42 +8313,37 @@ msgstr "נא ללחוץ על מקום אתר המורשת הנתון."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "טירת נאושוָּנסטיין"
+msgid "Schwerin Palace"
+msgstr "ארמון שוֵּרינג"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"טירת סיפורי האגדות המיטבית, טירת נאושוָּנסטיין ניצבת על גבעה סלעית בדרום מערב "
-"בוואריה. היא הייתה ההשראה לטירת היפהפייה הנרדמת בדיסנילנד. הטירה הוזמנה על "
-"ידי המלך לודוויג השני מבוואריה שהוכרז בלתי שפוי כשבניית הטירה כמעט הסתיימה ב־"
-"1886 ונמצא מת מספר ימי לאחר מכן. טירת נאושוָּנסטיין היא הבניין המצולם ביותר "
-"במדינה ואחת האטרקציות התיירותיות הפופולריות ביותר בגרמניה."
+"מבצר סיפורי האגדות הרומנטי הזה, על מגדליו הרבים, האולמות והאגפים, משתקף "
+"במימיו של אגם שוֵּרין. הוא הושלם ב־1857 ומסמל את השושלת החזקה של מייסדו, "
+"פרידריך פראנץ השני."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "מרחצאות הקיסר בטריאר"
+msgid "Berlin Cathedral"
+msgstr "קתדרלת ברלין"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"מרחצאות הקיסר בטריאר הם אוסף גדול של מרחצאות רומיים בטריאֵר, גרמניה. הם "
-"הוכרזו כחלק מהמבנים הרומיים, הקתדרלה של סנט פטר והכנסייה של גבירתנו מטריאר "
-"ע״י אונסקו כאתר מורשת בינלאומי."
+"הקתדרלה של ברלין היא הכנסיה הגדולה בעיר, והא משמשת כמרכז החיוני של הכנסיה "
+"הפרוטסטנטית של גרמניה. מתרחבת הרבה מעבר לקהילה של ברלין, הקתדרלה מושכת אליה "
+"אלפי מבקרים, שנה אחר שנה, מגרמניה ומארצות אחרות."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8325,45 +8369,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "קתדרלת ברלין"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"הקתדרלה של ברלין היא הכנסיה הגדולה בעיר, והא משמשת כמרכז החיוני של הכנסיה "
-"הפרוטסטנטית של גרמניה. מתרחבת הרבה מעבר לקהילה של ברלין, הקתדרלה מושכת אליה "
-"אלפי מבקרים, שנה אחר שנה, מגרמניה ומארצות אחרות."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "ארמון שוֵּרינג"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"מבצר סיפורי האגדות הרומנטי הזה, על מגדליו הרבים, האולמות והאגפים, משתקף "
-"במימיו של אגם שוֵּרין. הוא הושלם ב־1857 ומסמל את השושלת החזקה של מייסדו, "
-"פרידריך פראנץ השני."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "אאוּלה פלאטינה"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8375,13 +8384,13 @@ msgstr ""
 "ידי השבטים הגרמאנים. הפולשים בנו התיישבות בתוך ההריסות חסרות הגג. במאה ה־12, "
 "האכסדרה המקושתת שונתה למגדל כדי לאכלס את הארכיבישופ של טריאר."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "קתדרלת התולעים"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8392,6 +8401,46 @@ msgstr ""
 "קתדרלת וּוֹרמס (וׂרמסר דוֹם) הידועה גם כקתדרלה של פטר הקדוש, היא קתדרלה רומנסקית "
 "בעיר הגרמנית וּוֹרמס. מבנה אבן חול עם מגדלים חרוטיים בולטים, קתדרלת וּוֹרמס "
 "נבנתה לסירוגין במהלך המאה השתיים עשרה והושלמה ברובה ב־1181."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "מרחצאות הקיסר בטריאר"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"מרחצאות הקיסר בטריאר הם אוסף גדול של מרחצאות רומיים בטריאֵר, גרמניה. הם "
+"הוכרזו כחלק מהמבנים הרומיים, הקתדרלה של סנט פטר והכנסייה של גבירתנו מטריאר "
+"ע״י אונסקו כאתר מורשת בינלאומי."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "טירת נאושוָּנסטיין"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"טירת סיפורי האגדות המיטבית, טירת נאושוָּנסטיין ניצבת על גבעה סלעית בדרום מערב "
+"בוואריה. היא הייתה ההשראה לטירת היפהפייה הנרדמת בדיסנילנד. הטירה הוזמנה על "
+"ידי המלך לודוויג השני מבוואריה שהוכרז בלתי שפוי כשבניית הטירה כמעט הסתיימה ב־"
+"1886 ונמצא מת מספר ימי לאחר מכן. טירת נאושוָּנסטיין היא הבניין המצולם ביותר "
+"במדינה ואחת האטרקציות התיירותיות הפופולריות ביותר בגרמניה."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8406,74 +8455,27 @@ msgstr "נא ללחוץ על מקום אתר המורשת הנתון."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "קברילו"
+msgid "Statue of Liberty"
+msgstr "פסל החירות"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"ממוקם בפּוינט לוּמה בסאן-דיאגו, קליפורניה, האתר הלאומי קברילו לזכרו של "
-"האירופאי הראשון שהגיע לחוף המערבי של ארצות הברית, חואן רודריגז קברילו. "
-"קברילו, שנולד בפורטוגל, נשא את דגל ספרד בכיבושיו בעולם החדש. הוא הגיע למפרץ "
-"סאן־דייגו בספטמבר 1542, שלושה חודשים לאחר שיצא מבּארה דה נאוידד בחופה המערבי "
-"של מקסיקו."
+"אולי האנדרטה המפורסמת ביותר והסמל של ארצות הברית הוא פסל החירות שנמצא על אי "
+"קטן משל עצמו בעיר ניו-יורק. הפסל היה מתנה מהעם הצרפתי ונחנך באוקטובר 1886."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "קניון דה שלי"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"הריסות קניון דה שלי המאופקות בצפון מזרח אריזונה הן גם חלק מהפארק הלאומי "
-"ומאומת הנבאחו, שנוסדו כאתר לאומי ב־1931. מספר אתרים אמריקאים ילידיים חשובים "
-"שמורים בכמעט 340,000 דונם של אדמת פארק, וקניון דה שלי מציע גם תצורות "
-"גאולוגיות דרום־מערביות הכוללות את סלע העכביש, חרוט הניצב לגובה 280 מטר "
-"ומתרומם מתחתית רצפת הקניון."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "קסטילו דה סן מרקוס"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"בסנט אוגוסטין שבפלורידה ניצב הקסטילו של סן מרקו שמשתרע על פני למעלה מ־80 "
-"דונם ובנייתו הושלמה ב־1695 על מנת לכהן כמבצר הגנה, כאשר פלורידה עדיין הייתה "
-"שטח ספרדי. היא בנויה מאבן הגיר הנדירה קוקואינה, המצודה, בצורת כוכב, היא גם "
-"מבצר הבונים החופשיים העתיק ביותר במדינה."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "מבצר קלינטון"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8487,33 +8489,35 @@ msgstr ""
 "כמבצר להגן על ניו־יורק מהבריטים במהלך המלחמה של 1812, והוקדשה כאתר לאומי ב־"
 "1946."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "מקום הולדתו של ג׳ורג׳ וושינגטון"
+msgid "Mount Rushmore"
+msgstr "הר רשמור"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"האתר הלאומי של מקום הולדתו של ג׳ורג׳ וושינגטון שוכן במחוז ווסטמורלנד, "
-"ווירג׳יניה, ארצות הברית. יושב בראשונה על ידי ג׳ון וושינגטון, סבא־רבא של "
-"ג׳ורג׳ וושינגטון. ג׳ורג׳ וושינגטון נולד כאן ב־22 בפברואר, 1732. הוא חי כאן "
-"עד גיל 3 וחזר מאוחר יותר כנער."
+"הר רשמור ניצב כמקדש לדמוקרטיה, אנדרטה ואתר הנצחה לג׳ורג׳ וושינגטון, לידתה של "
+"האומה, צמיחתה והעקרונות שלה. הר רשמור מסמל את גדולתה של האומה דרך גדולתם של "
+"מנהיגיה. הפסל העצום של הר רשמור מציג את פניהם של ארבעה נשיאים אמריקאיים "
+"יוצאים מהכלל המייצגים את ההיסטוריה העשירה של האומה האמריקאית, נחישותה האיתנה "
+"וההישגים שלה."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "אנדרטת לינקולן"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8531,35 +8535,13 @@ msgstr ""
 "בתאים מעוטרים בכתבים מנאום ההשבעה השני של לינוקולן וכן מהנאום המפורסם ביותר "
 "שלו לכאורה, נאום גטיסבורג."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "הר רשמור"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"הר רשמור ניצב כמקדש לדמוקרטיה, אנדרטה ואתר הנצחה לג׳ורג׳ וושינגטון, לידתה של "
-"האומה, צמיחתה והעקרונות שלה. הר רשמור מסמל את גדולתה של האומה דרך גדולתם של "
-"מנהיגיה. הפסל העצום של הר רשמור מציג את פניהם של ארבעה נשיאים אמריקאיים "
-"יוצאים מהכלל המייצגים את ההיסטוריה העשירה של האומה האמריקאית, נחישותה האיתנה "
-"וההישגים שלה."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "נָבָחוֹ"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -8582,30 +8564,78 @@ msgstr ""
 "בסיורים חינמיים של הסיירים (ריינג׳רים) במצוק קיטסיל וחורבות בֵּטאטקין. אתר בית "
 "הכתובות נמצא עוד מערבה והוא סגור כרגע לקהל."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "פסל החירות"
+msgid "George Washington Birthplace"
+msgstr "מקום הולדתו של ג׳ורג׳ וושינגטון"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"אולי האנדרטה המפורסמת ביותר והסמל של ארצות הברית הוא פסל החירות שנמצא על אי "
-"קטן משל עצמו בעיר ניו-יורק. הפסל היה מתנה מהעם הצרפתי ונחנך באוקטובר 1886."
+"האתר הלאומי של מקום הולדתו של ג׳ורג׳ וושינגטון שוכן במחוז ווסטמורלנד, "
+"ווירג׳יניה, ארצות הברית. יושב בראשונה על ידי ג׳ון וושינגטון, סבא־רבא של "
+"ג׳ורג׳ וושינגטון. ג׳ורג׳ וושינגטון נולד כאן ב־22 בפברואר, 1732. הוא חי כאן "
+"עד גיל 3 וחזר מאוחר יותר כנער."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "קניון דה שלי"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"הריסות קניון דה שלי המאופקות בצפון מזרח אריזונה הן גם חלק מהפארק הלאומי "
+"ומאומת הנבאחו, שנוסדו כאתר לאומי ב־1931. מספר אתרים אמריקאים ילידיים חשובים "
+"שמורים בכמעט 340,000 דונם של אדמת פארק, וקניון דה שלי מציע גם תצורות "
+"גאולוגיות דרום־מערביות הכוללות את סלע העכביש, חרוט הניצב לגובה 280 מטר "
+"ומתרומם מתחתית רצפת הקניון."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "קברילו"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"ממוקם בפּוינט לוּמה בסאן-דיאגו, קליפורניה, האתר הלאומי קברילו לזכרו של "
+"האירופאי הראשון שהגיע לחוף המערבי של ארצות הברית, חואן רודריגז קברילו. "
+"קברילו, שנולד בפורטוגל, נשא את דגל ספרד בכיבושיו בעולם החדש. הוא הגיע למפרץ "
+"סאן־דייגו בספטמבר 1542, שלושה חודשים לאחר שיצא מבּארה דה נאוידד בחופה המערבי "
+"של מקסיקו."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "מבצר סוֹמְטֵר"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -8618,6 +8648,25 @@ msgstr ""
 "צ׳רלסטון, דרום קרוליינה, נורו היריות הראשונות של מלחמת האזרחים. בתוך מבצר "
 "סומטר מספר תצוגות מציעות התבוננות בהיסטוריה של ארצות הברית, בעיקר החלוקה בין "
 "הצפון והדרום שבסופו של דבר הגיעה לכדי מלחמה."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "קסטילו דה סן מרקוס"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"בסנט אוגוסטין שבפלורידה ניצב הקסטילו של סן מרקו שמשתרע על פני למעלה מ־80 "
+"דונם ובנייתו הושלמה ב־1695 על מנת לכהן כמבצר הגנה, כאשר פלורידה עדיין הייתה "
+"שטח ספרדי. היא בנויה מאבן הגיר הנדירה קוקואינה, המצודה, בצורת כוכב, היא גם "
+"מבצר הבונים החופשיים העתיק ביותר במדינה."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -8684,10 +8733,32 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "הפירמידה האדומה"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"הפירמידה האדומה היא אחד הנסיונות המוצלחים והיפים ביותר של סנֵפרו הפרעוני "
+"בבניית הפירמידה הראשונה בעלת צדדים חלקים בזמן המצרים העתיקים. גובהה של "
+"הפירמידה 104 מטרים שהופכים אותה לפירמידה הרביעית בגובהה במצרים. הפירמידה "
+"נבנתה מאבן חול אדומה ומכאן שמה. המקומיים במצריים מכנים אותה אֵל־הָרָם אֵל־וָּטוָאט "
+"שפירושו ‚פירמידת העטלפים’."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "הפירמידה של מֵידוּם"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -8704,28 +8775,6 @@ msgstr ""
 "שליטתה של שושלת הפרעונים הרביעית סנֵפֵרוּ למרות שיש שמאמינים שהפירמידה נוסדה על "
 "ידי יורשו של סנֵפֵרוּ - חוּני. בשלב מסוים בזמן הבניה מדרגות הפירמידה מולאו באבן "
 "גיר המכילות סימונים לנסיונות בניה של פירמידה אמיתית על ידי המצרים הקדמונים."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "הפירמידה האדומה"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"הפירמידה האדומה היא אחד הנסיונות המוצלחים והיפים ביותר של סנֵפרו הפרעוני "
-"בבניית הפירמידה הראשונה בעלת צדדים חלקים בזמן המצרים העתיקים. גובהה של "
-"הפירמידה 104 מטרים שהופכים אותה לפירמידה הרביעית בגובהה במצרים. הפירמידה "
-"נבנתה מאבן חול אדומה ומכאן שמה. המקומיים במצריים מכנים אותה אֵל־הָרָם אֵל־וָּטוָאט "
-"שפירושו ‚פירמידת העטלפים’."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -8766,10 +8815,32 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "צבא הטרקוטה"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"צבא הטרקוטה הוא אוסף של אלפי חיילים, סוסים ומרכבות חימר שנקברו עם הקיסר "
+"הראשון של סין, צ׳ין שה-חואנג, כדי ללוות אותו לחיים שאחרי המוות. האתר התגלה ב־"
+"1974 ליד שי-אן, הדמויות מתוארכות ל־210 לפנה״ס ומסקרנות עקב הפרטים המדוקדקים "
+"שלהם, כל אחת מהלוחמים גולף במיוחד כדי לציין את הדרגות השונות של צבא סיני "
+"קדום."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "פסל בודהה הענק של לֶשָׁאן"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -8790,13 +8861,13 @@ msgstr ""
 "כולל מערכת שפכים נסתרת כדי למנוע שחיקה. ההבעה הרגועה ומלאכת היד המדוקדקת "
 "הופכים אותו לסמל של הישג רוחני ואומנותי."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "ארמון פוטאלה"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -8816,28 +8887,6 @@ msgstr ""
 "ציורי קיר מלאי חיים ושרידים מקודשים. הוא מחולק לארמון הלבן, אזורי מגורים "
 "מנהליים, ולארמון האדום, שמיועד ללימודי דת ותפילות. ארמון פוטאלה מהווה עדות "
 "למורשת הרוחנית וההיסטורית של טיבט."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "צבא הטרקוטה"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"צבא הטרקוטה הוא אוסף של אלפי חיילים, סוסים ומרכבות חימר שנקברו עם הקיסר "
-"הראשון של סין, צ׳ין שה-חואנג, כדי ללוות אותו לחיים שאחרי המוות. האתר התגלה ב־"
-"1974 ליד שי-אן, הדמויות מתוארכות ל־210 לפנה״ס ומסקרנות עקב הפרטים המדוקדקים "
-"שלהם, כל אחת מהלוחמים גולף במיוחד כדי לציין את הדרגות השונות של צבא סיני "
-"קדום."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -8908,10 +8957,123 @@ msgstr "נא ללחוץ על מקום אתר המורשת הנתון."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
+msgid "Duomo Di Milano"
+msgstr "קתדרלת מילאנו"
+
+#: activities/explore_monuments/resource/board/board8.qml:18
+msgctxt "board8|"
+msgid ""
+"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
+"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
+"six centuries, it is one of the largest cathedrals in the world and a symbol "
+"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
+"with countless statues, spires, and gargoyles, reflecting the grandeur of "
+"Gothic architecture. Visitors can explore its stunning interiors, featuring "
+"beautiful stained glass windows and intricate marble details, or ascend to "
+"the rooftop for breathtaking views of the city and the Alps. The Duomo "
+"stands as a testament to Italy's rich history and architectural brilliance."
+msgstr ""
+"קתדרלת מילאנו, הידועה גם בשם הדואומו של מילאנו, היא יצירת מופת גותית סמלית "
+"הממוקמת בלב מילאנו, איטליה. המבנה, שנבנה במשך כמעט שש מאות שנה, הוא אחת "
+"הקתדרלות הגדולות בעולם וסמל למורשת האמנותית והתרבותית של מילאנו. החזית "
+"המורכבת שלו מעוטרת באינספור פסלים, צריחים ומרזבי גרגוילים, המשקפים את הפאר "
+"של האדריכלות הגותית. המבקרים יכולים לחקור את מתחם הפנים המדהים שלו, הכולל "
+"חלונות ויטראז׳ יפהפיים ופרטי שיש מורכבים, או לעלות לגג לכדי לצפות בנוף עוצר "
+"נשימה על העיר ועל האלפים. הקתדרלה מהווה עדות להיסטוריה העשירה של איטליה "
+"ולמצוינות האדריכלית שלה."
+
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "בזיליקת סן מרקו"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"בזיליקת סן מרקו, נמצאת בוונציה שבאיטליה, היא יצירת מופת של ארכיטקטורה "
+"ביזנטית ואחת מנקודות הציון המפורסמות ביותר של העיר. נבנתה במקור ב־828 למטרת "
+"אכלוס השרידים של מרקוס הקדוש האוונגליסט, היא נבנתה מחדש בצורתה הנוכחית במאה "
+"ה־11. ידועה בזכות עיצובה העשיר, הבזיליקה שאבה השראה מעורבת בין מזרח למערב, "
+"כפי שניתן להבחין בזכות חמשת הכיפות שלה, הפסיפסים המדויקים והחזית המפוארת "
+"שמקושטת בפסלים וגילופים. החלל הפנימי מעוצב באופן עשיר ברצפות פסיפס מוזהבות "
+"ושיש, שמסמלים את העושר ועוצמה של רפובליקת ונציה. בסמוך לכיכר סן מרקו, היא "
+"נותרה סמל למורשת ההיסטורית, התרבותית והדתית של ונציה."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "המגדל הנטוי של פיזה"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"מגדל פיזה (באיטלקית: Torre di Pisa), שנמצא בעיר פיזה שבאיטליה, הוא פלא "
+"אדריכלי בעל שם עולמי. הוא נבנה כמגדל פעמונים (קמפנילה) עצמאי עבור קתדרלת "
+"העיר, ומפורסם בזכות נטייתו הבלתי מכוונת, שנגרמה על ידי אדמת יסודות בלתי "
+"יציבה. בנייתו של המגדל החלה בשנת 1173 ונמשכה קרוב ל־200 שנה, ובמהלכה נעשו "
+"ניסיונות לייצב את נטייתו. המגדל מתנשא לגובה של כ־56 מטרים, ועיצובו הרומנסקי "
+"כולל שמונה קומות, בהן תא פעמונים, המעוטרות בעמודים ובקשתות מגולפים בקפדנות. "
+"המגדל הוכרז כאתר מורשת עולמית של אונסק״ו ונותר סמל לחוסן ולכושר המצאה אנושי."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "קתדרלת סנטה מריה דל פיורה"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"קתדרלת פירנצה, הידועה באופן רשמי בשם קתדרלת סנטה מריה דל פיורה, היא יצירת "
+"מופת מפורסמת של ארכיטקטורה גותית ומתקופת הרנסאנס שנמצאת בפירנצה, איטליה. "
+"בנייתה הושלמה ב־1436, היא מפורסמת בזכות כיפת האריחים האדומות הענקית שלה "
+"שעוצבה על ידי פיליפו ברונלסקי, שנותרה פלא הנדסי וסמל של העיר. חזית השיש "
+"המורכבת, נוספה במאה ה־19 והיא משלימה את החלל הפנימי עם העיצוב העשיר והאוצרות "
+"האומנותיים. יחד עם קמפנילה די ג׳וטו והבפטיסריום של פירנצה, היא מהווה חלק "
+"מאתר מורשת עולמי של אונסק״ו, היא מושכת אליה מיליוני מבקרים מדי שנה בשל "
+"חשיבותה ההיסטורית, התרבותית והאדריכלית."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
 msgid "The Pantheon"
 msgstr "הפנתאון"
 
-#: activities/explore_monuments/resource/board/board8.qml:18
+#: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
 "The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
@@ -8935,119 +9097,6 @@ msgstr ""
 "הבטון הלא מחוזקת הגדולה בעולם, מציגה הנדסה וסימטריה עוצרי נשימה שסיפקו השראה "
 "לאדריכלים במשך מאות שנים. היחסים ההרמוניים של הפנתאון כמו גם חשיבותו "
 "ההיסטורית הופכים אותו ליצירת מופת על־זמנית של אדריכלות קלסית."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
-msgid "Duomo Di Milano"
-msgstr "קתדרלת מילאנו"
-
-#: activities/explore_monuments/resource/board/board8.qml:29
-msgctxt "board8|"
-msgid ""
-"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
-"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
-"six centuries, it is one of the largest cathedrals in the world and a symbol "
-"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
-"with countless statues, spires, and gargoyles, reflecting the grandeur of "
-"Gothic architecture. Visitors can explore its stunning interiors, featuring "
-"beautiful stained glass windows and intricate marble details, or ascend to "
-"the rooftop for breathtaking views of the city and the Alps. The Duomo "
-"stands as a testament to Italy's rich history and architectural brilliance."
-msgstr ""
-"קתדרלת מילאנו, הידועה גם בשם הדואומו של מילאנו, היא יצירת מופת גותית סמלית "
-"הממוקמת בלב מילאנו, איטליה. המבנה, שנבנה במשך כמעט שש מאות שנה, הוא אחת "
-"הקתדרלות הגדולות בעולם וסמל למורשת האמנותית והתרבותית של מילאנו. החזית "
-"המורכבת שלו מעוטרת באינספור פסלים, צריחים ומרזבי גרגוילים, המשקפים את הפאר "
-"של האדריכלות הגותית. המבקרים יכולים לחקור את מתחם הפנים המדהים שלו, הכולל "
-"חלונות ויטראז׳ יפהפיים ופרטי שיש מורכבים, או לעלות לגג לכדי לצפות בנוף עוצר "
-"נשימה על העיר ועל האלפים. הקתדרלה מהווה עדות להיסטוריה העשירה של איטליה "
-"ולמצוינות האדריכלית שלה."
-
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "קתדרלת סנטה מריה דל פיורה"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"קתדרלת פירנצה, הידועה באופן רשמי בשם קתדרלת סנטה מריה דל פיורה, היא יצירת "
-"מופת מפורסמת של ארכיטקטורה גותית ומתקופת הרנסאנס שנמצאת בפירנצה, איטליה. "
-"בנייתה הושלמה ב־1436, היא מפורסמת בזכות כיפת האריחים האדומות הענקית שלה "
-"שעוצבה על ידי פיליפו ברונלסקי, שנותרה פלא הנדסי וסמל של העיר. חזית השיש "
-"המורכבת, נוספה במאה ה־19 והיא משלימה את החלל הפנימי עם העיצוב העשיר והאוצרות "
-"האומנותיים. יחד עם קמפנילה די ג׳וטו והבפטיסריום של פירנצה, היא מהווה חלק "
-"מאתר מורשת עולמי של אונסק״ו, היא מושכת אליה מיליוני מבקרים מדי שנה בשל "
-"חשיבותה ההיסטורית, התרבותית והאדריכלית."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "המגדל הנטוי של פיזה"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"מגדל פיזה (באיטלקית: Torre di Pisa), שנמצא בעיר פיזה שבאיטליה, הוא פלא "
-"אדריכלי בעל שם עולמי. הוא נבנה כמגדל פעמונים (קמפנילה) עצמאי עבור קתדרלת "
-"העיר, ומפורסם בזכות נטייתו הבלתי מכוונת, שנגרמה על ידי אדמת יסודות בלתי "
-"יציבה. בנייתו של המגדל החלה בשנת 1173 ונמשכה קרוב ל־200 שנה, ובמהלכה נעשו "
-"ניסיונות לייצב את נטייתו. המגדל מתנשא לגובה של כ־56 מטרים, ועיצובו הרומנסקי "
-"כולל שמונה קומות, בהן תא פעמונים, המעוטרות בעמודים ובקשתות מגולפים בקפדנות. "
-"המגדל הוכרז כאתר מורשת עולמית של אונסק״ו ונותר סמל לחוסן ולכושר המצאה אנושי."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
-msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "בזיליקת סן מרקו"
-
-#: activities/explore_monuments/resource/board/board8.qml:62
-msgctxt "board8|"
-msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
-msgstr ""
-"בזיליקת סן מרקו, נמצאת בוונציה שבאיטליה, היא יצירת מופת של ארכיטקטורה "
-"ביזנטית ואחת מנקודות הציון המפורסמות ביותר של העיר. נבנתה במקור ב־828 למטרת "
-"אכלוס השרידים של מרקוס הקדוש האוונגליסט, היא נבנתה מחדש בצורתה הנוכחית במאה "
-"ה־11. ידועה בזכות עיצובה העשיר, הבזיליקה שאבה השראה מעורבת בין מזרח למערב, "
-"כפי שניתן להבחין בזכות חמשת הכיפות שלה, הפסיפסים המדויקים והחזית המפוארת "
-"שמקושטת בפסלים וגילופים. החלל הפנימי מעוצב באופן עשיר ברצפות פסיפס מוזהבות "
-"ושיש, שמסמלים את העושר ועוצמה של רפובליקת ונציה. בסמוך לכיכר סן מרקו, היא "
-"נותרה סמל למורשת ההיסטורית, התרבותית והדתית של ונציה."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9092,10 +9141,38 @@ msgstr "נא ללחוץ על מקום אתר המורשת הנתון."
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
+msgid "Arakura Fuji Sengen Shrine"
+msgstr "מקדש אראקורה פוג׳י סנגן"
+
+#: activities/explore_monuments/resource/board/board9.qml:18
+msgctxt "board9|"
+msgid ""
+"The shrine was founded in 705 to enshrine the deity of the site. Following "
+"the great eruption of Mt. Fuji in 807, the emperor dispatched an imperial "
+"envoy to this shrine to perform a ritual to halt the eruption. It is said "
+"that during the Warring States Period, when Takeda Nobutora, the father of a "
+"famous warlord Takeda Shingen, battled with the Hojo Family, he set up camp "
+"here, prayed for victory, and won the battle. He then dedicated his sword to "
+"this shrine. Today, locals and those from afar visit the shrine to ward off "
+"evil, to pray for family happiness, and safe childbirth. In the spring, the "
+"cherry blossom trees bloom and crowds gather to enjoy the stunning view of "
+"Mt. Fuji."
+msgstr ""
+"המקדש נוסד בשנת 705 כדי לשכן את אלוהות המקום. בעקבות ההתפרצות הגדולה של הר "
+"פוג׳י בשנת 807, שלח הקיסר שליח מטעמו למקדש הזה לבצע טקס לעצירת ההתפרצות. "
+"מסופר כי בתקופת המדינות הלוחמות, כאשר טאקֵדַה נובּוטורׁה, אביו של איש הצבא "
+"המפורסם טאקדה שִׁינְגֵן, נלחם נגד משפחת הוג׳ו, הוא הקים כאן מחנה, התפלל לניצחון "
+"וזכה בקרב. לאחר מכן הוא הקדיש את חרבו למקדש הזה. כיום, מקומיים ואנשים מרחוק "
+"מבקרים במקדש כדי להדוף רוע, להתפלל לאושר משפחתי ולידה בטוחה. באביב פורחים "
+"עצי הדובדבן וקהל רב מתאסף כדי ליהנות מהנוף המרהיב של הר פוג׳י."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
 msgid "Himeji Castle"
 msgstr "טירת הימג׳י"
 
-#: activities/explore_monuments/resource/board/board9.qml:18
+#: activities/explore_monuments/resource/board/board9.qml:29
 msgctxt "board9|"
 msgid ""
 "Himeji-jo is the finest surviving example of early 17th-century Japanese "
@@ -9115,13 +9192,13 @@ msgstr ""
 "המרובות. טירת הימג׳י הוכרה כאתר מורשת עולמית של אונסק״ו בשנת 1993, והיא "
 "מסמלת את הפאר האדריכלי ואת ההיסטוריה העשירה של יפן."
 
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
 msgctxt "board9|"
 msgid "Hiroshima Peace Memorial Park"
 msgstr "פארק השלום בהירושימה"
 
-#: activities/explore_monuments/resource/board/board9.qml:29
+#: activities/explore_monuments/resource/board/board9.qml:40
 msgctxt "board9|"
 msgid ""
 "Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
@@ -9143,34 +9220,6 @@ msgstr ""
 "על האירועים סביב ההפצצה ומקדם מסר של שלום, אי־אלימות וחשיבות הפירוק מנשק "
 "גרעיני. הוא משמש כמרחב טקסי להרהור, המכבד את החיים שקופחו ופועל למען שלום "
 "עולמי."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
-msgid "Arakura Fuji Sengen Shrine"
-msgstr "מקדש אראקורה פוג׳י סנגן"
-
-#: activities/explore_monuments/resource/board/board9.qml:40
-msgctxt "board9|"
-msgid ""
-"The shrine was founded in 705 to enshrine the deity of the site. Following "
-"the great eruption of Mt. Fuji in 807, the emperor dispatched an imperial "
-"envoy to this shrine to perform a ritual to halt the eruption. It is said "
-"that during the Warring States Period, when Takeda Nobutora, the father of a "
-"famous warlord Takeda Shingen, battled with the Hojo Family, he set up camp "
-"here, prayed for victory, and won the battle. He then dedicated his sword to "
-"this shrine. Today, locals and those from afar visit the shrine to ward off "
-"evil, to pray for family happiness, and safe childbirth. In the spring, the "
-"cherry blossom trees bloom and crowds gather to enjoy the stunning view of "
-"Mt. Fuji."
-msgstr ""
-"המקדש נוסד בשנת 705 כדי לשכן את אלוהות המקום. בעקבות ההתפרצות הגדולה של הר "
-"פוג׳י בשנת 807, שלח הקיסר שליח מטעמו למקדש הזה לבצע טקס לעצירת ההתפרצות. "
-"מסופר כי בתקופת המדינות הלוחמות, כאשר טאקֵדַה נובּוטורׁה, אביו של איש הצבא "
-"המפורסם טאקדה שִׁינְגֵן, נלחם נגד משפחת הוג׳ו, הוא הקים כאן מחנה, התפלל לניצחון "
-"וזכה בקרב. לאחר מכן הוא הקדיש את חרבו למקדש הזה. כיום, מקומיים ואנשים מרחוק "
-"מבקרים במקדש כדי להדוף רוע, להתפלל לאושר משפחתי ולידה בטוחה. באביב פורחים "
-"עצי הדובדבן וקהל רב מתאסף כדי ליהנות מהנוף המרהיב של הר פוג׳י."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9260,17 +9309,17 @@ msgstr "בשלב השני, כיתוב אקראי מוצג ועליך להקיש 
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "יגואר"
+msgid "Narwhal"
+msgstr "חדשֵן חדקרן"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"הלסת של היגואר מפותחת מאוד. לכן, יש לו את הנשיכה החזקה ביותר מכל החתוליים "
-"והוא מסוגל לשבור אפילו שריון של צב!"
+"לחַדְשֵׁנים שמתגוררים באוקיינוס הארקטי יש חטים ארוכים. החטים מזכירים לאנשים רבים "
+"את הקרן של החד־קרן האגדי."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9292,25 +9341,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "ג׳ירפה"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"הג׳ירפה חיה באפריקה והיא החיה הגבוהה ביותר בעולם. רק הרגליים שלה הן בדרך כלל "
-"בגובה 1.80 מטר, יותר גבוהות מרוב בני האדם!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "בִּיזוֹן"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9322,20 +9356,35 @@ msgstr ""
 "למרות זאת, הם קרובים להכחדה עקב העובדה שהמתיישבים שחטו אותם למטרות ספורט "
 "וכדי לפנות שטח, במקום ציד על ידי ילידיים."
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "ג׳ירפה"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"הג׳ירפה חיה באפריקה והיא החיה הגבוהה ביותר בעולם. רק הרגליים שלה הן בדרך כלל "
+"בגובה 1.80 מטר, יותר גבוהות מרוב בני האדם!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "חדשֵן חדקרן"
+msgid "Jaguar"
+msgstr "יגואר"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"לחַדְשֵׁנים שמתגוררים באוקיינוס הארקטי יש חטים ארוכים. החטים מזכירים לאנשים רבים "
-"את הקרן של החד־קרן האגדי."
+"הלסת של היגואר מפותחת מאוד. לכן, יש לו את הנשיכה החזקה ביותר מכל החתוליים "
+"והוא מסוגל לשבור אפילו שריון של צב!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9350,25 +9399,10 @@ msgstr "ללחוץ על המיקום בו החיה נמצאת."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "זיקית"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"זיקיות חיות באפריקה, אסיה ומדגסקר ומפורסמות ביכולת שלהן לשנות את צבע עורן "
-"בתוך מספר שניות."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "דֹב קוטב"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9377,43 +9411,13 @@ msgstr ""
 "דֹב קוטב הוא אחד היונקים הטורפים הגדולים ביותר. הוא שוקל עד טון ויכול להגיע "
 "לאורך של 3 מטרים!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "קנגורו"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"קנגורו חיים באוסטרליה והם מפורסמים בכיס הבטן שלהם המשמש לאיפסון תינוק "
-"הקנגורו."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "מקאו השָׁני"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"מקאו השָׁני חיים בדרום אמריקה והוא תוכי גדול בעל צבעים ססגוניים, המסוגל ללמוד "
-"עד 100 מילים!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "אייל קורא"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9423,6 +9427,51 @@ msgstr ""
 "הגדול מכל האיילים, האייל הקורא אוכל עד 25 קילוגרם ליום. כיוון שזה לא תמיד "
 "פשוט למצוא מזון, האייל הקורא נאלץ לעמוד על רגליו האחוריות כדי להגיע לענפים "
 "עד לגובה של 4 מטר!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "מקאו השָׁני"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"מקאו השָׁני חיים בדרום אמריקה והוא תוכי גדול בעל צבעים ססגוניים, המסוגל ללמוד "
+"עד 100 מילים!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "זיקית"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"זיקיות חיות באפריקה, אסיה ומדגסקר ומפורסמות ביכולת שלהן לשנות את צבע עורן "
+"בתוך מספר שניות."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "קנגורו"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"קנגורו חיים באוסטרליה והם מפורסמים בכיס הבטן שלהם המשמש לאיפסון תינוק "
+"הקנגורו."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9437,10 +9486,25 @@ msgstr "ללחוץ על המיקום בו החיה נמצאת."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "פנדה"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"פנדה היא דוב בעל פרווה שחורה ולבנה שחי במספר שרשראות הרים במרכז סין. פנדות "
+"אוכלות בעיקר במבוק."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "תנין"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9449,13 +9513,13 @@ msgstr ""
 "תנין הוא זוחל גדול שחי במים ועל היבשה. הוא חי בדרך כלל בנהרות טרופים גדולים "
 "שבהם הוא אורב לטרף."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "דרקון קומודו"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -9463,19 +9527,6 @@ msgid ""
 msgstr ""
 "דרקון הקומודו הוא הלטאה הגדולה ביותר שקיימת (עד 3 מטרים!). הוא חי באיים של "
 "אינדונזיה."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "קואלה"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr "קואלות הן מכרסמים צמחונים החיים ביערות האקליפטוס של מזרח אוסטרליה."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9495,17 +9546,15 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "פנדה"
+msgid "Koala"
+msgstr "קואלה"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
-msgstr ""
-"פנדה היא דוב בעל פרווה שחורה ולבנה שחי במספר שרשראות הרים במרכז סין. פנדות "
-"אוכלות בעיקר במבוק."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
+msgstr "קואלות הן מכרסמים צמחונים החיים ביערות האקליפטוס של מזרח אוסטרליה."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -9570,7 +9619,7 @@ msgid ""
 "description on the screen."
 msgstr "בשלב השלישי יש לבחור את האזור שמתאים לכיתוב התיאורי שעל המסך."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr "תמונות מתוך https://commons.wikimedia.org/wiki,‏ https://archive.org"
@@ -9578,74 +9627,10 @@ msgstr "תמונות מתוך https://commons.wikimedia.org/wiki,‏ https://arc
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "אוסטריה"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"האבּוּריג׳ינים היו האנשים הראשונים שחיו באוסטרליה. הם שרים ומנגנים בכלים כמו "
-"הדיג׳ירידוּ שעשוי מבול עץ ויכול להגיע לאורך של 5 מטרים!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "אפריקה"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"המוזיקה היא חלק מחיי היום־יום באפריקה. מוזיקה אפריקאית מכילה מגוון גדול של "
-"תופים שנחשבים לכלי נגינה קסום ומקודש."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "המזרח התיכון"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"המוזיקה היא חלק חשוב מהתרבות במזרח התיכון. שירים מסוימים מושמעים כדי לקרוא "
-"למתפללים לתפילה. הלאוּטָה היא כלי שהומצא לפני אלפי שנים ועדיין נמצא בשימוש "
-"היום."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "יפנית"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"תיפוף טָאיקוֹ מגע מיפן. סוג זה של תיפוף שימש בהתחלה להפחיד אויבים בקרב. הוא "
-"רועש מאוד וההופעות מלהיבות מאוד כשהקהל מריע והמנגנים צועקים!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "סקוטלנד ואירלנד"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -9655,13 +9640,43 @@ msgstr ""
 "מוזיקת עם באזורים אלו נקראת מוזיקה קֵלטית. לרוב היא כוללת סיפור או שיר "
 "נראטיבי. כלים אופייניים כוללים חמת-חלילים, חליליות, חלילים, נבל ואקורדאון."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "מוזיקה קלסית מאירופה"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"אירופה היא ביתה של המוזיקה הקלסית. מלחינים מפורסמים כמו באך, בטהובן ומוצרט "
+"שינו לנצח את ההיסטוריה של המוזיקה."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "ארצות הברית של אמריקה"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"לארצות הברית יש גם מגוון גדול של סגנונות מוזיקליים, אבל אולי הסוג המפורסם "
+"ביותר היא מוזיקת רוק-אנ-רול. במוזיקה זו משתמשים בזמרים, גיטרות ותופים."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "איטליה"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -9672,28 +9687,46 @@ msgstr ""
 "סיפור באמצעות משחק ושירה. זמרי אופרה, נשים וגברים, לומדים שיטות מיוחדות כדי "
 "לשיר אופרות."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "מוזיקה קלסית מאירופה"
+msgid "Japan"
+msgstr "יפנית"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"אירופה היא ביתה של המוזיקה הקלסית. מלחינים מפורסמים כמו באך, בטהובן ומוצרט "
-"שינו לנצח את ההיסטוריה של המוזיקה."
+"תיפוף טָאיקוֹ מגע מיפן. סוג זה של תיפוף שימש בהתחלה להפחיד אויבים בקרב. הוא "
+"רועש מאוד וההופעות מלהיבות מאוד כשהקהל מריע והמנגנים צועקים!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "המזרח התיכון"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"המוזיקה היא חלק חשוב מהתרבות במזרח התיכון. שירים מסוימים מושמעים כדי לקרוא "
+"למתפללים לתפילה. הלאוּטָה היא כלי שהומצא לפני אלפי שנים ועדיין נמצא בשימוש "
+"היום."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "מקסיקו"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -9703,20 +9736,36 @@ msgstr ""
 "מריאצ׳י היא סוג מפורסם של מוזיקה מקסיקנית. משתמשים בגיטרות, חצוצרות "
 "וכינורות. הלהקות האלו מנגנות באירועים רבים כמו חתונות ומסיבות."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "אפריקה"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"המוזיקה היא חלק מחיי היום־יום באפריקה. מוזיקה אפריקאית מכילה מגוון גדול של "
+"תופים שנחשבים לכלי נגינה קסום ומקודש."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "ארצות הברית של אמריקה"
+msgid "Australia"
+msgstr "אוסטריה"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"לארצות הברית יש גם מגוון גדול של סגנונות מוזיקליים, אבל אולי הסוג המפורסם "
-"ביותר היא מוזיקת רוק-אנ-רול. במוזיקה זו משתמשים בזמרים, גיטרות ותופים."
+"האבּוּריג׳ינים היו האנשים הראשונים שחיו באוסטרליה. הם שרים ומנגנים בכלים כמו "
+"הדיג׳ירידוּ שעשוי מבול עץ ויכול להגיע לאורך של 5 מטרים!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -17651,12 +17700,12 @@ msgstr ""
 "על הדגל שמובר למטוס מופיעה אות, לבחור את כל המילים או החפצים שבהן האות "
 "מופיעה ואז ללחוץ \"אישור\"."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "אנו מצטערים, אין לנו עדיין תרגום לשפה שלך."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -17666,7 +17715,7 @@ msgstr ""
 "התוכנה ג׳יקומפרי מפותחת על ידי קהילת KDE, אפשר להצטרף לצוות התרגום דרך <a "
 "href=\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18283,7 +18332,15 @@ msgstr ""
 "להקשיב לרצף הצלילים המנוגן ולחזור עליו באמצעות לחיצה על קלידי הקסילופון. "
 "אפשר להקשיב שוב לרצף הצלילים על ידי לחיצה על כפתור החזרה."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "ספרות: 1 עד 6 לבחור/לבטל בחירה של הנקודות המשויכות"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18292,12 +18349,12 @@ msgstr ""
 "פעילות זו דורשת צלילים, היא תנגן צלילים אפילו אם הגדרות הקול או האפקטים "
 "מבוטלות בהגדרות המרכזיות."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "לצאת"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "להמשיך"

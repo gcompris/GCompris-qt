@@ -210,6 +210,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -246,6 +250,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5187,7 +5192,7 @@ msgstr "Szóközzel választhatsz!"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Tab: Kérdés megismétlése."
@@ -5676,7 +5681,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Találd meg a rózsaszín kacsát"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5685,12 +5690,12 @@ msgstr ""
 "Ez a tevékenység hangot igényel. Akkor is hangokat fogsz hallani, ha azokat "
 "a főmenüben kikapcsoltad!"
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Kilépsz?"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Folytatás"
@@ -7852,7 +7857,51 @@ msgstr ""
 "A harmadik szinten egy véletlen szöveg jelenik meg és a hozzá illő állat "
 "nevére kell kattintanod."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Nyilak: A kijelölt dolog mozgatása."
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "Szóközzel addhatod hozzá a jelölőt a mintához!"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Tab: Segítség (csak ha a segítség ikon látható)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Az Enter véglegesíti a választ ha az OK gomb látható."
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7861,12 +7910,12 @@ msgstr ""
 "Ez a feladat hangokat használ, így akkor is hallasz pár hangot, ho a "
 "főmenüben kikapcsoltad azokat!"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Kilépsz?"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Folytatás"
@@ -7894,29 +7943,10 @@ msgstr "Ez az állat páratlan ujjú patás"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Csirke"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"A csirke azt mondja 'csip-csip' A háztáji csirkéknek ugyan van szárnyuk, de "
-"nem tudnak hosszan repülni. A fejükön tarajuk van."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "Ennek az állatnak taraja van."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "Tehén"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7927,10 +7957,28 @@ msgstr ""
 "Nagyon jó az ízlelési képességük, 20.000 ízlelőbimbó van a szájukban. A "
 "szagokat 8km távolságból is megérzik."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Ennek az állatnak 20.000 ízlelőbimbója van."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "Bagoly"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"A bagoly azt mondja 'húú. húú.' A bagoly remekül hall és lát a sötétben."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Ez az állat éjjel szeret előjönni."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7974,66 +8022,10 @@ msgstr "Ez az állat a sárban turkál, hogy a testhőmérsékletét szabályozz
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "Kacsa"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:82
-msgctxt "board1|"
-msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
-msgstr ""
-"A kacsa azt mondja 'háp-háp'. A kacsák vízimadarak. A tollaik vízállóak és "
-"úszólábuk van aminek segítségével könnyebben úsznak a vizen."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:85
-msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr "Ez az állat úszóhártyás lábaival úszik a vízen."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "Bagoly"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"A bagoly azt mondja 'húú. húú.' A bagoly remekül hall és lát a sötétben."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Ez az állat éjjel szeret előjönni."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "Kutya"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"A kutya azt mondja 'vau-vau'. A kutyák a legrégebbi háziállatok. A farkasok "
-"leszármazottai."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Ez az állat közeli rokona a farkasnak."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:117
-msgctxt "board1|"
 msgid "Sheep"
 msgstr "Bárány"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:118
+#: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
 "The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
@@ -8042,10 +8034,67 @@ msgstr ""
 "A bárány azt mondja 'bee'. A bárányokat a gyapjáért tartják. A gyapjúból "
 "feldolgozás után fonál készül amelykből textíliákat lehet készíteni."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:121
+#: activities/explore_farm_animals/resource/board/board1.qml:85
 msgctxt "board1|"
 msgid "This animal produces wool."
 msgstr "Ez az állat gyapjút növeszt."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "Kutya"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"A kutya azt mondja 'vau-vau'. A kutyák a legrégebbi háziállatok. A farkasok "
+"leszármazottai."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Ez az állat közeli rokona a farkasnak."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "Kacsa"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+"A kacsa azt mondja 'háp-háp'. A kacsák vízimadarak. A tollaik vízállóak és "
+"úszólábuk van aminek segítségével könnyebben úsznak a vizen."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr "Ez az állat úszóhártyás lábaival úszik a vízen."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:117
+msgctxt "board1|"
+msgid "Chicken"
+msgstr "Csirke"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:118
+msgctxt "board1|"
+msgid ""
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
+msgstr ""
+"A csirke azt mondja 'csip-csip' A háztáji csirkéknek ugyan van szárnyuk, de "
+"nem tudnak hosszan repülni. A fejükön tarajuk van."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:121
+msgctxt "board1|"
+msgid "This animal has a comb on its head."
+msgstr "Ennek az állatnak taraja van."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -8097,7 +8146,7 @@ msgid ""
 msgstr ""
 "Kattints a kijelentésekre, hogy kitaláld melyik híres épületet rejti a kép!"
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "A fényképek a Wikipediaáról származnak."
@@ -8105,10 +8154,93 @@ msgstr "A fényképek a Wikipediaáról származnak."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
+msgid "Colosseum"
+msgstr "Kolosszeum"
+
+#: activities/explore_monuments/resource/board/board1.qml:20
+msgctxt "board1|"
+msgid ""
+"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
+"buildings. Even 2000 years after it was built, and despite centuries when "
+"the abandoned building was pillaged for building materials, it is instantly "
+"recognizable as a classical template for the stadia of today. It was the "
+"first permanent amphitheatre to be raised in Rome, and the most impressive "
+"arena the Classical world had yet seen."
+msgstr ""
+"A Kolosszeum a legjobban felsimerhető az ókori róma épületei közül. Bár 2000 "
+"éve épült és több százada elhagyatottan áll. Az épületet fosztogatni kezdték "
+"építőanyagokra vadászva, mégis azonnal felismerhető a klasszikus stadium "
+"alakzata miatt. Az első maradandó amfiteátrum amit Rómában meltek, és a "
+"legnagyobb csarnok amit az okoriak valaha is látottak."
+
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid "The Great Wall of China"
+msgstr "A kínai nagy fal"
+
+#: activities/explore_monuments/resource/board/board1.qml:31
+msgctxt "board1|"
+msgid ""
+"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
+"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
+"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
+"east to west of China."
+msgstr ""
+"A kínai nagy falat az UNESCO 1987-ben vette fel a világörökségi listára. "
+"Olyan akár egy hatalmas sárkány ami fel le tekereg sivatagokon, füves "
+"tájakon, hegyeken és fensíkokon át. Körülbelül 13,170 mérföld (21,196 "
+"kilométer) hosszan kelet és dél Kína között."
+
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "Petra"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"A Petra egy történelmi és régészeti város a Jordánia déli részén Ma'an "
+"tartományban. Kővájta felépítéaéről és vízvezeték rendszeréről híres. "
+"Valószínűleg ke. 312-ben épült mint az arab Nabateusok fővárosaként. "
+"Jordánia jelképe és egy legnépszerűbb túrista látványossága."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "Tádzs Mahal, India"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"A Taj Mahal egy gyöngymauzóleum a Yamuna folyó délu partján India Agra "
+"városában. 1632-ben alapították a Moghul birodalom uralkodója Jahan shah aki "
+"a három feleségnből az egyiknek Mumtaz Mahalnak álíttatta síremlékül."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "Tadzs Mahal"
+
+#: activities/explore_monuments/resource/board/board1.qml:63
+#: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
 msgid "Chichén Itzá"
 msgstr "Chichén Itzá"
 
-#: activities/explore_monuments/resource/board/board1.qml:20
+#: activities/explore_monuments/resource/board/board1.qml:64
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -8127,72 +8259,13 @@ msgstr ""
 "Peninsulában Mexikóban, Valladolid és Merida közt. Kolombusz érkezése előtt "
 "alapították valószínűleg a Jukatán vallási központja volt."
 
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid "Colosseum"
-msgstr "Kolosszeum"
-
-#: activities/explore_monuments/resource/board/board1.qml:31
-msgctxt "board1|"
-msgid ""
-"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
-"buildings. Even 2000 years after it was built, and despite centuries when "
-"the abandoned building was pillaged for building materials, it is instantly "
-"recognizable as a classical template for the stadia of today. It was the "
-"first permanent amphitheatre to be raised in Rome, and the most impressive "
-"arena the Classical world had yet seen."
-msgstr ""
-"A Kolosszeum a legjobban felsimerhető az ókori róma épületei közül. Bár 2000 "
-"éve épült és több százada elhagyatottan áll. Az épületet fosztogatni kezdték "
-"építőanyagokra vadászva, mégis azonnal felismerhető a klasszikus stadium "
-"alakzata miatt. Az első maradandó amfiteátrum amit Rómában meltek, és a "
-"legnagyobb csarnok amit az okoriak valaha is látottak."
-
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "A Megváltó Krisztus szobra"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"A Megváltó Krisztus Szombra egy art-deco stílusú szobor amelyk Jézus "
-"krisztust ábrázolja Brazíliában, Rio de Janeiroban. A kereszténység "
-"szimbóluma az egész világon. Igazi kulturális látványosság Rio De Janeiro és "
-"Brazília területén."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
-msgctxt "board1|"
-msgid "The Great Wall of China"
-msgstr "A kínai nagy fal"
-
-#: activities/explore_monuments/resource/board/board1.qml:53
-msgctxt "board1|"
-msgid ""
-"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
-"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
-"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
-"east to west of China."
-msgstr ""
-"A kínai nagy falat az UNESCO 1987-ben vette fel a világörökségi listára. "
-"Olyan akár egy hatalmas sárkány ami fel le tekereg sivatagokon, füves "
-"tájakon, hegyeken és fensíkokon át. Körülbelül 13,170 mérföld (21,196 "
-"kilométer) hosszan kelet és dél Kína között."
-
-#: activities/explore_monuments/resource/board/board1.qml:63
-#: activities/explore_monuments/resource/board/board1.qml:66
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "Machu Picchu"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8211,47 +8284,23 @@ msgstr ""
 "egészet az Amazonos völgyben, mely gazdag növény és állatvilággal "
 "rendelkezik."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "Petra"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"A Petra egy történelmi és régészeti város a Jordánia déli részén Ma'an "
-"tartományban. Kővájta felépítéaéről és vízvezeték rendszeréről híres. "
-"Valószínűleg ke. 312-ben épült mint az arab Nabateusok fővárosaként. "
-"Jordánia jelképe és egy legnépszerűbb túrista látványossága."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "Tádzs Mahal, India"
+msgid "Christ the Redeemer"
+msgstr "A Megváltó Krisztus szobra"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"A Taj Mahal egy gyöngymauzóleum a Yamuna folyó délu partján India Agra "
-"városában. 1632-ben alapították a Moghul birodalom uralkodója Jahan shah aki "
-"a három feleségnből az egyiknek Mumtaz Mahalnak álíttatta síremlékül."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "Tadzs Mahal"
+"A Megváltó Krisztus Szombra egy art-deco stílusú szobor amelyk Jézus "
+"krisztust ábrázolja Brazíliában, Rio de Janeiroban. A kereszténység "
+"szimbóluma az egész világon. Igazi kulturális látványosság Rio De Janeiro és "
+"Brazília területén."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8284,10 +8333,50 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Qutub Minar"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"A Qutub Minar egy 74 méter magas minaret. A világ legmagasabb téglamiarete "
+"és a Mohaliban található Fateh Burj után a második legmagasabb Indiában. "
+"Közép és ókori építmények veszik körül, íígy alkotjáka Kutub épületegyüttest "
+"amely szintén rajta van az UNESCO világörökség listáján. A torony Delphi, "
+"Mehrauli nevű részén található. Vörös homokkő és márvány borítja. "
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Rang Ghar"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"A Rang Ghar egy emeletes épület mely egykor a királyi sportlétesítmény volt "
+"ahonnan Ahom királyai és szolgáik bikaviadalokat, és más sporteseményeket "
+"nézhettek Rupai Pathar városában főleg a Rongali Bihu fesztivl alatt "
+"Rangpur, Ahum nevű fővárosában."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Hawa Mahal"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8302,35 +8391,13 @@ msgstr ""
 "palota szélén áll és tovább folytatódik a zenanában a hölgyek "
 "lakosztályaiban."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "India kapuja"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"India Kapuja az ország legnagyobb és legegyedibb látványossága Mumbai "
-"városában. A hatalmas szerkezet 1924-ben épült. Az Apollo Bunder tetején "
-"aminek kapuja a mumbai kikőtőre néz, melyet az Arab tenger vesz körül Colaba "
-"tartományban. India Kapuja egy olyan építmény ami India fő kikötőit jelöli. "
-"Fő túristalátványosság az először Indiába látogatók számára."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Sztúpa"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8344,13 +8411,31 @@ msgstr ""
 "félgömb alakú építési forma Buddha temploma felett. Tetején a chatra egy "
 "napernyő alakú nagyság amely védi és tiszteletet kölcsönöz az építménynek."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Viktória királynő emlékműve"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Viktória kárlyné emlékműve azért épült, hogy megemlékezzen a Brit birodalom "
+"hőskoráról Indiában. Kolkata városának építészeti remeke, és a brit és a "
+"mogul építészet legjobb elemeit ötvözi. Fehér Marana márványból épült."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Adzsantai barlangtemplomok"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8369,13 +8454,13 @@ msgstr ""
 "festményekkel melyek pózokon, geztusokon és alakokon keresztül közvetítenek "
 "érzelmeket. 1983 óta a barlangok az UNESCO világörökség listájának része"
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Konáraki naptemplom"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8386,31 +8471,35 @@ msgstr ""
 "tiszteletére emeltek. Alakja akár egy hatalmas harciszekér, a templom "
 "felületeit különleges kőfaragványok borítják."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Mysore Palace"
+msgid "Gateway of India"
+msgstr "India kapuja"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"A Mysore palota vagy a Mysore-i Maharadzsa palota India egyik legnagyobb és "
-"leglátványosabb épülete. Másik neve Amba Vilas, Mysore-ben a város szívében "
-"helyezkedik el. A palotát a Wodeyar királyok építtették a 14. században."
+"India Kapuja az ország legnagyobb és legegyedibb látványossága Mumbai "
+"városában. A hatalmas szerkezet 1924-ben épült. Az Apollo Bunder tetején "
+"aminek kapuja a mumbai kikőtőre néz, melyet az Arab tenger vesz körül Colaba "
+"tartományban. India Kapuja egy olyan építmény ami India fő kikötőit jelöli. "
+"Fő túristalátványosság az először Indiába látogatók számára."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Charminar"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8424,63 +8513,23 @@ msgstr ""
 "városában. Felépülése óta Haidarábád városát ezzel az épülettel azonosítják. "
 "A Charminar egy masszív és látványos épület négy minarettel."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Viktória királynő emlékműve"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Viktória kárlyné emlékműve azért épült, hogy megemlékezzen a Brit birodalom "
-"hőskoráról Indiában. Kolkata városának építészeti remeke, és a brit és a "
-"mogul építészet legjobb elemeit ötvözi. Fehér Marana márványból épült."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Rang Ghar"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"A Rang Ghar egy emeletes épület mely egykor a királyi sportlétesítmény volt "
-"ahonnan Ahom királyai és szolgáik bikaviadalokat, és más sporteseményeket "
-"nézhettek Rupai Pathar városában főleg a Rongali Bihu fesztivl alatt "
-"Rangpur, Ahum nevű fővárosában."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Qutub Minar"
+msgid "Mysore Palace"
+msgstr "Mysore Palace"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"A Qutub Minar egy 74 méter magas minaret. A világ legmagasabb téglamiarete "
-"és a Mohaliban található Fateh Burj után a második legmagasabb Indiában. "
-"Közép és ókori építmények veszik körül, íígy alkotjáka Kutub épületegyüttest "
-"amely szintén rajta van az UNESCO világörökség listáján. A torony Delphi, "
-"Mehrauli nevű részén található. Vörös homokkő és márvány borítja. "
+"A Mysore palota vagy a Mysore-i Maharadzsa palota India egyik legnagyobb és "
+"leglátványosabb épülete. Másik neve Amba Vilas, Mysore-ben a város szívében "
+"helyezkedik el. A palotát a Wodeyar királyok építtették a 14. században."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8495,55 +8544,10 @@ msgstr "Kattints arra a helyre ahol az épület megtalálható!"
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Mont-Saint-Michel"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"A Mont-Saint-Michel egy kavicsos alacsony fekvésű sziget Normandiában a "
-"Couesnon River bevezető szakaszán Avranches város közelében. A sziget "
-"legmagasabb pontja a tempomtorony harangtornya ami mindössze 170 méterrel "
-"van a tengerszint felett, Jelenleg kevesebb mint 50 lakosa van a szigetnek. "
-"Egyedi adottsága, hogy teljesen víz veszi körül, és csak alacsony vízállás "
-"esetén megközelíthető."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "Carcassonne erőd"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"Évente több mint 4 millió látogatójával a Carcassonne erőd a "
-"leglátogatottabb túrista célpont Franciaországban, a Notre-Dame és a Mont "
-"Saint Michel sziget mellett, 1997 órta az UNESCO világörökségi lisájának "
-"része. A Carcassone erőd drámaian mutatja be a középkori sziklás parton "
-"történő épitészetet Az Aude folyónél lévő tornyokből az újváros délkeleti "
-"része is látható."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "Reimsi katedrális "
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8560,52 +8564,53 @@ msgstr ""
 "túristák mekkája a Champagne régióban, ahol évente 1.5 millió ember fordul "
 "meg."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Mont-Saint-Michel"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"A Mont-Saint-Michel egy kavicsos alacsony fekvésű sziget Normandiában a "
+"Couesnon River bevezető szakaszán Avranches város közelében. A sziget "
+"legmagasabb pontja a tempomtorony harangtornya ami mindössze 170 méterrel "
+"van a tengerszint felett, Jelenleg kevesebb mint 50 lakosa van a szigetnek. "
+"Egyedi adottsága, hogy teljesen víz veszi körül, és csak alacsony vízállás "
+"esetén megközelíthető."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "Eiffel torony"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"Ez a világhírű fémtorony a párizsi világkiállításra készült 1889-ben a "
+"francia forradalom századik évfordulójára. Megnyitásakor ez volt a világ "
+"legmagasabb épülete."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Pont du Gard"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"A Pont du Grand nem sokkal a kereszténység beköszönte után épült a Nimes "
-"folyó vízvezetékére (ami majdnem 50 km hosszú) a Gardon folyót szeli át. A "
-"római építészek és a vízmérnökök által létrehozott híd, - ami majdnem 50 "
-"méter magas és három szintes, a leghosszabb 275 méter - nem csak technikai "
-"de nűvészeti remeket is alkottak."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Arles Amphitheatre"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Ez a római anfiteátrum Krisztus után az első századba datálható, az ókorban "
-"gladiátor harcok illetve szekérversenyek helyszíne volt. Többször "
-"átépítették, de végül a 19 szezádban újították fel."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Chambord-i kastély"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8620,13 +8625,35 @@ msgstr ""
 "szerencsések, hogy felfedezzék. Ezen bámulatos építészeti alkotás valóban "
 "sokkal több mint egy kastély: egy igazi király álma, mely valóssággá vált."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Chenonceau kastély"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"A Chenonceau kastély az egyik a Loire-völgyi kastélyok közül, melyet "
+"elképesztő építészeti megoldásai és történelmi jelentősége miatt keres fel "
+"több ezer túrista évente a világ minden tájáról. A kastélyt néha a "
+"történészek a Hölgyek kastélyaként is emlegetik mivel olyan meghatározó "
+"nőalakok lakták akik inspirálták a kastély építészeit a századok során."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Rocamadour"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8642,6 +8669,27 @@ msgstr ""
 "A kanyargó Hit temploma talán egy régi helyi közmondással összegezhető: "
 "\"Házak a folyón, templomok a házak felett, sziklák a temoplomok felett, "
 "kastély a sziklán\""
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Pont du Gard"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"A Pont du Grand nem sokkal a kereszténység beköszönte után épült a Nimes "
+"folyó vízvezetékére (ami majdnem 50 km hosszú) a Gardon folyót szeli át. A "
+"római építészek és a vízmérnökök által létrehozott híd, - ami majdnem 50 "
+"méter magas és három szintes, a leghosszabb 275 méter - nem csak technikai "
+"de nűvészeti remeket is alkottak."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8665,41 +8713,42 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Chenonceau kastély"
+msgid "Arles Amphitheatre"
+msgstr "Arles Amphitheatre"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"A Chenonceau kastély az egyik a Loire-völgyi kastélyok közül, melyet "
-"elképesztő építészeti megoldásai és történelmi jelentősége miatt keres fel "
-"több ezer túrista évente a világ minden tájáról. A kastélyt néha a "
-"történészek a Hölgyek kastélyaként is emlegetik mivel olyan meghatározó "
-"nőalakok lakták akik inspirálták a kastély építészeit a századok során."
+"Ez a római anfiteátrum Krisztus után az első századba datálható, az ókorban "
+"gladiátor harcok illetve szekérversenyek helyszíne volt. Többször "
+"átépítették, de végül a 19 szezádban újították fel."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "Eiffel torony"
+msgid "Cité de Carcassonne"
+msgstr "Carcassonne erőd"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"Ez a világhírű fémtorony a párizsi világkiállításra készült 1889-ben a "
-"francia forradalom századik évfordulójára. Megnyitásakor ez volt a világ "
-"legmagasabb épülete."
+"Évente több mint 4 millió látogatójával a Carcassonne erőd a "
+"leglátogatottabb túrista célpont Franciaországban, a Notre-Dame és a Mont "
+"Saint Michel sziget mellett, 1997 órta az UNESCO világörökségi lisájának "
+"része. A Carcassone erőd drámaian mutatja be a középkori sziklás parton "
+"történő épitészetet Az Aude folyónél lévő tornyokből az újváros délkeleti "
+"része is látható."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8714,44 +8763,38 @@ msgstr "Kattints arra a helyre ahol az adott épület található."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Neuschwanstein-i kastély"
+msgid "Schwerin Palace"
+msgstr "Schwerini kastély"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"Az igazi mesebeli kastély, a Neuschwanstein-i kastély Füssen közelében dél-"
-"Bavariában egy dombon található. A disneylandben található Csipkerózsika "
-"kastélyoknak ez szolgált mintául. A kastélyt II. Ludwig Bavaria királya "
-"építtette, akit őrültnek nyilvánítottak mikorra a kastély 1886-ra közel "
-"teljesen elkészült. Pár napra rá a királyt holtan találták. Neuschwanstein a "
-"legtöbbet fényképezett épület az országban és Németorzág legnépszerűbb "
-"túrista látványossága."
+"Ezen romantikus erőd. számos tornyával, dómjáűval és szárnyával a Schwerin "
+"tóban tükröződik. Építését 1857-ben fejezték be és az alapító II. Ferenc "
+"Frigyes a dinasztialapító hatalmát jelképezi."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Császári fürdők (Trier)"
+msgid "Berlin Cathedral"
+msgstr "Berlini dóm"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"A Trier császári fürdők, egy hatalmas római fürdőkomplexum Trierben, "
-"Németországban. A római kori épületek része, akárcsak a Szent Péter "
-"Katedrális, és a Mária templomTRierben az UNESCO világörökségi listáján."
+"A Berlini dóm a város legnagyobb temploma, és az ország protestáns "
+"templomainak fő központja. Határai jóval túlnyúlnak a parókai és Berlin "
+"határán is, a templom ezernyi látogatót vonz évről-évre országhatáron innen "
+"és túl."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8777,46 +8820,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "Berlini dóm"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"A Berlini dóm a város legnagyobb temploma, és az ország protestáns "
-"templomainak fő központja. Határai jóval túlnyúlnak a parókai és Berlin "
-"határán is, a templom ezernyi látogatót vonz évről-évre országhatáron innen "
-"és túl."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Schwerini kastély"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Ezen romantikus erőd. számos tornyával, dómjáűval és szárnyával a Schwerin "
-"tóban tükröződik. Építését 1857-ben fejezték be és az alapító II. Ferenc "
-"Frigyes a dinasztialapító hatalmát jelképezi."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "Konstantin-bazilika"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8829,13 +8836,13 @@ msgstr ""
 "építettek a tető nélküli romok közé. A 12. században a szentélyt toronnyá "
 "alakították, hogy Trier apátságának adhasson helyet."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "Wormsi dóm"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8847,6 +8854,48 @@ msgstr ""
 "székesegyház a német Worms városában. Homokkő építmény egyedi kúp alaú "
 "tornyokkal. A Wormsi dóm a tizenkettedik században épült javarészt, és 1181-"
 "re fejeződött be az építése."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Császári fürdők (Trier)"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"A Trier császári fürdők, egy hatalmas római fürdőkomplexum Trierben, "
+"Németországban. A római kori épületek része, akárcsak a Szent Péter "
+"Katedrális, és a Mária templomTRierben az UNESCO világörökségi listáján."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Neuschwanstein-i kastély"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"Az igazi mesebeli kastély, a Neuschwanstein-i kastély Füssen közelében dél-"
+"Bavariában egy dombon található. A disneylandben található Csipkerózsika "
+"kastélyoknak ez szolgált mintául. A kastélyt II. Ludwig Bavaria királya "
+"építtette, akit őrültnek nyilvánítottak mikorra a kastély 1886-ra közel "
+"teljesen elkészült. Pár napra rá a királyt holtan találták. Neuschwanstein a "
+"legtöbbet fényképezett épület az országban és Németorzág legnépszerűbb "
+"túrista látványossága."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8861,76 +8910,28 @@ msgstr "Kattints arra a helyre ahol a megadott épület található!"
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Cabrillo"
+msgid "Statue of Liberty"
+msgstr "Szabadság-szobor"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"A Point Lomában , San Diego államban található Cabrillo egy nemzeti emlékmű, "
-"amely Juan Rodriguez Cabrillo-nak az első, Európából, Amerika nyugati "
-"patrjaira érkezőnek állít emléket. A portugál születésű Cabrillo "
-"felfedezései során hordozta a spanyol zászlót az új világban. 1542 "
-"szeptemberében érte el a San Diego öböl partjait, három hónappal azután, "
-"hogy a Mexikóinyugati partján lévő Barra de Navidadban partra szállt. "
+"A Szabadság-szobor talán a legismertebb építmény és az Amerikai Egyesült "
+"Államok szimbóluma. Saját kis szigetén helyezkedik el, New Yrok városában. A "
+"szobor ajándék volt a franciáktól, 1886 októberében avatták fel."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Canyon de Chelly"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"A sztoikus vörös Canyon de Chelly romjai északkelet Arizónában régen a "
-"Nemzeti Parkok hálózatának tagja volt, melyet nemzeti emlékműként emeltek "
-"1931-ben. Bizonyos számú egykor őslakosok lakta területet őriztek meg a "
-"majdnem 84 ezer holdnyi területen. A Canyon de Chelly ugyancsak helyt ad "
-"olyan délnyugati földtani alakzatoknak mint a Pók szikla amely egy olyan 800 "
-"láb magas homokkő csúcs ami hátborzongatóan emelkedik a kanyon aljából."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "Castillo de San Marcos"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"A több mint 20 négyszögöl alapterületű St. Augustine városban , Floridában "
-"elhelyezkedő Castillo de San Marcos a város erődjének épült 1695-ben, mikor "
-"Florida még mindig spanyol fennhatóság alatt állt. A ritka coquina mészkőből "
-"épült, csillag alakú Castillo az állam legrégebbi száraz falú építménye."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Clinton kastély"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8945,33 +8946,36 @@ msgstr ""
 "védje a britek inváziójától az 1812-es háborúban. 1946-ban nemzeti "
 "emlékműnek nyilvánították."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "George Washington szülőháza"
+msgid "Mount Rushmore"
+msgstr "Rushmore hegy"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"George Washington szülőháza egy nemzeti emlékhely Westmoreland megyében, "
-"Virginia államban az Egyesült Államokban. Eredetileg John Washington "
-"építette, George Washington dédapja aki 1732 február 22-én született. Három "
-"éves koráig élt itt, majd később kamaszként tért vissza."
+"A Rushmore hegy, a demokrácia jelképe, és George Washington tiszteletére "
+"emelt jelkép, aki ebben az országban született, nevelkedett és dolgozott. A "
+"hegy a nemzet nagyságának jelképe, melyet nagy vezetőin keresztül "
+"ábrázoltak. A hatalmas szobor négy egykori amerikai elnök képmását formázza, "
+"amely az ország gazdag történetére, elhatározottságára, és soha el nem múló "
+"teljesítményére utal."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Lincoln emlékmű"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8989,36 +8993,13 @@ msgstr ""
 "benne aki elmélkedő helyzetben ül. A szobor alakpötletét Lincoln második "
 "beköszönő beszéde adta mely a legnépszerűbb volt a Gettysburgi csatában."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Rushmore hegy"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"A Rushmore hegy, a demokrácia jelképe, és George Washington tiszteletére "
-"emelt jelkép, aki ebben az országban született, nevelkedett és dolgozott. A "
-"hegy a nemzet nagyságának jelképe, melyet nagy vezetőin keresztül "
-"ábrázoltak. A hatalmas szobor négy egykori amerikai elnök képmását formázza, "
-"amely az ország gazdag történetére, elhatározottságára, és soha el nem múló "
-"teljesítményére utal."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Navahók"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -9043,31 +9024,80 @@ msgstr ""
 "túrákon a Keet Seel és a Betatakin szikla lakáshoz. Az Inspirációs ház "
 "nyugatabbra található, de jelenleg nem látogatható."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "Szabadság-szobor"
+msgid "George Washington Birthplace"
+msgstr "George Washington szülőháza"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"A Szabadság-szobor talán a legismertebb építmény és az Amerikai Egyesült "
-"Államok szimbóluma. Saját kis szigetén helyezkedik el, New Yrok városában. A "
-"szobor ajándék volt a franciáktól, 1886 októberében avatták fel."
+"George Washington szülőháza egy nemzeti emlékhely Westmoreland megyében, "
+"Virginia államban az Egyesült Államokban. Eredetileg John Washington "
+"építette, George Washington dédapja aki 1732 február 22-én született. Három "
+"éves koráig élt itt, majd később kamaszként tért vissza."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Canyon de Chelly"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"A sztoikus vörös Canyon de Chelly romjai északkelet Arizónában régen a "
+"Nemzeti Parkok hálózatának tagja volt, melyet nemzeti emlékműként emeltek "
+"1931-ben. Bizonyos számú egykor őslakosok lakta területet őriztek meg a "
+"majdnem 84 ezer holdnyi területen. A Canyon de Chelly ugyancsak helyt ad "
+"olyan délnyugati földtani alakzatoknak mint a Pók szikla amely egy olyan 800 "
+"láb magas homokkő csúcs ami hátborzongatóan emelkedik a kanyon aljából."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Cabrillo"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"A Point Lomában , San Diego államban található Cabrillo egy nemzeti emlékmű, "
+"amely Juan Rodriguez Cabrillo-nak az első, Európából, Amerika nyugati "
+"patrjaira érkezőnek állít emléket. A portugál születésű Cabrillo "
+"felfedezései során hordozta a spanyol zászlót az új világban. 1542 "
+"szeptemberében érte el a San Diego öböl partjait, három hónappal azután, "
+"hogy a Mexikóinyugati partján lévő Barra de Navidadban partra szállt. "
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Sumter erőd"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9081,6 +9111,25 @@ msgstr ""
 "első lövések a polgárháborúban. A Sumter erődben több kiállítás található "
 "amely az amerikai történelmébe enged betekintést, különösen abba az észak és "
 "dél közti konfliktusba aminek köszönhető a háború kirobbanása."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "Castillo de San Marcos"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"A több mint 20 négyszögöl alapterületű St. Augustine városban , Floridában "
+"elhelyezkedő Castillo de San Marcos a város erődjének épült 1695-ben, mikor "
+"Florida még mindig spanyol fennhatóság alatt állt. A ritka coquina mészkőből "
+"épült, csillag alakú Castillo az állam legrégebbi száraz falú építménye."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9149,10 +9198,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "Vörös piramis"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"A Vörös piramisok Sneferu fáraó az egyik legszebb és legsikeresebb "
+"próbálkozása. Szerette volna a világ első sima oldalú piramisát létrehozni "
+"az ókori Egyiptomban. Magassága 104 méteres, így a világ negyedik legnagyobb "
+"piramisa Egyiptomban. Vörös mészkőből épült, nevét innen kapta, bár a "
+"helyiek el-heram el-watwaat-nak nevezték, melyknek jelentése, denevér-"
+"piramis."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "Meidum piramis"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9169,29 +9241,6 @@ msgstr ""
 "dinasztia Sneferu fáraója építtette, bár egyesek Sneferu elődjének, Huninak "
 "tulajdonítják. Az építkezés során a piramis lépcsőit mészkővel borították, "
 "ezzel jelezve az egyiptomiak első próbálkozását piramisépítésben."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "Vörös piramis"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"A Vörös piramisok Sneferu fáraó az egyik legszebb és legsikeresebb "
-"próbálkozása. Szerette volna a világ első sima oldalú piramisát létrehozni "
-"az ókori Egyiptomban. Magassága 104 méteres, így a világ negyedik legnagyobb "
-"piramisa Egyiptomban. Vörös mészkőből épült, nevét innen kapta, bár a "
-"helyiek el-heram el-watwaat-nak nevezték, melyknek jelentése, denevér-"
-"piramis."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9226,10 +9275,27 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
-msgid "Leshan Giant Buddha"
+msgid "Terracotta Army"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
+msgid "Leshan Giant Buddha"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9243,8 +9309,8 @@ msgid ""
 "it a symbol of spiritual and artistic achievement."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid "Mysore Palace"
@@ -9252,7 +9318,7 @@ msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Mysore Palace"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9264,23 +9330,6 @@ msgid ""
 "White Palace, housing administrative areas, and the Red Palace, dedicated to "
 "religious studies and prayer. The Potala Palace stands as a testament to "
 "Tibet's spiritual and historical legacy."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:61
@@ -9345,32 +9394,10 @@ msgstr "Kattints arra a helyre ahol az adott épület található!"
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
-msgid "The Pantheon"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:18
-msgctxt "board8|"
-msgid ""
-"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
-"during Emperor Hadrian's reign, on the site of earlier structures "
-"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
-"it features a massive domed roof with a central oculus, symbolizing the "
-"heavens, allowing natural light to illuminate the interior. Originally "
-"dedicated to all Roman gods, it was later converted into a Christian church, "
-"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
-"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
-"showcases remarkable engineering and symmetry, inspiring architects for "
-"centuries. The Pantheon’s harmonious proportions and historical significance "
-"make it a timeless masterpiece of classical architecture."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
 msgid "Duomo Di Milano"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:29
+#: activities/explore_monuments/resource/board/board8.qml:18
 msgctxt "board8|"
 msgid ""
 "The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
@@ -9384,8 +9411,52 @@ msgid ""
 "stands as a testament to Italy's rich history and architectural brilliance."
 msgstr ""
 
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+
 #: activities/explore_monuments/resource/board/board8.qml:39
 #: activities/explore_monuments/resource/board/board8.qml:42
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "The Tower of Hanoi"
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "Hanoi torony"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
 #, fuzzy
 #| msgctxt "board4|"
 #| msgid "Worms Cathedral"
@@ -9393,7 +9464,7 @@ msgctxt "board8|"
 msgid "Florence Cathedral"
 msgstr "Wormsi dóm"
 
-#: activities/explore_monuments/resource/board/board8.qml:40
+#: activities/explore_monuments/resource/board/board8.qml:51
 msgctxt "board8|"
 msgid ""
 "The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
@@ -9408,48 +9479,26 @@ msgid ""
 "architectural significance."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "The Tower of Hanoi"
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "Hanoi torony"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-
 #: activities/explore_monuments/resource/board/board8.qml:61
 #: activities/explore_monuments/resource/board/board8.qml:64
 msgctxt "board8|"
-msgid "St Mark's Basilica"
+msgid "The Pantheon"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
+"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
+"during Emperor Hadrian's reign, on the site of earlier structures "
+"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
+"it features a massive domed roof with a central oculus, symbolizing the "
+"heavens, allowing natural light to illuminate the interior. Originally "
+"dedicated to all Roman gods, it was later converted into a Christian church, "
+"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
+"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
+"showcases remarkable engineering and symmetry, inspiring architects for "
+"centuries. The Pantheon’s harmonious proportions and historical significance "
+"make it a timeless masterpiece of classical architecture."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:72
@@ -9491,53 +9540,11 @@ msgstr "Kattints arra a helyre ahol az adott épület található!"
 
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
-#, fuzzy
-#| msgctxt "ActivityConfig|"
-#| msgid "Mixed Case"
-msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Kis és nagybetűk"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
 msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9550,6 +9557,48 @@ msgid ""
 "evil, to pray for family happiness, and safe childbirth. In the spring, the "
 "cherry blossom trees bloom and crowds gather to enjoy the stunning view of "
 "Mt. Fuji."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+#, fuzzy
+#| msgctxt "ActivityConfig|"
+#| msgid "Mixed Case"
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Kis és nagybetűk"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board9.qml:50
@@ -9641,18 +9690,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Jaguár"
+msgid "Narwhal"
+msgstr "Narvál"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"A jaguár állkapcsa jól fejlett ezért az ő harapása a legerősebb a "
-"macskafélék közül. Olyannyira, hogy akár egy teknős páncélját is képes "
-"megroppantani."
+"A narválok az északi tengerben élő bálnák, amelyeknek hosszú agyaraik "
+"vannak. Ezek az agyarak sokakat a mesebeli egyszarvú szarvára emlékeztetnek."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9674,25 +9722,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "Zsiráf"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"A zsiráf Afrikában él, és a világ legmagasabb emlősállata. Csak a lábai, "
-"amelyek általában 1,8 méter hosszúak, magasabbak a legtöbb embernél!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "Bölény"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9701,20 +9734,36 @@ msgid ""
 "hunting by indigenous peoples."
 msgstr ""
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "Zsiráf"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"A zsiráf Afrikában él, és a világ legmagasabb emlősállata. Csak a lábai, "
+"amelyek általában 1,8 méter hosszúak, magasabbak a legtöbb embernél!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Narvál"
+msgid "Jaguar"
+msgstr "Jaguár"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"A narválok az északi tengerben élő bálnák, amelyeknek hosszú agyaraik "
-"vannak. Ezek az agyarak sokakat a mesebeli egyszarvú szarvára emlékeztetnek."
+"A jaguár állkapcsa jól fejlett ezért az ő harapása a legerősebb a "
+"macskafélék közül. Olyannyira, hogy akár egy teknős páncélját is képes "
+"megroppantani."
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9729,25 +9778,10 @@ msgstr "Kattints arra a helyre, ahol az adott állat él!"
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Kaméleon"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"A kaméleon Afrikában és Madagaszkáron él. Jól ismert tuajdonsága, hogy képes "
-"a testszínét megváltoztatni."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "Jegesmedve"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9756,43 +9790,13 @@ msgstr ""
 "A jegesmedve az egyik legnagyobb ragadozó emlős a világon. Egy tonnát nyom "
 "és akár három méteresne is megnő!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Keguru"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"A kenguruk Ausztráliában élnek, a hasukon lévő erszényről ismerhetőek fel "
-"amelyben a kicsinyeiket szállítják."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "Vörös ara"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"A vörös ara Dél-Amerikában él. Hatalmas színes papagájfajta. Akár száz szót "
-"is meg tud tanulni!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "Jávorszarvas"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9802,6 +9806,51 @@ msgstr ""
 "A szarvasok legnagyobbikaként a jávorszarvas akár napi 25 kg-nyi táplálékot "
 "is elfogyaszt. Bár nem egyszerű de olykor két lábra áll, hogy elérje a 4 "
 "méter magasan lévő ágakat!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "Vörös ara"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"A vörös ara Dél-Amerikában él. Hatalmas színes papagájfajta. Akár száz szót "
+"is meg tud tanulni!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Kaméleon"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"A kaméleon Afrikában és Madagaszkáron él. Jól ismert tuajdonsága, hogy képes "
+"a testszínét megváltoztatni."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Keguru"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"A kenguruk Ausztráliában élnek, a hasukon lévő erszényről ismerhetőek fel "
+"amelyben a kicsinyeiket szállítják."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9816,10 +9865,25 @@ msgstr "Kattints arra a helyre, ahol az adott állat él!"
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Panda"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"A fekete-fehér foltos pandamaci Közép-Kína néhány hegyvidéki területén él. "
+"Általában bambuszt eszik."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Krokodil"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9828,13 +9892,13 @@ msgstr ""
 "A krokodil egy hatalmas vizihüllő. Általában trópusu folyókban él ahol "
 "lesből támad."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "Komodói varánusz"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -9842,20 +9906,6 @@ msgid ""
 msgstr ""
 "A komodói varánusz a legnagyobb élő gyíkféleség. Akár 3 méteresre is "
 "megnőhet. Az Indonéz-szigeteken őshonos."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Koala"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"A koalák növényevő erszényesek. Észak-Ausztrália eukaliptuisz erdőiben élnek."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9875,17 +9925,16 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Panda"
+msgid "Koala"
+msgstr "Koala"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"A fekete-fehér foltos pandamaci Közép-Kína néhány hegyvidéki területén él. "
-"Általában bambuszt eszik."
+"A koalák növényevő erszényesek. Észak-Ausztrália eukaliptuisz erdőiben élnek."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -9952,7 +10001,7 @@ msgstr ""
 "A harmadik szinten ki kell választanod a helyszínt a megadott leírásnak "
 "megfelelően."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr "Képek forrása: http://commons.wikimedia.org/wiki, http://archive.org"
@@ -9960,76 +10009,10 @@ msgstr "Képek forrása: http://commons.wikimedia.org/wiki, http://archive.org"
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Ausztrália"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"Az ausztrál őslakosokat más szóval aborigináloknak is nevezik. Számos "
-"hangszert használnak, mint például a didzseridu. Ez egy fatörzsből készül, "
-"és akár öt méter hosszú is lehet."
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "Afrika"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"A zene Afrikában része a mindennapi életnek. Az afrikai zene sokféle dobot "
-"használ, amit szent és mágikus hangszernek tekintenek."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "Közel-kelet"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"A zene a közel-keleti kultúra nagyon fontos része. A hívőket bizonyos dalok "
-"előadásával hívják imára. A lantot évezredekkel ezelőtt találták fel, és még "
-"ma is használják."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "Japán"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"A taiko dobolás Japánból származik. Ezt a dobolást eredetileg az ellenségek "
-"megfélemlítésére használták csata közben. Nagyon hangos, az előadások pedig "
-"nagyon izgalmasak, a tömeg ujjong, az előadók pedig kiabálnak!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "Skócia és Írország"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -10040,13 +10023,44 @@ msgstr ""
 "történetet mesélő költeményt vagy történetet. A jellegzetes hangszerek a "
 "dudák, hegedűk, furulyák, szájharmonikák és harmonikák."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "Európai klasszikus zene"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"Európa a klasszikus zene otthona. Az olyan híres zeneszerzők, mint Bach, "
+"Beethoven és Mozart örökre megváltoztatták a zene történetét."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "Amerikai Egyesült Államok"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"Az Egyesült Államokat zenei stílusok széles választéka jellemzi, de talán a "
+"rock 'n' roll zene a leghíresebb. Ez a zene énekeseket, gitárokat és dobokat "
+"vonultat fel."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "Olaszország"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -10057,28 +10071,47 @@ msgstr ""
 "a történetet játékkal és énekléssel mesélik el. Az operaénekesek, férfiak és "
 "nők egyaránt, speciális technikákat tanulnak az operák énekléséhez."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Európai klasszikus zene"
+msgid "Japan"
+msgstr "Japán"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"Európa a klasszikus zene otthona. Az olyan híres zeneszerzők, mint Bach, "
-"Beethoven és Mozart örökre megváltoztatták a zene történetét."
+"A taiko dobolás Japánból származik. Ezt a dobolást eredetileg az ellenségek "
+"megfélemlítésére használták csata közben. Nagyon hangos, az előadások pedig "
+"nagyon izgalmasak, a tömeg ujjong, az előadók pedig kiabálnak!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "Közel-kelet"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"A zene a közel-keleti kultúra nagyon fontos része. A hívőket bizonyos dalok "
+"előadásával hívják imára. A lantot évezredekkel ezelőtt találták fel, és még "
+"ma is használják."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "Mexikó"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10089,21 +10122,37 @@ msgstr ""
 "hegedűket használ. Ezek a zenekarok számos eseményen játszanak, beleértve "
 "esküvőket és bálokat."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Afrika"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"A zene Afrikában része a mindennapi életnek. Az afrikai zene sokféle dobot "
+"használ, amit szent és mágikus hangszernek tekintenek."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "Amerikai Egyesült Államok"
+msgid "Australia"
+msgstr "Ausztrália"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"Az Egyesült Államokat zenei stílusok széles választéka jellemzi, de talán a "
-"rock 'n' roll zene a leghíresebb. Ez a zene énekeseket, gitárokat és dobokat "
-"vonultat fel."
+"Az ausztrál őslakosokat más szóval aborigináloknak is nevezik. Számos "
+"hangszert használnak, mint például a didzseridu. Ez egy fatörzsből készül, "
+"és akár öt méter hosszú is lehet."
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18249,12 +18298,12 @@ msgstr ""
 "A repülő egy zászlót visz amire egy betűt írtunk fel. Válaszd ki azon "
 "szavakat, amelyekben a megadott betű szerepel, majd kattints az OK-ra!"
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "Sajnáljuk nincs elérhető fordítás a választott nyelven."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18264,7 +18313,7 @@ msgstr ""
 "A GCompris a KDE közösség fejlesztésében készül. Te is lehetsz fordító ha "
 "csatlakozol a csapatunkhoz a <a href=\"%2\">%2</a> oldalon"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18927,7 +18976,15 @@ msgstr ""
 "Hallgasd meg a hangsort, majd ismételd meg a xilofon lapjaira kattintva! Az "
 "Ismétlés gombra kattintva újra meghallgathatod a dallamot."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "Számok 1-6-ig: Választják/nem választják az adott pöttyöt."
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18936,12 +18993,12 @@ msgstr ""
 "Ez a feladat hangokat használ, így akkor is hallasz pár hangot, ho a "
 "főmenüben kikapcsoltad azokat!"
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Kilépsz?"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Folytatás"

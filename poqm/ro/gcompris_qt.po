@@ -212,6 +212,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -248,6 +252,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5272,7 +5277,7 @@ msgstr "Spațiu: alege un articol"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Tab: repetă întrebarea"
@@ -5773,7 +5778,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Găsește rățușca roz"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5782,12 +5787,12 @@ msgstr ""
 "Această activitate necesită sunet, așa că va reda niște sunete chiar dacă "
 "vocile sau efectele audio sunt dezactivate în configurația principală."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Ieși"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Continuă"
@@ -7983,7 +7988,51 @@ msgstr ""
 "La nivelul trei, se afișează un text aleator, iar tu trebuie să faci clic pe "
 "animalul descris în textul respectiv."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Săgeți: mută articolul selectat"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "Spațiu: adaugă un simbol la friză"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Tab: vezi pontul (doar când pictograma de pont este vizibilă)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Enter: validează răspunsul atunci când butonul OK este vizibil"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7993,12 +8042,12 @@ msgstr ""
 "dacă vocile audio sau efectele sonore sunt dezactivate în configurația "
 "principală a aplicației."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Ieși"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Continuă"
@@ -8026,29 +8075,10 @@ msgstr "Acest animal are copite nedespicate."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Puiul"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"Puiul face 'cot-co-dac'. Puii domestici au aripi, dar nu sunt capabili să "
-"zboare pe distanțe lungi. Eu au o creastă pe cap."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "Acest animal are o coamă pe cap."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "Vaca"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -8059,10 +8089,27 @@ msgstr ""
 "simț al gustului foarte dezvoltat, cu aproximativ 20,000de papile gustative. "
 "Ele pot detecta mirosuri de la o distanță de până la 8 km."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Acest animal are în jur de 20'000 de papile gustative."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "Bufnița"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr "Bufnița face „huu, huu”. Ea are văzul și auzul nocturn excelente."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Acest animal este o pasăre nocturnă."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -8108,10 +8155,48 @@ msgstr ""
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
+msgid "Sheep"
+msgstr "Oaia"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:82
+msgctxt "board1|"
+msgid ""
+"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
+"can be sheared and used to produce textile fibre."
+msgstr ""
+"Oaia face 'bee'. Cele mai multe rase de oi au o lânoasă. Firele de lână pot "
+"fi toarse și folosite pentru a produce fibre textile."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:85
+msgctxt "board1|"
+msgid "This animal produces wool."
+msgstr "Acest animal produce lână."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "Câinele"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"Câinele face 'ham'. Câinii sunt probabil cea mai veche specie domesticită. "
+"Ei sunt descendenți ai lupului."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Acest animal este un descendent al lupului."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
 msgid "Duck"
 msgstr "Rața"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:82
+#: activities/explore_farm_animals/resource/board/board1.qml:106
 msgctxt "board1|"
 msgid ""
 "The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
@@ -8121,67 +8206,31 @@ msgstr ""
 "acvatice. Ele au pene impermeabile și o membrană între degetele labei, ceea "
 "ce le permite să înoate foarte bine."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:85
+#: activities/explore_farm_animals/resource/board/board1.qml:109
 msgctxt "board1|"
 msgid "This animal has webbed feet and can swim on the water."
 msgstr ""
 "Acest animal are membrană înotătoare la labele picioarelor, astfel că poate "
 "înota excelent."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "Bufnița"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr "Bufnița face „huu, huu”. Ea are văzul și auzul nocturn excelente."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Acest animal este o pasăre nocturnă."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "Câinele"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"Câinele face 'ham'. Câinii sunt probabil cea mai veche specie domesticită. "
-"Ei sunt descendenți ai lupului."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Acest animal este un descendent al lupului."
-
 #: activities/explore_farm_animals/resource/board/board1.qml:117
 msgctxt "board1|"
-msgid "Sheep"
-msgstr "Oaia"
+msgid "Chicken"
+msgstr "Puiul"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:118
 msgctxt "board1|"
 msgid ""
-"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
-"can be sheared and used to produce textile fibre."
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
 msgstr ""
-"Oaia face 'bee'. Cele mai multe rase de oi au o lânoasă. Firele de lână pot "
-"fi toarse și folosite pentru a produce fibre textile."
+"Puiul face 'cot-co-dac'. Puii domestici au aripi, dar nu sunt capabili să "
+"zboare pe distanțe lungi. Eu au o creastă pe cap."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:121
 msgctxt "board1|"
-msgid "This animal produces wool."
-msgstr "Acest animal produce lână."
+msgid "This animal has a comb on its head."
+msgstr "Acest animal are o coamă pe cap."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -8235,7 +8284,7 @@ msgstr ""
 "Fă clic pe puncte pentru a învăța despre monumente și localizează-le apoi pe "
 "hartă."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "Imagini luate din Wikipedia."
@@ -8243,10 +8292,96 @@ msgstr "Imagini luate din Wikipedia."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
+msgid "Colosseum"
+msgstr "Coloseum"
+
+#: activities/explore_monuments/resource/board/board1.qml:20
+msgctxt "board1|"
+msgid ""
+"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
+"buildings. Even 2000 years after it was built, and despite centuries when "
+"the abandoned building was pillaged for building materials, it is instantly "
+"recognizable as a classical template for the stadia of today. It was the "
+"first permanent amphitheatre to be raised in Rome, and the most impressive "
+"arena the Classical world had yet seen."
+msgstr ""
+"Coloseumul sau Coliseumul este astăzi cea mai recunoscută clădire a Romei "
+"antice. Chiar și la 2000 de ani după ce a fost construit, în ciuda secolelor "
+"în care clădirea abandonată a fost jefuită pentru a i se lua materialele de "
+"construcție, ea poate fi recunoscută instantaneu ca șablonul clasic pentru "
+"stadioanele de astăzi. Ea a fost primul amfiteatru permanent ridicat în "
+"Roma, și cea mai impresionantă arenă văzută vreodată de lumea antică."
+
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid "The Great Wall of China"
+msgstr "Marele Zid Chinezesc"
+
+#: activities/explore_monuments/resource/board/board1.qml:31
+msgctxt "board1|"
+msgid ""
+"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
+"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
+"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
+"east to west of China."
+msgstr ""
+"Marele Zid a fost listat în Patrimoniul Mondial UNESCO în 1987. Întocmai ca "
+"un dragon gigantic, el urcă și coboară peste deșerturi, câmpii, munți și "
+"platouri, întinzându-se pe aproximativ 21.196 km, de la estul către vestul "
+"Chinei."
+
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "Petra"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"Petra este un oraș istoric și un sit arheologic din Ma'an, un guvernorat din "
+"sudul Iordaniei. Localitatea este faimoasă pentru arhitectura ei tăiată în "
+"piatră și sistemul ei de conducte de apă. Fondat probabil chiar din anul 312 "
+"Î.C., ca oraș-capitală a arabilor Nabataeni, Petra este un simbol al "
+"Iordaniei și totodată cea mai vizitată atracție turistică a acestei țări."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "Taj Mahal (India)"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"Taj Mahal este un mausoleu din marmură albă, situat pe malul sudic al râului "
+"Yamuna, din orașul indian Agra. Clădirea a fost comandată de către împăratul "
+"(șahul) Imperiului Mogul, Jahan, în 1632, ca mormânt pentru soția lui "
+"favorită, Mumtaz Mahal."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "Taj Mahal"
+
+#: activities/explore_monuments/resource/board/board1.qml:63
+#: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
 msgid "Chichén Itzá"
 msgstr "Chichén Itzá"
 
-#: activities/explore_monuments/resource/board/board1.qml:20
+#: activities/explore_monuments/resource/board/board1.qml:64
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -8266,73 +8401,13 @@ msgstr ""
 "fondat înainte de perioada lui Cristofor Columb și a servit probabil pentru "
 "o perioadă drept centru religios al Yucatanului."
 
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid "Colosseum"
-msgstr "Coloseum"
-
-#: activities/explore_monuments/resource/board/board1.qml:31
-msgctxt "board1|"
-msgid ""
-"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
-"buildings. Even 2000 years after it was built, and despite centuries when "
-"the abandoned building was pillaged for building materials, it is instantly "
-"recognizable as a classical template for the stadia of today. It was the "
-"first permanent amphitheatre to be raised in Rome, and the most impressive "
-"arena the Classical world had yet seen."
-msgstr ""
-"Coloseumul sau Coliseumul este astăzi cea mai recunoscută clădire a Romei "
-"antice. Chiar și la 2000 de ani după ce a fost construit, în ciuda secolelor "
-"în care clădirea abandonată a fost jefuită pentru a i se lua materialele de "
-"construcție, ea poate fi recunoscută instantaneu ca șablonul clasic pentru "
-"stadioanele de astăzi. Ea a fost primul amfiteatru permanent ridicat în "
-"Roma, și cea mai impresionantă arenă văzută vreodată de lumea antică."
-
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "Cristos Mântuitorul"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"Cristos Mântuitorul este o statuie Art Déco a lui Iisus Hristos din Rio de "
-"Janeiro, Brazilia. Un simbol al creștinismului în întreaga lume, statuia a "
-"devenit, de asemenea, un simbol cultural al orașului Rio de Janeiro și al "
-"Braziliei."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
-msgctxt "board1|"
-msgid "The Great Wall of China"
-msgstr "Marele Zid Chinezesc"
-
-#: activities/explore_monuments/resource/board/board1.qml:53
-msgctxt "board1|"
-msgid ""
-"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
-"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
-"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
-"east to west of China."
-msgstr ""
-"Marele Zid a fost listat în Patrimoniul Mondial UNESCO în 1987. Întocmai ca "
-"un dragon gigantic, el urcă și coboară peste deșerturi, câmpii, munți și "
-"platouri, întinzându-se pe aproximativ 21.196 km, de la estul către vestul "
-"Chinei."
-
-#: activities/explore_monuments/resource/board/board1.qml:63
-#: activities/explore_monuments/resource/board/board1.qml:66
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "Machu Picchu"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8351,49 +8426,23 @@ msgstr ""
 "estul pantelor munților Anzi, împărtășește caracteristicile bazinului "
 "amazonian superior, cu bogata lui diversitate de floră și faună."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "Petra"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"Petra este un oraș istoric și un sit arheologic din Ma'an, un guvernorat din "
-"sudul Iordaniei. Localitatea este faimoasă pentru arhitectura ei tăiată în "
-"piatră și sistemul ei de conducte de apă. Fondat probabil chiar din anul 312 "
-"Î.C., ca oraș-capitală a arabilor Nabataeni, Petra este un simbol al "
-"Iordaniei și totodată cea mai vizitată atracție turistică a acestei țări."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "Taj Mahal (India)"
+msgid "Christ the Redeemer"
+msgstr "Cristos Mântuitorul"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"Taj Mahal este un mausoleu din marmură albă, situat pe malul sudic al râului "
-"Yamuna, din orașul indian Agra. Clădirea a fost comandată de către împăratul "
-"(șahul) Imperiului Mogul, Jahan, în 1632, ca mormânt pentru soția lui "
-"favorită, Mumtaz Mahal."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "Taj Mahal"
+"Cristos Mântuitorul este o statuie Art Déco a lui Iisus Hristos din Rio de "
+"Janeiro, Brazilia. Un simbol al creștinismului în întreaga lume, statuia a "
+"devenit, de asemenea, un simbol cultural al orașului Rio de Janeiro și al "
+"Braziliei."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8427,10 +8476,52 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Qutub Minar"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"Qutub Minar, la cei 74 m înălțime, este cel mai mare minaret de cărămizi din "
+"lume, și al doilea ca mărime din India, după minaretul Fateh Burj, de la "
+"Mohali. Qutub Minar, împreună cu monumentele antice și medievale care-l "
+"înconjoară, formează Complexul Qutub, care este inclus în Patrimoniul "
+"Istoric Mondial al UNESCO. Turnul se află în zona Mehrauli din Delhi, India, "
+"fiind construit din gresie și marmură roșie."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Rang Ghar"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"Rang Ghar este o clădire cu două etaje, construită în secolul 18 în "
+"Sivasagar, statul Assam, India. Clădirea a servit ca pavilion sportiv, fiind "
+"locul unde regii dinastiei Ahom și nobilii erau spectatori la jocuri "
+"sportive precum luptele cu tauri din timpul festivalului Rongali Bihu din "
+"Rangpu, capitala regatului Ahom."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Hawa Mahal"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8445,37 +8536,13 @@ msgstr ""
 "din stradă. Construit din gresie roșie și roză, construcția este situată la "
 "marginea palatului din orașul Jaipur, și include camerele femeilor (zenana)."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "Poarta Indiei"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"Poarta Indiei este situată în orașul Mumbai și este unul din cele mai "
-"puternice simboluri ale Indiei. Structura colosală a fost construită în "
-"1924. Aflată în vârful cheiului Apollo, poarta este îndreptată spre portul "
-"Mumbai, fiind mărginită de Marea Arabiei în districtul Colaba. Poarta Indiei "
-"este un monument care marchează cel mai mare port al Indiei și constituie o "
-"atracție turistică majoră pentru vizitatorii care ajung în India pentru "
-"prima oară."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Marea Stupă"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8491,13 +8558,36 @@ msgstr ""
 "a fost încoronat de o chatra, o structură asemănătoare unui parasolar, "
 "simbolizând rangul înalt și având scopul de a onora și adăposti relicvele."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Memorialul Victoria"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Memorialul Victoria a fost construit la Calcutta între 1906 și 1921, pentru "
+"a comemora apogeul Imperiului Britanic în India. Construcția, concepută de "
+"lordul Cuzon, reprezintă vârful arhitecturii actualului oraș Kolkata. Lordul "
+"Cuzon, pe atunci vicerege al Indiei, a specificat un stil clasic pentru "
+"clădire, dar respectivul plan a fost abandonat pe parcurs de celebrul ei "
+"arhitect, Sir William Emerson. Memorialul Victoria îmbină cele mai bune "
+"trăsături ale arhitecturilor britanice și mogule. Clădirea este construită "
+"cu marmură albă de Makrana."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Grotele Ajanta"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8516,13 +8606,13 @@ msgstr ""
 "postură și formă. Din 1983, grotele au fost incluse în Patrimoniul Mondial "
 "UNESCO."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Templul Soarelui din Konark"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8534,33 +8624,37 @@ msgstr ""
 "Surya. Având forma unei șarete gigantice, templul este cunoscut pentru "
 "rafinatele lui sculpturi în piatră, care acoperă întreaga structură."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Palatul din Mysore"
+msgid "Gateway of India"
+msgstr "Poarta Indiei"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"Palatul Regal din Mysore sau Palatul Maharaja din Mysore, este unul din cele "
-"mai mari și mai spectaculoase monumente din India. Cunoscut și sub numele de "
-"Amba Vilas, palatul este situat în inima orașului Mysore din statul indian "
-"Karnataka. Palatul a fost construit de dinastia regală Wodeyar, în secolul "
-"14."
+"Poarta Indiei este situată în orașul Mumbai și este unul din cele mai "
+"puternice simboluri ale Indiei. Structura colosală a fost construită în "
+"1924. Aflată în vârful cheiului Apollo, poarta este îndreptată spre portul "
+"Mumbai, fiind mărginită de Marea Arabiei în districtul Colaba. Poarta Indiei "
+"este un monument care marchează cel mai mare port al Indiei și constituie o "
+"atracție turistică majoră pentru vizitatorii care ajung în India pentru "
+"prima oară."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Moscheea Charminar"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8576,70 +8670,25 @@ msgstr ""
 "Moscheea este o structură masivă și impresionantă, cu patru minarete. Seara, "
 "când este iluminată, marea moschee Charminar arată chiar mai măreață."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Memorialul Victoria"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Memorialul Victoria a fost construit la Calcutta între 1906 și 1921, pentru "
-"a comemora apogeul Imperiului Britanic în India. Construcția, concepută de "
-"lordul Cuzon, reprezintă vârful arhitecturii actualului oraș Kolkata. Lordul "
-"Cuzon, pe atunci vicerege al Indiei, a specificat un stil clasic pentru "
-"clădire, dar respectivul plan a fost abandonat pe parcurs de celebrul ei "
-"arhitect, Sir William Emerson. Memorialul Victoria îmbină cele mai bune "
-"trăsături ale arhitecturilor britanice și mogule. Clădirea este construită "
-"cu marmură albă de Makrana."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Rang Ghar"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"Rang Ghar este o clădire cu două etaje, construită în secolul 18 în "
-"Sivasagar, statul Assam, India. Clădirea a servit ca pavilion sportiv, fiind "
-"locul unde regii dinastiei Ahom și nobilii erau spectatori la jocuri "
-"sportive precum luptele cu tauri din timpul festivalului Rongali Bihu din "
-"Rangpu, capitala regatului Ahom."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Qutub Minar"
+msgid "Mysore Palace"
+msgstr "Palatul din Mysore"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"Qutub Minar, la cei 74 m înălțime, este cel mai mare minaret de cărămizi din "
-"lume, și al doilea ca mărime din India, după minaretul Fateh Burj, de la "
-"Mohali. Qutub Minar, împreună cu monumentele antice și medievale care-l "
-"înconjoară, formează Complexul Qutub, care este inclus în Patrimoniul "
-"Istoric Mondial al UNESCO. Turnul se află în zona Mehrauli din Delhi, India, "
-"fiind construit din gresie și marmură roșie."
+"Palatul Regal din Mysore sau Palatul Maharaja din Mysore, este unul din cele "
+"mai mari și mai spectaculoase monumente din India. Cunoscut și sub numele de "
+"Amba Vilas, palatul este situat în inima orașului Mysore din statul indian "
+"Karnataka. Palatul a fost construit de dinastia regală Wodeyar, în secolul "
+"14."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8654,55 +8703,10 @@ msgstr "Fă clic pe locul unde se află monumentul."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Mont-Saint-Michel"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"Mont Saint-Michel este o insulă stâncoasă mareică aflată în Normandia, la "
-"gura râului Couesnon, lângă orașul Avranches. Cel mai înalt punct de pe "
-"insulă este turla bisericii de deasupra clopotniței abației, 170 m deasupra "
-"nivelului mării. În prezent, pe insulă locuiesc mai puțin de 50 de oameni. "
-"Caracteristica principală a insulei este că e înconjurată complet de apă, ea "
-"fiind accesibilă de pe uscat doar în timpul refluxului."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "Orașul Carcassonne"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"Cu mai mult de 4 milioane de vizitatori în fiecare an, Carcassone este "
-"printre cele mai prestigioase destinații turistice din Franța, la paritate "
-"cu insula Mont Saint Michel și catedrala Notre-Dame din Paris. Inclusă din "
-"1981 în Patrimoniul Istoric Mondial al UNESCO, Carcassone constituie o "
-"reprezentare dramatică a arhitecturii medievale, cocoțată pe un pinten de "
-"piatră care se înalță deasupra râului Aude, în sud-estul orașului nou."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "Catedrala Notre-Dame de Reims"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8720,54 +8724,54 @@ msgstr ""
 "a turiștilor din regiunea Champagne atrage în jur de 1.500.000 de vizitatori "
 "în fiecare an."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Mont-Saint-Michel"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"Mont Saint-Michel este o insulă stâncoasă mareică aflată în Normandia, la "
+"gura râului Couesnon, lângă orașul Avranches. Cel mai înalt punct de pe "
+"insulă este turla bisericii de deasupra clopotniței abației, 170 m deasupra "
+"nivelului mării. În prezent, pe insulă locuiesc mai puțin de 50 de oameni. "
+"Caracteristica principală a insulei este că e înconjurată complet de apă, ea "
+"fiind accesibilă de pe uscat doar în timpul refluxului."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "Turnul Eiffel"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"Faimosul turn metalic cunoscut în întreaga lume a fost construit pentru "
+"Expoziția Internațională de la Paris din anul 1889, pentru centenarul "
+"Revoluției Franceze. La timpul inaugurării lui, era cel mai înalt monument "
+"din lume."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Podul Gard"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"Podul Gard este de fapt un pod și un apeduct, construit la scurt timp "
-"înainte de era creștină, pentru a permite apeductului din Nime (care are "
-"aproape 50 km lungime) să traverseze râul Gardon. Arhitecții romani și "
-"inginerii hidraulici care au conceput acest pod, care stă la o înălțime de "
-"aproape 50 m, pe trei nivele - cel mai lung măsurând 275 m - au creat o "
-"capodoperă tehnică și artistică."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Amfiteatrul din Arles"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Acest amfiteatrul roman datează din primul secol Î.C., și era pe atunci "
-"locul de desfășurare a luptelor cu gladiatori și a curselor de care de "
-"război. Modificat în numeroase rânduri, amfiteatrul din Arles a fost într-un "
-"final renovat în timpul secolul al 19-lea."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Castelul Chambord"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8783,13 +8787,36 @@ msgstr ""
 "remarcabilă piesă de arhitectură este cu siguranță mai mult decât doar un "
 "castel: este visul unui rege, transformat în realitate."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Castelul Chenonceau"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"Castelul Chenonceau este unul din multele castele de pe Valea Loarei care se "
+"laudă cu o arhitectura uimitoare și semnificația istorică, atrăgând mii de "
+"turiști din toată lumea. Castelul Chenonceau este numit câteodată Castelul "
+"Doamnelor de unii istorici, datorită personalităților feminine care au avut "
+"o influență majoră asupra construcției și dezvoltării acestui castel francez "
+"de-a lungul secolelor."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Rocamadour"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8805,6 +8832,28 @@ msgstr ""
 "Citadelă a Credinței este cel mai bine rezumată de vorba unui bătrân "
 "localnic: „casele peste râu, bisericile peste case, stâncile peste biserici, "
 "castelul peste stânci.”"
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Podul Gard"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"Podul Gard este de fapt un pod și un apeduct, construit la scurt timp "
+"înainte de era creștină, pentru a permite apeductului din Nime (care are "
+"aproape 50 km lungime) să traverseze râul Gardon. Arhitecții romani și "
+"inginerii hidraulici care au conceput acest pod, care stă la o înălțime de "
+"aproape 50 m, pe trei nivele - cel mai lung măsurând 275 m - au creat o "
+"capodoperă tehnică și artistică."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8828,43 +8877,43 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Castelul Chenonceau"
+msgid "Arles Amphitheatre"
+msgstr "Amfiteatrul din Arles"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"Castelul Chenonceau este unul din multele castele de pe Valea Loarei care se "
-"laudă cu o arhitectura uimitoare și semnificația istorică, atrăgând mii de "
-"turiști din toată lumea. Castelul Chenonceau este numit câteodată Castelul "
-"Doamnelor de unii istorici, datorită personalităților feminine care au avut "
-"o influență majoră asupra construcției și dezvoltării acestui castel francez "
-"de-a lungul secolelor."
+"Acest amfiteatrul roman datează din primul secol Î.C., și era pe atunci "
+"locul de desfășurare a luptelor cu gladiatori și a curselor de care de "
+"război. Modificat în numeroase rânduri, amfiteatrul din Arles a fost într-un "
+"final renovat în timpul secolul al 19-lea."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "Turnul Eiffel"
+msgid "Cité de Carcassonne"
+msgstr "Orașul Carcassonne"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"Faimosul turn metalic cunoscut în întreaga lume a fost construit pentru "
-"Expoziția Internațională de la Paris din anul 1889, pentru centenarul "
-"Revoluției Franceze. La timpul inaugurării lui, era cel mai înalt monument "
-"din lume."
+"Cu mai mult de 4 milioane de vizitatori în fiecare an, Carcassone este "
+"printre cele mai prestigioase destinații turistice din Franța, la paritate "
+"cu insula Mont Saint Michel și catedrala Notre-Dame din Paris. Inclusă din "
+"1981 în Patrimoniul Istoric Mondial al UNESCO, Carcassone constituie o "
+"reprezentare dramatică a arhitecturii medievale, cocoțată pe un pinten de "
+"piatră care se înalță deasupra râului Aude, în sud-estul orașului nou."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8879,45 +8928,39 @@ msgstr "Fă clic pe locul unde se află monumentul dat."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Castelul Neuschwanstein"
+msgid "Schwerin Palace"
+msgstr "Palatul Schwerin"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"Cel mai de basm castel, Neuschwanstein, este situat pe un deal stâncos de "
-"lângă Füssen, în sud-vestul Bavariei. El a fost inspirația pentru castelele "
-"cu Frumoasa Adormită din parcurile Disneyland. Castelul a fost comandat de "
-"regele Ludwig II al Bavariei, declarat nebun atunci când castelul era "
-"aproape gata în 1886, și găsit mort câteva zile mai târziu. Neuschwanstein "
-"este cea mai fotografiată clădire din această țară, și una din cele mai "
-"populare atracții turistice ale Germaniei."
+"Această fortăreață romantică de basm, împreună cu numeroasele ei turnuri, "
+"domuri și aripi, se reflectă în apele lacului Schwerin. Construcția a fost "
+"terminată în anul 1857, și simbolizează puternica dinastie a fondatorului "
+"ei, Friedrich Franz II."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Băile imperiale din Trier"
+msgid "Berlin Cathedral"
+msgstr "Catedrala din Berlin"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"Băile imperiale din Trier sunt un complex de băi romane din localitatea "
-"Trier din Germania. Ele sunt desemnate ca parte din ansamblul Monumentelor "
-"Romane, Catedralei Sfântului Petru și Biserica Doamnei Noastre din Trier, "
-"aflat în Patrimoniul Mondial UNESCO."
+"Catedrala din Berlin este cea mai mare biserică din oraș, fiind și centrul "
+"vital al bisericii protestante din Germania. Cu o influență care depășește "
+"semnificativ perimetrul parohiei și al Berlinului, catedrala atrage mii de "
+"vizitatori, an după an, din Germania și din străinătate."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8944,47 +8987,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "Catedrala din Berlin"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"Catedrala din Berlin este cea mai mare biserică din oraș, fiind și centrul "
-"vital al bisericii protestante din Germania. Cu o influență care depășește "
-"semnificativ perimetrul parohiei și al Berlinului, catedrala atrage mii de "
-"vizitatori, an după an, din Germania și din străinătate."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Palatul Schwerin"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Această fortăreață romantică de basm, împreună cu numeroasele ei turnuri, "
-"domuri și aripi, se reflectă în apele lacului Schwerin. Construcția a fost "
-"terminată în anul 1857, și simbolizează puternica dinastie a fondatorului "
-"ei, Friedrich Franz II."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "Aula Palatina (Basilica lui Constantin)"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8999,13 +9005,13 @@ msgstr ""
 "În secolul al 12-lea, volta a fost transformată într-un turn, pentru a "
 "găzdui Arhiepiscopia Trierului."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "Catedrala din Worms"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -9018,6 +9024,49 @@ msgstr ""
 "structură din gresie și turnuri conice distinctive, catedrala din Worms a "
 "fost construită în etape, de-a lungul secolului al 12-lea, și terminată în "
 "mare parte în jurul anului 1181."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Băile imperiale din Trier"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"Băile imperiale din Trier sunt un complex de băi romane din localitatea "
+"Trier din Germania. Ele sunt desemnate ca parte din ansamblul Monumentelor "
+"Romane, Catedralei Sfântului Petru și Biserica Doamnei Noastre din Trier, "
+"aflat în Patrimoniul Mondial UNESCO."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Castelul Neuschwanstein"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"Cel mai de basm castel, Neuschwanstein, este situat pe un deal stâncos de "
+"lângă Füssen, în sud-vestul Bavariei. El a fost inspirația pentru castelele "
+"cu Frumoasa Adormită din parcurile Disneyland. Castelul a fost comandat de "
+"regele Ludwig II al Bavariei, declarat nebun atunci când castelul era "
+"aproape gata în 1886, și găsit mort câteva zile mai târziu. Neuschwanstein "
+"este cea mai fotografiată clădire din această țară, și una din cele mai "
+"populare atracții turistice ale Germaniei."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -9032,78 +9081,29 @@ msgstr "Fă clic pe locul unde se află monumentul dat."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Monumentul Național Cabrillo"
+msgid "Statue of Liberty"
+msgstr "Statuia Libertății"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"Situat în vârful peninsulei Point Loma din San Diego, California, Monumentul "
-"Național Cabrillo comemorează debarcarea primului european pe Coasta de Vest "
-"a Statelor Unite, Juan Rodriguez Cabrillo. Născut portughez, Cabrillo purta "
-"steagul spaniol în cuceririle sale din Lumea Nouă. El a ajuns în golful San "
-"Diego în septembrie 1542, la trei luni după plecarea din Barra de Navidad, "
-"de pe coasta de vest a Mexicului."
+"Probabil că cel mai cunoscut monument și simbolul Statelor Unite este "
+"Statuia Libertății, care stă pe propria ei insuliță, în orașul New York. "
+"Statuia a fost un cadou din partea poporului francez, și a fost inaugurată "
+"în octombrie 1886."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Monumentul Național Canyon de Chelly"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"Stoicele ruine ale Canionului Chelly din din nord-estul Arizonei sunt atât o "
-"parte a Serviciului Național al Parcului, cât și a națiunii Navajo, devenind "
-"monument național în anul 1931. Un număr important de situri vechi ale "
-"nativilor americani sunt conservate în aproape 34000 de hectare de parc, iar "
-"canionul oferă de asemenea un spectru bogat al formațiunilor geologice ale "
-"sud-vestului, cum ar fi de exemplu Piatra Păianjenului, o turlă din gresie "
-"înaltă de 243 m, care se înalță într-un mod bizar de la baza canionului."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "Fortăreața Castillo de San Marcos"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"Întinsă pe o suprafață de mai bine de 8 hectare în localitatea St. "
-"Augustine, Florida, Castillo de San Marcos a fost terminată ca fort defensiv "
-"al orașului în 1695, când Florida era încă un teritoriu spaniol. Construită "
-"din calcarul rar coquina, fortăreața Castillo are formă de stea, fiind de "
-"asemenea și cel mai vechi fort zidit de pe teritoriul Statele Unite."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Castelul Clinton"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -9119,35 +9119,37 @@ msgstr ""
 "britanică, în timpul războiului din 1812, fiind transformat într-un monument "
 "național în anul 1946."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "Monumentul Național al nașterii lui George Washington"
+msgid "Mount Rushmore"
+msgstr "Muntele Rushmore"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"Monumentul Național al locului de naștere a lui George Washington se află în "
-"comitatul Westmoreland din statul american Virginia. Locuită prima dată de "
-"John Washington, străbunicul lui George Washington, gospodăria respectivă a "
-"fost locul în care s-a născut acest mare om de stat, pe 22 februarie 1732. "
-"El a locuit acolo până la vârsta de trei ani, și s-a reîntors acolo ca "
-"adolescent."
+"Muntele Rushmore stă ca un altar al democrației, fiind un monument și un "
+"memorial pentru George Washington, pentru nașterea, dezvoltarea și "
+"idealurile Statelor Unite ale Americii. Muntele Rushmore simbolizează "
+"măreția acestei națiuni prin măreția liderilor ei. Sculptura epică a "
+"muntelui Rushmore reprezintă fețele solemne a patru președinți americani, "
+"care simbolizează bogata istorie a acestei națiuni, hotărârea ei de "
+"neclintit și trainicele ei realizări."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Memorialul Lincoln"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -9167,37 +9169,13 @@ msgstr ""
 "de-al doilea lui discurs inaugural și evident, cu cel mai faimos discurs al "
 "lui, cel de la Cimitirul Național din Gettysburg."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Muntele Rushmore"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"Muntele Rushmore stă ca un altar al democrației, fiind un monument și un "
-"memorial pentru George Washington, pentru nașterea, dezvoltarea și "
-"idealurile Statelor Unite ale Americii. Muntele Rushmore simbolizează "
-"măreția acestei națiuni prin măreția liderilor ei. Sculptura epică a "
-"muntelui Rushmore reprezintă fețele solemne a patru președinți americani, "
-"care simbolizează bogata istorie a acestei națiuni, hotărârea ei de "
-"neclintit și trainicele ei realizări."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Monumentul Național Navajo"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -9223,32 +9201,83 @@ msgstr ""
 "gratuită spre așezările Keet Seel și Betatakin. Casa Inscripțiilor, aflată "
 "mai la vest, este închisă accesului public."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "Statuia Libertății"
+msgid "George Washington Birthplace"
+msgstr "Monumentul Național al nașterii lui George Washington"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"Probabil că cel mai cunoscut monument și simbolul Statelor Unite este "
-"Statuia Libertății, care stă pe propria ei insuliță, în orașul New York. "
-"Statuia a fost un cadou din partea poporului francez, și a fost inaugurată "
-"în octombrie 1886."
+"Monumentul Național al locului de naștere a lui George Washington se află în "
+"comitatul Westmoreland din statul american Virginia. Locuită prima dată de "
+"John Washington, străbunicul lui George Washington, gospodăria respectivă a "
+"fost locul în care s-a născut acest mare om de stat, pe 22 februarie 1732. "
+"El a locuit acolo până la vârsta de trei ani, și s-a reîntors acolo ca "
+"adolescent."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Monumentul Național Canyon de Chelly"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"Stoicele ruine ale Canionului Chelly din din nord-estul Arizonei sunt atât o "
+"parte a Serviciului Național al Parcului, cât și a națiunii Navajo, devenind "
+"monument național în anul 1931. Un număr important de situri vechi ale "
+"nativilor americani sunt conservate în aproape 34000 de hectare de parc, iar "
+"canionul oferă de asemenea un spectru bogat al formațiunilor geologice ale "
+"sud-vestului, cum ar fi de exemplu Piatra Păianjenului, o turlă din gresie "
+"înaltă de 243 m, care se înalță într-un mod bizar de la baza canionului."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Monumentul Național Cabrillo"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"Situat în vârful peninsulei Point Loma din San Diego, California, Monumentul "
+"Național Cabrillo comemorează debarcarea primului european pe Coasta de Vest "
+"a Statelor Unite, Juan Rodriguez Cabrillo. Născut portughez, Cabrillo purta "
+"steagul spaniol în cuceririle sale din Lumea Nouă. El a ajuns în golful San "
+"Diego în septembrie 1542, la trei luni după plecarea din Barra de Navidad, "
+"de pe coasta de vest a Mexicului."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Fortăreața Sumter"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9263,6 +9292,26 @@ msgstr ""
 "armă ale Războiului Civil american. Înăuntrul Fortăreței Sumter, câteva "
 "expoziții oferă perspective asupra istoriei Statelor Unite, în special "
 "privind diferențele între Nord și Sud care au condus în final la un război."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "Fortăreața Castillo de San Marcos"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"Întinsă pe o suprafață de mai bine de 8 hectare în localitatea St. "
+"Augustine, Florida, Castillo de San Marcos a fost terminată ca fort defensiv "
+"al orașului în 1695, când Florida era încă un teritoriu spaniol. Construită "
+"din calcarul rar coquina, fortăreața Castillo are formă de stea, fiind de "
+"asemenea și cel mai vechi fort zidit de pe teritoriul Statele Unite."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9334,10 +9383,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "Piramida Roșie"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"Piramida Roșie a fost una din cele mai bune și de succes încercări ale "
+"faraonului Sneferu de a construi prima piramidă cu fețe netede din lume, în "
+"perioada Egiptului Antic. Înălțimea piramidei este de 104 m, a patra cea mai "
+"înaltă din lume piramidă egipteană. Piramida a fost construită cu blocuri de "
+"calcar roșu, de aici provenind și numele ei. Localnicii egipteni au numit-o "
+"el-heram el-watwaat, adică Piramida Liliac."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "Piramida din Meidum"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9358,29 +9430,6 @@ msgstr ""
 "construcției ei, treptele piramidei au fost umplute cu un înveliș din "
 "calcar, marcând prima încercare a egiptenilor antici de a construi o "
 "piramidă adevărată."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "Piramida Roșie"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"Piramida Roșie a fost una din cele mai bune și de succes încercări ale "
-"faraonului Sneferu de a construi prima piramidă cu fețe netede din lume, în "
-"perioada Egiptului Antic. Înălțimea piramidei este de 104 m, a patra cea mai "
-"înaltă din lume piramidă egipteană. Piramida a fost construită cu blocuri de "
-"calcar roșu, de aici provenind și numele ei. Localnicii egipteni au numit-o "
-"el-heram el-watwaat, adică Piramida Liliac."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9415,10 +9464,27 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
-msgid "Leshan Giant Buddha"
+msgid "Terracotta Army"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
+msgid "Leshan Giant Buddha"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9432,8 +9498,8 @@ msgid ""
 "it a symbol of spiritual and artistic achievement."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid "Mysore Palace"
@@ -9441,7 +9507,7 @@ msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Palatul din Mysore"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9453,23 +9519,6 @@ msgid ""
 "White Palace, housing administrative areas, and the Red Palace, dedicated to "
 "religious studies and prayer. The Potala Palace stands as a testament to "
 "Tibet's spiritual and historical legacy."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:61
@@ -9534,32 +9583,10 @@ msgstr "Fă clic pe locul unde se află monumentul dat."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
-msgid "The Pantheon"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:18
-msgctxt "board8|"
-msgid ""
-"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
-"during Emperor Hadrian's reign, on the site of earlier structures "
-"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
-"it features a massive domed roof with a central oculus, symbolizing the "
-"heavens, allowing natural light to illuminate the interior. Originally "
-"dedicated to all Roman gods, it was later converted into a Christian church, "
-"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
-"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
-"showcases remarkable engineering and symmetry, inspiring architects for "
-"centuries. The Pantheon’s harmonious proportions and historical significance "
-"make it a timeless masterpiece of classical architecture."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
 msgid "Duomo Di Milano"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:29
+#: activities/explore_monuments/resource/board/board8.qml:18
 msgctxt "board8|"
 msgid ""
 "The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
@@ -9573,8 +9600,52 @@ msgid ""
 "stands as a testament to Italy's rich history and architectural brilliance."
 msgstr ""
 
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+
 #: activities/explore_monuments/resource/board/board8.qml:39
 #: activities/explore_monuments/resource/board/board8.qml:42
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "The Tower of Hanoi"
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "Turnul din Hanoi"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
 #, fuzzy
 #| msgctxt "board4|"
 #| msgid "Worms Cathedral"
@@ -9582,7 +9653,7 @@ msgctxt "board8|"
 msgid "Florence Cathedral"
 msgstr "Catedrala din Worms"
 
-#: activities/explore_monuments/resource/board/board8.qml:40
+#: activities/explore_monuments/resource/board/board8.qml:51
 msgctxt "board8|"
 msgid ""
 "The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
@@ -9597,48 +9668,26 @@ msgid ""
 "architectural significance."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "The Tower of Hanoi"
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "Turnul din Hanoi"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-
 #: activities/explore_monuments/resource/board/board8.qml:61
 #: activities/explore_monuments/resource/board/board8.qml:64
 msgctxt "board8|"
-msgid "St Mark's Basilica"
+msgid "The Pantheon"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
+"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
+"during Emperor Hadrian's reign, on the site of earlier structures "
+"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
+"it features a massive domed roof with a central oculus, symbolizing the "
+"heavens, allowing natural light to illuminate the interior. Originally "
+"dedicated to all Roman gods, it was later converted into a Christian church, "
+"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
+"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
+"showcases remarkable engineering and symmetry, inspiring architects for "
+"centuries. The Pantheon’s harmonious proportions and historical significance "
+"make it a timeless masterpiece of classical architecture."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:72
@@ -9680,53 +9729,11 @@ msgstr "Fă clic pe locul unde se află monumentul dat."
 
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
-#, fuzzy
-#| msgctxt "ActivityConfig|"
-#| msgid "Mixed Case"
-msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Litere mari și mici"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
 msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9739,6 +9746,48 @@ msgid ""
 "evil, to pray for family happiness, and safe childbirth. In the spring, the "
 "cherry blossom trees bloom and crowds gather to enjoy the stunning view of "
 "Mt. Fuji."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+#, fuzzy
+#| msgctxt "ActivityConfig|"
+#| msgid "Mixed Case"
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Litere mari și mici"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board9.qml:50
@@ -9834,18 +9883,18 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Jaguarul"
+msgid "Narwhal"
+msgstr "Narwalul"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"Jaguarul este numit după un cuvânt al nativilor americani care înseamnă „cel "
-"ce omoară cu un salt”, deoarece jaguarilor le place să se urce în copaci ca "
-"să-și atace prada."
+"Narwhal-ii sunt balene care trăiesc în Oceanul Arctic și au un colț drept "
+"alungit mult în față, ca o lance care amintește de cornul animalului mitic "
+"unicorn."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9867,10 +9916,25 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
+msgid "Bison"
+msgstr "Bizonul"
+
+#: activities/explore_world_animals/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Bisons live on the plains of North America and were hunted by the Native "
+"Americans for food. However, their near-extinction is due to the fact that "
+"the colonizers massacred them for sport and to clear land, rather than to "
+"hunting by indigenous peoples."
+msgstr ""
+
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
 msgid "Giraffe"
 msgstr "Girafa"
 
-#: activities/explore_world_animals/resource/board/board1.qml:42
+#: activities/explore_world_animals/resource/board/board1.qml:53
 msgctxt "board1|"
 msgid ""
 "The giraffe lives in Africa and is the tallest mammal in the world. Just "
@@ -9880,36 +9944,21 @@ msgstr ""
 "picioarele lor, care au în medie cam 1,80 m, sunt mai înalte decât "
 "majoritatea oamenilor!"
 
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
-msgid "Bison"
-msgstr "Bizonul"
-
-#: activities/explore_world_animals/resource/board/board1.qml:53
-msgctxt "board1|"
-msgid ""
-"Bisons live on the plains of North America and were hunted by the Native "
-"Americans for food. However, their near-extinction is due to the fact that "
-"the colonizers massacred them for sport and to clear land, rather than to "
-"hunting by indigenous peoples."
-msgstr ""
-
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Narwalul"
+msgid "Jaguar"
+msgstr "Jaguarul"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"Narwhal-ii sunt balene care trăiesc în Oceanul Arctic și au un colț drept "
-"alungit mult în față, ca o lance care amintește de cornul animalului mitic "
-"unicorn."
+"Jaguarul este numit după un cuvânt al nativilor americani care înseamnă „cel "
+"ce omoară cu un salt”, deoarece jaguarilor le place să se urce în copaci ca "
+"să-și atace prada."
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9924,25 +9973,10 @@ msgstr "Fă clic pe locul unde trăiește animalul dat."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Cameleonul"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"Cameleonul trăiește în Africa și în Madagascar, fiind recunoscut pentru "
-"abilitatea lui de a-și schimba culoarea pielii în câteva secunde."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "Ursul polar"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9951,43 +9985,13 @@ msgstr ""
 "Ursul polar este cel mai mare mamifer de pradă din lume. Acest carnivor "
 "poate cântări aproape o tonă, iar lungimea lui ajunge până la 3 metri!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Cangurul"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"Cangurul trăiește în Australia, și este recunoscut pentru marsupiul de pe "
-"burtă, folosit drept pătuț pentru puii de cangur."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "Papagalul macaw roșu"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"Papagalul macaw roșu trăiește în America de Sud, fiind o specie de papagal "
-"mare și viu colorată, el putând de asemenea învăța până la 100 de cuvinte!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "Elanul"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9998,6 +10002,51 @@ msgstr ""
 "până la 25 kg de vegetale pe zi. Aceasta se dovedește a fi o sarcină "
 "dificilă, astfel că uneori el trebuie să se ridice pe picioarele din spate "
 "pentru a ajunge la crengi înalte de până la 4 metri!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "Papagalul macaw roșu"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"Papagalul macaw roșu trăiește în America de Sud, fiind o specie de papagal "
+"mare și viu colorată, el putând de asemenea învăța până la 100 de cuvinte!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Cameleonul"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"Cameleonul trăiește în Africa și în Madagascar, fiind recunoscut pentru "
+"abilitatea lui de a-și schimba culoarea pielii în câteva secunde."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Cangurul"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"Cangurul trăiește în Australia, și este recunoscut pentru marsupiul de pe "
+"burtă, folosit drept pătuț pentru puii de cangur."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -10012,10 +10061,25 @@ msgstr "Fă clic pe zona unde trăiește animalul dat."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Panda"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"Panda este un urs cu blana în alb și negru care trăiește în câteva lanțuri "
+"muntoase din centrul Chinei. Urșii panda se hrănesc în principal cu bambus."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Crocodilul"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -10024,13 +10088,13 @@ msgstr ""
 "Crocodilul este o reptilă amfibiană de mari dimensiuni. El trăiește în "
 "râurile tropicale mari, unde acționează ca prădător de ambuscadă."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "Dragonul de Komodo"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -10038,21 +10102,6 @@ msgid ""
 msgstr ""
 "Dragonul de Komodo este cea mai mare șopârlă din lume (poate atinge o "
 "lungime de până la trei metri). Trăiește în insulele indoneziene."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Koala"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"Ursuleții koala sunt animale ierbivore marsupiale care trăiesc în pădurile "
-"de eucalipt din estul Australiei."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -10073,17 +10122,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Panda"
+msgid "Koala"
+msgstr "Koala"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"Panda este un urs cu blana în alb și negru care trăiește în câteva lanțuri "
-"muntoase din centrul Chinei. Urșii panda se hrănesc în principal cu bambus."
+"Ursuleții koala sunt animale ierbivore marsupiale care trăiesc în pădurile "
+"de eucalipt din estul Australiei."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -10152,7 +10201,7 @@ msgstr ""
 "La al treilea nivel, trebuie să selectezi zona de proveniență a muzicii "
 "descrise în textul afișat aleator pe ecran."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr "Imagini de pe https://commons.wikimedia.org/wiki, https://archive.org"
@@ -10160,61 +10209,75 @@ msgstr "Imagini de pe https://commons.wikimedia.org/wiki, https://archive.org"
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Australia"
+msgid "Scotland and Ireland"
+msgstr "Scoția și Irlanda"
 
 #: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
+"Folk music of this region is called celtic music. It often incorporates a "
+"narrative poem or story. Typical instruments include bagpipes, fiddles, "
+"flutes, harps, and accordions."
 msgstr ""
-"Aborigenii au fost primii oameni care au locuit în Australia. Ei cântă la "
-"instrumente ca didgeridoo. Acest instrument este făcut dintr-un buștean, și "
-"poate atinge lungimi de până la cinci metri!"
+"Muzica populară din aceste țări se numește muzică celtică, ea încorporând "
+"deseori un poem narativ sau o poveste. Instrumentele tipice acestei muzici "
+"sunt cimpoaiele, viorile, fluierele, harpele și acordeoanele."
 
 #: activities/explore_world_music/resource/board/board1.qml:32
 #: activities/explore_world_music/resource/board/board1.qml:36
 msgctxt "board1|"
-msgid "Africa"
-msgstr "Africa"
+msgid "European Classical Music"
+msgstr "Muzica clasică europeană"
 
 #: activities/explore_world_music/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
 msgstr ""
-"Muzica este o parte a vieții de zi cu zi din Africa. Muzica africană "
-"cuprinde o mare varietate de tobe, iar africanii le consideră un instrument "
-"sacru și magic."
+"Europa este căminul muzicii clasice. Compozitori celebri ca Mozart, Bach și "
+"Beethoven au schimbat pe vecie istoria muzicii."
 
 #: activities/explore_world_music/resource/board/board1.qml:44
 #: activities/explore_world_music/resource/board/board1.qml:48
 msgctxt "board1|"
-msgid "Middle East"
-msgstr "Orientul Mijlociu"
+msgid "United States of America"
+msgstr "Statele Unite ale Americii"
 
 #: activities/explore_world_music/resource/board/board1.qml:45
 msgctxt "board1|"
 msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
 msgstr ""
-"Muzica este o parte foarte importantă a culturii Orientului Mijlociu. Se "
-"cântă cântece specifice pentru a chema credincioșii la rugăciune. Alăuta "
-"este un instrument inventat cu mii de ani în urmă, și care se mai folosește "
-"și în ziua de azi."
+"Statele Unite ale Americii au o mare varietate de genuri muzicale, dar "
+"probabil că ele au devenit celebre datorită muzicii rock n' roll. Acest gen "
+"de muzică se caracterizează prin soliști vocali, chitariști și tobe."
 
 #: activities/explore_world_music/resource/board/board1.qml:56
 #: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
+msgid "Italy"
+msgstr "Italia"
+
+#: activities/explore_world_music/resource/board/board1.qml:57
+msgctxt "board1|"
+msgid ""
+"Italy is famous for its Opera. Opera is a musical theater where actors tell "
+"a story by acting and singing. Opera singers, both male and female, learn "
+"special techniques to sing operas."
+msgstr ""
+"Italia este faimoasă pentru operă. Opera este un teatru muzical unde actorii "
+"spun o poveste jucând un rol și cântând. Cântăreții de operă, atât bărbații "
+"cât și femeile, învață tehnici speciale pentru a cânta operă."
+
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
+msgctxt "board1|"
 msgid "Japan"
 msgstr "Japonia"
 
-#: activities/explore_world_music/resource/board/board1.qml:57
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
 "Taiko drumming comes from Japan. This type of drumming was originally used "
@@ -10226,62 +10289,31 @@ msgstr ""
 "puternic, iar concertele de taiko sunt foarte palpitante, cu mulțimea care "
 "aclamă și instrumentiștii care țipă!"
 
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
-msgid "Scotland and Ireland"
-msgstr "Scoția și Irlanda"
-
-#: activities/explore_world_music/resource/board/board1.qml:69
-msgctxt "board1|"
-msgid ""
-"Folk music of this region is called celtic music. It often incorporates a "
-"narrative poem or story. Typical instruments include bagpipes, fiddles, "
-"flutes, harps, and accordions."
-msgstr ""
-"Muzica populară din aceste țări se numește muzică celtică, ea încorporând "
-"deseori un poem narativ sau o poveste. Instrumentele tipice acestei muzici "
-"sunt cimpoaiele, viorile, fluierele, harpele și acordeoanele."
-
 #: activities/explore_world_music/resource/board/board1.qml:80
 #: activities/explore_world_music/resource/board/board1.qml:84
 msgctxt "board1|"
-msgid "Italy"
-msgstr "Italia"
+msgid "Middle East"
+msgstr "Orientul Mijlociu"
 
 #: activities/explore_world_music/resource/board/board1.qml:81
 msgctxt "board1|"
 msgid ""
-"Italy is famous for its Opera. Opera is a musical theater where actors tell "
-"a story by acting and singing. Opera singers, both male and female, learn "
-"special techniques to sing operas."
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
 msgstr ""
-"Italia este faimoasă pentru operă. Opera este un teatru muzical unde actorii "
-"spun o poveste jucând un rol și cântând. Cântăreții de operă, atât bărbații "
-"cât și femeile, învață tehnici speciale pentru a cânta operă."
+"Muzica este o parte foarte importantă a culturii Orientului Mijlociu. Se "
+"cântă cântece specifice pentru a chema credincioșii la rugăciune. Alăuta "
+"este un instrument inventat cu mii de ani în urmă, și care se mai folosește "
+"și în ziua de azi."
 
 #: activities/explore_world_music/resource/board/board1.qml:92
 #: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Muzica clasică europeană"
-
-#: activities/explore_world_music/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
-msgstr ""
-"Europa este căminul muzicii clasice. Compozitori celebri ca Mozart, Bach și "
-"Beethoven au schimbat pe vecie istoria muzicii."
-
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
-msgctxt "board1|"
 msgid "Mexico"
 msgstr "Mexic"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10292,21 +10324,38 @@ msgstr ""
 "trompete și viori. Aceste formații cântă la multe ocazii, inclusiv la nunți "
 "și alte petreceri."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Africa"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"Muzica este o parte a vieții de zi cu zi din Africa. Muzica africană "
+"cuprinde o mare varietate de tobe, iar africanii le consideră un instrument "
+"sacru și magic."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "Statele Unite ale Americii"
+msgid "Australia"
+msgstr "Australia"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"Statele Unite ale Americii au o mare varietate de genuri muzicale, dar "
-"probabil că ele au devenit celebre datorită muzicii rock n' roll. Acest gen "
-"de muzică se caracterizează prin soliști vocali, chitariști și tobe."
+"Aborigenii au fost primii oameni care au locuit în Australia. Ei cântă la "
+"instrumente ca didgeridoo. Acest instrument este făcut dintr-un buștean, și "
+"poate atinge lungimi de până la cinci metri!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18502,12 +18551,12 @@ msgstr ""
 "Se afișează o literă pe steagul atașat de avion. Selectează toate cuvintele "
 "din listă care conțin această literă, apoi apasă butonul OK."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "Ne pare rău, deocamdată nu avem o traducere pentru limba dvs."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18517,7 +18566,7 @@ msgstr ""
 "GCompris este dezvoltat de comunitatea KDE, puteți traduce GCompris "
 "alăturându-vă unei echipe de traducere, pe <a href=\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -19187,7 +19236,15 @@ msgstr ""
 "Ascultă secvența de sunete cântată și repet-o, făcând clic pe barele "
 "xilofonului. Poți asculta din nou făcând clic pe butonul de repetare."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "Cifre: de la 1 la 6 selectează/deselectează punctele corespunzătoare"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -19196,12 +19253,12 @@ msgstr ""
 "Această activitate necesită sunet, astfel încât va reda câteva sunete, chiar "
 "dacă vocile audio sau efectele sunt dezactivate în configurația principală."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Ieși"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Continuă"

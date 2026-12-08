@@ -243,6 +243,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -279,6 +283,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5467,7 +5472,7 @@ msgstr ""
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr ""
@@ -6041,19 +6046,19 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "गुलाबी बतख खोजें"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
 "voices or effects are disabled in the main configuration."
 msgstr ""
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "बाहर जाएँ?"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "जारी रखें"
@@ -8149,19 +8154,54 @@ msgid ""
 "animal that matches the text."
 msgstr ""
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Reproduce the tower on the right side"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "मीनार को दाईं ओर फिर से बनाएँ"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr ""
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr ""
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr ""
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
 "voices or effects are disabled in the main configuration."
 msgstr ""
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "बाहर जाएँ?"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "जारी रखें"
@@ -8189,30 +8229,10 @@ msgstr "इस जानवर के पूर्वज भेड़िये �
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "मुर्गी"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-#, fuzzy
-#| msgctxt "board1|"
-#| msgid "This animal likes to come out at night."
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "इस जानवर को रात में बाहर आना पसंद है।"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "गाय"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -8220,10 +8240,35 @@ msgid ""
 "odours 8km away."
 msgstr ""
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr ""
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "उल्लू"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+#, fuzzy
+#| msgctxt "board1|"
+#| msgid ""
+#| "The owl goes 'hoo. hoo.' The owl has excellent vision and hearing at "
+#| "night."
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr "उल्लू 'हू हू' आवाज़ करता है। उल्लू की रात में उत्कृष्ट दृष्टि और सुनने की क्षमता होती है।"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+#, fuzzy
+#| msgctxt "board1|"
+#| msgid "This animal likes to come out at night."
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "इस जानवर को रात में बाहर आना पसंद है।"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -8265,62 +8310,37 @@ msgstr ""
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "बतख"
+msgid "Sheep"
+msgstr "भेड़"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
+"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
+"can be sheared and used to produce textile fibre."
 msgstr ""
 
 #: activities/explore_farm_animals/resource/board/board1.qml:85
 #, fuzzy
 #| msgctxt "board1|"
-#| msgid "This animal has webbed feet so it can swim in the water."
+#| msgid "This animal's ancestors were wolves."
 msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr "इस जानवर के पैर जालदार होते हैं, इसलिए यह पानी में तैर सकता है।"
+msgid "This animal produces wool."
+msgstr "इस जानवर के पूर्वज भेड़िये थे।"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "उल्लू"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-#, fuzzy
-#| msgctxt "board1|"
-#| msgid ""
-#| "The owl goes 'hoo. hoo.' The owl has excellent vision and hearing at "
-#| "night."
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr "उल्लू 'हू हू' आवाज़ करता है। उल्लू की रात में उत्कृष्ट दृष्टि और सुनने की क्षमता होती है।"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-#, fuzzy
-#| msgctxt "board1|"
-#| msgid "This animal likes to come out at night."
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "इस जानवर को रात में बाहर आना पसंद है।"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
 msgctxt "board1|"
 msgid "Dog"
 msgstr "कुत्ता"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:106
+#: activities/explore_farm_animals/resource/board/board1.qml:94
 msgctxt "board1|"
 msgid ""
 "The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
 "are descendants of the wolf."
 msgstr ""
 
-#: activities/explore_farm_animals/resource/board/board1.qml:109
+#: activities/explore_farm_animals/resource/board/board1.qml:97
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid "This animal is a close relative to the goat."
@@ -8328,25 +8348,45 @@ msgctxt "board1|"
 msgid "This animal is a descendant of the wolf."
 msgstr "इस जानवर बकरी का एक करीबी रिश्तेदार है।"
 
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "बतख"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+#, fuzzy
+#| msgctxt "board1|"
+#| msgid "This animal has webbed feet so it can swim in the water."
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr "इस जानवर के पैर जालदार होते हैं, इसलिए यह पानी में तैर सकता है।"
+
 #: activities/explore_farm_animals/resource/board/board1.qml:117
 msgctxt "board1|"
-msgid "Sheep"
-msgstr "भेड़"
+msgid "Chicken"
+msgstr "मुर्गी"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:118
 msgctxt "board1|"
 msgid ""
-"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
-"can be sheared and used to produce textile fibre."
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
 msgstr ""
 
 #: activities/explore_farm_animals/resource/board/board1.qml:121
 #, fuzzy
 #| msgctxt "board1|"
-#| msgid "This animal's ancestors were wolves."
+#| msgid "This animal likes to come out at night."
 msgctxt "board1|"
-msgid "This animal produces wool."
-msgstr "इस जानवर के पूर्वज भेड़िये थे।"
+msgid "This animal has a comb on its head."
+msgstr "इस जानवर को रात में बाहर आना पसंद है।"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 #, fuzzy
@@ -8416,7 +8456,7 @@ msgstr ""
 "अधिक स्मारकों को जानने के लिए दिए गए कुंजियों पर क्लिक करें और फिर पहचाने कि स्मारक उसके "
 "नाम से मानचित्र पर कहाँ हैं।"
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "फ़ोटो विकिपीडिया से लिए गए हैं।"
@@ -8424,35 +8464,10 @@ msgstr "फ़ोटो विकिपीडिया से लिए गए �
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "चिकन इत्जा"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-#, fuzzy
-#| msgctxt "board1|"
-#| msgid ""
-#| "Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-#| "the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-#| "established before the period of Christopher Colombus and probably served "
-#| "as the religion center of Yucatan for a while."
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"चिचेन इट्ज़ा, जिसका अर्थ है \"इट्ज़ा कुएं के मुंह पर\", मेक्सिको में युकाटन प्रायद्वीप पर माया "
-"सिटी है, वेलाडोलिड और मेरिडा के बीच। यह क्रिस्टोफर कोलंबस की अवधि से पहले स्थापित किया "
-"गया था और संभवत: कुछ समय के लिए युकाटन के धर्म केंद्र के रूप में कार्य करता था।"
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "कोलोसम"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -8477,30 +8492,13 @@ msgstr ""
 "तुरंत पहचान लिया जा सकता है। यह रोम में उठाया जाने वाला पहला स्थायी अखाड़ा था, और "
 "शास्त्रीय दुनिया का सबसे प्रभावशाली क्षेत्र अभी तक देखा गया था।"
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "ईसा एक उद्धारक"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"क्राइस्ट द रिडीमर, रियो डी जनेरियो, ब्राजील में यीशु मसीह की आर्ट डेको मूर्ति है। दुनिया "
-"भर में ईसाई धर्म का प्रतीक, प्रतिमा भी रियो डी जनेरियो और ब्राजील दोनों के सांस्कृतिक "
-"प्रतीक बन गई है।"
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "चीन की महान दीवार"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -8520,13 +8518,80 @@ msgstr ""
 "हवाओं को फैलाता है, जो पूर्व से चीन के पश्चिम में लगभग 13,170 मील (21,196 किलोमीटर) तक "
 "फैला है।"
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "पेत्रा"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"पेट्रा मार्न के दक्षिणी जॉर्डन के गवर्नर में एक ऐतिहासिक और पुरातात्विक शहर है जो कि इसकी "
+"रॉक-कट वास्तुकला और पानी की नाली प्रणाली के लिए प्रसिद्ध है। संभवतः 312 ईसा पूर्व के रूप "
+"में अरब नबातों के राजधानी शहर के रूप में स्थापित, यह जॉर्डन का प्रतीक है, साथ ही साथ "
+"जॉर्डन के सबसे दर्शनीय पर्यटक आकर्षण।"
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "ताज महल, भारत"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"ताजमहल एक सफेद संगमरमर का मकबरा है जो भारतीय शहर आगरा में यमुना नदी के दक्षिणी तट पर "
+"स्थित है। इसे 1632 में मुगल बादशाह शाहजहां ने अपनी पसंदीदा पत्नी की कब्र ममताज महल के घर "
+"पर राज्य करने के लिए राज्य किया था।"
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "ताजमहल"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "चिकन इत्जा"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+#, fuzzy
+#| msgctxt "board1|"
+#| msgid ""
+#| "Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+#| "the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+#| "established before the period of Christopher Colombus and probably served "
+#| "as the religion center of Yucatan for a while."
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"चिचेन इट्ज़ा, जिसका अर्थ है \"इट्ज़ा कुएं के मुंह पर\", मेक्सिको में युकाटन प्रायद्वीप पर माया "
+"सिटी है, वेलाडोलिड और मेरिडा के बीच। यह क्रिस्टोफर कोलंबस की अवधि से पहले स्थापित किया "
+"गया था और संभवत: कुछ समय के लिए युकाटन के धर्म केंद्र के रूप में कार्य करता था।"
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "माचू पिच्चू"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -8553,47 +8618,22 @@ msgstr ""
 "ढलानों में स्वाभाविक रूप से कट गए हैं। एंडिस के पूर्वी ढलानों पर प्राकृतिक रूप से स्थापित, "
 "ऊपरी अमेज़ॅन बेसिन में वनस्पतियों और जीवों की समृद्ध विविधता के साथ शामिल है।"
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "पेत्रा"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"पेट्रा मार्न के दक्षिणी जॉर्डन के गवर्नर में एक ऐतिहासिक और पुरातात्विक शहर है जो कि इसकी "
-"रॉक-कट वास्तुकला और पानी की नाली प्रणाली के लिए प्रसिद्ध है। संभवतः 312 ईसा पूर्व के रूप "
-"में अरब नबातों के राजधानी शहर के रूप में स्थापित, यह जॉर्डन का प्रतीक है, साथ ही साथ "
-"जॉर्डन के सबसे दर्शनीय पर्यटक आकर्षण।"
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "ताज महल, भारत"
+msgid "Christ the Redeemer"
+msgstr "ईसा एक उद्धारक"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"ताजमहल एक सफेद संगमरमर का मकबरा है जो भारतीय शहर आगरा में यमुना नदी के दक्षिणी तट पर "
-"स्थित है। इसे 1632 में मुगल बादशाह शाहजहां ने अपनी पसंदीदा पत्नी की कब्र ममताज महल के घर "
-"पर राज्य करने के लिए राज्य किया था।"
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "ताजमहल"
+"क्राइस्ट द रिडीमर, रियो डी जनेरियो, ब्राजील में यीशु मसीह की आर्ट डेको मूर्ति है। दुनिया "
+"भर में ईसाई धर्म का प्रतीक, प्रतिमा भी रियो डी जनेरियो और ब्राजील दोनों के सांस्कृतिक "
+"प्रतीक बन गई है।"
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8623,10 +8663,57 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "कुतुब मीनार"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+#, fuzzy
+#| msgctxt "board2|"
+#| msgid ""
+#| "Qutub Minar at 74 meters, is the tallest brick minaret in the world, and "
+#| "the second tallest minar in India after Fateh Burj at Mohali. Qutub "
+#| "Minar, along with the ancient and medieval monuments surrounding it, form "
+#| "the Qutb Complex, which is a UNESCO World Heritage Site. The tower is "
+#| "located in the Mehrauli area of Delhi, India. Made of red sandstone and "
+#| "marble."
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"74 मीटर लंबा कुतुब मीनार, दुनिया में सबसे ऊंची ईंट मीनार है, और मोहाली में फतेह बुर्ज के बाद "
+"भारत में दूसरा सबसे ऊंचा है। इसके आसपास के प्राचीन और मध्यकालीन स्मारकों के साथ, कुतुब "
+"कॉम्प्लेक्स का निर्माण हुआ है, जो यूनेस्को की विश्व धरोहर स्थल है। टावर दिल्ली के मेहराउली "
+"इलाके में स्थित है। यह भारत लाल बलुआ पत्थर और संगमरमर से बना है।"
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "रंग घर"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"रंग घर एक दो मंजिला इमारत है जो एक बार शाही खेल-मंडप के रूप में कार्य करता था, जहां "
+"अहोम राजाओं और रईसों जैसे दर्शकों को पत्थर पर भैंस के झगड़े जैसे अन्य खेलों का प्रदर्शन किया "
+"जाता था- खासकर रंगपुर के अहोम राजधानी में रोंगली बिहु पर्व के दौरान।"
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "हवामहल"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid ""
@@ -8648,34 +8735,13 @@ msgstr ""
 "सकती हैं। लाल और गुलाबी बलुआ पत्थर का निर्माण, महल सिटी पैलेस के किनारे पर बैठता है, और "
 "ज़ानेना या महिला कक्ष तक फैला हुआ है।"
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "गेटवे ऑफ इंडिया"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"गेटवे ऑफ इंडिया भारत के सबसे अनूठे स्थलों मुंबई में स्थित है। विशाल संरचना का निर्माण 1 9 24 "
-"में किया गया था। अपोलो बंदर की नोक पर स्थित, प्रवेश द्वार, मुंबई बंदरगाह को देखता है, जो "
-"कुलाबा जिले में अरब सागर के पास है। गेटवे ऑफ इंडिया एक स्मारक है जो भारत के प्रमुख बंदरगाहों "
-"को दर्शाता है और पहली बार भारत आने वाले दर्शकों के लिए एक प्रमुख पर्यटक आकर्षण है।"
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "महान स्तूप"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8690,103 +8756,13 @@ msgstr ""
 "रैंक का प्रतीक है, एक मूर्ति की तरह संरचना है, जिसका उद्देश्य अवशेषों को सम्मान और आश्रय "
 "देना था।"
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
-msgctxt "board2|"
-msgid "Ajanta Caves"
-msgstr "अजंता गुफाएँ"
-
-#: activities/explore_monuments/resource/board/board2.qml:63
-msgctxt "board2|"
-msgid ""
-"The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
-"from the 2nd century BCE to about 480 CE in Aurangabad district of "
-"Maharashtra state of India. The caves include paintings and rock cut "
-"sculptures described as among the finest surviving examples of ancient "
-"Indian art, particularly expressive paintings that present emotion through "
-"gesture, pose and form. Since 1983, the caves have been a UNESCO World "
-"Heritage Site."
-msgstr ""
-
 #: activities/explore_monuments/resource/board/board2.qml:73
 #: activities/explore_monuments/resource/board/board2.qml:76
-msgctxt "board2|"
-msgid "Konark Sun Temple"
-msgstr "कोणार्क का सूर्य मंदिर"
-
-#: activities/explore_monuments/resource/board/board2.qml:74
-msgctxt "board2|"
-msgid ""
-"The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
-"dedicated to the Sun god. Shaped like a giant chariot, the temple is known "
-"for the exquisite stone carvings that cover the entire structure."
-msgstr ""
-"कोनार्क सन मंदिर (भी कोंकरक की वर्तनी) सूर्य देव को समर्पित 13 वीं शताब्दी के एक हिंदू "
-"मंदिर है। एक विशाल रथ की तरह आकार, मंदिर उत्तम पत्थर की नक्काशी के लिए जाना जाता है "
-"जो पूरे ढांचे को ढंकते हैं।"
-
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
-msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "मैसूर पैलेस"
-
-#: activities/explore_monuments/resource/board/board2.qml:85
-#, fuzzy
-#| msgctxt "board2|"
-#| msgid ""
-#| "Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-#| "spectacular monuments in the country. Also known as Amba Vilas, it is "
-#| "located in the heart of the city of Mysore. The palace was initially "
-#| "built by the Wodeyar kings in the 14th century."
-msgctxt "board2|"
-msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
-msgstr ""
-"मैसूर पैलेस या मैसूर महाराजा पैलेस देश के सबसे बड़े और सबसे शानदार स्मारकों में से एक है। अम्बा "
-"विलास के रूप में भी जाना जाता है, यह मैसूर शहर के केंद्र में स्थित है। महल शुरू में 14 वीं सदी में "
-"वोडेयार राजाओं द्वारा बनाया गया था।"
-
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
-msgctxt "board2|"
-msgid "Charminar"
-msgstr "चारमीनार"
-
-#: activities/explore_monuments/resource/board/board2.qml:96
-#, fuzzy
-#| msgctxt "board2|"
-#| msgid ""
-#| "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
-#| "Shah. He built the Charminar to mark the end of plague in the Hyderabad "
-#| "city. Since the construction of the Charminar, the Hyderabad city has "
-#| "almost become synonymous with the monument. The Charminar is a massive "
-#| "and impressive structure with four minarets. In the evening, with "
-#| "illumination, the great Charminar looks even greater."
-msgctxt "board2|"
-msgid ""
-"The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
-"Shah. He built the Charminar to mark the end of plague in the Hyderabad "
-"city. Since the construction of the Charminar, the Hyderabad city has almost "
-"become synonymous with the monument. The Charminar is a massive and "
-"impressive structure with four minarets."
-msgstr ""
-"हैदराबाद में चारमीनार मोहम्मद कुली कुतुब शाह द्वारा 15 9 0 में बनाया गया था। उन्होंने "
-"हैदराबाद शहर में प्लेग के अंत को चिह्नित करने के लिए चारमीनार का निर्माण किया। चारमीनार "
-"के निर्माण के बाद से, हैदराबाद शहर लगभग स्मारक का पर्याय बन गया है। चारमीनार चार "
-"मीनारों के साथ एक विशाल और प्रभावशाली संरचना है। शाम को, रोशनी के साथ, महान "
-"चारमीनार अधिक से अधिक दिखता है।"
-
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
 msgid "Victoria Memorial"
 msgstr "विक्टोरिया मेमोरियल"
 
-#: activities/explore_monuments/resource/board/board2.qml:107
+#: activities/explore_monuments/resource/board/board2.qml:74
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid ""
@@ -8812,52 +8788,116 @@ msgstr ""
 "एमर्सन द्वारा निर्धारित किया गया था। विक्टोरिया मेमोरियल ब्रिटिश और मुगल वास्तुकला का "
 "सबसे अच्छा मिश्रण है। विक्टोरिया मेमोरियल हॉल सफेद मकराना संगमरमर के साथ बनाया गया था।"
 
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
+msgctxt "board2|"
+msgid "Ajanta Caves"
+msgstr "अजंता गुफाएँ"
+
+#: activities/explore_monuments/resource/board/board2.qml:85
+msgctxt "board2|"
+msgid ""
+"The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
+"from the 2nd century BCE to about 480 CE in Aurangabad district of "
+"Maharashtra state of India. The caves include paintings and rock cut "
+"sculptures described as among the finest surviving examples of ancient "
+"Indian art, particularly expressive paintings that present emotion through "
+"gesture, pose and form. Since 1983, the caves have been a UNESCO World "
+"Heritage Site."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
+msgctxt "board2|"
+msgid "Konark Sun Temple"
+msgstr "कोणार्क का सूर्य मंदिर"
+
+#: activities/explore_monuments/resource/board/board2.qml:96
+msgctxt "board2|"
+msgid ""
+"The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
+"dedicated to the Sun god. Shaped like a giant chariot, the temple is known "
+"for the exquisite stone carvings that cover the entire structure."
+msgstr ""
+"कोनार्क सन मंदिर (भी कोंकरक की वर्तनी) सूर्य देव को समर्पित 13 वीं शताब्दी के एक हिंदू "
+"मंदिर है। एक विशाल रथ की तरह आकार, मंदिर उत्तम पत्थर की नक्काशी के लिए जाना जाता है "
+"जो पूरे ढांचे को ढंकते हैं।"
+
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
+msgctxt "board2|"
+msgid "Gateway of India"
+msgstr "गेटवे ऑफ इंडिया"
+
+#: activities/explore_monuments/resource/board/board2.qml:107
+msgctxt "board2|"
+msgid ""
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
+msgstr ""
+"गेटवे ऑफ इंडिया भारत के सबसे अनूठे स्थलों मुंबई में स्थित है। विशाल संरचना का निर्माण 1 9 24 "
+"में किया गया था। अपोलो बंदर की नोक पर स्थित, प्रवेश द्वार, मुंबई बंदरगाह को देखता है, जो "
+"कुलाबा जिले में अरब सागर के पास है। गेटवे ऑफ इंडिया एक स्मारक है जो भारत के प्रमुख बंदरगाहों "
+"को दर्शाता है और पहली बार भारत आने वाले दर्शकों के लिए एक प्रमुख पर्यटक आकर्षण है।"
+
 #: activities/explore_monuments/resource/board/board2.qml:117
 #: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "रंग घर"
+msgid "Charminar"
+msgstr "चारमीनार"
 
 #: activities/explore_monuments/resource/board/board2.qml:118
+#, fuzzy
+#| msgctxt "board2|"
+#| msgid ""
+#| "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
+#| "Shah. He built the Charminar to mark the end of plague in the Hyderabad "
+#| "city. Since the construction of the Charminar, the Hyderabad city has "
+#| "almost become synonymous with the monument. The Charminar is a massive "
+#| "and impressive structure with four minarets. In the evening, with "
+#| "illumination, the great Charminar looks even greater."
 msgctxt "board2|"
 msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
+"The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
+"Shah. He built the Charminar to mark the end of plague in the Hyderabad "
+"city. Since the construction of the Charminar, the Hyderabad city has almost "
+"become synonymous with the monument. The Charminar is a massive and "
+"impressive structure with four minarets."
 msgstr ""
-"रंग घर एक दो मंजिला इमारत है जो एक बार शाही खेल-मंडप के रूप में कार्य करता था, जहां "
-"अहोम राजाओं और रईसों जैसे दर्शकों को पत्थर पर भैंस के झगड़े जैसे अन्य खेलों का प्रदर्शन किया "
-"जाता था- खासकर रंगपुर के अहोम राजधानी में रोंगली बिहु पर्व के दौरान।"
+"हैदराबाद में चारमीनार मोहम्मद कुली कुतुब शाह द्वारा 15 9 0 में बनाया गया था। उन्होंने "
+"हैदराबाद शहर में प्लेग के अंत को चिह्नित करने के लिए चारमीनार का निर्माण किया। चारमीनार "
+"के निर्माण के बाद से, हैदराबाद शहर लगभग स्मारक का पर्याय बन गया है। चारमीनार चार "
+"मीनारों के साथ एक विशाल और प्रभावशाली संरचना है। शाम को, रोशनी के साथ, महान "
+"चारमीनार अधिक से अधिक दिखता है।"
 
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "कुतुब मीनार"
+msgid "Mysore Palace"
+msgstr "मैसूर पैलेस"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid ""
-#| "Qutub Minar at 74 meters, is the tallest brick minaret in the world, and "
-#| "the second tallest minar in India after Fateh Burj at Mohali. Qutub "
-#| "Minar, along with the ancient and medieval monuments surrounding it, form "
-#| "the Qutb Complex, which is a UNESCO World Heritage Site. The tower is "
-#| "located in the Mehrauli area of Delhi, India. Made of red sandstone and "
-#| "marble."
+#| "Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+#| "spectacular monuments in the country. Also known as Amba Vilas, it is "
+#| "located in the heart of the city of Mysore. The palace was initially "
+#| "built by the Wodeyar kings in the 14th century."
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"74 मीटर लंबा कुतुब मीनार, दुनिया में सबसे ऊंची ईंट मीनार है, और मोहाली में फतेह बुर्ज के बाद "
-"भारत में दूसरा सबसे ऊंचा है। इसके आसपास के प्राचीन और मध्यकालीन स्मारकों के साथ, कुतुब "
-"कॉम्प्लेक्स का निर्माण हुआ है, जो यूनेस्को की विश्व धरोहर स्थल है। टावर दिल्ली के मेहराउली "
-"इलाके में स्थित है। यह भारत लाल बलुआ पत्थर और संगमरमर से बना है।"
+"मैसूर पैलेस या मैसूर महाराजा पैलेस देश के सबसे बड़े और सबसे शानदार स्मारकों में से एक है। अम्बा "
+"विलास के रूप में भी जाना जाता है, यह मैसूर शहर के केंद्र में स्थित है। महल शुरू में 14 वीं सदी में "
+"वोडेयार राजाओं द्वारा बनाया गया था।"
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8872,62 +8912,10 @@ msgstr "उस स्थान पर क्लिक करें जहां 
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "माउंट-सेंट-मिशेल"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-#, fuzzy
-#| msgctxt "board3|"
-#| msgid ""
-#| "Mont Saint-Michel is a rocky tidal island located in Normandy, at the "
-#| "mouth of the Couesnon River, near the city of Avranches. The highest "
-#| "point of the island is the spire at the top of the Abbey’s bell tower, "
-#| "170 metres above sea level. They are currently less than 50 people living "
-#| "on the island. The unique feature of Mont Saint-Michel is that it is "
-#| "completely surrounded by water and can only be accessed at low tide."
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"मॉंट सैंट-मिशेल, नॉर्मैंडी में स्थित एक चट्टानी ज्वारपूर्ण द्वीप है, जो कि अवशेषों के शहर के "
-"निकट युजनोन नदी के मुहाने पर है। द्वीप का उच्चतम बिंदु एब् की घंटी टॉवर के शीर्ष पर स्थित "
-"है, समुद्र तल से 170 मीटर ऊपर। वे वर्तमान में द्वीप पर रह रहे 50 से कम लोग हैं मोंट सेंट-"
-"मिशेल की अनूठी विशेषता यह है कि यह पूरी तरह से पानी से घिरा है और केवल कम ज्वार पर ही "
-"पहुंचा जा सकता है।"
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "सिते दे काकासोने"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"हर साल 4 मिलियन से अधिक आगंतुकों के साथ, फ्रांस में सबसे प्रतिष्ठित पर्यटक स्थलों में से एक "
-"कार्कासन, मोंट सेंट मिशेल और पेरिस के 'नोटर-डेम' के समान है। 1997 से यूनेस्को की विश्व "
-"धरोहर स्थल, कार्कासन, मध्य-पूर्व वास्तुकला का एक नाटकीय रूप से प्रतिनिधित्व करती है जो "
-"कि एक चट्टानी गति पर स्थित है, जो कि नए शहर के दक्षिण-पूर्व नदी ऑड से ऊपर स्थित टॉवर "
-"है।"
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "रीम्स कैथेड्रल"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 #, fuzzy
 #| msgctxt "board3|"
 #| msgid ""
@@ -8952,52 +8940,61 @@ msgstr ""
 "1991 से यूनेस्को की विश्व विरासत स्थल के रूप में सूचीबद्ध किया गया है। शेंपेन क्षेत्र में पर्यटकों "
 "के लिए मक्का प्रत्येक वर्ष 1,500,000 आगंतुकों का स्वागत करता है।"
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "माउंट-सेंट-मिशेल"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+#, fuzzy
+#| msgctxt "board3|"
+#| msgid ""
+#| "Mont Saint-Michel is a rocky tidal island located in Normandy, at the "
+#| "mouth of the Couesnon River, near the city of Avranches. The highest "
+#| "point of the island is the spire at the top of the Abbey’s bell tower, "
+#| "170 metres above sea level. They are currently less than 50 people living "
+#| "on the island. The unique feature of Mont Saint-Michel is that it is "
+#| "completely surrounded by water and can only be accessed at low tide."
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"मॉंट सैंट-मिशेल, नॉर्मैंडी में स्थित एक चट्टानी ज्वारपूर्ण द्वीप है, जो कि अवशेषों के शहर के "
+"निकट युजनोन नदी के मुहाने पर है। द्वीप का उच्चतम बिंदु एब् की घंटी टॉवर के शीर्ष पर स्थित "
+"है, समुद्र तल से 170 मीटर ऊपर। वे वर्तमान में द्वीप पर रह रहे 50 से कम लोग हैं मोंट सेंट-"
+"मिशेल की अनूठी विशेषता यह है कि यह पूरी तरह से पानी से घिरा है और केवल कम ज्वार पर ही "
+"पहुंचा जा सकता है।"
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "एफिल टॉवर"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"फ्रांसीसी क्रांति की शताब्दी के लिए 1889 में पेरिस अंतर्राष्ट्रीय प्रदर्शनी के लिए विश्व "
+"प्रसिद्ध धातु टॉवर का निर्माण किया गया था। अपने उद्घाटन के समय, यह दुनिया का सबसे बड़ा "
+"स्मारक था।"
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "पांत दु गार्द"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"पेरेंट डु गार्ड का निर्माण ईसाई युग के कुछ समय पहले बनाया गया था ताकि गार्डन नदी पार "
-"करने के लिए निम्स (जो कि लगभग 50 किमी लंबी है) रोमन आर्किटेक्ट्स और हाइड्रोलिक "
-"इंजीनियरों ने इस पुल को डिजाइन किया है, जो लगभग 50 मीटर ऊंचा है और तीन स्तरों पर है - "
-"सबसे लंबे समय तक मापने वाला 275 मीटर - एक तकनीकी और साथ ही एक कलात्मक कृति का "
-"निर्माण किया।"
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "आर्ल्स एम्फीथिएटर"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"यह रोमन रंगभूमि पहली शताब्दी ई.पू. की तारीख है और मूल रूप से प्राचीन काल के दौरान "
-"तलवार चलानेवाले लड़ाई और रथ दौड़ के लिए सेटिंग थी। कई बार संशोधित, यह अंततः 19वीं "
-"शताब्दी के दौरान पुनर्निर्मित किया गया था।"
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "शटाऊ दे चैम्बर्ड"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 #, fuzzy
 #| msgctxt "board3|"
 #| msgid ""
@@ -9020,52 +9017,13 @@ msgstr ""
 "के लिए बहुत भाग्यशाली हैं। वास्तुकला का यह उल्लेखनीय टुकड़ा निश्चित रूप से एक महल की तुलना "
 "में अधिक है: यह एक राजा का सपना है, वास्तविकता में तब्दील हो गया है।"
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
-msgctxt "board3|"
-msgid "Rocamadour"
-msgstr "रोकामादूर"
-
-#: activities/explore_monuments/resource/board/board3.qml:85
-msgctxt "board3|"
-msgid ""
-"When coming from Cahors by road, Rocamadour suddenly appears clinging "
-"precariously against the cliff above the Alzou canyon. One of the most "
-"famous villages of Europe, Rocamadour seemingly defies the laws of gravity. "
-"The vertiginous Citadel of Faith is best summed up by an old local saying: "
-"“houses on the river, churches on the houses, rocks on the churches, castle "
-"on the rock”."
-msgstr ""
-"सड़क पर सेहोर से आते समय, रोकामादौर अचानक एल्ज़ू कयोन के ऊपर स्थित चट्टान से चिपका "
-"प्रतीत होता है। यूरोप के सबसे प्रसिद्ध गांवों में से एक, रोकामादुर ने गुरुत्वाकर्षण के नियमों को "
-"खारिज कर दिया है। विश्वास की गढ़ को एक पुरानी स्थानीय कहावत से सबसे अच्छा समझाया गया "
-"है: \"नदी पर घर, घरों पर चर्च, चट्टानों पर चट्टानों, चट्टान पर महल\"।"
-
-#: activities/explore_monuments/resource/board/board3.qml:95
-#: activities/explore_monuments/resource/board/board3.qml:98
-msgctxt "board3|"
-msgid "Palais des Papes"
-msgstr "पैलेस दे पेप"
-
-#: activities/explore_monuments/resource/board/board3.qml:96
-msgctxt "board3|"
-msgid ""
-"The star attraction of Avignon is the Palais des Papes (Palace of the "
-"Popes), a vast castle of significant historic, religious and architectural "
-"importance. It is one of the largest and most important medieval Gothic "
-"buildings in Europe."
-msgstr ""
-"एविग्नन का स्टार आकर्षण पैलेस डेस पेप्स (पैलेस ऑफ द पोप) है, जो कि ऐतिहासिक, धार्मिक और "
-"स्थापत्य महत्व के एक विशाल महल है। यह यूरोप की सबसे बड़ी और सबसे महत्वपूर्ण मध्ययुगीन "
-"गॉथिक इमारतों में से एक है।"
-
-#: activities/explore_monuments/resource/board/board3.qml:106
-#: activities/explore_monuments/resource/board/board3.qml:109
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
 msgctxt "board3|"
 msgid "Château de Chenonceau"
 msgstr "शटाऊ दे केन्याऊ"
 
-#: activities/explore_monuments/resource/board/board3.qml:107
+#: activities/explore_monuments/resource/board/board3.qml:63
 #, fuzzy
 #| msgctxt "board3|"
 #| msgid ""
@@ -9089,22 +9047,104 @@ msgstr ""
 "कभी-कभी कुछ इतिहासकारों द्वारा देवियों महल भी कहा जाता है क्योंकि कुछ स्त्रियों की वजह से "
 "सदियों से इस फ्रांसीसी महल के निर्माण और विकास पर काफी प्रभाव पड़ा है।"
 
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
+msgctxt "board3|"
+msgid "Rocamadour"
+msgstr "रोकामादूर"
+
+#: activities/explore_monuments/resource/board/board3.qml:74
+msgctxt "board3|"
+msgid ""
+"When coming from Cahors by road, Rocamadour suddenly appears clinging "
+"precariously against the cliff above the Alzou canyon. One of the most "
+"famous villages of Europe, Rocamadour seemingly defies the laws of gravity. "
+"The vertiginous Citadel of Faith is best summed up by an old local saying: "
+"“houses on the river, churches on the houses, rocks on the churches, castle "
+"on the rock”."
+msgstr ""
+"सड़क पर सेहोर से आते समय, रोकामादौर अचानक एल्ज़ू कयोन के ऊपर स्थित चट्टान से चिपका "
+"प्रतीत होता है। यूरोप के सबसे प्रसिद्ध गांवों में से एक, रोकामादुर ने गुरुत्वाकर्षण के नियमों को "
+"खारिज कर दिया है। विश्वास की गढ़ को एक पुरानी स्थानीय कहावत से सबसे अच्छा समझाया गया "
+"है: \"नदी पर घर, घरों पर चर्च, चट्टानों पर चट्टानों, चट्टान पर महल\"।"
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "पांत दु गार्द"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"पेरेंट डु गार्ड का निर्माण ईसाई युग के कुछ समय पहले बनाया गया था ताकि गार्डन नदी पार "
+"करने के लिए निम्स (जो कि लगभग 50 किमी लंबी है) रोमन आर्किटेक्ट्स और हाइड्रोलिक "
+"इंजीनियरों ने इस पुल को डिजाइन किया है, जो लगभग 50 मीटर ऊंचा है और तीन स्तरों पर है - "
+"सबसे लंबे समय तक मापने वाला 275 मीटर - एक तकनीकी और साथ ही एक कलात्मक कृति का "
+"निर्माण किया।"
+
+#: activities/explore_monuments/resource/board/board3.qml:95
+#: activities/explore_monuments/resource/board/board3.qml:98
+msgctxt "board3|"
+msgid "Palais des Papes"
+msgstr "पैलेस दे पेप"
+
+#: activities/explore_monuments/resource/board/board3.qml:96
+msgctxt "board3|"
+msgid ""
+"The star attraction of Avignon is the Palais des Papes (Palace of the "
+"Popes), a vast castle of significant historic, religious and architectural "
+"importance. It is one of the largest and most important medieval Gothic "
+"buildings in Europe."
+msgstr ""
+"एविग्नन का स्टार आकर्षण पैलेस डेस पेप्स (पैलेस ऑफ द पोप) है, जो कि ऐतिहासिक, धार्मिक और "
+"स्थापत्य महत्व के एक विशाल महल है। यह यूरोप की सबसे बड़ी और सबसे महत्वपूर्ण मध्ययुगीन "
+"गॉथिक इमारतों में से एक है।"
+
+#: activities/explore_monuments/resource/board/board3.qml:106
+#: activities/explore_monuments/resource/board/board3.qml:109
+msgctxt "board3|"
+msgid "Arles Amphitheatre"
+msgstr "आर्ल्स एम्फीथिएटर"
+
+#: activities/explore_monuments/resource/board/board3.qml:107
+msgctxt "board3|"
+msgid ""
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
+msgstr ""
+"यह रोमन रंगभूमि पहली शताब्दी ई.पू. की तारीख है और मूल रूप से प्राचीन काल के दौरान "
+"तलवार चलानेवाले लड़ाई और रथ दौड़ के लिए सेटिंग थी। कई बार संशोधित, यह अंततः 19वीं "
+"शताब्दी के दौरान पुनर्निर्मित किया गया था।"
+
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "एफिल टॉवर"
+msgid "Cité de Carcassonne"
+msgstr "सिते दे काकासोने"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"फ्रांसीसी क्रांति की शताब्दी के लिए 1889 में पेरिस अंतर्राष्ट्रीय प्रदर्शनी के लिए विश्व "
-"प्रसिद्ध धातु टॉवर का निर्माण किया गया था। अपने उद्घाटन के समय, यह दुनिया का सबसे बड़ा "
-"स्मारक था।"
+"हर साल 4 मिलियन से अधिक आगंतुकों के साथ, फ्रांस में सबसे प्रतिष्ठित पर्यटक स्थलों में से एक "
+"कार्कासन, मोंट सेंट मिशेल और पेरिस के 'नोटर-डेम' के समान है। 1997 से यूनेस्को की विश्व "
+"धरोहर स्थल, कार्कासन, मध्य-पूर्व वास्तुकला का एक नाटकीय रूप से प्रतिनिधित्व करती है जो "
+"कि एक चट्टानी गति पर स्थित है, जो कि नए शहर के दक्षिण-पूर्व नदी ऑड से ऊपर स्थित टॉवर "
+"है।"
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -9119,42 +9159,37 @@ msgstr "उस स्थान पर क्लिक करें जहां 
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "न्यूजवांस्टन महल"
+msgid "Schwerin Palace"
+msgstr "श्वरीन पैलेस"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"परम कहानी महल, न्यस्चवानस्टाइन दक्षिण-पश्चिम बवेरिया में फ़्यूसेन के पास एक बीहड़ पहाड़ी पर "
-"स्थित है। यह डिज़नीलैंड पार्कों में स्लीपिंग ब्यूटी महल के लिए प्रेरणा थी। महल राजा लुडविग "
-"द्वितीय के द्वारा बायरिया के द्वारा कमीशन किया गया था, जिसे किला घोषित किया गया था "
-"जब महल लगभग 1886 में पूरा हुआ था और कुछ दिनों बाद उसे मृत पाया गया था। न्यूज़वर्णस्टाइन "
-"देश में सबसे फोटो खिंचवाने वाली इमारत है और जर्मनी में सबसे लोकप्रिय पर्यटक आकर्षण में से एक है"
+"झील श्वायरिन के पानी में यह रोमांटिक कहानी किले अपने सभी कई टावरों, गुंबदों और पंखों के "
+"साथ दिखाई देता है। यह 1857 में पूरा हुआ और उसके संस्थापक, फ्रेडरिक फ्रांज II के शक्तिशाली "
+"राजवंश का प्रतीक था।"
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "ट्रियर शाही स्नान"
+msgid "Berlin Cathedral"
+msgstr "बर्लिन कैथेड्रल"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"ट्राएर इम्पीरियल स्नान एक बड़ी रोमन स्नान परिसर में ट्रियर, जर्मनी में हैं इसे रोमन स्मारक, "
-"सेंट पीटर के कैथेड्रल और ट्रीएर यूनेस्को विश्व धरोहर स्थल में चर्च ऑफ अवर लेडी के हिस्से के रूप में "
-"नामित किया गया है।"
+"बर्लिन का कैथेड्रल शहर में सबसे बड़ा चर्च है, और यह जर्मनी के प्रोटेस्टेंट चर्च के लिए एक "
+"महत्वपूर्ण केंद्र के रूप में कार्य करता है। पेरिश और बर्लिन की सीमाओं से बाहर तक पहुंचने के बाद, "
+"कैथेड्रल हजारों आगंतुकों को सालाना वर्ष जर्मनी और विदेश से आकर्षित करता है। "
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -9180,45 +9215,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "बर्लिन कैथेड्रल"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"बर्लिन का कैथेड्रल शहर में सबसे बड़ा चर्च है, और यह जर्मनी के प्रोटेस्टेंट चर्च के लिए एक "
-"महत्वपूर्ण केंद्र के रूप में कार्य करता है। पेरिश और बर्लिन की सीमाओं से बाहर तक पहुंचने के बाद, "
-"कैथेड्रल हजारों आगंतुकों को सालाना वर्ष जर्मनी और विदेश से आकर्षित करता है। "
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "श्वरीन पैलेस"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"झील श्वायरिन के पानी में यह रोमांटिक कहानी किले अपने सभी कई टावरों, गुंबदों और पंखों के "
-"साथ दिखाई देता है। यह 1857 में पूरा हुआ और उसके संस्थापक, फ्रेडरिक फ्रांज II के शक्तिशाली "
-"राजवंश का प्रतीक था।"
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "आला पलातीना"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -9231,13 +9231,13 @@ msgstr ""
 "में, एपीएसएस ट्राएर के आर्कबिशप को समायोजित करने के लिए एक टावर में परिवर्तित किया गया "
 "था।"
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "वार्म्स कैथेड्रल"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -9249,6 +9249,46 @@ msgstr ""
 "रोम देशवासी कैथेड्रल है। विशिष्ट शंक्वाकार टावरों के साथ एक बलुआ पत्थर की संरचना, वर्म्स "
 "कैथेड्रल 12वीं सदी में चरणों में निर्मित किया गया था और इसे ज्यादातर 1181 तक पूरा किया "
 "गया था।"
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "ट्रियर शाही स्नान"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"ट्राएर इम्पीरियल स्नान एक बड़ी रोमन स्नान परिसर में ट्रियर, जर्मनी में हैं इसे रोमन स्मारक, "
+"सेंट पीटर के कैथेड्रल और ट्रीएर यूनेस्को विश्व धरोहर स्थल में चर्च ऑफ अवर लेडी के हिस्से के रूप में "
+"नामित किया गया है।"
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "न्यूजवांस्टन महल"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"परम कहानी महल, न्यस्चवानस्टाइन दक्षिण-पश्चिम बवेरिया में फ़्यूसेन के पास एक बीहड़ पहाड़ी पर "
+"स्थित है। यह डिज़नीलैंड पार्कों में स्लीपिंग ब्यूटी महल के लिए प्रेरणा थी। महल राजा लुडविग "
+"द्वितीय के द्वारा बायरिया के द्वारा कमीशन किया गया था, जिसे किला घोषित किया गया था "
+"जब महल लगभग 1886 में पूरा हुआ था और कुछ दिनों बाद उसे मृत पाया गया था। न्यूज़वर्णस्टाइन "
+"देश में सबसे फोटो खिंचवाने वाली इमारत है और जर्मनी में सबसे लोकप्रिय पर्यटक आकर्षण में से एक है"
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -9263,32 +9303,142 @@ msgstr "उस स्थान पर क्लिक करें जहां 
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "कैब्रिल्लो"
+msgid "Statue of Liberty"
+msgstr "स्वतंत्रता की मूर्ति"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"कैनबिलो, कैलिफोर्निया के सैन डिएगो में प्वाइंट लॉमा पर स्थित, संयुक्त राज्य अमेरिका के "
-"पश्चिमी तट पर जुऑन रोड्रिगेज कैब्रीलो के लिए पहली यूरोपीय देश की याद दिलाता है। जन्म से "
-"पुर्तगाली, कैब्रिलो ने न्यू वर्ल्ड के अपने विजय में स्पेनिश झंडा किया था वे मेक्सिको के पश्चिमी "
-"तट पर बाररा डे नवविद से प्रस्थान करने के तीन महीने बाद, सितंबर 1542 में सैन डिएगो खाड़ी "
-"में पहुंचे।"
+"शायद सबसे प्रसिद्ध स्मारक और संयुक्त राज्य का प्रतीक स्टैच्यू ऑफ़ लिबर्टी है, जो न्यूयॉर्क शहर "
+"में अपने छोटे से द्वीप पर बैठता है। यह प्रतिमा फ्रांस के लोगों से एक उपहार थी और अक्टूबर "
+"1886 में समर्पित थी।"
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
+msgid "Castle Clinton"
+msgstr "कैसल क्लिंटन"
+
+#: activities/explore_monuments/resource/board/board5.qml:30
+msgctxt "board5|"
+msgid ""
+"This round, sandstone fort sitting at the bottom of Manhattan Island "
+"predates Ellis Island by about 50 years as the first U.S. immigration "
+"checkpoint. Castle Clinton (nps.gov/cacl) was originally built as a fort to "
+"protect New York from a British invasion during the War of 1812, and was "
+"dedicated as a national monument in 1946."
+msgstr ""
+"मैनहट्टन आइलैंड के तल पर बैठते हुए यह दौर, बलुआ पत्थर का किला एलिस द्वीप से लगभग 50 साल "
+"पहले यू.एस. इमिग्रेशन चेकपॉइंट के रूप में भविष्यवाणी करता है। कैसल क्लिंटन (nps.gov/cacl) "
+"मूल रूप से 1812 के युद्ध के दौरान एक ब्रिटिश आक्रमण से न्यूयॉर्क की रक्षा करने के लिए एक किले "
+"के रूप में बनाया गया था और इसे 1946 में एक राष्ट्रीय स्मारक के रूप में समर्पित किया गया था।"
+
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
+msgctxt "board5|"
+msgid "Mount Rushmore"
+msgstr "माउंट रशमोर"
+
+#: activities/explore_monuments/resource/board/board5.qml:41
+msgctxt "board5|"
+msgid ""
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
+msgstr ""
+"माउंट रशमोर लोकतंत्र का एक तीर्थ, जॉर्ज वॉशिंगटन का एक स्मारक, इस देश का जन्म, विकास "
+"और आदर्शों के रूप में खड़ा है। माउंट रशमोर अपने नेताओं की महानता के माध्यम से इस देश की "
+"महानता का प्रतीक है। माउंट रशमोर की महाकाव्य मूर्तिकला ने चार उच्चतम अमेरिकी "
+"राष्ट्रपतियों के चेहरों को दर्शाया है जो इस देश के समृद्ध इतिहास, सख़्त दृढ़ संकल्प और स्थायी "
+"उपलब्धियों का प्रतीक है।"
+
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
+msgctxt "board5|"
+msgid "Lincoln Memorial"
+msgstr "लिंकन स्मारक"
+
+#: activities/explore_monuments/resource/board/board5.qml:52
+msgctxt "board5|"
+msgid ""
+"Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
+"the most recognized structures in the United States. The memorial is at the "
+"west end of the National Mall, in West Potomac Park, and is an example in "
+"Neoclassical architecture. It features a solitary, 19-foot-tall statue of "
+"Abraham Lincoln sitting in contemplation, which is flanked on both side "
+"chambers with inscriptions of Lincoln’s Second Inaugural Address and "
+"arguably his most famous speech, the Gettysburg Address."
+msgstr ""
+"36 प्रतिष्ठित स्तंभों के साथ सफेद पत्थर में निर्मित, लिंकन मेमोरियल संयुक्त राज्य में सबसे "
+"मान्यता प्राप्त संरचनाओं में से एक है। स्मारक पश्चिम पॉटॉमैक पार्क में नेशनल मॉल के पश्चिम छोर "
+"पर है, और नोकलासीकल वास्तुकला में एक उदाहरण है। इसमें इब्राहीम लिंकन की एक एकमात्र, 19 "
+"फुट ऊंची मूर्ति है, जो चिंतन में बैठे हैं, जो लिंकन के द्वितीय उद्घाटन संबोधन और उनका सबसे "
+"प्रसिद्ध भाषण, गेटिसबर्ग संबोधन के अभिलेखों के साथ दोनों पक्षों के कक्षों पर स्थित है ।"
+
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
+msgctxt "board5|"
+msgid "Navajo"
+msgstr "नवाजो"
+
+#: activities/explore_monuments/resource/board/board5.qml:63
+msgctxt "board5|"
+msgid ""
+"Navajo National Monument is a National Monument located within the northwest "
+"portion of the Navajo Nation territory in northern Arizona, which was "
+"established to preserve three-well preserved cliff dwellings of the "
+"Ancestral Puebloan People: Keet Seel (Kitsʼiil), Betatakin (Bitátʼahkin), "
+"and Inscription House (Tsʼah Biiʼ Kin). The monument is high on the Shonto "
+"plateau, overlooking the Tsegi Canyon system, west of Kayenta, Arizona. It "
+"features a visitor center with a museum, two short self-guided mesa top "
+"trails, two small campgrounds, and a picnic area. Rangers guide visitors on "
+"free tours of the Keet Seel and Betatakin cliff dwellings. The Inscription "
+"House site, further west, is currently closed to public access."
+msgstr ""
+"नावाजो नेशनल स्मारक एक राष्ट्रीय स्मारक है, जो उत्तरी एरिजोना में नवाजो राष्ट्र क्षेत्र के "
+"उत्तर-पश्चिमी भाग में स्थित है, जो पैतृक पुएब्लोन लोगों के तीन अच्छी तरह से संरक्षित चट्टानों "
+"के आवासों को संरक्षित करने के लिए स्थापित किया गया था: कीट सील (किट) (बेट्स), बेटाटकिन "
+"(बिटैट'हाकिन) और शिलालेख हाउस (तसः बी किन)। स्नोमर, शिंटो पठार पर उच्च है, "
+"केएसएन्टा, एरिज़ोना के पश्चिम में, सेस्गी कैन्यन तंत्र को देखते हुए। इसमें एक संग्रहालय के साथ एक "
+"आगंतुक केंद्र है, दो लघु स्व-निर्देशित मेसा शीर्ष ट्रेल्स, दो छोटे कैम्प ग्राउंड और एक पिकनिक "
+"क्षेत्र है। रेंजर्स कीट सील और बीटाटाकिन चट्टान के घरों के मुफ्त पर्यटन स्थलों पर मार्गदर्शन "
+"करते हैं। इंस्क्रिप्शन हाउस साइट, आगे पश्चिम, वर्तमान में सार्वजनिक पहुंच के लिए बंद है।"
+
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
+msgctxt "board5|"
+msgid "George Washington Birthplace"
+msgstr "जॉर्ज वॉशिंगटन जन्मस्थान"
+
+#: activities/explore_monuments/resource/board/board5.qml:74
+msgctxt "board5|"
+msgid ""
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
+msgstr ""
+"जॉर्ज वॉशिंगटन जन्मस्थान राष्ट्रीय स्मारक वेस्टमोरललैंड काउंटी, वर्जीनिया, संयुक्त राज्य "
+"अमेरिका में है। मूल रूप से जॉन वाशिंगटन, जॉर्ज वॉशिंगटन के महान दादा,  द्वारा बस गए जॉर्ज "
+"वॉशिंगटन, 22 फरवरी, 1732 को यहां पैदा हुए थे। वह तीन साल तक यहां रहते थे, बाद में एक "
+"किशोरी के रूप में लौटे थे।"
+
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
 msgid "Canyon de Chelly"
 msgstr "कैन्यान डे शैली"
 
-#: activities/explore_monuments/resource/board/board5.qml:30
+#: activities/explore_monuments/resource/board/board5.qml:85
 #, fuzzy
 #| msgctxt "board5|"
 #| msgid ""
@@ -9315,164 +9465,35 @@ msgstr ""
 "डी चेली भी दक्षिण-पश्चिमी भौगोलिक संरचनाओं की एक सरणी प्रदान करता है, जिसमें स्पाइडर "
 "रॉक शामिल है, जो 800 फुट लंबा बलुआ पत्थर शिखर है जो घाटी के तल से तलछली होती है।"
 
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "कैस्टिलो डे सेन मार्कोस"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"फ्लोरिडा के सेंट अगस्टिन में 20 एकड़ से अधिक की दूरी पर सेट, कैस्टिलो डी सैन मार्कोस 1695 में "
-"शहर के रक्षात्मक किले के रूप में पूरा हुआ, जब फ्लोरिडा अभी भी एक स्पेनिश क्षेत्र था। दुर्लभ "
-"कूक्साइना चूना पत्थर के बाहर का निर्माण, स्टार के आकार का कैस्टिलो भी देश का सबसे पुराना "
-"चिनाई का किला है।"
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
-msgid "Castle Clinton"
-msgstr "कैसल क्लिंटन"
-
-#: activities/explore_monuments/resource/board/board5.qml:52
-msgctxt "board5|"
-msgid ""
-"This round, sandstone fort sitting at the bottom of Manhattan Island "
-"predates Ellis Island by about 50 years as the first U.S. immigration "
-"checkpoint. Castle Clinton (nps.gov/cacl) was originally built as a fort to "
-"protect New York from a British invasion during the War of 1812, and was "
-"dedicated as a national monument in 1946."
-msgstr ""
-"मैनहट्टन आइलैंड के तल पर बैठते हुए यह दौर, बलुआ पत्थर का किला एलिस द्वीप से लगभग 50 साल "
-"पहले यू.एस. इमिग्रेशन चेकपॉइंट के रूप में भविष्यवाणी करता है। कैसल क्लिंटन (nps.gov/cacl) "
-"मूल रूप से 1812 के युद्ध के दौरान एक ब्रिटिश आक्रमण से न्यूयॉर्क की रक्षा करने के लिए एक किले "
-"के रूप में बनाया गया था और इसे 1946 में एक राष्ट्रीय स्मारक के रूप में समर्पित किया गया था।"
-
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
-msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "जॉर्ज वॉशिंगटन जन्मस्थान"
-
-#: activities/explore_monuments/resource/board/board5.qml:63
-msgctxt "board5|"
-msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
-msgstr ""
-"जॉर्ज वॉशिंगटन जन्मस्थान राष्ट्रीय स्मारक वेस्टमोरललैंड काउंटी, वर्जीनिया, संयुक्त राज्य "
-"अमेरिका में है। मूल रूप से जॉन वाशिंगटन, जॉर्ज वॉशिंगटन के महान दादा,  द्वारा बस गए जॉर्ज "
-"वॉशिंगटन, 22 फरवरी, 1732 को यहां पैदा हुए थे। वह तीन साल तक यहां रहते थे, बाद में एक "
-"किशोरी के रूप में लौटे थे।"
-
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
-msgctxt "board5|"
-msgid "Lincoln Memorial"
-msgstr "लिंकन स्मारक"
-
-#: activities/explore_monuments/resource/board/board5.qml:74
-msgctxt "board5|"
-msgid ""
-"Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
-"the most recognized structures in the United States. The memorial is at the "
-"west end of the National Mall, in West Potomac Park, and is an example in "
-"Neoclassical architecture. It features a solitary, 19-foot-tall statue of "
-"Abraham Lincoln sitting in contemplation, which is flanked on both side "
-"chambers with inscriptions of Lincoln’s Second Inaugural Address and "
-"arguably his most famous speech, the Gettysburg Address."
-msgstr ""
-"36 प्रतिष्ठित स्तंभों के साथ सफेद पत्थर में निर्मित, लिंकन मेमोरियल संयुक्त राज्य में सबसे "
-"मान्यता प्राप्त संरचनाओं में से एक है। स्मारक पश्चिम पॉटॉमैक पार्क में नेशनल मॉल के पश्चिम छोर "
-"पर है, और नोकलासीकल वास्तुकला में एक उदाहरण है। इसमें इब्राहीम लिंकन की एक एकमात्र, 19 "
-"फुट ऊंची मूर्ति है, जो चिंतन में बैठे हैं, जो लिंकन के द्वितीय उद्घाटन संबोधन और उनका सबसे "
-"प्रसिद्ध भाषण, गेटिसबर्ग संबोधन के अभिलेखों के साथ दोनों पक्षों के कक्षों पर स्थित है ।"
-
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "माउंट रशमोर"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"माउंट रशमोर लोकतंत्र का एक तीर्थ, जॉर्ज वॉशिंगटन का एक स्मारक, इस देश का जन्म, विकास "
-"और आदर्शों के रूप में खड़ा है। माउंट रशमोर अपने नेताओं की महानता के माध्यम से इस देश की "
-"महानता का प्रतीक है। माउंट रशमोर की महाकाव्य मूर्तिकला ने चार उच्चतम अमेरिकी "
-"राष्ट्रपतियों के चेहरों को दर्शाया है जो इस देश के समृद्ध इतिहास, सख़्त दृढ़ संकल्प और स्थायी "
-"उपलब्धियों का प्रतीक है।"
-
 #: activities/explore_monuments/resource/board/board5.qml:95
 #: activities/explore_monuments/resource/board/board5.qml:98
 msgctxt "board5|"
-msgid "Navajo"
-msgstr "नवाजो"
+msgid "Cabrillo"
+msgstr "कैब्रिल्लो"
 
 #: activities/explore_monuments/resource/board/board5.qml:96
 msgctxt "board5|"
 msgid ""
-"Navajo National Monument is a National Monument located within the northwest "
-"portion of the Navajo Nation territory in northern Arizona, which was "
-"established to preserve three-well preserved cliff dwellings of the "
-"Ancestral Puebloan People: Keet Seel (Kitsʼiil), Betatakin (Bitátʼahkin), "
-"and Inscription House (Tsʼah Biiʼ Kin). The monument is high on the Shonto "
-"plateau, overlooking the Tsegi Canyon system, west of Kayenta, Arizona. It "
-"features a visitor center with a museum, two short self-guided mesa top "
-"trails, two small campgrounds, and a picnic area. Rangers guide visitors on "
-"free tours of the Keet Seel and Betatakin cliff dwellings. The Inscription "
-"House site, further west, is currently closed to public access."
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
 msgstr ""
-"नावाजो नेशनल स्मारक एक राष्ट्रीय स्मारक है, जो उत्तरी एरिजोना में नवाजो राष्ट्र क्षेत्र के "
-"उत्तर-पश्चिमी भाग में स्थित है, जो पैतृक पुएब्लोन लोगों के तीन अच्छी तरह से संरक्षित चट्टानों "
-"के आवासों को संरक्षित करने के लिए स्थापित किया गया था: कीट सील (किट) (बेट्स), बेटाटकिन "
-"(बिटैट'हाकिन) और शिलालेख हाउस (तसः बी किन)। स्नोमर, शिंटो पठार पर उच्च है, "
-"केएसएन्टा, एरिज़ोना के पश्चिम में, सेस्गी कैन्यन तंत्र को देखते हुए। इसमें एक संग्रहालय के साथ एक "
-"आगंतुक केंद्र है, दो लघु स्व-निर्देशित मेसा शीर्ष ट्रेल्स, दो छोटे कैम्प ग्राउंड और एक पिकनिक "
-"क्षेत्र है। रेंजर्स कीट सील और बीटाटाकिन चट्टान के घरों के मुफ्त पर्यटन स्थलों पर मार्गदर्शन "
-"करते हैं। इंस्क्रिप्शन हाउस साइट, आगे पश्चिम, वर्तमान में सार्वजनिक पहुंच के लिए बंद है।"
+"कैनबिलो, कैलिफोर्निया के सैन डिएगो में प्वाइंट लॉमा पर स्थित, संयुक्त राज्य अमेरिका के "
+"पश्चिमी तट पर जुऑन रोड्रिगेज कैब्रीलो के लिए पहली यूरोपीय देश की याद दिलाता है। जन्म से "
+"पुर्तगाली, कैब्रिलो ने न्यू वर्ल्ड के अपने विजय में स्पेनिश झंडा किया था वे मेक्सिको के पश्चिमी "
+"तट पर बाररा डे नवविद से प्रस्थान करने के तीन महीने बाद, सितंबर 1542 में सैन डिएगो खाड़ी "
+"में पहुंचे।"
 
 #: activities/explore_monuments/resource/board/board5.qml:106
 #: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "स्वतंत्रता की मूर्ति"
-
-#: activities/explore_monuments/resource/board/board5.qml:107
-msgctxt "board5|"
-msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
-msgstr ""
-"शायद सबसे प्रसिद्ध स्मारक और संयुक्त राज्य का प्रतीक स्टैच्यू ऑफ़ लिबर्टी है, जो न्यूयॉर्क शहर "
-"में अपने छोटे से द्वीप पर बैठता है। यह प्रतिमा फ्रांस के लोगों से एक उपहार थी और अक्टूबर "
-"1886 में समर्पित थी।"
-
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
-msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "फोर्ट सम्टर"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9486,6 +9507,25 @@ msgstr ""
 "दिया गया था। किले सम्टर के अंदर, कई प्रदर्शन यू.एस. के इतिहास पर विशेष रूप से दृष्टिकोण "
 "की पेशकश करते हैं, विशेष रूप से उत्तर और दक्षिण के बीच के विभाजन, जो अंततः युद्ध के "
 "परिणामस्वरूप होते हैं"
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "कैस्टिलो डे सेन मार्कोस"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"फ्लोरिडा के सेंट अगस्टिन में 20 एकड़ से अधिक की दूरी पर सेट, कैस्टिलो डी सैन मार्कोस 1695 में "
+"शहर के रक्षात्मक किले के रूप में पूरा हुआ, जब फ्लोरिडा अभी भी एक स्पेनिश क्षेत्र था। दुर्लभ "
+"कूक्साइना चूना पत्थर के बाहर का निर्माण, स्टार के आकार का कैस्टिलो भी देश का सबसे पुराना "
+"चिनाई का किला है।"
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9565,10 +9605,41 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "लाल पिरामिड"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+#, fuzzy
+#| msgctxt "board6|"
+#| msgid ""
+#| "Red Pyramid was one of the finest and successful attempts by Pharaoh "
+#| "Sneferu in building world’s first ever smooth sided pyramid during the "
+#| "Ancient Egypt period. The height of the pyramid is 104 meters making it "
+#| "the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+#| "red limestone stones and hence the name. The local people of Egypt called "
+#| "it as el-heram el-watwaat meaning the Bat Pyramid."
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"प्राचीन मिस्र की अवधि के दौरान दुनिया की पहली चिकनी पक्षीय पिरामिड के निर्माण में "
+"फिरौन स्नेफरु द्वारा लाल और पिरामिड के बेहतरीन और सफल प्रयासों में से एक था। पिरामिड की "
+"ऊंचाई 104 मीटर है जिससे यह मिस्र में दुनिया का चौथा सबसे बड़ा पिरामिड है। पिरामिड लाल "
+"चूना पत्थर के पत्थरों के साथ बनाया गया है और इसलिए नाम है। मिस्र के स्थानीय लोगों ने इसे "
+"अल-हेराम एल-वाटवाट कहा था जिसका अर्थ है बैट पिरामिड।"
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "मेइदुम के पिरामिड"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 #, fuzzy
 #| msgctxt "board6|"
 #| msgid ""
@@ -9597,37 +9668,6 @@ msgstr ""
 "पूर्ववर्ती, हुनी ने पिरामिड को शुरू किया हो सकता है। इसके निर्माण के दौरान कुछ बिंदुओं पर "
 "पिरामिड के चरणों में मिस्र के एक असली पिरामिड के निर्माण पर पहला प्रयास किए जाने वाले "
 "चूना पत्थर से भरे हुए थे।"
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "लाल पिरामिड"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-#, fuzzy
-#| msgctxt "board6|"
-#| msgid ""
-#| "Red Pyramid was one of the finest and successful attempts by Pharaoh "
-#| "Sneferu in building world’s first ever smooth sided pyramid during the "
-#| "Ancient Egypt period. The height of the pyramid is 104 meters making it "
-#| "the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-#| "red limestone stones and hence the name. The local people of Egypt called "
-#| "it as el-heram el-watwaat meaning the Bat Pyramid."
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"प्राचीन मिस्र की अवधि के दौरान दुनिया की पहली चिकनी पक्षीय पिरामिड के निर्माण में "
-"फिरौन स्नेफरु द्वारा लाल और पिरामिड के बेहतरीन और सफल प्रयासों में से एक था। पिरामिड की "
-"ऊंचाई 104 मीटर है जिससे यह मिस्र में दुनिया का चौथा सबसे बड़ा पिरामिड है। पिरामिड लाल "
-"चूना पत्थर के पत्थरों के साथ बनाया गया है और इसलिए नाम है। मिस्र के स्थानीय लोगों ने इसे "
-"अल-हेराम एल-वाटवाट कहा था जिसका अर्थ है बैट पिरामिड।"
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9665,10 +9705,27 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
-msgid "Leshan Giant Buddha"
+msgid "Terracotta Army"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
+msgid "Leshan Giant Buddha"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9682,8 +9739,8 @@ msgid ""
 "it a symbol of spiritual and artistic achievement."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid "Mysore Palace"
@@ -9691,7 +9748,7 @@ msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "मैसूर पैलेस"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9703,23 +9760,6 @@ msgid ""
 "White Palace, housing administrative areas, and the Red Palace, dedicated to "
 "religious studies and prayer. The Potala Palace stands as a testament to "
 "Tibet's spiritual and historical legacy."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:61
@@ -9784,32 +9824,10 @@ msgstr "उस स्थान पर क्लिक करें जहां 
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
-msgid "The Pantheon"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:18
-msgctxt "board8|"
-msgid ""
-"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
-"during Emperor Hadrian's reign, on the site of earlier structures "
-"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
-"it features a massive domed roof with a central oculus, symbolizing the "
-"heavens, allowing natural light to illuminate the interior. Originally "
-"dedicated to all Roman gods, it was later converted into a Christian church, "
-"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
-"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
-"showcases remarkable engineering and symmetry, inspiring architects for "
-"centuries. The Pantheon’s harmonious proportions and historical significance "
-"make it a timeless masterpiece of classical architecture."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
 msgid "Duomo Di Milano"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:29
+#: activities/explore_monuments/resource/board/board8.qml:18
 msgctxt "board8|"
 msgid ""
 "The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
@@ -9823,8 +9841,52 @@ msgid ""
 "stands as a testament to Italy's rich history and architectural brilliance."
 msgstr ""
 
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+
 #: activities/explore_monuments/resource/board/board8.qml:39
 #: activities/explore_monuments/resource/board/board8.qml:42
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "The Tower of Hanoi"
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "हनोई का टॉवर"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
 #, fuzzy
 #| msgctxt "board4|"
 #| msgid "Worms Cathedral"
@@ -9832,7 +9894,7 @@ msgctxt "board8|"
 msgid "Florence Cathedral"
 msgstr "वार्म्स कैथेड्रल"
 
-#: activities/explore_monuments/resource/board/board8.qml:40
+#: activities/explore_monuments/resource/board/board8.qml:51
 msgctxt "board8|"
 msgid ""
 "The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
@@ -9847,48 +9909,26 @@ msgid ""
 "architectural significance."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "The Tower of Hanoi"
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "हनोई का टॉवर"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-
 #: activities/explore_monuments/resource/board/board8.qml:61
 #: activities/explore_monuments/resource/board/board8.qml:64
 msgctxt "board8|"
-msgid "St Mark's Basilica"
+msgid "The Pantheon"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
+"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
+"during Emperor Hadrian's reign, on the site of earlier structures "
+"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
+"it features a massive domed roof with a central oculus, symbolizing the "
+"heavens, allowing natural light to illuminate the interior. Originally "
+"dedicated to all Roman gods, it was later converted into a Christian church, "
+"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
+"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
+"showcases remarkable engineering and symmetry, inspiring architects for "
+"centuries. The Pantheon’s harmonious proportions and historical significance "
+"make it a timeless masterpiece of classical architecture."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:72
@@ -9931,49 +9971,10 @@ msgstr "उस स्थान पर क्लिक करें जहां 
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9986,6 +9987,45 @@ msgid ""
 "evil, to pray for family happiness, and safe childbirth. In the spring, the "
 "cherry blossom trees bloom and crowds gather to enjoy the stunning view of "
 "Mt. Fuji."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board9.qml:50
@@ -10099,15 +10139,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "जगुआर"
+msgid "Narwhal"
+msgstr "नरव्हेल"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
+"नारह्हेल वेल्हे हैं जो आर्कटिक महासागर में रहते हैं जिनके लंबे दांत होते हैं। ये दांत पौराणिक गेंडा "
+"के सींग के कई लोगों को याद दिलाते हैं"
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -10128,25 +10170,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "जिराफ़"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"जिराफ अफ्रीका में रहता है और दुनिया में सबसे ऊंचा स्तनपायी है। बस उनके पैरों, जो आम तौर पर "
-"1.8 मीटर लंबा, अधिकतर मनुष्यों की तुलना में लम्बे होते हैं!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "बायसन"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -10155,20 +10182,33 @@ msgid ""
 "hunting by indigenous peoples."
 msgstr ""
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "जिराफ़"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"जिराफ अफ्रीका में रहता है और दुनिया में सबसे ऊंचा स्तनपायी है। बस उनके पैरों, जो आम तौर पर "
+"1.8 मीटर लंबा, अधिकतर मनुष्यों की तुलना में लम्बे होते हैं!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "नरव्हेल"
+msgid "Jaguar"
+msgstr "जगुआर"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"नारह्हेल वेल्हे हैं जो आर्कटिक महासागर में रहते हैं जिनके लंबे दांत होते हैं। ये दांत पौराणिक गेंडा "
-"के सींग के कई लोगों को याद दिलाते हैं"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 #, fuzzy
@@ -10189,30 +10229,10 @@ msgstr "स्थान पर क्लिक करें जहां दि�
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "गिरगिट"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-#, fuzzy
-#| msgctxt "board2|"
-#| msgid ""
-#| "Chameleon lives in Africa and Madagascar and is well-known for its "
-#| "ability to change its skin color in a couple of seconds."
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"गिरगिट अफ्रीका और मेडागास्कर में रहता है और कुछ सेकंडों में अपनी त्वचा का रंग बदलने की "
-"क्षमता के लिए प्रसिद्ध है।"
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "ध्रुवी भालू"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid ""
@@ -10226,53 +10246,13 @@ msgstr ""
 "ध्रुवीय भालू दुनिया के सबसे बड़े हिंसक स्तनधारियों में से एक है। इनका वजन 1 टन और लंबाई 3 "
 "मीटर तक हो सकती है।"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "कंगारू"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-#, fuzzy
-#| msgctxt "board2|"
-#| msgid ""
-#| "Kangaroo lives in Australia and is well-known for pouch on its belly used "
-#| "to cradle baby kangaroos."
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"कंगारू आस्ट्रेलिया में रहते है और अपने पेट पर थैली के लिए प्रसिद्ध है, जिसे वे अपने बच्चों को रखने "
-"के लिए इस्तेमाल रखते हैं।"
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "स्कारलेट मकाव"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-#, fuzzy
-#| msgctxt "board2|"
-#| msgid ""
-#| "Scarlet macaw lives in South America and is a big and bright colored "
-#| "parrot, able to learn up to 100 words!"
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"स्कारलेट मकाव दक्षिण अमेरिका में रहने वाला एक बड़ा और चमकदार रंग का तोता है, जो 100 "
-"शब्दों तक सीख सकता है!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "मूस"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid ""
@@ -10288,6 +10268,66 @@ msgstr ""
 "सभी हिरणों का सबसे बड़ा होने के नाते, मूस रोजाना 25 किलोग्राम प्रति दिन खाती है। "
 "हालांकि, यह आसान नहीं है, तो कभी कभी मूस 4 मीटर तक शाखाओं तक पहुंचने के लिए पिछले पैरों "
 "पर खड़े हो जाते हैं !"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "स्कारलेट मकाव"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+#, fuzzy
+#| msgctxt "board2|"
+#| msgid ""
+#| "Scarlet macaw lives in South America and is a big and bright colored "
+#| "parrot, able to learn up to 100 words!"
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"स्कारलेट मकाव दक्षिण अमेरिका में रहने वाला एक बड़ा और चमकदार रंग का तोता है, जो 100 "
+"शब्दों तक सीख सकता है!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "गिरगिट"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+#, fuzzy
+#| msgctxt "board2|"
+#| msgid ""
+#| "Chameleon lives in Africa and Madagascar and is well-known for its "
+#| "ability to change its skin color in a couple of seconds."
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"गिरगिट अफ्रीका और मेडागास्कर में रहता है और कुछ सेकंडों में अपनी त्वचा का रंग बदलने की "
+"क्षमता के लिए प्रसिद्ध है।"
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "कंगारू"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+#, fuzzy
+#| msgctxt "board2|"
+#| msgid ""
+#| "Kangaroo lives in Australia and is well-known for pouch on its belly used "
+#| "to cradle baby kangaroos."
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"कंगारू आस्ट्रेलिया में रहते है और अपने पेट पर थैली के लिए प्रसिद्ध है, जिसे वे अपने बच्चों को रखने "
+"के लिए इस्तेमाल रखते हैं।"
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 #, fuzzy
@@ -10308,10 +10348,30 @@ msgstr "स्थान पर क्लिक करें जहां दि�
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "पांडा"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+#, fuzzy
+#| msgctxt "board3|"
+#| msgid ""
+#| "Panda is a bear with black and white fur that lives in a few mountain "
+#| "ranges in central China. Pandas mostly eat bamboo."
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"पांडा काले और सफेद रंग के फर वाला एक भालू है जो मध्य चीन में कुछ पर्वत श्रृंखलाओं में रहता है। "
+"पांडा ज्यादातर बांस कहतें हैं।"
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "मगरमछ"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 #, fuzzy
 #| msgctxt "board3|"
 #| msgid ""
@@ -10325,13 +10385,13 @@ msgstr ""
 "मगरमच्छ एक बड़ा द्विधा गतिवाला सरीसृप है। यह ज्यादातर बड़े उष्णकटिबंधीय नदियों में रहता "
 "है, जहां यह घात लगाकर शिकार करता है।"
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "कोमोडो ड्रेगन"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 #, fuzzy
 #| msgctxt "board3|"
 #| msgid ""
@@ -10344,19 +10404,6 @@ msgid ""
 msgstr ""
 "कोमोडो ड्रैगन सबसे बड़ा जीवित छिपकली (3 मीटर तक) है। यह इंडोनेशियाई द्वीपों में पाया "
 "जाता है।"
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "कओला"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr "कोअला पूर्वी ऑस्ट्रेलिया के युकलिप्टुस वनों में रहते हैं।"
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -10381,22 +10428,15 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "पांडा"
+msgid "Koala"
+msgstr "कओला"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
-#, fuzzy
-#| msgctxt "board3|"
-#| msgid ""
-#| "Panda is a bear with black and white fur that lives in a few mountain "
-#| "ranges in central China. Pandas mostly eat bamboo."
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
-msgstr ""
-"पांडा काले और सफेद रंग के फर वाला एक भालू है जो मध्य चीन में कुछ पर्वत श्रृंखलाओं में रहता है। "
-"पांडा ज्यादातर बांस कहतें हैं।"
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
+msgstr "कोअला पूर्वी ऑस्ट्रेलिया के युकलिप्टुस वनों में रहते हैं।"
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 #, fuzzy
@@ -10470,7 +10510,7 @@ msgid ""
 "description on the screen."
 msgstr ""
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 #, fuzzy
 #| msgctxt "ActivityInfo|"
 #| msgid "Images from http://commons.wikimedia.org/wiki, http://archive.org"
@@ -10481,75 +10521,10 @@ msgstr "http://commons.wikimedia.org/wiki, http://archive.org से छवि�
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "आस्ट्रेलिया"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"ऑस्ट्रेलिया में रहने वाले पहले लोग आदिवासी थे। वे गाते और दगेरियडु जैसे वाद्य यंत्र बजते हैं।  "
-"दगेरियडु लट्ठे से बना है और पांच मीटर लंबा हो सकता है!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "अफ्रीका"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"संगीत अफ्रीका में रोजमर्रा की जिंदगी का एक हिस्सा है। अफ्रीकी संगीत में कई प्रकार के ड्रम "
-"हैं, और उनका मानना है कि यह एक पवित्र और जादुई साधन है।"
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "मध्य-पूर्व"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"संगीत मध्य पूर्वी संस्कृति का एक बहुत महत्वपूर्ण हिस्सा है। पूजा करने वालों को प्रार्थना करने के "
-"लिए विशिष्ट गीतों को खेला जाता है। लूट एक उपकरण है जिसे हजारों साल पहले का आविष्कार "
-"किया गया था और आज भी उपयोग में है।"
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "जापान"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"ताइको ड्रमिंग जापान से आया है। इस तरह के ड्रमिंग का इस्तेमाल मूल रूप से युद्ध में दुश्मनों को "
-"डराता था। यह बहुत ज़ोर से बजट है जिससे उत्साही भीड़ के साथ प्रदर्शन बहुत रोमांचक हो जाता "
-"है!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "स्कॉटलैंड और आयरलैंड"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -10566,13 +10541,43 @@ msgstr ""
 "शामिल करता है। विशिष्ट वाद्ययंत्रों में बैगीपिप, फिडेल्स, बांसुरी, वीणा, और एक्सेरियन शामिल "
 "हैं।"
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "यूरोपीय शास्त्रीय संगीत"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"यूरोप शास्त्रीय संगीत का घर है बाख, बीथोवेन और मोजार्ट जैसे प्रसिद्ध संगीतकारों ने संगीत "
+"इतिहास को हमेशा के लिए बदला दिया।"
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "संयुक्त राज्य अमेरिका"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"अमरीका में भी कई प्रकार के संगीत शैलियों हैं, लेकिन शायद यह रॉक एन रोल संगीत के लिए सबसे "
+"प्रसिद्ध है। इस संगीत में गायक, गिटार, और ड्रम होते हैं।"
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "इटली"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -10583,28 +10588,47 @@ msgstr ""
 "के द्वारा एक कहानी बताते हैं। ऑपेरा गायक, पुरुष और महिला दोनों, ओपेरा गाने के लिए विशेष "
 "तकनीक सीखते हैं।"
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "यूरोपीय शास्त्रीय संगीत"
+msgid "Japan"
+msgstr "जापान"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"यूरोप शास्त्रीय संगीत का घर है बाख, बीथोवेन और मोजार्ट जैसे प्रसिद्ध संगीतकारों ने संगीत "
-"इतिहास को हमेशा के लिए बदला दिया।"
+"ताइको ड्रमिंग जापान से आया है। इस तरह के ड्रमिंग का इस्तेमाल मूल रूप से युद्ध में दुश्मनों को "
+"डराता था। यह बहुत ज़ोर से बजट है जिससे उत्साही भीड़ के साथ प्रदर्शन बहुत रोमांचक हो जाता "
+"है!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "मध्य-पूर्व"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"संगीत मध्य पूर्वी संस्कृति का एक बहुत महत्वपूर्ण हिस्सा है। पूजा करने वालों को प्रार्थना करने के "
+"लिए विशिष्ट गीतों को खेला जाता है। लूट एक उपकरण है जिसे हजारों साल पहले का आविष्कार "
+"किया गया था और आज भी उपयोग में है।"
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "मेक्सिको"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10614,20 +10638,36 @@ msgstr ""
 "मारियाची एक प्रसिद्ध प्रकार का मैक्सिकन संगीत है। इसमें गिटार, तुरही और वायलिन शामिल "
 "हैं। ये बैंड शादियों और पार्टियों सहित कई अवसरों में बजाये जाते हैं।"
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "अफ्रीका"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"संगीत अफ्रीका में रोजमर्रा की जिंदगी का एक हिस्सा है। अफ्रीकी संगीत में कई प्रकार के ड्रम "
+"हैं, और उनका मानना है कि यह एक पवित्र और जादुई साधन है।"
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "संयुक्त राज्य अमेरिका"
+msgid "Australia"
+msgstr "आस्ट्रेलिया"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"अमरीका में भी कई प्रकार के संगीत शैलियों हैं, लेकिन शायद यह रॉक एन रोल संगीत के लिए सबसे "
-"प्रसिद्ध है। इस संगीत में गायक, गिटार, और ड्रम होते हैं।"
+"ऑस्ट्रेलिया में रहने वाले पहले लोग आदिवासी थे। वे गाते और दगेरियडु जैसे वाद्य यंत्र बजते हैं।  "
+"दगेरियडु लट्ठे से बना है और पांच मीटर लंबा हो सकता है!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 #, fuzzy
@@ -19824,12 +19864,12 @@ msgstr ""
 "एक अक्षर लिखा या बोला गया है।  कुछ शब्दों को प्रदर्शित किया जाता है, बच्चों को शब्द या "
 "शब्दों में ये अक्षर खोजना है।"
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "क्षमा करें, इस भाषा का अनुवाद अभी हमारे पास उपलब्द नहीं है"
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -19839,7 +19879,7 @@ msgstr ""
 "जीकॉमप्री को केडीई समुदाय द्वारा विकसित किया गया है, आप <a href=\"%2\">%2</a> पर "
 "एक अनुवाद टीम में शामिल होकर जीकॉमप्री का अनुवाद कर सकते हैं।"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -20662,14 +20702,22 @@ msgstr ""
 "ध्वनि अनुक्रम को सुनें, और जीलोफ़ोन की सलाखों पर क्लिक करके इसे दोहराएं। दोबारा बटन पर "
 "क्लिक करके आप फिर से सुन सकते हैं।"
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "advanced_colors|"
+#| msgid "Find the corn butterfly"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "कॉर्न तितली को ढूंढें"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
 "voices or effects are disabled in the main configuration."
 msgstr ""
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 #, fuzzy
 #| msgctxt "core|"
 #| msgid "Quit?"
@@ -20677,7 +20725,7 @@ msgctxt "Melody|"
 msgid "Quit"
 msgstr "बाहर जाएँ?"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 #, fuzzy
 #| msgctxt "board1_0|"
 #| msgid "Continents"

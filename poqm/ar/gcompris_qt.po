@@ -213,6 +213,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -249,6 +253,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5028,7 +5033,7 @@ msgstr "مفتاح المسافة: اختيار عنصر"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "مفتاح الجدولة: إعادة طرح السُّؤال"
@@ -5517,7 +5522,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "جِد البطّة الوَرْدِيّة"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5526,12 +5531,12 @@ msgstr ""
 "يتطلب هذا النشاط صوتًا، لذلك ستشتغل بعض الأصوات حتى لو كان الصوت أو تأثيرات "
 "الصوت معطلة في الإعدادات الرئيسة."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "أنهِ"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "تابع"
@@ -7464,7 +7469,51 @@ msgid ""
 msgstr ""
 "في المستوى الثالث، ستعرض نصّا عشوائيّا، عليك النقر على الحيوان المناسب للنص."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selection cursor through the pegs"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "الأسهم: حرّك مؤشر التحديد عبر الأوتاد"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "مسافة: إضافة القطعة المختارة إلى الزخرفة"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "مفتاح جدولة: عرض التلميح (إن كان زر التلميح مرئيا)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "مفتاح الإدخال: تأكيد إجابتك حين يكون زر \"موافق\" ظاهرًا"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7473,12 +7522,12 @@ msgstr ""
 "يتطلب هذا النشاط صوتًا، لذلك ستشتغل بعض الأصوات حتى لو كان الصوت أو تأثيرات "
 "الصوت معطلة في الإعدادات الرئيسة."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "أنهِ"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "تابع"
@@ -7505,29 +7554,10 @@ msgstr "لهذا الحيوان حافر وحيد."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "الدّجاجة"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"صوت الدجاجة \"نقنقة\". الدجاج المنزلي له أجنحة، لكنه لا يطير بعيدا.لديها  "
-"عُرْفٌ على رأسها."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "لهذا الحيوان عرفٌ على رأسه."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "البقرة"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7538,10 +7568,28 @@ msgstr ""
 "الذوق قوية، لديها حوالي 20000 حُلَيْمة ذوق. يمكنها شمّ الروائح على بعد 8 "
 "كيلومترات."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "لهذا الحيوان حوالي 20,000 حُلَيْمة ذوق."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "البوم"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"صوت البومة \"نعيق\". البوم طيور ليلية، لديها رؤية ممتازة وسمع قوي في الليل."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "هذا الحيوان طائر ليلي."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7583,66 +7631,10 @@ msgstr "يتمرّغ هذا الحيوان في الوحل للتحكم في ح�
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "البطّة"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:82
-msgctxt "board1|"
-msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
-msgstr ""
-"صوت البطة \"بطبطة\". البط من الطيور المائية في الغالب. لديها ريش مقاوم للماء "
-"ولأقدامها أغشية تمكنهما من السباحة على الماء."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:85
-msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr "لأقدام هذا الحيوان صفاق (غشاء) ويسبح في الماء."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "البوم"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"صوت البومة \"نعيق\". البوم طيور ليلية، لديها رؤية ممتازة وسمع قوي في الليل."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "هذا الحيوان طائر ليلي."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "الكلب"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"صوت الكلب \"نُباح\". قد تكون الكلاب أقدم الحيوانات المستأنسة. تنحدر من سلالة "
-"الذئاب."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "ينحدر هذا الحيوانات من الذئاب."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:117
-msgctxt "board1|"
 msgid "Sheep"
 msgstr "الخروف"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:118
+#: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
 "The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
@@ -7651,10 +7643,67 @@ msgstr ""
 "صوت الخروف \"مأمأة\" أو \"ثُغاء\". معظم سلالات الأغنام تحمل صوفًا. يُجزّ الصوف "
 "ويصنع منه النسيج."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:121
+#: activities/explore_farm_animals/resource/board/board1.qml:85
 msgctxt "board1|"
 msgid "This animal produces wool."
 msgstr "ينتج هذا الحيوان الصوف."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "الكلب"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"صوت الكلب \"نُباح\". قد تكون الكلاب أقدم الحيوانات المستأنسة. تنحدر من سلالة "
+"الذئاب."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "ينحدر هذا الحيوانات من الذئاب."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "البطّة"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+"صوت البطة \"بطبطة\". البط من الطيور المائية في الغالب. لديها ريش مقاوم للماء "
+"ولأقدامها أغشية تمكنهما من السباحة على الماء."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr "لأقدام هذا الحيوان صفاق (غشاء) ويسبح في الماء."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:117
+msgctxt "board1|"
+msgid "Chicken"
+msgstr "الدّجاجة"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:118
+msgctxt "board1|"
+msgid ""
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
+msgstr ""
+"صوت الدجاجة \"نقنقة\". الدجاج المنزلي له أجنحة، لكنه لا يطير بعيدا.لديها  "
+"عُرْفٌ على رأسها."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:121
+msgctxt "board1|"
+msgid "This animal has a comb on its head."
+msgstr "لهذا الحيوان عرفٌ على رأسه."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -7705,7 +7754,7 @@ msgid ""
 "map."
 msgstr "انقر على المواقع للتّعلّم عن المعالم التّذكاريّة ثمّ حدّد أماكنها."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "أُخذت الصّور من «ويكيبديا»."
@@ -7713,28 +7762,10 @@ msgstr "أُخذت الصّور من «ويكيبديا»."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "تشيتشن إيتزا"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"\"تشيتشن إيتزا\" تعني \"عند مصب بئر الإيتزا\"، هي إحدى مدن المايا في  شبه "
-"جزيرة يوكاتان في المكسيك بين \"بلد الوليد\" و \"ميريدا\". تأسست قبل عهد  "
-"\"كريستوف كولومبوس\"، وكانت مركزًا دينيًا في يوكاتان مدّةً من الزمن."
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "الكولوسيوم"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -7749,30 +7780,13 @@ msgstr ""
 "إنشائه، وبقائه مهجورًا، ونهب كثير من حجارته للبناء. كان أول مدرج دائم يُبنى في "
 "روما، وأكثر إثارة للإعجاب في العالم القديم، لم يسبق له نسخة."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "تمثال المسيح الفادي"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"بُني \"تمثال المسيح المخلص\"  على طراز \"الآرت ديكو\" ليسوع المسيح في \"ريو "
-"دي جانيرو\" في البرازيل. يُعدّ رمزًا للمسيحية في جميع أنحاء العالم، وصار أيضًا "
-"رمزًا ثقافيًا لمدينة \"ريو دي جانيرو\" ودولة البرازيل."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "سور الصّين العظيم"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -7784,13 +7798,73 @@ msgstr ""
 "مثل تنين عملاق، يجوب السور البلاد صعودا وهبوطا عبر الصحاري والمراعي والجبال "
 "والهضاب والسهول على ما يقرب من 13170 ميلا(21196 كم) من شرق الصين إلى غربها."
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "البتراء"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"البتراء مدينة تاريخية أثرية في جنوب الأردن في محافظة معان.تشتهر بهندستها "
+"المعمارية المنحوتة في الصخور ونظام قنوات المياه. بُنيت غالبا قبل 312 قبل "
+"الميلاد، كانت عاصمةً للعرب الأنباط. تُعدّ رمزًا للأردن، وأكثر معالم الأردن "
+"السياحية زيارةً."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "تاج محلّ، الهند"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"\"تاج محل\"  ضريحٌ من الرخام الأبيض يقع على الضفة الجنوبية من  نهر \"يامونا\" "
+"في مدينة \"أغرا\" الهندية. بناه في عام 1632 الإمبراطور المغولي شاه ملك جهان "
+"لدفن زوجته \"ممتاز محل\"."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "تاج محلّ"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "تشيتشن إيتزا"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"\"تشيتشن إيتزا\" تعني \"عند مصب بئر الإيتزا\"، هي إحدى مدن المايا في  شبه "
+"جزيرة يوكاتان في المكسيك بين \"بلد الوليد\" و \"ميريدا\". تأسست قبل عهد  "
+"\"كريستوف كولومبوس\"، وكانت مركزًا دينيًا في يوكاتان مدّةً من الزمن."
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "ماتشو بيتشو"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -7808,47 +7882,22 @@ msgstr ""
 "المنحدرات الشرقية من جبال الأنديز، ويشمل حوض الأمازون الأعلى بتنوعه الغني "
 "بالنباتات والحيوانات."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "البتراء"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"البتراء مدينة تاريخية أثرية في جنوب الأردن في محافظة معان.تشتهر بهندستها "
-"المعمارية المنحوتة في الصخور ونظام قنوات المياه. بُنيت غالبا قبل 312 قبل "
-"الميلاد، كانت عاصمةً للعرب الأنباط. تُعدّ رمزًا للأردن، وأكثر معالم الأردن "
-"السياحية زيارةً."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "تاج محلّ، الهند"
+msgid "Christ the Redeemer"
+msgstr "تمثال المسيح الفادي"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"\"تاج محل\"  ضريحٌ من الرخام الأبيض يقع على الضفة الجنوبية من  نهر \"يامونا\" "
-"في مدينة \"أغرا\" الهندية. بناه في عام 1632 الإمبراطور المغولي شاه ملك جهان "
-"لدفن زوجته \"ممتاز محل\"."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "تاج محلّ"
+"بُني \"تمثال المسيح المخلص\"  على طراز \"الآرت ديكو\" ليسوع المسيح في \"ريو "
+"دي جانيرو\" في البرازيل. يُعدّ رمزًا للمسيحية في جميع أنحاء العالم، وصار أيضًا "
+"رمزًا ثقافيًا لمدينة \"ريو دي جانيرو\" ودولة البرازيل."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -7881,10 +7930,50 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "قطب منار"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"\"قطب منار\" هو معلم تاريخي هندي يقع بالقرب من دلهي. تعتبر منارته أطول مبنى "
+"بالطوب في العالم طولها 74م، وثاني أطول منارة في الهند بعد \"برج فاتح\" في "
+"\"موهالي\".وثاني أطول المنارات في تاريخ العالم الإسلامي بعد منارة الجيرالدا "
+"في أشبيلية. بنيُ من الحجر الرملي الأحمر والرخام. ويستقطب إليه جموعا كبيرة من "
+"السياح كل عام. أدرجته منظمة اليونسكو في قائمة التراث العالمي."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "\"رنغ غهر\""
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"\"رنغ غهر\" أو \"دار الاستراحة\" مبنى من طابقين كان يستخدم في السابق جناح "
+"راحة ملكي للملك \"أهوم\" والنبلاء لمشاهدة ألعاب مصارعة الجاموس ورياضات أخرى "
+"في \"روباهي باثار\"، خاصة خلال مهرجان \"رونغالي بيهو\" في عاصمة \"أهوم\" في "
+"\"رنجابور\"."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "قصر الرّياح"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -7898,34 +7987,13 @@ msgstr ""
 "نحل العسل مع 953 نافذة صغيرة لكي تسمح لسيدات الأسرة المالكة بمشاهدة الشارع "
 "في الحياة اليومية  أو الاحتفالات دون أن يُنظر إليهم."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "بوّابة الهند"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"تُعدّ بوابة الهند معلمًا فريدًا في الهند تقع في مدينة مومباي. شُيّد الهيكل الضخم "
-"في عام 1924. وتطل على ميناء مومباي الذي يحده بحر العرب في منطقة كولابا. "
-"بوابة الهند نصب تذكاري يميّز أهم ميناء هندي، ويجذب السياح الذين يصلون إلى "
-"الهند لأول مرة."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "ستوبا العظمى"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -7938,13 +8006,31 @@ msgstr ""
 "الهندي. يقع على قمة تل في بلدة سانشي في منطقة رايسان في ولاية مدهيا برديش، "
 "في الهند. بناه الإمبراطور أشوكا في القرن الثالث قبل الميلاد."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "نصب فيكتوريا التذكاري"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"بُني \"نصب فيكتوريا التذكاري\" لإحياء ذكرى ذروة الإمبراطورية البريطانية  في "
+"الهند. يمثل الذروة المعمارية لمدينة كولكاتا، وتمزج بين أفضل ما في العمارة "
+"البريطانية والمغولية.بُنيت قاعة فيكتوريا التذكارية برخام مكرانا الأبيض."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "كهوف أجانتا"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -7961,13 +8047,13 @@ msgstr ""
 "اللوحات تعبيرًا خاصًا عن المشاعر بواسطة الإيماءات والشكل. أضيفت الكهوف منذ عام "
 "1983 إلى مواقع التراث العالمي لليونسكو."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "معبد الشمس"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -7977,30 +8063,34 @@ msgstr ""
 "معبد الشمس \"كونارك\" هندوسي من القرن الثالث عشر مكرّس لإله الشمس.على شكل "
 "عربة عملاقة، يشتهر المعبد بالحجر الرائع ومنحوتات تغطي الهيكل بأكمله."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "قصر مايوري"
+msgid "Gateway of India"
+msgstr "بوّابة الهند"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"قصر ميسور أو \"قصر ميسور مهراجا\" من أكبر معالم الهند.يُعرف أيضًا باسم Amba "
-"Vilas، ويقع في قلب مدينة ميسور.  بناه ملوك \"وديار\" في القرن الرابع عشر."
+"تُعدّ بوابة الهند معلمًا فريدًا في الهند تقع في مدينة مومباي. شُيّد الهيكل الضخم "
+"في عام 1924. وتطل على ميناء مومباي الذي يحده بحر العرب في منطقة كولابا. "
+"بوابة الهند نصب تذكاري يميّز أهم ميناء هندي، ويجذب السياح الذين يصلون إلى "
+"الهند لأول مرة."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "جهار منار"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8013,63 +8103,22 @@ msgstr ""
 "السلطان محم قلي قطب شاه عام 1591م، بناه احتفالا بانتهاء الطاعون . يعدّ أحد "
 "معالم مدينة حيدر آباد بالهند، كبير رائع به 4 منارات."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "نصب فيكتوريا التذكاري"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"بُني \"نصب فيكتوريا التذكاري\" لإحياء ذكرى ذروة الإمبراطورية البريطانية  في "
-"الهند. يمثل الذروة المعمارية لمدينة كولكاتا، وتمزج بين أفضل ما في العمارة "
-"البريطانية والمغولية.بُنيت قاعة فيكتوريا التذكارية برخام مكرانا الأبيض."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "\"رنغ غهر\""
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"\"رنغ غهر\" أو \"دار الاستراحة\" مبنى من طابقين كان يستخدم في السابق جناح "
-"راحة ملكي للملك \"أهوم\" والنبلاء لمشاهدة ألعاب مصارعة الجاموس ورياضات أخرى "
-"في \"روباهي باثار\"، خاصة خلال مهرجان \"رونغالي بيهو\" في عاصمة \"أهوم\" في "
-"\"رنجابور\"."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "قطب منار"
+msgid "Mysore Palace"
+msgstr "قصر مايوري"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"\"قطب منار\" هو معلم تاريخي هندي يقع بالقرب من دلهي. تعتبر منارته أطول مبنى "
-"بالطوب في العالم طولها 74م، وثاني أطول منارة في الهند بعد \"برج فاتح\" في "
-"\"موهالي\".وثاني أطول المنارات في تاريخ العالم الإسلامي بعد منارة الجيرالدا "
-"في أشبيلية. بنيُ من الحجر الرملي الأحمر والرخام. ويستقطب إليه جموعا كبيرة من "
-"السياح كل عام. أدرجته منظمة اليونسكو في قائمة التراث العالمي."
+"قصر ميسور أو \"قصر ميسور مهراجا\" من أكبر معالم الهند.يُعرف أيضًا باسم Amba "
+"Vilas، ويقع في قلب مدينة ميسور.  بناه ملوك \"وديار\" في القرن الرابع عشر."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8084,51 +8133,10 @@ msgstr "انقر مكان المعلم المطلوب."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "جبل القدّيس ميشيل"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"مونت سانت ميشيل هي جزيرة صخرية مدّية تقع في نورماندي عند مصبّ نهر كويسنون ،"
-"بالقرب من مدينة افرانش.  أعلى مكان في الجزيرة برجُ الجرس، 170 متر فوق مستوى "
-"سطح البحر. يقطن الجزيرة  أقل من 50 نسمة.الميزة الفريدة للمدينة أنها محاطة "
-"بالماء ولا يُوصل إليها عند انخفاض المدّ."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "مدينة كاركاسون"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"تعدّ \"كركاسون\" (قرقسونة)مقصدًا سياحيًا في فرنسا، يزورها أكثر من 4 ملايين زائر "
-"كل عام،  تُضاهي في الزيارة \"مونت سانت ميشيل\" و\"كاتدرائية نوتردام في باريس"
-"\". من مواقع التراث العالمي لليونسكو منذ عام 1997، كاركاسون تمثل العمارة في "
-"القرون الوسطى، على مرتفع صخري، على نهر الأود، جنوب شرق المدينة الجديدة."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "كاتدرائيّة ريمس"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8143,51 +8151,50 @@ msgstr ""
 "اليونسكو للتراث العالمي في عام 1991. قِبلة للسياح في منطقة الشمبانيا بـ "
 "1500000 زائر كل عام."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "جبل القدّيس ميشيل"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"مونت سانت ميشيل هي جزيرة صخرية مدّية تقع في نورماندي عند مصبّ نهر كويسنون ،"
+"بالقرب من مدينة افرانش.  أعلى مكان في الجزيرة برجُ الجرس، 170 متر فوق مستوى "
+"سطح البحر. يقطن الجزيرة  أقل من 50 نسمة.الميزة الفريدة للمدينة أنها محاطة "
+"بالماء ولا يُوصل إليها عند انخفاض المدّ."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "برج إيفل"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"\"برج إيفل\" برج معدني مشهور، بُني لصالح معرض باريس الدولي عام 1889 للاحتفال "
+"بالذكرى المئوية للثورة الفرنسية. كان أطول برج في العالم عند افتتاحه.نصب."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "جسر غارد"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"جسر غار (بالفرنسية: Pont du Gard)‏ هو جسر قوسي أثري، ومجرى مائي مرفوع يقطع "
-"نهر غاردون في إقليم غارد، فرنسا. بٌني في العهد الروماني، ما بين 40-60 م. يعدّ "
-"أعلى جسر مائي معروف في أراضي الإمبراطورية الرومانية بارتفاع 50م. أضيف إلى "
-"لائحة التراث العالمي التابعة لليونسكو في عام 1985."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "مدرّج آرل"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"يعود تاريخ هذا المدرج الروماني إلى القرن الأول قبل الميلاد، بُني لمشاهدة "
-"المصارعة، وسباقات  العربات الحربية خلال العصور القديمة. عُدل عدة مرات، ورُمّم "
-"في القرن التاسع عشر."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "قلعة شامبور"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8200,13 +8207,34 @@ msgstr ""
 "الفخمة التي بنيت أثناء عصر النهضة بأمر من الملك فرانسوا الأول في شامبور، "
 "وتعد من أكثر قلاع فرنسا تميزا."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "قصر شينونسو"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"قصر شينونسو (بالفرنسية: château de Chenonceau)‏ من أشهر قصور نهر \"لوار\"، "
+"شُيِّدَ في القرن الحادي عشر على ضفاف نهر \"شير\"، ب في إقليم \"أندر ولوار\" بوسط "
+"فرنسا. يجمع قصر شينونسو بين مزيج معماري من أواخر العصر القوطي وأوائل عصر "
+"النهضة، ويعتبر القصر الأكثر زيارة في فرنسا. حدائقه مفتوحة للجمهور."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "روكامادور"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8220,6 +8248,26 @@ msgstr ""
 "بالمنحدر فوق وادي ألزو. روكامادور، إحدى أشهر القرى في أوروبا، تبدو وكأنها "
 "تتحدى قوانين الجاذبية. أفضل وصف للقلعة المذهلة هو المثل القديم المحلي: "
 "”منازل على النهر، كنائس على المنازل، صخور على الكنائس، قلعة على الصخور“."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "جسر غارد"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"جسر غار (بالفرنسية: Pont du Gard)‏ هو جسر قوسي أثري، ومجرى مائي مرفوع يقطع "
+"نهر غاردون في إقليم غارد، فرنسا. بٌني في العهد الروماني، ما بين 40-60 م. يعدّ "
+"أعلى جسر مائي معروف في أراضي الإمبراطورية الرومانية بارتفاع 50م. أضيف إلى "
+"لائحة التراث العالمي التابعة لليونسكو في عام 1985."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8241,39 +8289,40 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "قصر شينونسو"
+msgid "Arles Amphitheatre"
+msgstr "مدرّج آرل"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"قصر شينونسو (بالفرنسية: château de Chenonceau)‏ من أشهر قصور نهر \"لوار\"، "
-"شُيِّدَ في القرن الحادي عشر على ضفاف نهر \"شير\"، ب في إقليم \"أندر ولوار\" بوسط "
-"فرنسا. يجمع قصر شينونسو بين مزيج معماري من أواخر العصر القوطي وأوائل عصر "
-"النهضة، ويعتبر القصر الأكثر زيارة في فرنسا. حدائقه مفتوحة للجمهور."
+"يعود تاريخ هذا المدرج الروماني إلى القرن الأول قبل الميلاد، بُني لمشاهدة "
+"المصارعة، وسباقات  العربات الحربية خلال العصور القديمة. عُدل عدة مرات، ورُمّم "
+"في القرن التاسع عشر."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "برج إيفل"
+msgid "Cité de Carcassonne"
+msgstr "مدينة كاركاسون"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"\"برج إيفل\" برج معدني مشهور، بُني لصالح معرض باريس الدولي عام 1889 للاحتفال "
-"بالذكرى المئوية للثورة الفرنسية. كان أطول برج في العالم عند افتتاحه.نصب."
+"تعدّ \"كركاسون\" (قرقسونة)مقصدًا سياحيًا في فرنسا، يزورها أكثر من 4 ملايين زائر "
+"كل عام،  تُضاهي في الزيارة \"مونت سانت ميشيل\" و\"كاتدرائية نوتردام في باريس"
+"\". من مواقع التراث العالمي لليونسكو منذ عام 1997، كاركاسون تمثل العمارة في "
+"القرون الوسطى، على مرتفع صخري، على نهر الأود، جنوب شرق المدينة الجديدة."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8288,42 +8337,37 @@ msgstr "انقر مكان المعلم المطلوب."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "قصر نويشفانشتاين"
+msgid "Schwerin Palace"
+msgstr "قلعة شفيرين"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"تقع قلعة نويشفانشتاين على تل وعر بالقرب من \"فوسن\" في بافاريا. القلعة "
-"الخلابة الخيالية مصدرُ إلهام لقلاع \"الجميلة النائمة\" في حدائق ديزني لاند. "
-"بُناها الملك لودفيج الثاني ملك بافاريا الذي أعلن أنه مجنون عندما كانت القلعة "
-"تكتمل في عام 1886 وعُثر عليه ميتًا بعد بضعة أيام.  نويشفانشتاين هو أكثر "
-"المباني تصويرًا وأكثرها جذبا للسياحة في ألمانيا."
+"هذه القلعة الرومانسية الخيالية، بكل أبراجها وقبابها وأجنحتها تنعكس صورتها في "
+"مياه بحيرة شفيرين. بُنيت في عام 1857 وترمز إلى السلالة القوية لمؤسسها فريدريش "
+"فرانز الثاني."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "حمامات \"ترير\" الإمبراطورية"
+msgid "Berlin Cathedral"
+msgstr "كاتدرائيّة برلين"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"حمامات \"ترير\" الإمبراطورية هي مبنى حمامات روماني كبير في \"ترير\" "
-"بألمانيا. يُعدّ جزءًا من الآثار الرومانية وكاتدرائية القديس بطرس وكنيسة السيدة "
-"العذراء في ترير.  ومن مواقع اليونسكو للتراث العالمي."
+"تعد كاتدرائية برلين أكبر كنيسة في المدينة، وهي مركز حيوي للكنيسة "
+"البروتستانتية في ألمانيا. تستقطب الآلاف من الزوار، عامًا بعد عام، من ألمانيا "
+"وخارجها."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8349,45 +8393,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "كاتدرائيّة برلين"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"تعد كاتدرائية برلين أكبر كنيسة في المدينة، وهي مركز حيوي للكنيسة "
-"البروتستانتية في ألمانيا. تستقطب الآلاف من الزوار، عامًا بعد عام، من ألمانيا "
-"وخارجها."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "قلعة شفيرين"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"هذه القلعة الرومانسية الخيالية، بكل أبراجها وقبابها وأجنحتها تنعكس صورتها في "
-"مياه بحيرة شفيرين. بُنيت في عام 1857 وترمز إلى السلالة القوية لمؤسسها فريدريش "
-"فرانز الثاني."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "قصر \"أولا بالاتينا\""
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8399,13 +8408,13 @@ msgstr ""
 "حتى دمرت القبائل الجرمانية المدينة ثم سكنوها.في القرن الثاني عشر، حُوّل القصر "
 "إلى برج لإيواء رئيس أساقفة مدينة \"ترير\"."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "كاتدرائيّة فورمس"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8417,6 +8426,46 @@ msgstr ""
 "كاتدرائية رومانية في مدينة فورمز الألمانية. مبنى من الحجر الرملي مع أبراج "
 "مخروطية مميزة، بُنيت على مراحل طوال القرن الثاني عشر واكتمل معظمها بحلول عام "
 "1181."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "حمامات \"ترير\" الإمبراطورية"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"حمامات \"ترير\" الإمبراطورية هي مبنى حمامات روماني كبير في \"ترير\" "
+"بألمانيا. يُعدّ جزءًا من الآثار الرومانية وكاتدرائية القديس بطرس وكنيسة السيدة "
+"العذراء في ترير.  ومن مواقع اليونسكو للتراث العالمي."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "قصر نويشفانشتاين"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"تقع قلعة نويشفانشتاين على تل وعر بالقرب من \"فوسن\" في بافاريا. القلعة "
+"الخلابة الخيالية مصدرُ إلهام لقلاع \"الجميلة النائمة\" في حدائق ديزني لاند. "
+"بُناها الملك لودفيج الثاني ملك بافاريا الذي أعلن أنه مجنون عندما كانت القلعة "
+"تكتمل في عام 1886 وعُثر عليه ميتًا بعد بضعة أيام.  نويشفانشتاين هو أكثر "
+"المباني تصويرًا وأكثرها جذبا للسياحة في ألمانيا."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8431,73 +8480,27 @@ msgstr "انقر مكان المعلم المطلوب."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "نصب \"كابريلو\" التذكاري"
+msgid "Statue of Liberty"
+msgstr "تمثال الحرية"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"يقع نصب كابريلو التذكاري الوطني في \"بوينت لوما\" في \"سان دييغو\"، "
-"كاليفورنيا. ويحيي ذكرى أول أوروبي يهبط على الساحل الغربي للولايات المتحدة "
-"\"خوان رودريغيز كابريلو\". كابريلو برتغالي الأصل، حمل العلم الإسباني في "
-"غزواته للعالم الجديد. وصل كابريلو إلى خليج سان دييغو في سبتمبر 1542."
+"\"تمثال الحرية\" أشهر معالم الولايات المتحدة ورمزها.  يقف على جزيرة صغيرة "
+"خاصة به في مدينة نيويورك. كان التمثال هدية من شعب فرنسا وقدّم في أكتوبر 1886."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Canyon de Chelly"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"وادي شيلي (Canyon de Chelly) في شمال شرق ولاية أريزونا جزءٌ من المتنزهات "
-"الوطنية الأمريكية وموطن وأمّة نافاجو. اعتبر الوادي معلما وطنيا في عام 1931. "
-"حُفظت عدد من مواقع الأمريكيين الأصليين البكر، في ما يقرب من 84000 فدان من "
-"المنتزهات. في الوادي أيضًا مجموعة من التكوينات الجيولوجية الصخرية، من بينها "
-"العقرب\"  Spider Rock، وهو برج من الحجر الرملي يبلغ ارتفاعه 800 قدم، يرتفع "
-"ارتفاعا مخيفا من قاع الوادي."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "قلعة سان ماركوس"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"تقع قلعة سان مارس في سانت أوغسطين بولاية فلوريدا، تتربع على 20 فدانًا بُنيت "
-"لتحصين المدينة في عام 1695، عندما كانت فلوريدا لا تزال أرضًا إسبانية. شيدت "
-"بالحجر الجيري في شكل نجمة وتعدّ أقدم حصن مبني في البلاد."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "قلعة كلينتون"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8510,33 +8513,33 @@ msgstr ""
 "تفتيش للهجرة في الولايات المتحدة. بنيت أصلا حصنًا لحماية نيويورك من الغزو "
 "البريطاني خلال حرب 1812، تعدّ معلما وطنيا منذ عام 1946."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "مسقط رأس جورج واشنطن"
+msgid "Mount Rushmore"
+msgstr "جبل راشمور"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"يقع النصب التذكاري الوطني لمكان ميلاد جورج واشنطن في مقاطعة ويستمورلاند، "
-"فيرجينيا، الولايات المتحدة.استوطنها جون واشنطن، الجد الأكبر لجورج واشنطن.  "
-"ولد فيها جورج واشنطن هنا في 22 فبراير 1732. وعاش فيها حتى سن الثالثة، وعاد "
-"إليها لاحقًا عندما كان مراهقًا."
+"يعدّ جبل رشمور نُصبا للديمقراطية، وجورج واشنطن، وولادة أمريكا ونهضتها ومُثُلها.  "
+"يصور النحت الضخم في جبل رشمور أربعة وجوه للرؤساء الأمريكيي، ترمز إلى تاريخ "
+"أمريكا."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "نصب لنكولن التذكاري"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8553,33 +8556,13 @@ msgstr ""
 "بتمثال ارتفاعه 19 قدمًا لأبراهام لينكولن جالسًا يتأمّل، وهو محاط بنقوش عليها "
 "خطاب تنصيب لينكولن الثاني و أشهر خطبه، خطبة جيتيسبيرغ."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "جبل راشمور"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"يعدّ جبل رشمور نُصبا للديمقراطية، وجورج واشنطن، وولادة أمريكا ونهضتها ومُثُلها.  "
-"يصور النحت الضخم في جبل رشمور أربعة وجوه للرؤساء الأمريكيي، ترمز إلى تاريخ "
-"أمريكا."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "النافاجو"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -8599,30 +8582,78 @@ msgstr ""
 "أريزونا. ويضم مركزًا للزوار ومتحفًا، ومسارين للمشي، ومخيمين صغيران، ومنطقة "
 "نزهة."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "تمثال الحرية"
+msgid "George Washington Birthplace"
+msgstr "مسقط رأس جورج واشنطن"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"\"تمثال الحرية\" أشهر معالم الولايات المتحدة ورمزها.  يقف على جزيرة صغيرة "
-"خاصة به في مدينة نيويورك. كان التمثال هدية من شعب فرنسا وقدّم في أكتوبر 1886."
+"يقع النصب التذكاري الوطني لمكان ميلاد جورج واشنطن في مقاطعة ويستمورلاند، "
+"فيرجينيا، الولايات المتحدة.استوطنها جون واشنطن، الجد الأكبر لجورج واشنطن.  "
+"ولد فيها جورج واشنطن هنا في 22 فبراير 1732. وعاش فيها حتى سن الثالثة، وعاد "
+"إليها لاحقًا عندما كان مراهقًا."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Canyon de Chelly"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"وادي شيلي (Canyon de Chelly) في شمال شرق ولاية أريزونا جزءٌ من المتنزهات "
+"الوطنية الأمريكية وموطن وأمّة نافاجو. اعتبر الوادي معلما وطنيا في عام 1931. "
+"حُفظت عدد من مواقع الأمريكيين الأصليين البكر، في ما يقرب من 84000 فدان من "
+"المنتزهات. في الوادي أيضًا مجموعة من التكوينات الجيولوجية الصخرية، من بينها "
+"العقرب\"  Spider Rock، وهو برج من الحجر الرملي يبلغ ارتفاعه 800 قدم، يرتفع "
+"ارتفاعا مخيفا من قاع الوادي."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "نصب \"كابريلو\" التذكاري"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"يقع نصب كابريلو التذكاري الوطني في \"بوينت لوما\" في \"سان دييغو\"، "
+"كاليفورنيا. ويحيي ذكرى أول أوروبي يهبط على الساحل الغربي للولايات المتحدة "
+"\"خوان رودريغيز كابريلو\". كابريلو برتغالي الأصل، حمل العلم الإسباني في "
+"غزواته للعالم الجديد. وصل كابريلو إلى خليج سان دييغو في سبتمبر 1542."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "حصن سمتر"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -8635,6 +8666,24 @@ msgstr ""
 "1812. في هذا المكان أطلقت الرصاصات الأولى للحرب الأهلية.في داخل حصن سمتر، "
 "معروضات تاريخية للولايات المتحدة، لا الصراع بين الشمال والجنوب الذي  أدى في "
 "النهاية إلى الحرب."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "قلعة سان ماركوس"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"تقع قلعة سان مارس في سانت أوغسطين بولاية فلوريدا، تتربع على 20 فدانًا بُنيت "
+"لتحصين المدينة في عام 1695، عندما كانت فلوريدا لا تزال أرضًا إسبانية. شيدت "
+"بالحجر الجيري في شكل نجمة وتعدّ أقدم حصن مبني في البلاد."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -8699,10 +8748,31 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "الهرم الأحمر"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"كان الهرم الأحمر من أروع محاولات الفرعون سنفرو في بناء أول هرم أملس الجوانب "
+"في العالم خلال فترة مصر القديمة. ارتفاع الهرم 104متر مما يجعله رابع أكبر هرم "
+"في العالم في مصر. بُني بالحجر الجيري الأحمر، ومن هنا جاءت تسميته. يطلق عليه "
+"السكان المحليون اسم الهرم الوطواط."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "هرم ميدوم"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -8718,27 +8788,6 @@ msgstr ""
 "هو خامس أكبر أهرامات مصر عندما بناءه. يبدو أن هذا الهرم لم يكن بغرض أن يكون "
 "مقبرة لسنفرو وإنما أن يكون مقبرة أو هرما كاذبا.يميز هرم ميدوم شكل قلب الهرم "
 "الذي يبدو كمصطبة عالية تحيطها رمال وأنقاض، مما يجعل شكل الهرم بعيدا الخيال."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "الهرم الأحمر"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"كان الهرم الأحمر من أروع محاولات الفرعون سنفرو في بناء أول هرم أملس الجوانب "
-"في العالم خلال فترة مصر القديمة. ارتفاع الهرم 104متر مما يجعله رابع أكبر هرم "
-"في العالم في مصر. بُني بالحجر الجيري الأحمر، ومن هنا جاءت تسميته. يطلق عليه "
-"السكان المحليون اسم الهرم الوطواط."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -8781,10 +8830,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "ضريح الإمبراطور الأول تشين"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"جيش التيراكوتا عبارة عن مجموعة من آلاف الجنود والخيول والمركبات الطينية "
+"بالحجم الطبيعي التي دفنت مع أول إمبراطور صيني تشين شي هوانغ لمرافقته في "
+"الحياة الآخرة. يعود تاريخ هذه التماثيل التي اكتشفت في عام 1974 بالقرب من "
+"مدينة شيان إلى عام 210 قبل الميلاد تقريبًا، وقد اشتهرت بتفاصيلها المذهلة، حيث "
+"صُنعت كل واحدة منها بشكل فريد لتمثل الرتب والأدوار المتنوعة للجيش الصيني "
+"القديم."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "ليشان بودا العملاق"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -8806,13 +8878,13 @@ msgstr ""
 "لمنع التآكل. إن تعبيره الهادئ وحرفته المعقدة تجعل منه رمزًا للإنجاز العقدي "
 "والفني."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "قصر بوتالا"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -8833,29 +8905,6 @@ msgstr ""
 "بالحياة والآثار المقدسة لدى شعب التبت. ينقسم القصر إلى القصر الأبيض الذي يضم "
 "المناطق الإدارية والقصر الأحمر المخصص للدراسات الدينية والصلاة. يقف قصر "
 "بوتالا شاهدًا على إرث التبت العقدي والتاريخي."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "ضريح الإمبراطور الأول تشين"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"جيش التيراكوتا عبارة عن مجموعة من آلاف الجنود والخيول والمركبات الطينية "
-"بالحجم الطبيعي التي دفنت مع أول إمبراطور صيني تشين شي هوانغ لمرافقته في "
-"الحياة الآخرة. يعود تاريخ هذه التماثيل التي اكتشفت في عام 1974 بالقرب من "
-"مدينة شيان إلى عام 210 قبل الميلاد تقريبًا، وقد اشتهرت بتفاصيلها المذهلة، حيث "
-"صُنعت كل واحدة منها بشكل فريد لتمثل الرتب والأدوار المتنوعة للجيش الصيني "
-"القديم."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -8926,41 +8975,10 @@ msgstr "انقر مكان المعلم المطلوب."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
-msgid "The Pantheon"
-msgstr "البانثيون"
-
-#: activities/explore_monuments/resource/board/board8.qml:18
-msgctxt "board8|"
-msgid ""
-"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
-"during Emperor Hadrian's reign, on the site of earlier structures "
-"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
-"it features a massive domed roof with a central oculus, symbolizing the "
-"heavens, allowing natural light to illuminate the interior. Originally "
-"dedicated to all Roman gods, it was later converted into a Christian church, "
-"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
-"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
-"showcases remarkable engineering and symmetry, inspiring architects for "
-"centuries. The Pantheon’s harmonious proportions and historical significance "
-"make it a timeless masterpiece of classical architecture."
-msgstr ""
-"البانثيون في روما، إيطاليا، هو معبد قديم مبدع بُني حوالي عام 126 ميلادية في "
-"عهد الإمبراطور هادريان في موقع هياكل سابقة أمر ببنائها ماركوس أغريبا. يشتهر "
-"المعبد بتألقه المعماري، ويتميز بسقفه الضخم المقبب الذي يتوسطه كوة مركزية "
-"ترمز إلى السماء، مما يسمح للضوء الطبيعي بإضاءة الداخل. كانت في الأصل مخصصة "
-"في الأصل لجميع الآلهة الرومانية، ثم حُوّل فيما بعد إلى كنيسة مسيحية تُعرف باسم "
-"كنيسة القديسة مريم والشهداء (سانتا ماريا والشهداء) في عام 609 م. تتميز "
-"قبتها، وهي أكبر قبة خرسانية غير مسلحة في العالم، بهندستها وتناسقها الرائعين، "
-"مما ألهم المهندسين المعماريين لعدة قرون. إن أبعاد البانثيون المتناسقة "
-"وأهميته التاريخية تجعله تحفة معمارية كلاسيكية خالدة."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
 msgid "Duomo Di Milano"
 msgstr "دومو ميلانو"
 
-#: activities/explore_monuments/resource/board/board8.qml:29
+#: activities/explore_monuments/resource/board/board8.qml:18
 msgctxt "board8|"
 msgid ""
 "The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
@@ -8982,13 +9000,69 @@ msgstr ""
 "للاستمتاع بمناظر خلابة للمدينة وجبال الألب. يقف الدومو شاهدًا على تاريخ "
 "إيطاليا الغني وتألقها المعماري."
 
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "كنيسة سان ماركو"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"تقع كاتدرائية القديس مرقس في مدينة البندقية بإيطاليا، وهي تحفة فنية أيقونية "
+"من العمارة البيزنطية وأحد أشهر معالم المدينة. بُنيت في الأصل عام 828 لإيواء "
+"رفات القديس مرقس الإنجيلي، وأُعيد بناؤها بشكلها الحالي في القرن الحادي عشر. "
+"تشتهر الكاتدرائية بتصميمها الفخم، وتتميز بمزيج من التأثيرات الشرقية "
+"والغربية، ويتضح ذلك في قبابها الخمس وفسيفسائها المعقدة وواجهتها المزخرفة "
+"المزينة بالتماثيل والمنحوتات. زُخرف الجزء الداخلي بزخارف الفسيفساء الذهبية "
+"والأرضيات الرخامية، مما يُظهر ثراء وقوة جمهورية البندقية. يقع بجوار ساحة "
+"القديس مرقس، ويظل رمزًا لتراث البندقية التاريخي والثقافي والديني."
+
 #: activities/explore_monuments/resource/board/board8.qml:39
 #: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "برج بيزا المائل"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"يُعد برج بيزا المائل، الذي يقع في مدينة بيزا الإيطالية، أعجوبة معمارية مشهورة "
+"عالميًا.  بُني كبرج جرس قائم بذاته لكاتدرائية المدينة، ويشتهر البرج بميله غير "
+"المقصود بسبب تربة الأساس غير المستقرة. بدأ تشييد البرج في عام 1173، وامتد "
+"بناء البرج لما يقرب من 200 عام، بُذلت خلالها جهود لتثبيت ميله. يبلغ ارتفاع "
+"البرج حوالي 56 مترًا (183 قدمًا)، ويتميز البرج بتصميمه الروماني الذي يتكون من "
+"ثمانية طوابق، بما في ذلك غرفة الجرس المزينة بأعمدة وأقواس منحوتة بشكل معقد. "
+"أُدرج البرج في قائمة اليونسكو للتراث العالمي، ولا يزال رمزًا للصمود والإبداع."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
 msgctxt "board8|"
 msgid "Florence Cathedral"
 msgstr "كاتدرائية فلورنسا"
 
-#: activities/explore_monuments/resource/board/board8.qml:40
+#: activities/explore_monuments/resource/board/board8.qml:51
 msgctxt "board8|"
 msgid ""
 "The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
@@ -9012,61 +9086,36 @@ msgstr ""
 "يوحنا جزءًا من مواقع التراث العالمي لليونسكو، وتجتذب ملايين الزوار سنويًا "
 "لأهميتها التاريخية والثقافية والمعمارية."
 
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "برج بيزا المائل"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"يُعد برج بيزا المائل، الذي يقع في مدينة بيزا الإيطالية، أعجوبة معمارية مشهورة "
-"عالميًا.  بُني كبرج جرس قائم بذاته لكاتدرائية المدينة، ويشتهر البرج بميله غير "
-"المقصود بسبب تربة الأساس غير المستقرة. بدأ تشييد البرج في عام 1173، وامتد "
-"بناء البرج لما يقرب من 200 عام، بُذلت خلالها جهود لتثبيت ميله. يبلغ ارتفاع "
-"البرج حوالي 56 مترًا (183 قدمًا)، ويتميز البرج بتصميمه الروماني الذي يتكون من "
-"ثمانية طوابق، بما في ذلك غرفة الجرس المزينة بأعمدة وأقواس منحوتة بشكل معقد. "
-"أُدرج البرج في قائمة اليونسكو للتراث العالمي، ولا يزال رمزًا للصمود والإبداع."
-
 #: activities/explore_monuments/resource/board/board8.qml:61
 #: activities/explore_monuments/resource/board/board8.qml:64
 msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "كنيسة سان ماركو"
+msgid "The Pantheon"
+msgstr "البانثيون"
 
 #: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
+"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
+"during Emperor Hadrian's reign, on the site of earlier structures "
+"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
+"it features a massive domed roof with a central oculus, symbolizing the "
+"heavens, allowing natural light to illuminate the interior. Originally "
+"dedicated to all Roman gods, it was later converted into a Christian church, "
+"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
+"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
+"showcases remarkable engineering and symmetry, inspiring architects for "
+"centuries. The Pantheon’s harmonious proportions and historical significance "
+"make it a timeless masterpiece of classical architecture."
 msgstr ""
-"تقع كاتدرائية القديس مرقس في مدينة البندقية بإيطاليا، وهي تحفة فنية أيقونية "
-"من العمارة البيزنطية وأحد أشهر معالم المدينة. بُنيت في الأصل عام 828 لإيواء "
-"رفات القديس مرقس الإنجيلي، وأُعيد بناؤها بشكلها الحالي في القرن الحادي عشر. "
-"تشتهر الكاتدرائية بتصميمها الفخم، وتتميز بمزيج من التأثيرات الشرقية "
-"والغربية، ويتضح ذلك في قبابها الخمس وفسيفسائها المعقدة وواجهتها المزخرفة "
-"المزينة بالتماثيل والمنحوتات. زُخرف الجزء الداخلي بزخارف الفسيفساء الذهبية "
-"والأرضيات الرخامية، مما يُظهر ثراء وقوة جمهورية البندقية. يقع بجوار ساحة "
-"القديس مرقس، ويظل رمزًا لتراث البندقية التاريخي والثقافي والديني."
+"البانثيون في روما، إيطاليا، هو معبد قديم مبدع بُني حوالي عام 126 ميلادية في "
+"عهد الإمبراطور هادريان في موقع هياكل سابقة أمر ببنائها ماركوس أغريبا. يشتهر "
+"المعبد بتألقه المعماري، ويتميز بسقفه الضخم المقبب الذي يتوسطه كوة مركزية "
+"ترمز إلى السماء، مما يسمح للضوء الطبيعي بإضاءة الداخل. كانت في الأصل مخصصة "
+"في الأصل لجميع الآلهة الرومانية، ثم حُوّل فيما بعد إلى كنيسة مسيحية تُعرف باسم "
+"كنيسة القديسة مريم والشهداء (سانتا ماريا والشهداء) في عام 609 م. تتميز "
+"قبتها، وهي أكبر قبة خرسانية غير مسلحة في العالم، بهندستها وتناسقها الرائعين، "
+"مما ألهم المهندسين المعماريين لعدة قرون. إن أبعاد البانثيون المتناسقة "
+"وأهميته التاريخية تجعله تحفة معمارية كلاسيكية خالدة."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9110,63 +9159,10 @@ msgstr "انقر مكان المعلم المطلوب."
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "قلعة هيميجي"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"تعد قلعة هيميجي أروع مثال باقٍ على عمارة القلاع اليابانية في أوائل القرن "
-"السابع عشر، حيث تضم 83 مبنى بأنظمة دفاعية متطورة للغاية وأجهزة حماية بارعة "
-"يرجع تاريخها إلى بداية فترة الشوغون. وهي تحفة فنية في البناء بالخشب، تجمع "
-"بين الوظيفة والجاذبية الجمالية، سواء في مظهرها الأنيق الذي توحده الجدران "
-"الترابية المغطاة بالجص الأبيض أو في دقة العلاقات بين كتل البناء وطبقات السقف "
-"المتعددة."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "حديقة هيروشيما التذكارية للسلام"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"حديقة هيروشيما التذكارية للسلام هي رمز للسلام وتذكير بالعواقب المدمرة للحرب. "
-"تقع الحديقة في هيروشيما باليابان، وتخلد ذكرى ضحايا القنبلة الذرية التي ألقيت "
-"في 6 أغسطس 1945. تضم الحديقة العديد من النصب التذكارية، بما في ذلك قبة "
-"القنبلة الذرية الشهيرة التي كانت في السابق مبنى حكوميًا وهي الآن أحد مواقع "
-"التراث العالمي لليونسكو. كما تضم الحديقة متحف هيروشيما التذكاري للسلام، الذي "
-"يثقف الزوار حول الأحداث التي أحاطت بالقنبلة النووية ويروج لرسالة السلام "
-"واللاعنف وأهمية نزع السلاح النووي. وهو بمثابة مساحة مهيبة للتفكير وتكريم "
-"الأرواح التي فقدت والدعوة إلى السلام العالمي."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "مزار أراكورا فوجي سنجن"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9189,6 +9185,59 @@ msgstr ""
 "المزار لدرء الشرور والصلاة من أجل سعادة الأسرة والولادة الآمنة حسب الديانة "
 "الشنتوية الوثنية. في فصل الربيع، تتفتح أشجار الكرز وتتجمع الحشود للاستمتاع "
 "بالمنظر الخلاب لجبل فوجي."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "قلعة هيميجي"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"تعد قلعة هيميجي أروع مثال باقٍ على عمارة القلاع اليابانية في أوائل القرن "
+"السابع عشر، حيث تضم 83 مبنى بأنظمة دفاعية متطورة للغاية وأجهزة حماية بارعة "
+"يرجع تاريخها إلى بداية فترة الشوغون. وهي تحفة فنية في البناء بالخشب، تجمع "
+"بين الوظيفة والجاذبية الجمالية، سواء في مظهرها الأنيق الذي توحده الجدران "
+"الترابية المغطاة بالجص الأبيض أو في دقة العلاقات بين كتل البناء وطبقات السقف "
+"المتعددة."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "حديقة هيروشيما التذكارية للسلام"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"حديقة هيروشيما التذكارية للسلام هي رمز للسلام وتذكير بالعواقب المدمرة للحرب. "
+"تقع الحديقة في هيروشيما باليابان، وتخلد ذكرى ضحايا القنبلة الذرية التي ألقيت "
+"في 6 أغسطس 1945. تضم الحديقة العديد من النصب التذكارية، بما في ذلك قبة "
+"القنبلة الذرية الشهيرة التي كانت في السابق مبنى حكوميًا وهي الآن أحد مواقع "
+"التراث العالمي لليونسكو. كما تضم الحديقة متحف هيروشيما التذكاري للسلام، الذي "
+"يثقف الزوار حول الأحداث التي أحاطت بالقنبلة النووية ويروج لرسالة السلام "
+"واللاعنف وأهمية نزع السلاح النووي. وهو بمثابة مساحة مهيبة للتفكير وتكريم "
+"الأرواح التي فقدت والدعوة إلى السلام العالمي."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9280,17 +9329,18 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "جاغوار"
+msgid "Narwhal"
+msgstr "حريش البحر"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"اليَغْوَر أو النمر الأمريكي (جغور) له فك قوّي جدا لذا قضمته أقوى قضمة من كل "
-"السنوريات، حيث إنها قادرة على كسر صدَفة السلحفاة!"
+"حَريش البحر (تسمى أيضا الحوت الوحيد القَرن، أو الحوت المرقط)  هي حيتان تعيش في "
+"المحيط المتجمد الشمالي ولها أنياب طويلة تذكّر كثيرًا من الناس بقرن وحيد القرن "
+"الأسطوري."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9312,25 +9362,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "زرافة"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"تعيش الزرافة في إفريقيا وهي أطول حيوان ثديي في العالم. فأرجلها تبلغ طولها "
-"عادة 1.8 متر، أطول من معظم البشر!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "بيسون"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9342,21 +9377,35 @@ msgstr ""
 "للطعام. لكن اقترابها من الانقراض يعود إلى أن المستعمرين ذبحوها للرياضة "
 "ولتطهير الأرض، لا إلى صيد الشعوب الأصلية."
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "زرافة"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"تعيش الزرافة في إفريقيا وهي أطول حيوان ثديي في العالم. فأرجلها تبلغ طولها "
+"عادة 1.8 متر، أطول من معظم البشر!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "حريش البحر"
+msgid "Jaguar"
+msgstr "جاغوار"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"حَريش البحر (تسمى أيضا الحوت الوحيد القَرن، أو الحوت المرقط)  هي حيتان تعيش في "
-"المحيط المتجمد الشمالي ولها أنياب طويلة تذكّر كثيرًا من الناس بقرن وحيد القرن "
-"الأسطوري."
+"اليَغْوَر أو النمر الأمريكي (جغور) له فك قوّي جدا لذا قضمته أقوى قضمة من كل "
+"السنوريات، حيث إنها قادرة على كسر صدَفة السلحفاة!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9371,25 +9420,10 @@ msgstr "انقر في موطن الحيوان المطلوب."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "حرباء"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"تعيش الحرباء في إفريقيا ومدغشقر وهي معروفة بقدرتها على تغيير لون بشرتها في "
-"بضع ثوانٍ."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "دبّ قطبيّ"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9398,42 +9432,13 @@ msgstr ""
 "الدب القطبي من أكبر الثدييات المفترسة في العالم. قد يصل وزنه إلى طنّ وطوله "
 "إلى 3 أمتار!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "كنغر"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"يعيش الكنغر في أستراليا وهو معروف بجراب على بطنه تستخدم في تربية صغاره."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "مكاو قرمزي"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"يعيش الببغاء القرمزي في أمريكا الجنوبية وهو ببغاء كبير زاهي الألوان، قادر "
-"على تعلم ما يصل إلى 100 كلمة!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "موظ"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9443,6 +9448,50 @@ msgstr ""
 "الموظ أكبر نوع من الأيائل، يأكل حتى 25 كيلوغرام يوميًا.  ومع ذلك، هذا ليس "
 "بالأمر السهل، لذلك قد يضطر الأيل  إلى الوقوف على رجليه الخلفيتين للوصول إلى "
 "أغصان يصل ارتفاعها إلى 4 أمتار!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "مكاو قرمزي"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"يعيش الببغاء القرمزي في أمريكا الجنوبية وهو ببغاء كبير زاهي الألوان، قادر "
+"على تعلم ما يصل إلى 100 كلمة!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "حرباء"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"تعيش الحرباء في إفريقيا ومدغشقر وهي معروفة بقدرتها على تغيير لون بشرتها في "
+"بضع ثوانٍ."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "كنغر"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"يعيش الكنغر في أستراليا وهو معروف بجراب على بطنه تستخدم في تربية صغاره."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9457,10 +9506,25 @@ msgstr "انقر على موطن الحيوان المطلوب."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "باندا"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"دبّ الباندا ذو فرو أبيض وأسود يعيش في قليل من سلاسل الجبال في وسط الصين. يأكل "
+"الباندا الخيزران في الغالب."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "تمساح"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9469,34 +9533,19 @@ msgstr ""
 "التمساح زاحف برمائي كبير. يعيش في الأنهار الاستوائية غالبًا، حيث يكمُن "
 "للافتراس."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "تنين كومودو"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
 "the Indonesian islands."
 msgstr ""
 "تنين كومودو هو أكبر سحلية حية (حتى 3 أمتار)، يعيش في الجزر الإندونيسية."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "كوالا"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"الكوالا حيوان جرابي (له جراب)،يتغذى عل الأوراق في غابات الأوكالبتوس في شرق "
-"أستراليا."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9516,17 +9565,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "باندا"
+msgid "Koala"
+msgstr "كوالا"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"دبّ الباندا ذو فرو أبيض وأسود يعيش في قليل من سلاسل الجبال في وسط الصين. يأكل "
-"الباندا الخيزران في الغالب."
+"الكوالا حيوان جرابي (له جراب)،يتغذى عل الأوراق في غابات الأوكالبتوس في شرق "
+"أستراليا."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -9591,7 +9640,7 @@ msgid ""
 "description on the screen."
 msgstr "في المستوى الثالث، عليك تحديد الموقع المناسب للوصف النصي على الشاشة."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr "الصور من https://commons.wikimedia.org/wiki, https://archive.org"
@@ -9599,73 +9648,10 @@ msgstr "الصور من https://commons.wikimedia.org/wiki, https://archive.org"
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "أستراليا"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"كان السكان الأصليون هم أول من عاش في أستراليا. يغنون ويعزفون على الآلات، مثل "
-"الديدغيريدو. إنه مصنوع من جذوع الأشجار وقد يصل طوله إلى خمسة أمتار!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "أفريقيا"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"الموسيقى جزء من الحياة اليومية في إفريقيا. تتميز الموسيقى الأفريقية بمجموعة "
-"كبيرة ومتنوعة من الطبول، ويعتقدون أنها آلة سحرية."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "الشّرق الأوسط"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"الموسيقى جزء مهم من ثقافة الشرق الأوسط. تُعزف الموسيقى في الأفراح والمناسبات. "
-"اخترع العود من مئات السنين وما زال مستخدمة حتى اليوم."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "اليابان"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"تُقرع الطبول تايكو في اليابان. استخدمت في الأصل لتخويف الأعداء في المعركة."
-"إنها صاخبة للغاية، وعروضها مثيرة للغاية مع هتاف الجماهير وصياح الطبّالين!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "اسكتلاندا و ايرلاندا"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -9676,13 +9662,43 @@ msgstr ""
 "أو حكاية.تشمل الأدوات النموذجية مزمار القربة، والكمان، والمزامير ، "
 "والقيثارة، والأكورديون."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "الموسيقى الكلاسيكية الأوروبية"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"أوروبا هي موطن الموسيقى الكلاسيكية. الملحنون المشهورون مثل باخ وبيتهوفن "
+"وموزارت غيّروا تاريخ الموسيقى."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "الولايات المتّحدة الأمريكيّة"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"في الولايات المتحدة الأمريكية موسيقى متنوّعة، ولكن ربما تشتهر بموسيقى الروك "
+"أند رول. تتميز هذه الموسيقى بالمغنيين والقيثارات والطبول."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "إيطاليا"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -9692,28 +9708,45 @@ msgstr ""
 "تشتهر إيطاليا بالأوبرا. وهي مسرح موسيقي يحكي فيه الممثلون قصة بالتنسخة "
 "والغناء. مطربو الأوبرا  يتعلمون تقنيات خاصة للغناء."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "الموسيقى الكلاسيكية الأوروبية"
+msgid "Japan"
+msgstr "اليابان"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"أوروبا هي موطن الموسيقى الكلاسيكية. الملحنون المشهورون مثل باخ وبيتهوفن "
-"وموزارت غيّروا تاريخ الموسيقى."
+"تُقرع الطبول تايكو في اليابان. استخدمت في الأصل لتخويف الأعداء في المعركة."
+"إنها صاخبة للغاية، وعروضها مثيرة للغاية مع هتاف الجماهير وصياح الطبّالين!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "الشّرق الأوسط"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"الموسيقى جزء مهم من ثقافة الشرق الأوسط. تُعزف الموسيقى في الأفراح والمناسبات. "
+"اخترع العود من مئات السنين وما زال مستخدمة حتى اليوم."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "المكسيك"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -9723,20 +9756,36 @@ msgstr ""
 "المارياتشي نوعٌ مشهور من الموسيقى المكسيكية، يتميز بالقيثارات والأبواق "
 "والكمان. تلعب هذه الفرق الموسيقية في المناسبات، بما في ذلك الأعراس والحفلات."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "أفريقيا"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"الموسيقى جزء من الحياة اليومية في إفريقيا. تتميز الموسيقى الأفريقية بمجموعة "
+"كبيرة ومتنوعة من الطبول، ويعتقدون أنها آلة سحرية."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "الولايات المتّحدة الأمريكيّة"
+msgid "Australia"
+msgstr "أستراليا"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"في الولايات المتحدة الأمريكية موسيقى متنوّعة، ولكن ربما تشتهر بموسيقى الروك "
-"أند رول. تتميز هذه الموسيقى بالمغنيين والقيثارات والطبول."
+"كان السكان الأصليون هم أول من عاش في أستراليا. يغنون ويعزفون على الآلات، مثل "
+"الديدغيريدو. إنه مصنوع من جذوع الأشجار وقد يصل طوله إلى خمسة أمتار!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -17665,12 +17714,12 @@ msgstr ""
 "سيظهر حرف على العلم المربوط في الطائرة. اختر من القائمة كل الكلمات التي فيها "
 "هذا الحرف، ثم انقر على الزر."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "آسفون، لا ترجمة للغتك بعد."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -17680,7 +17729,7 @@ msgstr ""
 "يطوّر مجتمع «كِيدِي» تطبيق «فهمت»، يمكنك ترجمة «فهمت» بالانضمام إلى فريق "
 "التّرجمة على <a href=\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18293,7 +18342,15 @@ msgstr ""
 "استمع إلى مقطع الصوت المعزوف، ثم أعده بالنقر على ألواح الآلة الموسيقية "
 "الكسيلوفون. يمكنك الاستماع ثانية بالنقر على زر الإعادة."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "الأرقام: من 1 إلى 6 اختر/اترك النقاط المقابلة"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18302,12 +18359,12 @@ msgstr ""
 "يتطلب هذا النشاط صوتًا، لذلك ستشتغل بعض الأصوات حتى لو كان الصوت أو تأثيرات "
 "الصوت معطلة في الإعدادات الرئيسة."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "أنهِ"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "تابع"

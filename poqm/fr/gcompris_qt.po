@@ -206,6 +206,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -242,6 +246,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5304,7 +5309,7 @@ msgstr "Espace : sélectionner un élément"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Tab : répéter la question"
@@ -5798,7 +5803,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Trouve le canard rose"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5808,12 +5813,12 @@ msgstr ""
 "son même si les voix et les effets sont désactivés dans la configuration "
 "principale."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Quitter"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Continuer"
@@ -7991,7 +7996,51 @@ msgstr ""
 "Au troisième niveau, un texte aléatoire s'affiche et tu dois cliquer sur "
 "l'animal qui correspond au texte."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Flèches : déplacer l'objet sélectionné"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "Espace : ajouter la forme à la frise"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Tab : afficher l'indice (seulement si l'icône « indice » est visible)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Entrée : valider ta réponse"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -8001,12 +8050,12 @@ msgstr ""
 "son même si les voix et les effets sont désactivés dans la configuration "
 "principale."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Quitter"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Continuer"
@@ -8034,29 +8083,10 @@ msgstr "Cet animal a des sabots à un seul doigt."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Le poulet"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"Le poulet glousse. Les poulets domestiques ont des ailes, mais ne sont pas "
-"capables de voler sur de longues distances. Ils ont une crête sur la tête."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "Cet animal a une crête sur la tête."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "La vache"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -8067,10 +8097,29 @@ msgstr ""
 "Elles ont un sens du goût bien développé, avec environ 20 000 papilles "
 "gustatives. Elles peuvent détecter des odeurs à 8 km de distance."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Cet animal possède environ 20 000 papilles gustatives."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "La chouette"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"La chouette hulule « Houuu, Houuu ». La chouette a une excellente vision de "
+"nuit et une excellente audition."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Cet animal aime sortir la nuit."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -8115,69 +8164,10 @@ msgstr ""
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "Le canard"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:82
-msgctxt "board1|"
-msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
-msgstr ""
-"Le canard cancane : « coin-coin ». Les canards sont principalement des "
-"oiseaux aquatiques. Ils ont des plumes imperméables et des pieds palmés qui "
-"leur permettent d'avancer dans l'eau."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:85
-msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr ""
-"Cet animal a des pattes palmées qui lui permettent d'avancer dans l'eau."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "La chouette"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"La chouette hulule « Houuu, Houuu ». La chouette a une excellente vision de "
-"nuit et une excellente audition."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Cet animal aime sortir la nuit."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "Le chien"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"Le chien aboie : « woof ». Les chiens sont probablement la plus ancienne "
-"espèce domestiquée. Ils sont les descendants du loup."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Cet animal descend du loup."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:117
-msgctxt "board1|"
 msgid "Sheep"
 msgstr "Le mouton"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:118
+#: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
 "The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
@@ -8187,10 +8177,69 @@ msgstr ""
 "laine. Cette toison peut être tondue et utilisée pour produire des fibres "
 "textiles."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:121
+#: activities/explore_farm_animals/resource/board/board1.qml:85
 msgctxt "board1|"
 msgid "This animal produces wool."
 msgstr "Cet animal produit de la laine."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "Le chien"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"Le chien aboie : « woof ». Les chiens sont probablement la plus ancienne "
+"espèce domestiquée. Ils sont les descendants du loup."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Cet animal descend du loup."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "Le canard"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+"Le canard cancane : « coin-coin ». Les canards sont principalement des "
+"oiseaux aquatiques. Ils ont des plumes imperméables et des pieds palmés qui "
+"leur permettent d'avancer dans l'eau."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr ""
+"Cet animal a des pattes palmées qui lui permettent d'avancer dans l'eau."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:117
+msgctxt "board1|"
+msgid "Chicken"
+msgstr "Le poulet"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:118
+msgctxt "board1|"
+msgid ""
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
+msgstr ""
+"Le poulet glousse. Les poulets domestiques ont des ailes, mais ne sont pas "
+"capables de voler sur de longues distances. Ils ont une crête sur la tête."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:121
+msgctxt "board1|"
+msgid "This animal has a comb on its head."
+msgstr "Cet animal a une crête sur la tête."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -8246,7 +8295,7 @@ msgstr ""
 "monuments et trouve où ces monuments sont situés sur la carte à l'aide de "
 "leur nom."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "Les images sont issues de Wikipedia."
@@ -8254,30 +8303,10 @@ msgstr "Les images sont issues de Wikipedia."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "Chichén Itzá"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"Chichén Itzá est une ancienne ville maya située entre Valladolid et Mérida "
-"au Mexique. Chichén Itzá fut probablement, au dixième siècle, le principal "
-"centre religieux du Yucatán. Aujourd'hui, c'est un des sites archéologiques "
-"les plus visités de la région.\n"
-"Le site a été classé au patrimoine mondial de l'UNESCO en 1988."
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "Le Colisée"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -8296,33 +8325,13 @@ msgstr ""
 "Il peut accueillir entre 50 000 et 75 000 spectateurs et a été utilisé entre "
 "autres pour des combats de gladiateurs et autres spectacles publics."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "Le Christ Rédempteur"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"La statue du Christ Rédempteur (en portugais O Cristo Redentor) est une "
-"immense statue située sur le sommet du mont Corcovado.\n"
-"Il domine intégralement la baie de Rio de Janeiro au Brésil. C'est le "
-"monument le plus célèbre du Brésil et l'une des plus célèbres au monde.\n"
-"Sa construction a commencé en 1926 et s'est terminée en 1931 et il est "
-"classé monument historique depuis 1973."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "La Grande Muraille de Chine"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -8340,35 +8349,13 @@ msgstr ""
 "La Grande Muraille de Chine a été classée au patrimoine mondial de l'UNESCO "
 "en 1987."
 
-#: activities/explore_monuments/resource/board/board1.qml:63
-#: activities/explore_monuments/resource/board/board1.qml:66
-msgctxt "board1|"
-msgid "Machu Picchu"
-msgstr "Machu Picchu"
-
-#: activities/explore_monuments/resource/board/board1.qml:64
-msgctxt "board1|"
-msgid ""
-"The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
-"tropical mountain forest, in an extraordinarily beautiful setting. It was "
-"probably the most amazing urban creation of the Inca Empire at its height, "
-"its giant walls, terraces and ramps seem as if they had been cut naturally "
-"in the continuous rock escarpments. The natural setting, on the eastern "
-"slopes of the Andes, encompasses the upper Amazon basin with its rich "
-"diversity of flora and fauna."
-msgstr ""
-"La colline de Machu Picchu, ce qui veut dire Vieux Pic en quechua, est un "
-"site de la civilisation des Incas.\n"
-"Située à 2430 mètres d'altitude, le site n'a été découvert qu'en 1911. C'est "
-"la dernière cité Inca près de quatre siècles après la conquête espagnole."
-
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
 msgctxt "board1|"
 msgid "Petra"
 msgstr "Pétra"
 
-#: activities/explore_monuments/resource/board/board1.qml:75
+#: activities/explore_monuments/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Petra is a historical and archaeological city in the southern Jordanian "
@@ -8386,12 +8373,12 @@ msgstr ""
 "l'on pourrait prendre pour des temples romains, sont en réalité les tombeaux "
 "des Nabatéens."
 
-#: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:52
 msgctxt "board1|"
 msgid "Taj Mahal, India"
 msgstr "Le Taj Mahal, Inde."
 
-#: activities/explore_monuments/resource/board/board1.qml:86
+#: activities/explore_monuments/resource/board/board1.qml:53
 msgctxt "board1|"
 msgid ""
 "The Taj Mahal is a white marble mausoleum located on the southern bank of "
@@ -8404,10 +8391,72 @@ msgstr ""
 "1631 à 1648 sur ordre de l'empereur mongol Shah Jahãn désireux d'honorer la "
 "mémoire de son épouse Muntaz Mahall. C'est un monument très touristique."
 
-#: activities/explore_monuments/resource/board/board1.qml:88
+#: activities/explore_monuments/resource/board/board1.qml:55
 msgctxt "board1|"
 msgid "Taj Mahal"
 msgstr "Le Taj Mahal"
+
+#: activities/explore_monuments/resource/board/board1.qml:63
+#: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "Chichén Itzá"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"Chichén Itzá est une ancienne ville maya située entre Valladolid et Mérida "
+"au Mexique. Chichén Itzá fut probablement, au dixième siècle, le principal "
+"centre religieux du Yucatán. Aujourd'hui, c'est un des sites archéologiques "
+"les plus visités de la région.\n"
+"Le site a été classé au patrimoine mondial de l'UNESCO en 1988."
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
+msgctxt "board1|"
+msgid "Machu Picchu"
+msgstr "Machu Picchu"
+
+#: activities/explore_monuments/resource/board/board1.qml:75
+msgctxt "board1|"
+msgid ""
+"The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
+"tropical mountain forest, in an extraordinarily beautiful setting. It was "
+"probably the most amazing urban creation of the Inca Empire at its height, "
+"its giant walls, terraces and ramps seem as if they had been cut naturally "
+"in the continuous rock escarpments. The natural setting, on the eastern "
+"slopes of the Andes, encompasses the upper Amazon basin with its rich "
+"diversity of flora and fauna."
+msgstr ""
+"La colline de Machu Picchu, ce qui veut dire Vieux Pic en quechua, est un "
+"site de la civilisation des Incas.\n"
+"Située à 2430 mètres d'altitude, le site n'a été découvert qu'en 1911. C'est "
+"la dernière cité Inca près de quatre siècles après la conquête espagnole."
+
+#: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
+msgctxt "board1|"
+msgid "Christ the Redeemer"
+msgstr "Le Christ Rédempteur"
+
+#: activities/explore_monuments/resource/board/board1.qml:86
+msgctxt "board1|"
+msgid ""
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
+msgstr ""
+"La statue du Christ Rédempteur (en portugais O Cristo Redentor) est une "
+"immense statue située sur le sommet du mont Corcovado.\n"
+"Il domine intégralement la baie de Rio de Janeiro au Brésil. C'est le "
+"monument le plus célèbre du Brésil et l'une des plus célèbres au monde.\n"
+"Sa construction a commencé en 1926 et s'est terminée en 1931 et il est "
+"classé monument historique depuis 1973."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8440,10 +8489,50 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Le Qûtb Minâr"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"Le Qûtb Minâr ou Qutb Minar (« tour de la victoire ») est le plus haut des "
+"minarets indiens par sa hauteur, il est aussi le troisième mondial. Avec la "
+"mosquée Quwwat-ul-Islam (qui conserve un pilier de fer qui lui est "
+"antérieur), le tombeau d'Iltutmish et d'autres bâtiments, il constitue un "
+"des sites touristiques les plus fréquentés de Delhi."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Le Rang Ghar"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"Le Rang Ghar est un bâtiment à deux étages qui servait autrefois de pavillon "
+"de sport royal où les rois et les nobles assistaient à des jeux comme des "
+"combats de buffles, en particulier pendant le festival de Bihu dans la "
+"capitale Ahom de Rangpur."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Le palais des vents"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8457,34 +8546,13 @@ msgstr ""
 "merveilles de l'architecture Rajput. Il a été conçu de façon à permettre au "
 "vent de circuler à l'intérieur et, ainsi, de le rafraichir."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "La Porte de l'Inde"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"La Porte de l'Inde est un monument situé sur le front de mer de Mumbai "
-"(Bombay) en Inde. Elle fut construite en 1924. Érigée dans la partie sud de "
-"la ville, la Porte est une arche monumentale construite en basalte jaune. Le "
-"site est une destination touristique très populaire."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Le grand stûpa"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8498,13 +8566,33 @@ msgstr ""
 "J.-C. L'ensemble du grand stûpa de Sanchi a un diamètre de 36 m environ. Le "
 "stûpa est d'abord un mausolée qui est un lieu de pèlerinage."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Le mémorial Victoria"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Le mémorial Victoria, situé à Calcutta en Inde, est un mémorial en hommage à "
+"la Reine Victoria du Royaume-Uni qui avait également le titre d'impératrice "
+"des Indes. C'est désormais une attraction touristique importante de la ville "
+"et un musée de peintures et de documents photographiques dédiés aux années "
+"d'occupation britannique de Calcutta."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Les grottes de Ajantâ"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8523,13 +8611,13 @@ msgstr ""
 "les gestes, les poses et les formes des représentations. En 1983, le site "
 "d'Ajantâ a été classé au patrimoine mondial de l'humanité de l'UNESCO."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Le temple de Sûrya"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8542,31 +8630,34 @@ msgstr ""
 "majeurs de l'Odisha. Cet état est lui-même très connu pour le nombre et la "
 "beauté de ses temples, dans l'Inde entière."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Le palais de Mysore"
+msgid "Gateway of India"
+msgstr "La Porte de l'Inde"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"Le palais de Mysore est l'un des monuments les plus spectaculaires du pays. "
-"Il est situé au cœur de la ville de Mysore. Le palais fut construit par la "
-"dynastie des Wodeyar au XIVe siècle."
+"La Porte de l'Inde est un monument situé sur le front de mer de Mumbai "
+"(Bombay) en Inde. Elle fut construite en 1924. Érigée dans la partie sud de "
+"la ville, la Porte est une arche monumentale construite en basalte jaune. Le "
+"site est une destination touristique très populaire."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Le Charminar"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8579,65 +8670,23 @@ msgstr ""
 "l'état du Télangana, en Inde. Il a été construit en 1591 par Mohammed Quli "
 "Qutab Shah afin de marquer la fin de la peste dans la ville."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Le mémorial Victoria"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Le mémorial Victoria, situé à Calcutta en Inde, est un mémorial en hommage à "
-"la Reine Victoria du Royaume-Uni qui avait également le titre d'impératrice "
-"des Indes. C'est désormais une attraction touristique importante de la ville "
-"et un musée de peintures et de documents photographiques dédiés aux années "
-"d'occupation britannique de Calcutta."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Le Rang Ghar"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"Le Rang Ghar est un bâtiment à deux étages qui servait autrefois de pavillon "
-"de sport royal où les rois et les nobles assistaient à des jeux comme des "
-"combats de buffles, en particulier pendant le festival de Bihu dans la "
-"capitale Ahom de Rangpur."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Le Qûtb Minâr"
+msgid "Mysore Palace"
+msgstr "Le palais de Mysore"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"Le Qûtb Minâr ou Qutb Minar (« tour de la victoire ») est le plus haut des "
-"minarets indiens par sa hauteur, il est aussi le troisième mondial. Avec la "
-"mosquée Quwwat-ul-Islam (qui conserve un pilier de fer qui lui est "
-"antérieur), le tombeau d'Iltutmish et d'autres bâtiments, il constitue un "
-"des sites touristiques les plus fréquentés de Delhi."
+"Le palais de Mysore est l'un des monuments les plus spectaculaires du pays. "
+"Il est situé au cœur de la ville de Mysore. Le palais fut construit par la "
+"dynastie des Wodeyar au XIVe siècle."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8652,52 +8701,10 @@ msgstr "Clique sur l'endroit où le monument est situé."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Le mont Saint-Michel"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"Le mont Saint-Michel est un îlot rocheux granitique d'environ 960 mètres de "
-"circonférence situé à l'est de l'embouchure du fleuve du Couesnon, dans le "
-"département de la Manche. Le mont Saint-Michel est le troisième site "
-"touristique le plus fréquenté de France après la tour Eiffel et le château "
-"de Versailles."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "La cité de Carcassonne"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"La Cité de Carcassonne est un ensemble architectural médiéval qui se trouve "
-"dans la ville française de Carcassonne dans le département de l'Aude. La "
-"Cité de Carcassonne est, depuis 1997, classée au patrimoine mondial de "
-"l'UNESCO."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "La cathédrale de Reims"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8713,60 +8720,55 @@ msgstr ""
 "statues qui en compte jusqu'à 2303. Elle est inscrite, à ce titre, au "
 "patrimoine mondial de l'UNESCO depuis 1991."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Le mont Saint-Michel"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"Le mont Saint-Michel est un îlot rocheux granitique d'environ 960 mètres de "
+"circonférence situé à l'est de l'embouchure du fleuve du Couesnon, dans le "
+"département de la Manche. Le mont Saint-Michel est le troisième site "
+"touristique le plus fréquenté de France après la tour Eiffel et le château "
+"de Versailles."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "La tour Eiffel"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"La tour Eiffel est une tour en fer qui se situe à Paris sur le Champ de "
+"Mars. Elle doit son nom à l'ingénieur Gustave Eiffel qui en est le "
+"concepteur. Elle a été inaugurée lors de l'exposition universelle le 31 mars "
+"1889. Sa hauteur est de 324 m, en comptant les antennes disposées à son "
+"sommet. Au départ, elle devait être détruite après l'exposition mais elle "
+"est toujours là."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Le pont du Gard"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"Le pont du Gard est un pont-aqueduc romain à trois niveaux, situé dans le "
-"département du Gard, dans le Languedoc Roussillon, en France. Il enjambe le "
-"Gardon ou Gard. Bâti dans la première moitié du I er siècle, il faisait "
-"partie de l'aqueduc romain qui conduisait l'eau d'Uzès à Nîmes. Il a "
-"probablement fonctionné jusqu'au début du VIᵉ siècle. De nos jours, c'est un "
-"monument touristique très visité."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Les arènes d'Arles"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Les arènes d'Arles sont un amphithéâtre romain, construit à Arles vers 80 "
-"après J.-C. On y organisait de grands spectacles et elles pouvaient "
-"accueillir 25 000 spectateurs. C'est le plus grand monument romain que l'on "
-"peut voir en France. Les ingénieurs romains se sont inspirés du Colisée de "
-"Rome. Les spectacles qui y avaient lieu était notamment des combats de "
-"gladiateurs. Les spectateurs les plus riches étaient placés devant, les "
-"citadins au milieu et les esclaves à l'arrière. Les arènes étaient équipées "
-"de vomitoires (des bouches d'accès pour que tous les spectateurs puissent "
-"rentrer ou sortir sans que cela ne prenne trop de temps). Les derniers "
-"spectacles antiques ont sûrement eu lieu vers 550 ap J.C."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Le château de Chambord"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8784,13 +8786,35 @@ msgstr ""
 "châteaux de la Loire. Il est construit au centre d'une immense réserve de "
 "chasse, aujourd'hui le plus grand parc forestier clos d'Europe (5 441 ha)."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Le château de Chenonceau"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"Le château de Chenonceau est un château de plaisance construit durant la "
+"Renaissance. Il est situé dans la commune de Chenonceaux dans le département "
+"d'Indre-et-Loire. Il fait partie des châteaux communément appelés les "
+"châteaux de la Loire. Chenonceau est un château qui a été construit par des "
+"dames. C'est pour cela qu'on l'a appelé le Château des dames."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Rocamadour"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8806,6 +8830,28 @@ msgstr ""
 "chemins de pèlerinage vers Saint Jacques de Compostelle. Aujourd'hui, avec "
 "son site extraordinaire d'un village semblant accroché à la falaise, "
 "Rocamadour est un des sites touristiques les plus visités de France."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Le pont du Gard"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"Le pont du Gard est un pont-aqueduc romain à trois niveaux, situé dans le "
+"département du Gard, dans le Languedoc Roussillon, en France. Il enjambe le "
+"Gardon ou Gard. Bâti dans la première moitié du I er siècle, il faisait "
+"partie de l'aqueduc romain qui conduisait l'eau d'Uzès à Nîmes. Il a "
+"probablement fonctionné jusqu'au début du VIᵉ siècle. De nos jours, c'est un "
+"monument touristique très visité."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8830,44 +8876,47 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Le château de Chenonceau"
+msgid "Arles Amphitheatre"
+msgstr "Les arènes d'Arles"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"Le château de Chenonceau est un château de plaisance construit durant la "
-"Renaissance. Il est situé dans la commune de Chenonceaux dans le département "
-"d'Indre-et-Loire. Il fait partie des châteaux communément appelés les "
-"châteaux de la Loire. Chenonceau est un château qui a été construit par des "
-"dames. C'est pour cela qu'on l'a appelé le Château des dames."
+"Les arènes d'Arles sont un amphithéâtre romain, construit à Arles vers 80 "
+"après J.-C. On y organisait de grands spectacles et elles pouvaient "
+"accueillir 25 000 spectateurs. C'est le plus grand monument romain que l'on "
+"peut voir en France. Les ingénieurs romains se sont inspirés du Colisée de "
+"Rome. Les spectacles qui y avaient lieu était notamment des combats de "
+"gladiateurs. Les spectateurs les plus riches étaient placés devant, les "
+"citadins au milieu et les esclaves à l'arrière. Les arènes étaient équipées "
+"de vomitoires (des bouches d'accès pour que tous les spectateurs puissent "
+"rentrer ou sortir sans que cela ne prenne trop de temps). Les derniers "
+"spectacles antiques ont sûrement eu lieu vers 550 ap J.C."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "La tour Eiffel"
+msgid "Cité de Carcassonne"
+msgstr "La cité de Carcassonne"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"La tour Eiffel est une tour en fer qui se situe à Paris sur le Champ de "
-"Mars. Elle doit son nom à l'ingénieur Gustave Eiffel qui en est le "
-"concepteur. Elle a été inaugurée lors de l'exposition universelle le 31 mars "
-"1889. Sa hauteur est de 324 m, en comptant les antennes disposées à son "
-"sommet. Au départ, elle devait être détruite après l'exposition mais elle "
-"est toujours là."
+"La Cité de Carcassonne est un ensemble architectural médiéval qui se trouve "
+"dans la ville française de Carcassonne dans le département de l'Aude. La "
+"Cité de Carcassonne est, depuis 1997, classée au patrimoine mondial de "
+"l'UNESCO."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8882,42 +8931,41 @@ msgstr "Clique sur l'endroit où le monument est situé."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Le château de Neuschwanstein"
+msgid "Schwerin Palace"
+msgstr "Le château de Schwerin"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"Le château de Neuschwanstein se dresse sur un éperon rocheux haut de 200 "
-"mètres près de Füssen dans l'Allgäu. Le roi Louis II de Bavière l'a fait "
-"construire au XIXe siècle. C'est aujourd'hui le château le plus célèbre "
-"d'Allemagne, visité chaque année par plus d'un million de touristes."
+"Le château de Schwerin (en allemand : Schweriner Schloss) est un château "
+"médiéval situé dans la ville de Schwerin, capitale du Land de Mecklembourg-"
+"Poméranie occidentale, en Allemagne. Pendant des siècles, le château a été "
+"la résidence des ducs et grands-ducs de Mecklembourg, puis de Mecklembourg-"
+"Schwerin, avant de devenir le siège du parlement de Mecklembourg-Poméranie "
+"occidentale."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Les thermes impériaux de Trèves"
+msgid "Berlin Cathedral"
+msgstr "La cathédrale de Berlin"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"Les thermes impériaux de Trèves sont les vestiges de bains publics romains, "
-"ruines impressionnantes encore visibles aujourd'hui. Il semble que les "
-"thermes n'aient jamais été mis en service. Comme les autres monuments "
-"romains de Trèves, ils sont classés au patrimoine mondial de l'UNESCO."
+"La cathédrale de Berlin est l'église principale protestante historique de "
+"Berlin située sur l'île aux Musées à Berlin-Mitte. Traduit en français comme "
+"cathédrale, l'église n'est cependant pas une cathédrale au sens strict du "
+"mot, car elle n'a jamais été le siège d'un évêché."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8945,49 +8993,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "La cathédrale de Berlin"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"La cathédrale de Berlin est l'église principale protestante historique de "
-"Berlin située sur l'île aux Musées à Berlin-Mitte. Traduit en français comme "
-"cathédrale, l'église n'est cependant pas une cathédrale au sens strict du "
-"mot, car elle n'a jamais été le siège d'un évêché."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Le château de Schwerin"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Le château de Schwerin (en allemand : Schweriner Schloss) est un château "
-"médiéval situé dans la ville de Schwerin, capitale du Land de Mecklembourg-"
-"Poméranie occidentale, en Allemagne. Pendant des siècles, le château a été "
-"la résidence des ducs et grands-ducs de Mecklembourg, puis de Mecklembourg-"
-"Schwerin, avant de devenir le siège du parlement de Mecklembourg-Poméranie "
-"occidentale."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "La basilique de Constantin de Trèves"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -9004,13 +9013,13 @@ msgstr ""
 "En 1856, elle a été dédiée au protestantisme et fait depuis fonction "
 "d'église protestante."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "La cathédrale Saint-Pierre de Worms"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -9028,6 +9037,46 @@ msgstr ""
 "d'une grande dignité et simplicité, soulignée par la couleur naturelle rouge "
 "du grès employé pour sa construction."
 
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Les thermes impériaux de Trèves"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"Les thermes impériaux de Trèves sont les vestiges de bains publics romains, "
+"ruines impressionnantes encore visibles aujourd'hui. Il semble que les "
+"thermes n'aient jamais été mis en service. Comme les autres monuments "
+"romains de Trèves, ils sont classés au patrimoine mondial de l'UNESCO."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Le château de Neuschwanstein"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"Le château de Neuschwanstein se dresse sur un éperon rocheux haut de 200 "
+"mètres près de Füssen dans l'Allgäu. Le roi Louis II de Bavière l'a fait "
+"construire au XIXe siècle. C'est aujourd'hui le château le plus célèbre "
+"d'Allemagne, visité chaque année par plus d'un million de touristes."
+
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
 msgid "Monuments of Germany"
@@ -9041,80 +9090,34 @@ msgstr "Clique sur l'endroit où le monument est situé."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Le Cabrillo"
+msgid "Statue of Liberty"
+msgstr "La statue de la Liberté"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"Le monument national Cabrillo est situé aux États-Unis en Californie. Il "
-"commémore la découverte en 1542 par une expédition européenne de ce qui "
-"deviendrait plus tard la côte ouest des États-Unis. C'est le 28 septembre "
-"1542 que Juan Rodríguez Cabrillo débarqua dans la baie de San Diego. Le "
-"monument national Cabrillo fut créé le 14 octobre 1913. L'explorateur y est "
-"représenté à travers une statue héroïque qui regarde vers le large de la "
-"baie. Le monument mesure 4 mètres de haut et pèse 6 tonnes."
+"La statue de la Liberté (en anglais Statue Of Liberty) est une statue située "
+"à New York, sur une petite île à côté de Manhattan : Liberty Island. Elle "
+"fut offerte par le peuple français pour le centenaire de l'indépendance des "
+"États-Unis et inaugurée par le président Grover Cleveland le 28 octobre "
+"1886.\n"
+"D'une hauteur de 46,50 m (92,99 m en comptant le socle), elle représente une "
+"femme drapée brandissant une torche de la main droite. Dans sa main gauche, "
+"elle tient une tablette sur laquelle on peut lire la date de l'indépendance "
+"américaine : le 4 juillet 1776."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Le canyon de Chelly"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"Le Canyon de Chelly (se prononce d'chai) est un canyon situé au Nord-Est de "
-"l'Arizona des États-Unis. C'est par sa taille le deuxième plus grand canyon "
-"d'Arizona après le Grand Canyon. Il abrite des ruines d'anciennes "
-"civilisations amérindiennes : les ruines des Anasazis sont creusées dans la "
-"paroi (la plus connue est la White House, Maison-Blanche en français). Ce "
-"peuple a occupé le canyon durant de nombreux siècles."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "Le Castillo de San Marcos"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"Le monument national de Castillo de San Marcos se trouve près de la ville de "
-"Saint Augustine, au nord-est de la Floride, sur la côte Atlantique. Édifié "
-"par les Espagnols, il s'agit du plus ancien fort construit aux États-Unis "
-"(1672-1695). Il changea de nom plusieurs fois : il s'appela Fort St. Mark "
-"pendant la période britannique (1763-1784) puis Fort Marion entre 1821 et "
-"1942. Il fut classé monument national en 1924 puis inscrit sur le registre "
-"national des monuments historiques en 1966."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Le fort Clinton"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -9132,36 +9135,35 @@ msgstr ""
 "et compositeur de musique légère Louis-Antoine Jullien (1812-1860) y donna "
 "une série de grands concerts avec un immense succès."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "Le lieu de naissance de George Washington"
+msgid "Mount Rushmore"
+msgstr "Le Mont Rushmore"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"Le monument national du lieu de naissance de George Washington est situé "
-"dans le comté de Westmoreland en Virginie. L'arrière-grand-père de George "
-"Washington s'installa dans cette plantation en 1657. Mais la maison dans "
-"laquelle est né Washington en 1732 (construite par son père entre 1722 et "
-"1726) a été détruite par un incendie le jour de Noël 1779. Depuis ce jour, "
-"l'apparence originale de la maison est inconnue. Une maison commémorative a "
-"été construite sur le site en respectant le style architectural de l'époque."
+"Le mont Rushmore est une montagne située en Dakota du Sud, aux États-Unis. "
+"Elle est connue pour sa façade qui comporte une statue colossale en granit. "
+"Ce mémorial représente la figure de quatre des présidents historiques des "
+"États-Unis : George Washington (1732-1799), Thomas Jefferson (1743-1826), "
+"Theodore Roosevelt (1858-1919) et Abraham Lincoln (1809-1865)."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Le mémorial Lincoln"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -9181,35 +9183,13 @@ msgstr ""
 "d'où ont été prononcés plusieurs discours dont le célèbre « I have a dream » "
 "de Martin Luther King, le 28 août 1963."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Le Mont Rushmore"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"Le mont Rushmore est une montagne située en Dakota du Sud, aux États-Unis. "
-"Elle est connue pour sa façade qui comporte une statue colossale en granit. "
-"Ce mémorial représente la figure de quatre des présidents historiques des "
-"États-Unis : George Washington (1732-1799), Thomas Jefferson (1743-1826), "
-"Theodore Roosevelt (1858-1919) et Abraham Lincoln (1809-1865)."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Le Navajo National Monument"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -9229,37 +9209,84 @@ msgstr ""
 "nomment ce peuple ancien, les Anasazi. Le parc comporte trois zones de 146 "
 "hectares environ."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "La statue de la Liberté"
+msgid "George Washington Birthplace"
+msgstr "Le lieu de naissance de George Washington"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"La statue de la Liberté (en anglais Statue Of Liberty) est une statue située "
-"à New York, sur une petite île à côté de Manhattan : Liberty Island. Elle "
-"fut offerte par le peuple français pour le centenaire de l'indépendance des "
-"États-Unis et inaugurée par le président Grover Cleveland le 28 octobre "
-"1886.\n"
-"D'une hauteur de 46,50 m (92,99 m en comptant le socle), elle représente une "
-"femme drapée brandissant une torche de la main droite. Dans sa main gauche, "
-"elle tient une tablette sur laquelle on peut lire la date de l'indépendance "
-"américaine : le 4 juillet 1776."
+"Le monument national du lieu de naissance de George Washington est situé "
+"dans le comté de Westmoreland en Virginie. L'arrière-grand-père de George "
+"Washington s'installa dans cette plantation en 1657. Mais la maison dans "
+"laquelle est né Washington en 1732 (construite par son père entre 1722 et "
+"1726) a été détruite par un incendie le jour de Noël 1779. Depuis ce jour, "
+"l'apparence originale de la maison est inconnue. Une maison commémorative a "
+"été construite sur le site en respectant le style architectural de l'époque."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Le canyon de Chelly"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"Le Canyon de Chelly (se prononce d'chai) est un canyon situé au Nord-Est de "
+"l'Arizona des États-Unis. C'est par sa taille le deuxième plus grand canyon "
+"d'Arizona après le Grand Canyon. Il abrite des ruines d'anciennes "
+"civilisations amérindiennes : les ruines des Anasazis sont creusées dans la "
+"paroi (la plus connue est la White House, Maison-Blanche en français). Ce "
+"peuple a occupé le canyon durant de nombreux siècles."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Le Cabrillo"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"Le monument national Cabrillo est situé aux États-Unis en Californie. Il "
+"commémore la découverte en 1542 par une expédition européenne de ce qui "
+"deviendrait plus tard la côte ouest des États-Unis. C'est le 28 septembre "
+"1542 que Juan Rodríguez Cabrillo débarqua dans la baie de San Diego. Le "
+"monument national Cabrillo fut créé le 14 octobre 1913. L'explorateur y est "
+"représenté à travers une statue héroïque qui regarde vers le large de la "
+"baie. Le monument mesure 4 mètres de haut et pèse 6 tonnes."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Le Fort Sumter"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9274,6 +9301,28 @@ msgstr ""
 "déclenchèrent la guerre de Sécession. Ce fort fut construit après la guerre "
 "de 1812 dans le cadre d'une série de fortifications sur la côte sud des "
 "États-Unis."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "Le Castillo de San Marcos"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"Le monument national de Castillo de San Marcos se trouve près de la ville de "
+"Saint Augustine, au nord-est de la Floride, sur la côte Atlantique. Édifié "
+"par les Espagnols, il s'agit du plus ancien fort construit aux États-Unis "
+"(1672-1695). Il changea de nom plusieurs fois : il s'appela Fort St. Mark "
+"pendant la période britannique (1763-1784) puis Fort Marion entre 1821 et "
+"1942. Il fut classé monument national en 1924 puis inscrit sur le registre "
+"national des monuments historiques en 1966."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9338,10 +9387,32 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "La pyramide rouge"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"La pyramide rouge, dont le nom est inspiré par la teinte de son parement "
+"actuel, est la troisième pyramide d'Égypte de par ses dimensions. Elle se "
+"situe à Dahchour. Elle est attribuée au pharaon Snéfrou et a été construite "
+"vers 2580 ans avant J.-C.Elle représente la première tentative réussie de "
+"pyramide à faces lisses."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "La pyramide de Meïdoum"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9358,28 +9429,6 @@ msgstr ""
 "glacée à moitié fondue. Par son état à moitié écroulé, cette pyramide nous "
 "révèle toute sa structure : les pharaons et leurs architectes avaient sans "
 "nul doute un goût illimité pour l'expérimentation !"
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "La pyramide rouge"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"La pyramide rouge, dont le nom est inspiré par la teinte de son parement "
-"actuel, est la troisième pyramide d'Égypte de par ses dimensions. Elle se "
-"situe à Dahchour. Elle est attribuée au pharaon Snéfrou et a été construite "
-"vers 2580 ans avant J.-C.Elle représente la première tentative réussie de "
-"pyramide à faces lisses."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9423,10 +9472,34 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "Armée de terre cuite"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"L'armée de terre cuite est une collection de milliers de soldats, chevaux et "
+"chars en argile grandeur nature enterrés avec le premier empereur de Chine, "
+"Qin Shi Huang, pour l'accompagner dans l'au-delà. Découvertes en 1974 près "
+"de Xi'an, ces figurines datent d'environ 210 avant J.-C. et sont célèbres "
+"pour leur incroyable niveau de détail, chaque guerrier étant sculpté de "
+"manière unique afin de représenter les différents grades et rôles d'une "
+"armée chinoise antique."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "Le Grand Bouddha de Leshan"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9450,13 +9523,13 @@ msgstr ""
 "et son savoir-faire artisanal complexe en font un symbole de réussite "
 "spirituelle et artistique."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Le palais du Potala"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9479,30 +9552,6 @@ msgstr ""
 "le Palais blanc, qui abrite les zones administratives, et le Palais rouge, "
 "dédié aux études religieuses et à la prière. Le palais du Potala témoigne de "
 "l'héritage spirituel et historique du Tibet."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "Armée de terre cuite"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"L'armée de terre cuite est une collection de milliers de soldats, chevaux et "
-"chars en argile grandeur nature enterrés avec le premier empereur de Chine, "
-"Qin Shi Huang, pour l'accompagner dans l'au-delà. Découvertes en 1974 près "
-"de Xi'an, ces figurines datent d'environ 210 avant J.-C. et sont célèbres "
-"pour leur incroyable niveau de détail, chaque guerrier étant sculpté de "
-"manière unique afin de représenter les différents grades et rôles d'une "
-"armée chinoise antique."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -9578,10 +9627,134 @@ msgstr "Clique sur l'endroit où le monument est situé."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
+msgid "Duomo Di Milano"
+msgstr "La Cathédrale de Milan"
+
+#: activities/explore_monuments/resource/board/board8.qml:18
+msgctxt "board8|"
+msgid ""
+"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
+"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
+"six centuries, it is one of the largest cathedrals in the world and a symbol "
+"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
+"with countless statues, spires, and gargoyles, reflecting the grandeur of "
+"Gothic architecture. Visitors can explore its stunning interiors, featuring "
+"beautiful stained glass windows and intricate marble details, or ascend to "
+"the rooftop for breathtaking views of the city and the Alps. The Duomo "
+"stands as a testament to Italy's rich history and architectural brilliance."
+msgstr ""
+"Le Duomo di Milano, également connu sous le nom de cathédrale de Milan, est "
+"un chef-d'œuvre gothique emblématique situé au cœur de Milan, en Italie. "
+"Construit sur près de six siècles, c'est l'une des plus grandes cathédrales "
+"du monde et un symbole du patrimoine artistique et culturel de Milan. Sa "
+"façade complexe est ornée d'innombrables statues, flèches et gargouilles, "
+"reflétant la grandeur de l'architecture gothique. Les visiteurs peuvent "
+"explorer ses intérieurs époustouflants, avec ses magnifiques vitraux et ses "
+"détails en marbre complexes, ou monter sur le toit pour profiter d'une vue "
+"imprenable sur la ville et sur les Alpes. Le Duomo témoigne de la riche "
+"histoire et du génie architectural de l'Italie."
+
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "La Basilique Saint-Marc"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"La basilique Saint-Marc, située à Venise, en Italie, est un chef-d'œuvre "
+"emblématique de l'architecture byzantine et l'un des monuments les plus "
+"célèbres de la ville. Construite à l'origine en 828 pour abriter les "
+"reliques de saint Marc l'évangéliste, elle a été reconstruite sous sa forme "
+"actuelle au XIe siècle. Réputée pour son style opulent, la basilique "
+"présente un mélange d'influences orientales et occidentales, visibles dans "
+"ses cinq dômes, ses mosaïques complexes et sa façade ornée de statues et de "
+"sculptures. L'intérieur est richement décoré de mosaïques dorées et de sols "
+"en marbre, témoignant de la richesse et de la puissance de la République de "
+"Venise. Adjacente à la place Saint-Marc, elle reste un symbole du patrimoine "
+"historique, culturel et religieux de Venise."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "La tour de Pise"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"La tour penchée de Pise, située dans la ville italienne de Pise, est une "
+"merveille architecturale mondialement connue. Construite comme clocher "
+"indépendant pour la cathédrale de la ville, elle est célèbre pour son "
+"inclinaison involontaire, causée par l'instabilité du sol sur lequel elle "
+"repose. Commencée en 1173, la construction de la tour s'est étendue sur près "
+"de 200 ans, pendant lesquels des efforts ont été faits pour stabiliser son "
+"inclinaison. D'une hauteur d'environ 56 mètres (183 pieds), la tour de style "
+"roman compte huit étages, dont un clocher, orné de colonnes et d'arcs "
+"finement sculptés. Reconnue comme site du patrimoine mondial de l'UNESCO, "
+"elle reste un symbole de résilience et d'ingéniosité."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "La cathédrale de Florence"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"La cathédrale de Florence, officiellement connue sous le nom de Cattedrale "
+"Di Santa Maria Del Fiore, est un chef-d'œuvre renommé de l'architecture "
+"gothique et Renaissance situé à Florence, en Italie. Achevée en 1436, elle "
+"est célèbre pour son immense dôme recouvert de tuiles rouges conçu par "
+"Filippo Brunelleschi, qui reste une merveille d'ingénierie et un symbole de "
+"la ville. La façade en marbre finement ouvragée de la cathédrale, ajoutée au "
+"XIXe siècle, complète son intérieur richement décoré et ses trésors "
+"artistiques. Avec le  Campanile de Giotto et le Baptistère Saint-Jean, elle "
+"fait partie du patrimoine mondial de l'UNESCO et attire chaque année des "
+"millions de visiteurs pour son importance historique, culturelle et "
+"architecturale."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
 msgid "The Pantheon"
 msgstr "Le Panthéon"
 
-#: activities/explore_monuments/resource/board/board8.qml:18
+#: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
 "The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
@@ -9609,130 +9782,6 @@ msgstr ""
 "architectes depuis des siècles. Les proportions harmonieuses et l'importance "
 "historique du Panthéon en font un chef-d'œuvre intemporel de l'architecture "
 "classique."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
-msgid "Duomo Di Milano"
-msgstr "La Cathédrale de Milan"
-
-#: activities/explore_monuments/resource/board/board8.qml:29
-msgctxt "board8|"
-msgid ""
-"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
-"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
-"six centuries, it is one of the largest cathedrals in the world and a symbol "
-"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
-"with countless statues, spires, and gargoyles, reflecting the grandeur of "
-"Gothic architecture. Visitors can explore its stunning interiors, featuring "
-"beautiful stained glass windows and intricate marble details, or ascend to "
-"the rooftop for breathtaking views of the city and the Alps. The Duomo "
-"stands as a testament to Italy's rich history and architectural brilliance."
-msgstr ""
-"Le Duomo di Milano, également connu sous le nom de cathédrale de Milan, est "
-"un chef-d'œuvre gothique emblématique situé au cœur de Milan, en Italie. "
-"Construit sur près de six siècles, c'est l'une des plus grandes cathédrales "
-"du monde et un symbole du patrimoine artistique et culturel de Milan. Sa "
-"façade complexe est ornée d'innombrables statues, flèches et gargouilles, "
-"reflétant la grandeur de l'architecture gothique. Les visiteurs peuvent "
-"explorer ses intérieurs époustouflants, avec ses magnifiques vitraux et ses "
-"détails en marbre complexes, ou monter sur le toit pour profiter d'une vue "
-"imprenable sur la ville et sur les Alpes. Le Duomo témoigne de la riche "
-"histoire et du génie architectural de l'Italie."
-
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "La cathédrale de Florence"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"La cathédrale de Florence, officiellement connue sous le nom de Cattedrale "
-"Di Santa Maria Del Fiore, est un chef-d'œuvre renommé de l'architecture "
-"gothique et Renaissance situé à Florence, en Italie. Achevée en 1436, elle "
-"est célèbre pour son immense dôme recouvert de tuiles rouges conçu par "
-"Filippo Brunelleschi, qui reste une merveille d'ingénierie et un symbole de "
-"la ville. La façade en marbre finement ouvragée de la cathédrale, ajoutée au "
-"XIXe siècle, complète son intérieur richement décoré et ses trésors "
-"artistiques. Avec le  Campanile de Giotto et le Baptistère Saint-Jean, elle "
-"fait partie du patrimoine mondial de l'UNESCO et attire chaque année des "
-"millions de visiteurs pour son importance historique, culturelle et "
-"architecturale."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "La tour de Pise"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"La tour penchée de Pise, située dans la ville italienne de Pise, est une "
-"merveille architecturale mondialement connue. Construite comme clocher "
-"indépendant pour la cathédrale de la ville, elle est célèbre pour son "
-"inclinaison involontaire, causée par l'instabilité du sol sur lequel elle "
-"repose. Commencée en 1173, la construction de la tour s'est étendue sur près "
-"de 200 ans, pendant lesquels des efforts ont été faits pour stabiliser son "
-"inclinaison. D'une hauteur d'environ 56 mètres (183 pieds), la tour de style "
-"roman compte huit étages, dont un clocher, orné de colonnes et d'arcs "
-"finement sculptés. Reconnue comme site du patrimoine mondial de l'UNESCO, "
-"elle reste un symbole de résilience et d'ingéniosité."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
-msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "La Basilique Saint-Marc"
-
-#: activities/explore_monuments/resource/board/board8.qml:62
-msgctxt "board8|"
-msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
-msgstr ""
-"La basilique Saint-Marc, située à Venise, en Italie, est un chef-d'œuvre "
-"emblématique de l'architecture byzantine et l'un des monuments les plus "
-"célèbres de la ville. Construite à l'origine en 828 pour abriter les "
-"reliques de saint Marc l'évangéliste, elle a été reconstruite sous sa forme "
-"actuelle au XIe siècle. Réputée pour son style opulent, la basilique "
-"présente un mélange d'influences orientales et occidentales, visibles dans "
-"ses cinq dômes, ses mosaïques complexes et sa façade ornée de statues et de "
-"sculptures. L'intérieur est richement décoré de mosaïques dorées et de sols "
-"en marbre, témoignant de la richesse et de la puissance de la République de "
-"Venise. Adjacente à la place Saint-Marc, elle reste un symbole du patrimoine "
-"historique, culturel et religieux de Venise."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9779,68 +9828,10 @@ msgstr "Clique sur l'endroit où le monument est situé."
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Le Château de Himeji"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"Himeji-Jo est le plus bel exemple encore existant de l'architecture des "
-"châteaux japonais du début du XVIIe siècle. Il comprend 83 bâtiments dotés "
-"de systèmes de défense très sophistiqués et de dispositifs de protection "
-"ingénieux datant du début de la période Shogun. C'est un chef-d'œuvre de "
-"construction en bois, alliant fonctionnalité et esthétique, tant par son "
-"apparence élégante unifiée par les murs en terre recouverts de plâtre blanc "
-"que par la subtilité des relations entre les masses des bâtiments et les "
-"multiples couches de toiture."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "Parc du Mémorial de la Paix d'Hiroshima"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"Le parc du Mémorial de la paix d'Hiroshima est un symbole de paix et un "
-"rappel des conséquences dévastatrices de la guerre. Situé à Hiroshima, au "
-"Japon, le parc commémore les victimes du bombardement atomique du 6 août "
-"1945. Le parc comprend plusieurs monuments, dont l'emblématique Dôme de la "
-"bombe atomique, qui était autrefois un bâtiment gouvernemental et qui est "
-"aujourd'hui classé au patrimoine mondial de l'UNESCO. Le parc abrite "
-"également le musée du Mémorial de la paix d'Hiroshima, qui informe les "
-"visiteurs sur les événements entourant le bombardement et promeut un message "
-"de paix, de non-violence et l'importance du désarmement nucléaire. Il sert "
-"d'espace solennel de réflexion, rendant hommage aux vies perdues et plaidant "
-"pour la paix mondiale."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "Le Sanctuaire Arakura Fuji Sengen"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9866,6 +9857,64 @@ msgstr ""
 "de leur famille et pour un accouchement sans encombre. Au printemps, les "
 "cerisiers fleurissent et les foules se rassemblent pour profiter de la vue "
 "imprenable sur le mont Fuji."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Le Château de Himeji"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"Himeji-Jo est le plus bel exemple encore existant de l'architecture des "
+"châteaux japonais du début du XVIIe siècle. Il comprend 83 bâtiments dotés "
+"de systèmes de défense très sophistiqués et de dispositifs de protection "
+"ingénieux datant du début de la période Shogun. C'est un chef-d'œuvre de "
+"construction en bois, alliant fonctionnalité et esthétique, tant par son "
+"apparence élégante unifiée par les murs en terre recouverts de plâtre blanc "
+"que par la subtilité des relations entre les masses des bâtiments et les "
+"multiples couches de toiture."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "Parc du Mémorial de la Paix d'Hiroshima"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"Le parc du Mémorial de la paix d'Hiroshima est un symbole de paix et un "
+"rappel des conséquences dévastatrices de la guerre. Situé à Hiroshima, au "
+"Japon, le parc commémore les victimes du bombardement atomique du 6 août "
+"1945. Le parc comprend plusieurs monuments, dont l'emblématique Dôme de la "
+"bombe atomique, qui était autrefois un bâtiment gouvernemental et qui est "
+"aujourd'hui classé au patrimoine mondial de l'UNESCO. Le parc abrite "
+"également le musée du Mémorial de la paix d'Hiroshima, qui informe les "
+"visiteurs sur les événements entourant le bombardement et promeut un message "
+"de paix, de non-violence et l'importance du désarmement nucléaire. Il sert "
+"d'espace solennel de réflexion, rendant hommage aux vies perdues et plaidant "
+"pour la paix mondiale."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9966,17 +10015,18 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Le jaguar"
+msgid "Narwhal"
+msgstr "Le narval"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"La mâchoire du jaguar est bien développée. Grâce à ça, il est capable de "
-"mordre extrêmement fort et peut même casser une carapace de tortue !"
+"Les narvals sont des baleines qui vivent dans l'océan arctique et ont une "
+"longue défense. Ces défenses évoquent à beaucoup de personnes la corne des "
+"mythiques licornes."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9999,26 +10049,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "La girafe"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"Les girafes vivent en Afrique et c'est le plus grand mammifère du monde. "
-"Rien que leurs pattes, qui mesurent communément 1,8 mètre, sont plus grandes "
-"que la plupart des humains !"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "Bison"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -10031,21 +10065,36 @@ msgstr ""
 "extinction est liée à leur massacre par les colons pour récupérer les "
 "terres, plutôt qu'aux peuples autochtones."
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "La girafe"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"Les girafes vivent en Afrique et c'est le plus grand mammifère du monde. "
+"Rien que leurs pattes, qui mesurent communément 1,8 mètre, sont plus grandes "
+"que la plupart des humains !"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Le narval"
+msgid "Jaguar"
+msgstr "Le jaguar"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"Les narvals sont des baleines qui vivent dans l'océan arctique et ont une "
-"longue défense. Ces défenses évoquent à beaucoup de personnes la corne des "
-"mythiques licornes."
+"La mâchoire du jaguar est bien développée. Grâce à ça, il est capable de "
+"mordre extrêmement fort et peut même casser une carapace de tortue !"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -10060,25 +10109,10 @@ msgstr "Clique sur l'endroit où vit l'animal donné."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Le caméléon"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"Le caméléon vit en Afrique et à Madagascar et est principalement connu pour "
-"sa capacité à changer sa couleur de peau en quelques secondes."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "L'ours polaire"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -10087,43 +10121,13 @@ msgstr ""
 "L'ours polaire est l'un des mammifères prédateurs le plus grand du monde. Il "
 "peut peser jusqu'à une tonne et peut mesurer jusqu'à 3 mètres !"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Le kangourou"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"Le kangourou vit en Australie et est principalement connu pour sa poche dans "
-"son ventre pour porter les bébés kangourous."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "L'ara rouge"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"L'ara rouge vit en Amérique du Sud. C'est un grand perroquet coloré capable "
-"d'apprendre jusqu'à 100 mots !"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "L'élan"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -10135,6 +10139,51 @@ msgstr ""
 "trouver autant de nourriture. Par conséquent il doit parfois se tenir sur "
 "ses deux pattes arrières pour atteindre des branches culminant à 4 mètres en "
 "hauteur."
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "L'ara rouge"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"L'ara rouge vit en Amérique du Sud. C'est un grand perroquet coloré capable "
+"d'apprendre jusqu'à 100 mots !"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Le caméléon"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"Le caméléon vit en Afrique et à Madagascar et est principalement connu pour "
+"sa capacité à changer sa couleur de peau en quelques secondes."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Le kangourou"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"Le kangourou vit en Australie et est principalement connu pour sa poche dans "
+"son ventre pour porter les bébés kangourous."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -10149,10 +10198,27 @@ msgstr "Clique sur l'endroit où vit l'animal donné."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Panda"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"Le panda géant est un mammifère qui a le pelage noir et blanc vivant dans "
+"quelques régions de Chine. Sa taille, debout, atteint plus ou moins 1,25 m. "
+"Il peut peser jusqu'à 135 kg. Leur nourriture est principalement composée de "
+"bambous."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Crocodile"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -10163,13 +10229,13 @@ msgstr ""
 "régions tropicales d'Afrique, d'Amérique, d'Asie et d'Australie, où il est "
 "un redoutable prédateur."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "dragon de Komodo"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -10177,22 +10243,6 @@ msgid ""
 msgstr ""
 "Le dragon de Komodo est le plus grand lézard vivant au monde (jusqu'à 3 "
 "mètres). Il vit sur plusieurs îles d'Indonésie, dont l'île de Komodo."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Le koala"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"Les koalas sont des marsupiaux herbivores vivant dans les forêts "
-"d'eucalyptus dans l'est de l'Australie. Ils mesurent de 60 à 85 centimètres "
-"et leur poids à l'âge adulte peut varier de 4 à 14 kilos."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -10214,19 +10264,18 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Panda"
+msgid "Koala"
+msgstr "Le koala"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"Le panda géant est un mammifère qui a le pelage noir et blanc vivant dans "
-"quelques régions de Chine. Sa taille, debout, atteint plus ou moins 1,25 m. "
-"Il peut peser jusqu'à 135 kg. Leur nourriture est principalement composée de "
-"bambous."
+"Les koalas sont des marsupiaux herbivores vivant dans les forêts "
+"d'eucalyptus dans l'est de l'Australie. Ils mesurent de 60 à 85 centimètres "
+"et leur poids à l'âge adulte peut varier de 4 à 14 kilos."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -10296,7 +10345,7 @@ msgstr ""
 "Dans le troisième niveau, il te faut sélectionner l'endroit correspondant à "
 "la description affichée."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr ""
@@ -10306,79 +10355,10 @@ msgstr ""
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Australie"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"Les aborigènes ont été le premier peuple à vivre en Australie. Ils chantent "
-"et jouent des instruments comme le didgeridoo. Il est fabriqué à partir d'un "
-"tronc et peut mesurer jusqu'à cinq mètres de long !"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "Afrique"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"La musique fait partie de la vie quotidienne en Afrique. La musique "
-"africaine est caractérisée par un grand nombre de tamtams qui sont "
-"considérés comme des instruments sacrés et magiques."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "Moyen-Orient"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"La musique est une partie très importante de la culture du Moyen-Orient. Des "
-"musiques particulières sont jouées pour appeler les fidèles à la prière. Le "
-"luth est un instrument inventé il y a des milliers d'années et toujours en "
-"usage."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "Japon"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"Le jeu de tambours Taiko vient du japon. Ce type de tambour était à "
-"l'origine utilisé pour effrayer l'ennemi dans la bataille. Il est très "
-"puissant, et ses représentations sont très excitantes, avec les "
-"applaudissements de la foule et les hurlements des musiciens !"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "Écosse et Irlande"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -10390,13 +10370,44 @@ msgstr ""
 "caractéristiques sont la cornemuse, le violon, la flûte, la harpe et "
 "l'accordéon."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "Musique classique européenne"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"L'Europe est la patrie de la musique classique. Des compositeurs célèbres "
+"comme Bach, Beethoven et Mozart ont changé à jamais l'histoire de la musique."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "États-Unis d'Amérique"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"Les USA ont aussi une grande variété de genres musicaux, mais peut être ils "
+"sont plus connus pour leur musique rock n'roll. Cette musique recourt à des "
+"chanteurs, des guitares et des tambours."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "Italie"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -10407,28 +10418,49 @@ msgstr ""
 "acteurs racontent une histoire en chantant et en gesticulant. Les chanteurs "
 "d'opéra, hommes et femmes, apprennent des techniques particulières de chant."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Musique classique européenne"
+msgid "Japan"
+msgstr "Japon"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"L'Europe est la patrie de la musique classique. Des compositeurs célèbres "
-"comme Bach, Beethoven et Mozart ont changé à jamais l'histoire de la musique."
+"Le jeu de tambours Taiko vient du japon. Ce type de tambour était à "
+"l'origine utilisé pour effrayer l'ennemi dans la bataille. Il est très "
+"puissant, et ses représentations sont très excitantes, avec les "
+"applaudissements de la foule et les hurlements des musiciens !"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "Moyen-Orient"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"La musique est une partie très importante de la culture du Moyen-Orient. Des "
+"musiques particulières sont jouées pour appeler les fidèles à la prière. Le "
+"luth est un instrument inventé il y a des milliers d'années et toujours en "
+"usage."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "Mexique"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10439,21 +10471,38 @@ msgstr ""
 "guitares, des trompettes et des violons. Ces groupes jouent dans de "
 "multiples occasions, y compris les mariages et les réceptions."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Afrique"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"La musique fait partie de la vie quotidienne en Afrique. La musique "
+"africaine est caractérisée par un grand nombre de tamtams qui sont "
+"considérés comme des instruments sacrés et magiques."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "États-Unis d'Amérique"
+msgid "Australia"
+msgstr "Australie"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"Les USA ont aussi une grande variété de genres musicaux, mais peut être ils "
-"sont plus connus pour leur musique rock n'roll. Cette musique recourt à des "
-"chanteurs, des guitares et des tambours."
+"Les aborigènes ont été le premier peuple à vivre en Australie. Ils chantent "
+"et jouent des instruments comme le didgeridoo. Il est fabriqué à partir d'un "
+"tronc et peut mesurer jusqu'à cinq mètres de long !"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18590,14 +18639,14 @@ msgstr ""
 "Une lettre est écrite et/ou parlée. Des mots sont affichés, l'enfant doit "
 "trouver le ou les mots contenant cette lettre."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr ""
 "Nous sommes désolés, la traduction dans votre langue n'est pas encore "
 "disponible."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18607,7 +18656,7 @@ msgstr ""
 "GCompris est développé par la communauté KDE. Vous pouvez traduire GCompris "
 "en rejoignant l'équipe de traduction à <a href=\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -19280,7 +19329,17 @@ msgstr ""
 "xylophone. Tu peux entendre à nouveau la séquence en cliquant sur le bouton "
 "de répétition."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr ""
+"Clavier numérique : 1 à 6 sélectionner/désélectionner les points "
+"correspondants"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -19290,12 +19349,12 @@ msgstr ""
 "son même si les voix et les effets sont désactivés dans la configuration "
 "principale."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Quitter"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Continuer"

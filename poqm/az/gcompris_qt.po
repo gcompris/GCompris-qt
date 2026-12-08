@@ -230,6 +230,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -266,6 +270,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5352,7 +5357,7 @@ msgstr "Boşluq: elementi seçin"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Səkmə: sualı təkrarlamaq"
@@ -5882,7 +5887,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Çəhrayı ördəyi tapın"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5891,12 +5896,12 @@ msgstr ""
 "Bu çalışma səsli işləyir, buna görə də, hətta əsas tənzimləmələrdən səs "
 "effektləri söndürülmüş olsa da bəzi səslənmə eşidiləcəkdir."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Çıxış"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Davam edin"
@@ -8120,7 +8125,51 @@ msgstr ""
 "Üçüncü səviyyədə, təsadüfi mətn göstəriləcək. Siz bu mətnin məzmununa uyğun "
 "heyvanı tapmalısınız."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Oxlar: Seçilmiş cisimi hərəkət etdirin"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: select an item"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "Boşluq: elementi seçin"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Səkmə (Tab): ipuclarına baxmaq (yalnız ipucu nişanı aktiv olduqda)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Enter: OLDU (OK) düyməsi göründükdə cavabınızı doğrulayın"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -8129,12 +8178,12 @@ msgstr ""
 "Bu çalışma səsli işləyir, buna görə də, hətta əsas tənzimləmələrdən səs "
 "effektləri söndürülmüş olsa da bəzi səslənmə eşidiləcəkdir."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Çıxış"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Davam edin"
@@ -8162,29 +8211,10 @@ msgstr "Bu heyvanın tək dırnağı var."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Toyuq"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"Toyuqlar qaqqıldayır. Ev toyuqlarının qanadları var, lakin onlar uzaq "
-"məsafəyə uçmaq qabiliyyətinə malik deyillər. Onların başında pipikləri var."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "Bu heyvanın başında pipik var."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "İnək"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -8195,10 +8225,29 @@ msgstr ""
 "20.000-ə qədər dadbilmə reseptorları ilə inkişaf etmiş dadbilmə "
 "qabiliyyətinə malikdirlər. Onlar 8 km uzaqdan iyi aşkar edə bilirlər."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Bu heyvanın 20.000-ə qədər dadbilmə reseptorları var."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "Bayquş"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"Bayquş \"huu huu!\" deyə səs çıxarır. Bayquşlar gecə həyat tərzi keçirən "
+"heyvanlardaır. Onlar güclü eşitmə və gecə görmə qabiliyyətinə malikdirlər."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Bu heyvan gecə quşudur."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -8243,10 +8292,48 @@ msgstr ""
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
+msgid "Sheep"
+msgstr "Qoyun"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:82
+msgctxt "board1|"
+msgid ""
+"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
+"can be sheared and used to produce textile fibre."
+msgstr ""
+"Qoyunlar mələyir. Əksər qoyunlar yun örtüyünə malikdir. Yunu qırxmaq və onu "
+"sap və ya iplik hazırlanmasında istifadə etmək olar."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:85
+msgctxt "board1|"
+msgid "This animal produces wool."
+msgstr "Bu heyvandan biz yun qırxırıq."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "İt"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"İtlər hamıldayır. İtlər ən qədim ev heyvanı hesab olunur. Onların əcdadı "
+"canavarlardır."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Bu heyvanın əcdadı canavardır."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
 msgid "Duck"
 msgstr "Ördək"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:82
+#: activities/explore_farm_animals/resource/board/board1.qml:106
 msgctxt "board1|"
 msgid ""
 "The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
@@ -8256,67 +8343,29 @@ msgstr ""
 "xoşlayırlar. Su keçirməyən lələkləri və üzgəcli ayaqları onların suda "
 "asanlıqla üzməsinə imkan verir."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:85
+#: activities/explore_farm_animals/resource/board/board1.qml:109
 msgctxt "board1|"
 msgid "This animal has webbed feet and can swim on the water."
 msgstr "Bu heyvanın üzgəcli ayaqları var və suda üzə bilirlər."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "Bayquş"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"Bayquş \"huu huu!\" deyə səs çıxarır. Bayquşlar gecə həyat tərzi keçirən "
-"heyvanlardaır. Onlar güclü eşitmə və gecə görmə qabiliyyətinə malikdirlər."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Bu heyvan gecə quşudur."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "İt"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"İtlər hamıldayır. İtlər ən qədim ev heyvanı hesab olunur. Onların əcdadı "
-"canavarlardır."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Bu heyvanın əcdadı canavardır."
-
 #: activities/explore_farm_animals/resource/board/board1.qml:117
 msgctxt "board1|"
-msgid "Sheep"
-msgstr "Qoyun"
+msgid "Chicken"
+msgstr "Toyuq"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:118
 msgctxt "board1|"
 msgid ""
-"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
-"can be sheared and used to produce textile fibre."
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
 msgstr ""
-"Qoyunlar mələyir. Əksər qoyunlar yun örtüyünə malikdir. Yunu qırxmaq və onu "
-"sap və ya iplik hazırlanmasında istifadə etmək olar."
+"Toyuqlar qaqqıldayır. Ev toyuqlarının qanadları var, lakin onlar uzaq "
+"məsafəyə uçmaq qabiliyyətinə malik deyillər. Onların başında pipikləri var."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:121
 msgctxt "board1|"
-msgid "This animal produces wool."
-msgstr "Bu heyvandan biz yun qırxırıq."
+msgid "This animal has a comb on its head."
+msgstr "Bu heyvanın başında pipik var."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -8370,7 +8419,7 @@ msgstr ""
 "Abidələr haqqında biliklər əldə etmək üçün ləkələrə vurun və sonra onları "
 "olduğu yeri xəritədə göstərin."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "Fotoşəkillər Vikipediyadan alınıb."
@@ -8378,10 +8427,94 @@ msgstr "Fotoşəkillər Vikipediyadan alınıb."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
+msgid "Colosseum"
+msgstr "Kolizey"
+
+#: activities/explore_monuments/resource/board/board1.qml:20
+msgctxt "board1|"
+msgid ""
+"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
+"buildings. Even 2000 years after it was built, and despite centuries when "
+"the abandoned building was pillaged for building materials, it is instantly "
+"recognizable as a classical template for the stadia of today. It was the "
+"first permanent amphitheatre to be raised in Rome, and the most impressive "
+"arena the Classical world had yet seen."
+msgstr ""
+"Kolizey və ya Coliseum, buğun klassik Roma binalarından ən tanınmışıdır. "
+"İnşasından 2000 il keçməsinə baxmayaraq, binanın inşaat malları üçün "
+"dəfələrlə qarət olunmasıa baxmayaraq, bu gün də müasir stadionların bir "
+"nümunəsi olaraq dərhal tanınır. Kolizey Romada inşa edilən dünyanın gördüyü "
+"və bu günə qədər qalan ilk amfiteatrıdır."
+
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid "The Great Wall of China"
+msgstr "Böyük Çin Səddi"
+
+#: activities/explore_monuments/resource/board/board1.qml:31
+msgctxt "board1|"
+msgid ""
+"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
+"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
+"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
+"east to west of China."
+msgstr ""
+"Böyük Çin Səddi, 1987-ci ildə UNESCO tərəfindən Dünya Mirası siyahısına "
+"əlavə olunmuşdur. Böyük bir əjdaha kimi o, çöllərdə, səhralarda, dağlarda və "
+"düzənliklərdə aşağı-yuxarı qıvrılaraq Çinin şərqindən qərbinə qədər, "
+"təxminən 13 170 mil (21 196 km) məsafədə uzanır."
+
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "Petra"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"Petra, qayalarda oyulmuş memarlıq üslubu və su kanalları sistemi ilə "
+"tanınmış cənubi İordaniyanın Maan vilayəində yerləşən tarixi və arxeloji bir "
+"şəhərdir. Eradan əvvəl Ərəb Nəbatilərin paytaxtı olduğu ehtimal edilən bu "
+"şəhər ən çox turist cəzb edən abidəsi olmaqla bərabər həm də İordaniyanın "
+"simvolu sayılır."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "Tc-Mahal, Hindistan"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"Tac-Mahal, hindistanın Aqra şəhərindəki Yamuna çayının cənub sahilində "
+"yerləşən ağ mərmərli bir türbədir. 1632-ci ildə Babur hökmdarı Şah Cahan "
+"tərəfindən ən çox sevdiyi xanımı Mümtaz Mahalın məzarı üzərində ucaldıldı."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "Tac-Mahal"
+
+#: activities/explore_monuments/resource/board/board1.qml:63
+#: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
 msgid "Chichén Itzá"
 msgstr "Chichén Itzá"
 
-#: activities/explore_monuments/resource/board/board1.qml:20
+#: activities/explore_monuments/resource/board/board1.qml:64
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -8401,72 +8534,13 @@ msgstr ""
 "Kolumbun zamanından əvvəl inşa edilmiş və bir müddət Yukatan' ın dini "
 "mərkəzi olaraq xidmət etmişdir."
 
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid "Colosseum"
-msgstr "Kolizey"
-
-#: activities/explore_monuments/resource/board/board1.qml:31
-msgctxt "board1|"
-msgid ""
-"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
-"buildings. Even 2000 years after it was built, and despite centuries when "
-"the abandoned building was pillaged for building materials, it is instantly "
-"recognizable as a classical template for the stadia of today. It was the "
-"first permanent amphitheatre to be raised in Rome, and the most impressive "
-"arena the Classical world had yet seen."
-msgstr ""
-"Kolizey və ya Coliseum, buğun klassik Roma binalarından ən tanınmışıdır. "
-"İnşasından 2000 il keçməsinə baxmayaraq, binanın inşaat malları üçün "
-"dəfələrlə qarət olunmasıa baxmayaraq, bu gün də müasir stadionların bir "
-"nümunəsi olaraq dərhal tanınır. Kolizey Romada inşa edilən dünyanın gördüyü "
-"və bu günə qədər qalan ilk amfiteatrıdır."
-
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "Xilasedici İsa heykəli"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"Xilasedici İsa heykəli, Braziliyanın Rio-de-Janeyro şəhərindəki İsa Məsihin "
-"art-deko üslubundakı heykəlidir. Dünya miqyasında xristian simvolu olan "
-"heykəl, eyni zamanda həm Rio-de-Janeyro şəhərinin həm də Braziliyanın mədəni "
-"simvolu kimi tanındı."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
-msgctxt "board1|"
-msgid "The Great Wall of China"
-msgstr "Böyük Çin Səddi"
-
-#: activities/explore_monuments/resource/board/board1.qml:53
-msgctxt "board1|"
-msgid ""
-"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
-"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
-"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
-"east to west of China."
-msgstr ""
-"Böyük Çin Səddi, 1987-ci ildə UNESCO tərəfindən Dünya Mirası siyahısına "
-"əlavə olunmuşdur. Böyük bir əjdaha kimi o, çöllərdə, səhralarda, dağlarda və "
-"düzənliklərdə aşağı-yuxarı qıvrılaraq Çinin şərqindən qərbinə qədər, "
-"təxminən 13 170 mil (21 196 km) məsafədə uzanır."
-
-#: activities/explore_monuments/resource/board/board1.qml:63
-#: activities/explore_monuments/resource/board/board1.qml:66
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "Maçu-Pikçu"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8484,48 +8558,23 @@ msgstr ""
 "qayalardan oyaraq yaradıb. Bu ərazi yuxarı Amazon hövzəsindəki And "
 "dağlarının şərq yamacında yerləşir və bitki və heyvanat aləmi ilə zəngindir."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "Petra"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"Petra, qayalarda oyulmuş memarlıq üslubu və su kanalları sistemi ilə "
-"tanınmış cənubi İordaniyanın Maan vilayəində yerləşən tarixi və arxeloji bir "
-"şəhərdir. Eradan əvvəl Ərəb Nəbatilərin paytaxtı olduğu ehtimal edilən bu "
-"şəhər ən çox turist cəzb edən abidəsi olmaqla bərabər həm də İordaniyanın "
-"simvolu sayılır."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "Tc-Mahal, Hindistan"
+msgid "Christ the Redeemer"
+msgstr "Xilasedici İsa heykəli"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"Tac-Mahal, hindistanın Aqra şəhərindəki Yamuna çayının cənub sahilində "
-"yerləşən ağ mərmərli bir türbədir. 1632-ci ildə Babur hökmdarı Şah Cahan "
-"tərəfindən ən çox sevdiyi xanımı Mümtaz Mahalın məzarı üzərində ucaldıldı."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "Tac-Mahal"
+"Xilasedici İsa heykəli, Braziliyanın Rio-de-Janeyro şəhərindəki İsa Məsihin "
+"art-deko üslubundakı heykəlidir. Dünya miqyasında xristian simvolu olan "
+"heykəl, eyni zamanda həm Rio-de-Janeyro şəhərinin həm də Braziliyanın mədəni "
+"simvolu kimi tanındı."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8559,10 +8608,50 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Qütüb Minar"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"74 metr yüksəklikdə yerləşən Qütüb Minar dünyanın ən uzun kərpic minarəsi və "
+"Mohalidəki Fateh Bürc'dən sonra Hindistandakı ın uzun ikinci minarədir. "
+"Çevrəsindəki antik və orta əsrlər abidələri ilə bərabər UNESCO Dünya İrsi "
+"Siyahısına daxil olan Qütüb Kompleksindən ibarətdir.Dehli şəhərinin Mehrauli "
+"bölgəsində yerləşən qüllə, qırmızı kərpicdən və mərmərdən inşa edilmişdir."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Ranq Qar"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"Ranq Qar, bir zamanlar Ahom krallarının və zadəganlarının Rupahi Pathar'da "
+"müxtəlif idman yarışları və iri heyvanların döyüşlərində, xüsusilə Ahom'un "
+"paytaxtı Ranqpur'dakı Ronqali Buhi festivalında, kralların və ailəsinin "
+"oyunları seyr etmək üçün oturduqları iki mərtəbəli bir binadır."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Hava Mahal"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8577,36 +8666,13 @@ msgstr ""
 "cəhrayı qum daşından inşa edilən saray, Şəhər Sarayın kənarında yerləşir və "
 "qadın otaqlarına qədər uzanır."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "Hind Darvazası"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"Hind Darvazası, Hindistanın Mumbay şəhərində yerləşən ən bənzərsiz "
-"yerlərindən biridir. Bu nəhəng tikili 1924-cü ildə Velinqton Bərəsi (əvəllər "
-"Apollo Bunder adı ilə tanınırdı) yaxınlığında Kolaba rayonunda inşa edilmiş "
-"və oradan Mumbay vilayətinə və Ərəb dənizinə gözəl mənzərə açılır. Hind "
-"Darvazası, Hindistanın əsas limanlarını göstərən bir abidədir və ilk dəfə "
-"gələn ziyarətçilər üçün xüsusi bir turistik cazibəsi vardır."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Böyük Əstup"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8621,13 +8687,33 @@ msgstr ""
 "hörmət və ehtiram əlaməti olaraq yüksək rütbəni təmsil edən çətirə bənzər "
 "bir tikili olan çatra adlanan tac ilə örtülüb."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Viktoriya xatirə abidəsi"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Victoriya xatirə abidəsi Britaniya İmperatorluğunun Hindistandakı "
+"yüksəlişini əbədiləşdirmək üçün inşa edilmişdir. O, Kəlküttə şəhərinin "
+"memarlığının ən yüksək nöqtəsi hesab olunur və İngilis və Babur memarlığının "
+"ən yaxşı xüsusiyyətlərini özündə birləşdirir. Victoria abidəsinin salonu ağ "
+"Makrana mərmərləri ilə inşa edilib."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Acanta Mağaraları"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8646,13 +8732,13 @@ msgstr ""
 "edən, təsirli rəsimlərdən ibarətdir. 1983-cü ildən bu yana, mağaralar, "
 "UNESCO Dünya Mirası siyahısındadır."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Konarak Günəş Məbədi"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8663,32 +8749,36 @@ msgstr ""
 "məbəddir. Nəhəng bir arabaya bənzəyən məbəd, bütün tikilini əhatə edən zərif "
 "daş oymaları ilə məhşurdur."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Maysur Sarayı"
+msgid "Gateway of India"
+msgstr "Hind Darvazası"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"Maysore sarayı və ya Maysore Maharaca Sarayı, Hindistanın ən görkəmli "
-"abidələrindən biridir. Həmçinin AMba Vilas kimi tanınan abidə Maysore "
-"şəhərinin qəlbində yerləşir. Saray 14-cü əsrdə Vodeyar kralları tərəfindən "
-"inşa etdirilmişdir."
+"Hind Darvazası, Hindistanın Mumbay şəhərində yerləşən ən bənzərsiz "
+"yerlərindən biridir. Bu nəhəng tikili 1924-cü ildə Velinqton Bərəsi (əvəllər "
+"Apollo Bunder adı ilə tanınırdı) yaxınlığında Kolaba rayonunda inşa edilmiş "
+"və oradan Mumbay vilayətinə və Ərəb dənizinə gözəl mənzərə açılır. Hind "
+"Darvazası, Hindistanın əsas limanlarını göstərən bir abidədir və ilk dəfə "
+"gələn ziyarətçilər üçün xüsusi bir turistik cazibəsi vardır."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Çarminar"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8703,65 +8793,24 @@ msgstr ""
 "abidə ilə tanınırdı. Çarminar, dörd minarəli nəhəng və əzəmətli bir "
 "tikilidir."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Viktoriya xatirə abidəsi"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Victoriya xatirə abidəsi Britaniya İmperatorluğunun Hindistandakı "
-"yüksəlişini əbədiləşdirmək üçün inşa edilmişdir. O, Kəlküttə şəhərinin "
-"memarlığının ən yüksək nöqtəsi hesab olunur və İngilis və Babur memarlığının "
-"ən yaxşı xüsusiyyətlərini özündə birləşdirir. Victoria abidəsinin salonu ağ "
-"Makrana mərmərləri ilə inşa edilib."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Ranq Qar"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"Ranq Qar, bir zamanlar Ahom krallarının və zadəganlarının Rupahi Pathar'da "
-"müxtəlif idman yarışları və iri heyvanların döyüşlərində, xüsusilə Ahom'un "
-"paytaxtı Ranqpur'dakı Ronqali Buhi festivalında, kralların və ailəsinin "
-"oyunları seyr etmək üçün oturduqları iki mərtəbəli bir binadır."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Qütüb Minar"
+msgid "Mysore Palace"
+msgstr "Maysur Sarayı"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"74 metr yüksəklikdə yerləşən Qütüb Minar dünyanın ən uzun kərpic minarəsi və "
-"Mohalidəki Fateh Bürc'dən sonra Hindistandakı ın uzun ikinci minarədir. "
-"Çevrəsindəki antik və orta əsrlər abidələri ilə bərabər UNESCO Dünya İrsi "
-"Siyahısına daxil olan Qütüb Kompleksindən ibarətdir.Dehli şəhərinin Mehrauli "
-"bölgəsində yerləşən qüllə, qırmızı kərpicdən və mərmərdən inşa edilmişdir."
+"Maysore sarayı və ya Maysore Maharaca Sarayı, Hindistanın ən görkəmli "
+"abidələrindən biridir. Həmçinin AMba Vilas kimi tanınan abidə Maysore "
+"şəhərinin qəlbində yerləşir. Saray 14-cü əsrdə Vodeyar kralları tərəfindən "
+"inşa etdirilmişdir."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8776,56 +8825,10 @@ msgstr "Verilmiş abidənin yerləşdiyi yerə vurun."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Mont-Sent-Mişel"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"Mont-Sent_Mişel, Normandiyada, Kuesnon çayını ağzında, Avranş şəhəri "
-"yaxınlığında yerləşən qayalıqlardan ibarət qabarma çəkilmə bölgəsində "
-"yerləşən bir adadır. Adanın ən yüksən nöqtəsi, monastrın dəniz səviyyəsindən "
-"170 metr yüksəklikdə yerləşən zəng qülləsinin sivri ucudur. Adada hal-"
-"hazırda 50-dən çox insan yaşayır. Mont-Sent-Mişelin bənzərsin xüsusiyyəti "
-"tamamilə suyla əhatə olunması və ora girişin yalnız qabarma, çəkilmə zamanı "
-"mümkün olmasıdır."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "Karkason qəsri"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"Hər il 4 milyondan çox turisti qəbul edən Karkason, Mont-Sent-Mişel və "
-"Parisdəki Notr-Dam kilsəsi ilə paralel olaraq Fransanın ən tanınmış turistik "
-"yerlərindən biridir. 1997-ci ildən UNESCO Dünya İrsi Siyahısında olan "
-"Karkason qəsri, orta əsrlər memarlığının dramatik bir ifadəsidir və yeni "
-"qəsəbənin cənub-şərqindəki Aude çayının üstündə yüksək bir qayalıqda "
-"yerləşir."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "Reyms katedralı"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8843,52 +8846,54 @@ msgstr ""
 "turistlər üçün Məkkə kimi olmuş və hər ildə 1.5 milyon ziyarətçini qəbul "
 "etməkdədir."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Mont-Sent-Mişel"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"Mont-Sent_Mişel, Normandiyada, Kuesnon çayını ağzında, Avranş şəhəri "
+"yaxınlığında yerləşən qayalıqlardan ibarət qabarma çəkilmə bölgəsində "
+"yerləşən bir adadır. Adanın ən yüksən nöqtəsi, monastrın dəniz səviyyəsindən "
+"170 metr yüksəklikdə yerləşən zəng qülləsinin sivri ucudur. Adada hal-"
+"hazırda 50-dən çox insan yaşayır. Mont-Sent-Mişelin bənzərsin xüsusiyyəti "
+"tamamilə suyla əhatə olunması və ora girişin yalnız qabarma, çəkilmə zamanı "
+"mümkün olmasıdır."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "Eyfel ülləsi"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"Bütün dünyada tanınan bu qüllə, Fransız inqilabının yüz illiyinə həsr "
+"olunmuş festival üçün Beynəlxalq Paris Sərgisi üçün 1889-cu ildə inşa "
+"edilmişdir. Təntənəli açılışı tarixində dünyanın ən hündür qülləsi idi."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Pont-dyu-Qar"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"Pont-dyu-Qar, 50 km uzunluğundakı Nimes su xəttin Qardon çayı çayının "
-"üzərindən keçirmək üçün Xristianlıqdan az əvvəl inşa edilmişdir. Təxminən 50 "
-"m yüksəklikdə 275 m uzunluğunda ən çox uzunluğa sahib, əsl memarlıq əsəri "
-"olan körpünü Roma memarları və su çəkilişi üzrə mühəndislər inşa etmişlər."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Arle Amfiteatrı"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Bu Roma amfiteatrı, e. ə. birinci əsrə qədər uzanır və əslində Antik dövrdə "
-"qladiator döyüşləri və döyeş arabalarının yarışlarını keçirmək üçün inşa "
-"ediomişdir. Bir neçə dəfə dəyişdirilmiş və sonuncu dəfə 19-cu əsrdə təmir "
-"olunmuşdur."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Şamboard qəsri"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8903,13 +8908,35 @@ msgstr ""
 "doludur. Bu diqqət çəkən memearlıq əsəri adi bir qəsrdən daha çoxudur. Bu "
 "bir kralın həyata keçən arzusudur."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Şenonso qəsri"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"Şenons qəsri Laure vadisindəki bir çox qəsrlərdən biridir. O qeyri-adi "
+"arxitekturası və tanınır və böyük tarixi əhəmiyyətə malikdir. Bu səbəbdən "
+"bütün dünyadan minlərlə turusi özünə cəlb edir. Şenons qəsrini tarixçilər "
+"bəzən Xanımlar qəsri kimi adlandırırlar, çünki bu qəsrin, tikintisində və "
+"tərtibatında bir çox düörünün tanınmış xanımları iştirak etmişdir."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Rokamadur"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8925,6 +8952,26 @@ msgstr ""
 "qanunlarına meydan oxuyurmuş kimi təəsürat yaradır. Rokamadurun ən yaxşı "
 "təsviri yerli bir deyimdə öz əksini tapır: \"çayda evlər, evlərdə məbədlər, "
 "məbədlərdə daşlar, daşlarda qəsrlər\""
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Pont-dyu-Qar"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"Pont-dyu-Qar, 50 km uzunluğundakı Nimes su xəttin Qardon çayı çayının "
+"üzərindən keçirmək üçün Xristianlıqdan az əvvəl inşa edilmişdir. Təxminən 50 "
+"m yüksəklikdə 275 m uzunluğunda ən çox uzunluğa sahib, əsl memarlıq əsəri "
+"olan körpünü Roma memarları və su çəkilişi üzrə mühəndislər inşa etmişlər."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8947,41 +8994,43 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Şenonso qəsri"
+msgid "Arles Amphitheatre"
+msgstr "Arle Amfiteatrı"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"Şenons qəsri Laure vadisindəki bir çox qəsrlərdən biridir. O qeyri-adi "
-"arxitekturası və tanınır və böyük tarixi əhəmiyyətə malikdir. Bu səbəbdən "
-"bütün dünyadan minlərlə turusi özünə cəlb edir. Şenons qəsrini tarixçilər "
-"bəzən Xanımlar qəsri kimi adlandırırlar, çünki bu qəsrin, tikintisində və "
-"tərtibatında bir çox düörünün tanınmış xanımları iştirak etmişdir."
+"Bu Roma amfiteatrı, e. ə. birinci əsrə qədər uzanır və əslində Antik dövrdə "
+"qladiator döyüşləri və döyeş arabalarının yarışlarını keçirmək üçün inşa "
+"ediomişdir. Bir neçə dəfə dəyişdirilmiş və sonuncu dəfə 19-cu əsrdə təmir "
+"olunmuşdur."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "Eyfel ülləsi"
+msgid "Cité de Carcassonne"
+msgstr "Karkason qəsri"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"Bütün dünyada tanınan bu qüllə, Fransız inqilabının yüz illiyinə həsr "
-"olunmuş festival üçün Beynəlxalq Paris Sərgisi üçün 1889-cu ildə inşa "
-"edilmişdir. Təntənəli açılışı tarixində dünyanın ən hündür qülləsi idi."
+"Hər il 4 milyondan çox turisti qəbul edən Karkason, Mont-Sent-Mişel və "
+"Parisdəki Notr-Dam kilsəsi ilə paralel olaraq Fransanın ən tanınmış turistik "
+"yerlərindən biridir. 1997-ci ildən UNESCO Dünya İrsi Siyahısında olan "
+"Karkason qəsri, orta əsrlər memarlığının dramatik bir ifadəsidir və yeni "
+"qəsəbənin cənub-şərqindəki Aude çayının üstündə yüksək bir qayalıqda "
+"yerləşir."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8996,44 +9045,39 @@ msgstr "Verilmiş abidənin yerləşdiyi yerə vurun."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Noyşvanştayn qəsri"
+msgid "Schwerin Palace"
+msgstr "Şverinq qəsri"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"Dünyanın ən əsrarəngiz qalası Noyşvanştayn adlanır və o, Bavaroyanın cənub-"
-"qərbində Füssen yaxınlığındakı qayalı təpəliklərdə yerləşir. Disneyland "
-"parklarındakı Yatmış Gözəl Qəsri bu qəsrdən ilham alınaraq yaradılmışdlr. Bu "
-"qəsr Bavariya kralı II Lyüdvik tərəfindən tikilmişdir. Qəsrin tikintis başa "
-"çatmağa az qalmış dəli olduğuna inandırılmış II Lyüdovik bir neçə gün sonra "
-"qəsrdə ölü tapılır. Noyşvanştayn Almaniyanın ən çox fotoşəkili çəkilən "
-"tikilisi və ən məhşur turistik yerlərindən biridir."
+"Bu romantik, əsrarəngiz qəsr, öz qüllələri, qübbələri və qanadları ilə "
+"Şverin gölünün sularında əks olunur. II Frans Fridrixin hakimiyyətinin "
+"əzəmətinin simvolu kimi qəbul edilən bu qəsrin tikinitisi 1857-ci ildə başa "
+"çatmışdır."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Trier imperator hamamları"
+msgid "Berlin Cathedral"
+msgstr "Berlin katedralı"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"İmperator hamamları Trier'də yerləşir. O, Almaniyadakı ən böyük hamamlar "
-"kompleksidir. O, Müqəddəs Peter, Müqəddəs Ana kilsəsi kimi UNESCO Dünya İRSİ "
-"Sİyahısına daxil edilmiş Roma abidələrinin bir hissəsihesab olunur."
+"Berlin katedralı şəhərin ən böyük kilsələrindən biridir və o, Almaniyanın "
+"protestant kilsələri üçün əhəmiyyətli mərkəz kimi tanınır. Kilsənin "
+"sərhədlərini aşan katedral, Almaniyadan və xaricdən hər il minlərlə "
+"ziyarətçi cəzb etməkdədir."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -9060,47 +9104,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "Berlin katedralı"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"Berlin katedralı şəhərin ən böyük kilsələrindən biridir və o, Almaniyanın "
-"protestant kilsələri üçün əhəmiyyətli mərkəz kimi tanınır. Kilsənin "
-"sərhədlərini aşan katedral, Almaniyadan və xaricdən hər il minlərlə "
-"ziyarətçi cəzb etməkdədir."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Şverinq qəsri"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Bu romantik, əsrarəngiz qəsr, öz qüllələri, qübbələri və qanadları ilə "
-"Şverin gölünün sularında əks olunur. II Frans Fridrixin hakimiyyətinin "
-"əzəmətinin simvolu kimi qəbul edilən bu qəsrin tikinitisi 1857-ci ildə başa "
-"çatmışdır."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "Konstantin Bazilikası"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -9113,13 +9120,13 @@ msgstr ""
 "xarabalıqlar içərisində yaşayış məskəni qurdular. 12-ci əsrdə Trier baş "
 "arxiyepiskopunun yaşayacağı bir qüllə halına gətirildi."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "Vorms katedralı"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -9131,6 +9138,48 @@ msgstr ""
 "Almaniya şəhəri Vorms'dakı bir Roman katedralıdır. Ayrı-ayrı konusşəkilli, "
 "qumdaşından tikilmiş Vorms katedralı on ikinci əsrdə mərhələli inşa dilmiş "
 "və çox hissəsi 1181-ci ilədək tamamlanmışdır."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Trier imperator hamamları"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"İmperator hamamları Trier'də yerləşir. O, Almaniyadakı ən böyük hamamlar "
+"kompleksidir. O, Müqəddəs Peter, Müqəddəs Ana kilsəsi kimi UNESCO Dünya İRSİ "
+"Sİyahısına daxil edilmiş Roma abidələrinin bir hissəsihesab olunur."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Noyşvanştayn qəsri"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"Dünyanın ən əsrarəngiz qalası Noyşvanştayn adlanır və o, Bavaroyanın cənub-"
+"qərbində Füssen yaxınlığındakı qayalı təpəliklərdə yerləşir. Disneyland "
+"parklarındakı Yatmış Gözəl Qəsri bu qəsrdən ilham alınaraq yaradılmışdlr. Bu "
+"qəsr Bavariya kralı II Lyüdvik tərəfindən tikilmişdir. Qəsrin tikintis başa "
+"çatmağa az qalmış dəli olduğuna inandırılmış II Lyüdovik bir neçə gün sonra "
+"qəsrdə ölü tapılır. Noyşvanştayn Almaniyanın ən çox fotoşəkili çəkilən "
+"tikilisi və ən məhşur turistik yerlərindən biridir."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -9145,78 +9194,28 @@ msgstr "Verilmiş abidənin yerləşdiyi yerə vurun."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Kabrillio dövlət qoruğu"
+msgid "Statue of Liberty"
+msgstr "Azadlıq heykəli"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"Kaliforniyadakı San-Diyeqo'dakı Point Loma'da yerləşən Kabrillo dovlət "
-"qoruğu Amerika Birləşmiş Ştatlarının Qərb sahilindəki ilk avripalı olan Xuan "
-"Rodriqes Kabrillo xatirəsinə hyaradılıb. Milliyətcə portuqal olan Kabrillo, "
-"ispan bayrağı altında Yeni Dünyanı kəşf etməyə yollandı. O, Meksika "
-"sahillərindən yollandıqdan üç ay sonra 1542-ci ilin sentyabrında San-Diyeqo "
-"körfəzinə çatdı."
+"Bəlkə də ABŞ-ın ən tanınmış abidəsi və simvolu olan Azadlıq heykəli Nyu-"
+"Yorkda kiçik bir adada yerləşir. Heykəl fransız xalqından bir hədiyyə kimi "
+"1886-cı ildə ucaldılmışdır."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Çelli kanyonu"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"Çelli kanyonu ABŞ-da yerləşən qoruqdur. 1931-ci il aprelin 1-də ABŞ Milli "
-"Park xidmətinin bir bölməsi kimi yaradılmışdır. Arizona ştatının şimal-"
-"şərqində navaxoların məskunlaşma məkanı daxilində yerləşir. Burada, 84000 "
-"akr park ərazisində anasazi və daha sonralar buraları zəbt etmiş navaxo "
-"hindularının yaşayış məskənlərinin qalıqları var. Bundan başqa Çelli "
-"kanyonunda kanyonun dibindən ucalan 800 futluq qumdan monolit daxil olmaqla "
-"müxtəlif bənzərsiz geoloji formalaşmalar mövcuddur."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "Sen_markos qalası"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"Sent Avqustino şəhərindəki Sen-Markos qalası müdafiə məqsədi ilə 1695-ci "
-"ildə hələ Florida ispan ərazisinin bir hissəsi olduğu vaxt inşa edilmişdir. "
-"Qalanın tikintisində nadir tikinti materialı olan baluqqulağı əhəngindən "
-"istifadə edilmişdir. Ulduzşəkilli Kastilio fortu ölkənin ən qədim daş qalası "
-"hesab olunur."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Klinton qalası"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -9230,33 +9229,34 @@ msgstr ""
 "qorumaq üçün inşa edilmişdir. Qala əslində heç bir döyüşdə iştirak "
 "etməmişdir. Klinton qalası 1946-cı ildən memarlıq abidəsi kimi qorunur."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "Corc Vaşinqtonun anadan olduğu yer"
+msgid "Mount Rushmore"
+msgstr "Raşmor dağı"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"Corc Vaşinqtonun anadan olduğu yer ABŞ-ın Virginya ştatının Vestmorlend "
-"bölgəsində yerləşir. Corc Vaşinqton 22 fevral 1732-ci ildə burada anadan "
-"olub və 3 yaşına kimi burada yaşayıb, sonra artıq yeniyetmə çağında buraya "
-"dönüb."
+"Raşmor dağı, ABŞ, Cənubi Dakotanın Kistoun şəhərindən cənub-qərbdəki Blek-"
+"Hills massivində yerləşir. Bu dağ, onun qranit suxurunda ABŞ-ın dörd "
+"prezidentinin - Corc Vaşinqton, Tomas Ceferson, Teodora Ruzvelt, Avraam "
+"Linkolnun 18.6 metr hündürlüyündə yonulmuş barelyefləri ilə tanınır."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Linkoln xatirə abidəsi"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -9273,34 +9273,13 @@ msgstr ""
 "illərdə ucaldılmış abidə bütün insanların azad olmasına inamın simvolu kimi "
 "inşa edilib."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Raşmor dağı"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"Raşmor dağı, ABŞ, Cənubi Dakotanın Kistoun şəhərindən cənub-qərbdəki Blek-"
-"Hills massivində yerləşir. Bu dağ, onun qranit suxurunda ABŞ-ın dörd "
-"prezidentinin - Corc Vaşinqton, Tomas Ceferson, Teodora Ruzvelt, Avraam "
-"Linkolnun 18.6 metr hündürlüyündə yonulmuş barelyefləri ilə tanınır."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Navaxo Milli Abidəsi"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -9323,31 +9302,81 @@ msgstr ""
 "cənuba köç etmək məcburriyyətində qalır və burada sonralar navaxo qəbiləsi "
 "məskinlaşır."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "Azadlıq heykəli"
+msgid "George Washington Birthplace"
+msgstr "Corc Vaşinqtonun anadan olduğu yer"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"Bəlkə də ABŞ-ın ən tanınmış abidəsi və simvolu olan Azadlıq heykəli Nyu-"
-"Yorkda kiçik bir adada yerləşir. Heykəl fransız xalqından bir hədiyyə kimi "
-"1886-cı ildə ucaldılmışdır."
+"Corc Vaşinqtonun anadan olduğu yer ABŞ-ın Virginya ştatının Vestmorlend "
+"bölgəsində yerləşir. Corc Vaşinqton 22 fevral 1732-ci ildə burada anadan "
+"olub və 3 yaşına kimi burada yaşayıb, sonra artıq yeniyetmə çağında buraya "
+"dönüb."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Çelli kanyonu"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"Çelli kanyonu ABŞ-da yerləşən qoruqdur. 1931-ci il aprelin 1-də ABŞ Milli "
+"Park xidmətinin bir bölməsi kimi yaradılmışdır. Arizona ştatının şimal-"
+"şərqində navaxoların məskunlaşma məkanı daxilində yerləşir. Burada, 84000 "
+"akr park ərazisində anasazi və daha sonralar buraları zəbt etmiş navaxo "
+"hindularının yaşayış məskənlərinin qalıqları var. Bundan başqa Çelli "
+"kanyonunda kanyonun dibindən ucalan 800 futluq qumdan monolit daxil olmaqla "
+"müxtəlif bənzərsiz geoloji formalaşmalar mövcuddur."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Kabrillio dövlət qoruğu"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"Kaliforniyadakı San-Diyeqo'dakı Point Loma'da yerləşən Kabrillo dovlət "
+"qoruğu Amerika Birləşmiş Ştatlarının Qərb sahilindəki ilk avripalı olan Xuan "
+"Rodriqes Kabrillo xatirəsinə hyaradılıb. Milliyətcə portuqal olan Kabrillo, "
+"ispan bayrağı altında Yeni Dünyanı kəşf etməyə yollandı. O, Meksika "
+"sahillərindən yollandıqdan üç ay sonra 1542-ci ilin sentyabrında San-Diyeqo "
+"körfəzinə çatdı."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Fort-Samter"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9359,6 +9388,26 @@ msgstr ""
 "XIX əsrdə Çarlston şəhərini və portunu qorumaq üçün inşa edilmişdir. 12 "
 "aprel 1861-ci ildə Fort-Samter uğrunda baş verən döyüşlə ABŞ-da vətəndaş "
 "müharibəsi başladı. 1948-ci ildə fort ABŞ-ın milli abidəsi elan olundu."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "Sen_markos qalası"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"Sent Avqustino şəhərindəki Sen-Markos qalası müdafiə məqsədi ilə 1695-ci "
+"ildə hələ Florida ispan ərazisinin bir hissəsi olduğu vaxt inşa edilmişdir. "
+"Qalanın tikintisində nadir tikinti materialı olan baluqqulağı əhəngindən "
+"istifadə edilmişdir. Ulduzşəkilli Kastilio fortu ölkənin ən qədim daş qalası "
+"hesab olunur."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9425,10 +9474,31 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "Qırmızı ehram"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"Qırmızı ehram, firon Snofru' nun ilk dəfə hamar kənarlı piramida tikməsinə "
+"uğurlu cəhdidir. ehramın hündürlüyü 104 metrdir, bu da Misirdə hündürlüyünə "
+"görə dördüncü ehramdır. Ehramın tikintisində tikinti materialı kimi qırmızı "
+"kirəc daşından istifadə olunmuşdur."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "Meydum ehramı"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9447,27 +9517,6 @@ msgstr ""
 "edirlər. İnşası zamanı müəyyən vaxtlarda ehramın pillələri kirəc ilə "
 "doldurulmuşdur, bu da misirlilərin ilk dəfə ehram tikmələrinə cəhd etmələri "
 "kimi qəbul olunur."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "Qırmızı ehram"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"Qırmızı ehram, firon Snofru' nun ilk dəfə hamar kənarlı piramida tikməsinə "
-"uğurlu cəhdidir. ehramın hündürlüyü 104 metrdir, bu da Misirdə hündürlüyünə "
-"görə dördüncü ehramdır. Ehramın tikintisində tikinti materialı kimi qırmızı "
-"kirəc daşından istifadə olunmuşdur."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9502,10 +9551,27 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
-msgid "Leshan Giant Buddha"
+msgid "Terracotta Army"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
+msgid "Leshan Giant Buddha"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9519,8 +9585,8 @@ msgid ""
 "it a symbol of spiritual and artistic achievement."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 #, fuzzy
 #| msgctxt "board2|"
 #| msgid "Mysore Palace"
@@ -9528,7 +9594,7 @@ msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Maysur Sarayı"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9540,23 +9606,6 @@ msgid ""
 "White Palace, housing administrative areas, and the Red Palace, dedicated to "
 "religious studies and prayer. The Potala Palace stands as a testament to "
 "Tibet's spiritual and historical legacy."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board7.qml:61
@@ -9621,32 +9670,10 @@ msgstr "Verilmiş abidənin yerləşdiyi yerə vurun."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
-msgid "The Pantheon"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:18
-msgctxt "board8|"
-msgid ""
-"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
-"during Emperor Hadrian's reign, on the site of earlier structures "
-"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
-"it features a massive domed roof with a central oculus, symbolizing the "
-"heavens, allowing natural light to illuminate the interior. Originally "
-"dedicated to all Roman gods, it was later converted into a Christian church, "
-"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
-"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
-"showcases remarkable engineering and symmetry, inspiring architects for "
-"centuries. The Pantheon’s harmonious proportions and historical significance "
-"make it a timeless masterpiece of classical architecture."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
 msgid "Duomo Di Milano"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:29
+#: activities/explore_monuments/resource/board/board8.qml:18
 msgctxt "board8|"
 msgid ""
 "The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
@@ -9660,8 +9687,52 @@ msgid ""
 "stands as a testament to Italy's rich history and architectural brilliance."
 msgstr ""
 
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+
 #: activities/explore_monuments/resource/board/board8.qml:39
 #: activities/explore_monuments/resource/board/board8.qml:42
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "The Tower of Hanoi"
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "Hanoy Qülləsi"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
 #, fuzzy
 #| msgctxt "board4|"
 #| msgid "Worms Cathedral"
@@ -9669,7 +9740,7 @@ msgctxt "board8|"
 msgid "Florence Cathedral"
 msgstr "Vorms katedralı"
 
-#: activities/explore_monuments/resource/board/board8.qml:40
+#: activities/explore_monuments/resource/board/board8.qml:51
 msgctxt "board8|"
 msgid ""
 "The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
@@ -9684,48 +9755,26 @@ msgid ""
 "architectural significance."
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "The Tower of Hanoi"
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "Hanoy Qülləsi"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-
 #: activities/explore_monuments/resource/board/board8.qml:61
 #: activities/explore_monuments/resource/board/board8.qml:64
 msgctxt "board8|"
-msgid "St Mark's Basilica"
+msgid "The Pantheon"
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
+"The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
+"during Emperor Hadrian's reign, on the site of earlier structures "
+"commissioned by Marcus Agrippa. Renowned for its architectural brilliance, "
+"it features a massive domed roof with a central oculus, symbolizing the "
+"heavens, allowing natural light to illuminate the interior. Originally "
+"dedicated to all Roman gods, it was later converted into a Christian church, "
+"known as the Basilica of St. Mary and the Martyrs (Santa Maria ad Martyres), "
+"in 609 AD. Its dome, the largest unreinforced concrete dome in the world, "
+"showcases remarkable engineering and symmetry, inspiring architects for "
+"centuries. The Pantheon’s harmonious proportions and historical significance "
+"make it a timeless masterpiece of classical architecture."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board8.qml:72
@@ -9767,53 +9816,11 @@ msgstr "Verilmiş abidənin yerləşdiyi yerə vurun."
 
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
-#, fuzzy
-#| msgctxt "ActivityConfig|"
-#| msgid "Mixed Case"
-msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Qarışıq hərflər"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
 msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr ""
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9826,6 +9833,48 @@ msgid ""
 "evil, to pray for family happiness, and safe childbirth. In the spring, the "
 "cherry blossom trees bloom and crowds gather to enjoy the stunning view of "
 "Mt. Fuji."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+#, fuzzy
+#| msgctxt "ActivityConfig|"
+#| msgid "Mixed Case"
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Qarışıq hərflər"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr ""
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
 msgstr ""
 
 #: activities/explore_monuments/resource/board/board9.qml:50
@@ -9920,17 +9969,18 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Yaquar"
+msgid "Narwhal"
+msgstr "Dəniz Kərgədanı"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"Yaquar, pişikkimilər sırasında ən güclü çənəsi olan heyvandır. O hətta "
-"tısbağa çanağını belə parçalaya bilər."
+"Dəniz Kərgədanları, Şimal Buzlu okeanında yaşayan uzun dişləri olan "
+"balinalardır. Bu dişlər bir çox insana əfsanəvi təkbuynuzlu atın buynuzunu "
+"xatırladlr."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9953,10 +10003,25 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
+msgid "Bison"
+msgstr "Bizon"
+
+#: activities/explore_world_animals/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Bisons live on the plains of North America and were hunted by the Native "
+"Americans for food. However, their near-extinction is due to the fact that "
+"the colonizers massacred them for sport and to clear land, rather than to "
+"hunting by indigenous peoples."
+msgstr ""
+
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
 msgid "Giraffe"
 msgstr "Zürafə"
 
-#: activities/explore_world_animals/resource/board/board1.qml:42
+#: activities/explore_world_animals/resource/board/board1.qml:53
 msgctxt "board1|"
 msgid ""
 "The giraffe lives in Africa and is the tallest mammal in the world. Just "
@@ -9966,36 +10031,20 @@ msgstr ""
 "sayılırlar. Təkcə ayaqları adətən 1.8 metr uzunluğunda olur, bu da bəzi "
 "heyvanların boyundan belə uzundur."
 
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
-msgid "Bison"
-msgstr "Bizon"
-
-#: activities/explore_world_animals/resource/board/board1.qml:53
-msgctxt "board1|"
-msgid ""
-"Bisons live on the plains of North America and were hunted by the Native "
-"Americans for food. However, their near-extinction is due to the fact that "
-"the colonizers massacred them for sport and to clear land, rather than to "
-"hunting by indigenous peoples."
-msgstr ""
-
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Dəniz Kərgədanı"
+msgid "Jaguar"
+msgstr "Yaquar"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"Dəniz Kərgədanları, Şimal Buzlu okeanında yaşayan uzun dişləri olan "
-"balinalardır. Bu dişlər bir çox insana əfsanəvi təkbuynuzlu atın buynuzunu "
-"xatırladlr."
+"Yaquar, pişikkimilər sırasında ən güclü çənəsi olan heyvandır. O hətta "
+"tısbağa çanağını belə parçalaya bilər."
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -10010,25 +10059,10 @@ msgstr "Verilmiş heyvanın məskunlaşdığı yerə vurun."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Buqələmun"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"Buqələmun Afrikanın Madaqaskar adasında yaşayır və bir neçə saniyə ərzində "
-"rəngini dəyişmək xüsusiyyətinə malikdir."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "Ağ ayı"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -10037,43 +10071,13 @@ msgstr ""
 "Ağ ayı dünyanın ən nəhəng yırtıcı məməlilərindən biridir. Ağırlığ 1 tona, "
 "uzunluğu isə 3 metrə qədər çata bilir!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Kenquru"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"Kenqurular Avstraliyada yaşayılar və balalarını bəsləmək üçün qarnı "
-"üzərindəki kisə ilə tanınırlar."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "Qırmızı Makau tutuquşu"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"Qırmızı Makau tutuquşusu, Cənubi Amerikada yaşayır və 100-ə qədər sözü "
-"öyrənə bilən böyük və rəngarəng bir tutuquşudur."
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "Sığın"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -10084,6 +10088,51 @@ msgstr ""
 "qəbul edir. Lakin bu qədər qidanı tapmaq o qədər də asan deyil, ona görə də "
 "bəzən sığın arxa ayaqları üstə qalxaraq 4 metrə hündürlükdəki budaqlara çata "
 "bilir."
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "Qırmızı Makau tutuquşu"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"Qırmızı Makau tutuquşusu, Cənubi Amerikada yaşayır və 100-ə qədər sözü "
+"öyrənə bilən böyük və rəngarəng bir tutuquşudur."
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Buqələmun"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"Buqələmun Afrikanın Madaqaskar adasında yaşayır və bir neçə saniyə ərzində "
+"rəngini dəyişmək xüsusiyyətinə malikdir."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Kenquru"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"Kenqurular Avstraliyada yaşayılar və balalarını bəsləmək üçün qarnı "
+"üzərindəki kisə ilə tanınırlar."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -10098,10 +10147,25 @@ msgstr "Verilmiş heyvanın məskunlaşdığı yerə vurun."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Panda"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"Panda, Çinin mərkəzində dağlıq ərazilərdə yaşayan ağ-qara kürkü olan ayı "
+"növüdür. Panda əsasən bambuk ilə qidalanır."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Timsah"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -10110,13 +10174,13 @@ msgstr ""
 "Timsah, böyük suda-quruda yaşayan sürünəndir. O, əsasən böyük tropik "
 "çaylarda məskunlaşan bir yırtıcı heyvandır."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "Komodo varanı"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -10124,21 +10188,6 @@ msgid ""
 msgstr ""
 "Komodo varanı indiyə qədər yaşayan, uzunluğu 3 metrə çatan ən iri "
 "kərtənkələdir. İndoneziya adalarında məskunlaşır."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Koala"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"Koala, Avstraliyanın şərqində evkalipt meşələrində yaşayan, otyeyən kisəli "
-"bir heyvandır."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -10158,17 +10207,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Panda"
+msgid "Koala"
+msgstr "Koala"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"Panda, Çinin mərkəzində dağlıq ərazilərdə yaşayan ağ-qara kürkü olan ayı "
-"növüdür. Panda əsasən bambuk ilə qidalanır."
+"Koala, Avstraliyanın şərqində evkalipt meşələrində yaşayan, otyeyən kisəli "
+"bir heyvandır."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -10237,7 +10286,7 @@ msgstr ""
 "Üçüncü səviyyədə ekranda göstərilən mətndəki təsvirə uyğun gələn yeri "
 "seçməlisiniz."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr ""
@@ -10247,78 +10296,10 @@ msgstr ""
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Avstraliya"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"Aborigenlər Avstraliyada yaşayan ilk insanlar olub. Onlar dicerido adlanan "
-"və buna bənzər musiqi alətlərində çalaraq oxuyurlar. Bu musiqi aləti ağac "
-"kötüyündən hazırlanır və uzunluğu 5 metrə qədər çatır."
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "Afrika"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"Musiqi Afrika həyatının ayrılmaz hissələrindən biridir. Afrika musiqisində "
-"barabandan geniş istifadə olunur. Afrikalılar inanırlar ki, baraban müqəddəs "
-"və sirli bir alətdir."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "Orta Şərq"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"Musiqi, Orta Asiya mədəniyyətinin ən vacib hissələrindən biridir. Bəzi "
-"xüsusi musiqilər var ki, inanclı insanları ibadətə səsləyir. Lut, uda bənzər "
-"musiqi aləti olub, təqribən min il bundan əvvəl ixtira olunub və hal-hazırda "
-"da istifadə olunur."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "Yaponiya"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"Tayko barabanı Yaponiyada ixtira olunub. Öncələri bu barabandan döyüş zamanı "
-"düşmənləri qorxuya salmaq üçün istifadə olunurdu. Tayko barabanın səsi, "
-"ifaçıların izdihamı ilə çox güclü və effektiv olurdu!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "Şotlandiya və İrlandiya"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -10329,13 +10310,44 @@ msgstr ""
 "poemalardan ibarət olur. Əsas alətləri, tulup zurna, skripka, fleyta, arfa "
 "və akkordeondan ibarətdir."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "Avropa klassik musiqisi"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"Avropa, klassik musiqinin vətənidir. Bax, Bethoven, Motsart kimi tanınmış "
+"bəstəkarlar dünya musiqi tarixini həmişəlik dəyişdirdilər."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "Amerika Birləşmiş Ştatları"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"Amerikada bir çox musiqi janrları yaranmışdır, lakin o, daha çox rok-n-roll "
+"janrı ilə tanınır. Bu janrda olan musiqini, gitara və barabanın müşayəti ilə "
+"vokalçılar ifa edirlər.  "
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "İtaliya"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -10347,28 +10359,48 @@ msgstr ""
 "janrıdır. İstər kişi istər qadın opera müğənniləri opera musiqisini oxumaq "
 "üçün xüsusi texnikaya yiyələnirlər."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Avropa klassik musiqisi"
+msgid "Japan"
+msgstr "Yaponiya"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"Avropa, klassik musiqinin vətənidir. Bax, Bethoven, Motsart kimi tanınmış "
-"bəstəkarlar dünya musiqi tarixini həmişəlik dəyişdirdilər."
+"Tayko barabanı Yaponiyada ixtira olunub. Öncələri bu barabandan döyüş zamanı "
+"düşmənləri qorxuya salmaq üçün istifadə olunurdu. Tayko barabanın səsi, "
+"ifaçıların izdihamı ilə çox güclü və effektiv olurdu!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "Orta Şərq"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"Musiqi, Orta Asiya mədəniyyətinin ən vacib hissələrindən biridir. Bəzi "
+"xüsusi musiqilər var ki, inanclı insanları ibadətə səsləyir. Lut, uda bənzər "
+"musiqi aləti olub, təqribən min il bundan əvvəl ixtira olunub və hal-hazırda "
+"da istifadə olunur."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "Meksika"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10379,21 +10411,38 @@ msgstr ""
 "boru və skripkada ifa edirlər. Musiqi kollektivləri adətən toylarda və "
 "yığıncaqlarda bu janr ilə musiqi ifa edirlər."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Afrika"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"Musiqi Afrika həyatının ayrılmaz hissələrindən biridir. Afrika musiqisində "
+"barabandan geniş istifadə olunur. Afrikalılar inanırlar ki, baraban müqəddəs "
+"və sirli bir alətdir."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "Amerika Birləşmiş Ştatları"
+msgid "Australia"
+msgstr "Avstraliya"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"Amerikada bir çox musiqi janrları yaranmışdır, lakin o, daha çox rok-n-roll "
-"janrı ilə tanınır. Bu janrda olan musiqini, gitara və barabanın müşayəti ilə "
-"vokalçılar ifa edirlər.  "
+"Aborigenlər Avstraliyada yaşayan ilk insanlar olub. Onlar dicerido adlanan "
+"və buna bənzər musiqi alətlərində çalaraq oxuyurlar. Bu musiqi aləti ağac "
+"kötüyündən hazırlanır və uzunluğu 5 metrə qədər çatır."
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18743,12 +18792,12 @@ msgstr ""
 "Təyyarəyə ilişdirilmiş bir hərf göstərilir. Siyahıda bu hərfdən ibarət bütün "
 "sözləri seçin və OLDU (OK) düyməsinə vurun."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "Üzr istəyirik, diliniz üçün hələlik tərcümə tapılmadı."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18759,7 +18808,7 @@ msgstr ""
 "etmək üçün <a href=\"%2\">%2</a> səhifəsində tərcümə komandasına qoşula "
 "bilərsiniz."
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -19428,7 +19477,15 @@ msgstr ""
 "Oxudulan səs ardıcıllığını dinləyin və ksilofonun çubuqlarına vuraraq "
 "təkrarlayın. Təkrar düyməsinə vuraraq səs ardıcıllığını yenidən dinləyin."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "Saylar: 1 ilə 6 arasında uyğun nöqtələri seçin və ya seçimi ləğv edin"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -19437,12 +19494,12 @@ msgstr ""
 "Bu çalışma səsli işləyir, buna görə də, hətta əsas tənzimləmələrdən səs "
 "effektləri söndürülmüş olsa da bəzi səslənmə eşidiləcəkdir."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Çıxış"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Davam edin"

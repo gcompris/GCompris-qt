@@ -223,6 +223,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -259,6 +263,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5164,7 +5169,7 @@ msgstr "«Пробел»: выбор объекта"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Tab: повторение вопроса"
@@ -5661,7 +5666,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Найди розовую утку"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5670,13 +5675,13 @@ msgstr ""
 "Для этого упражнения необходим звук, поэтому оно будет воспроизводить звуки, "
 "даже если они отключены в основной конфигурации."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Выйти"
 
 # https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%B8_%D1%81%D0%B2%D0%B5%D1%82%D0%B0 --aspotashev
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Продолжить"
@@ -7707,7 +7712,51 @@ msgstr ""
 "На третьем уровне будет показан случайный текст. Тебе необходимо выбрать "
 "животное, соответствующее этому тексту."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selection cursor through the pegs"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Стрелки: перемещение курсора выбора по стержням"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "«Пробел»: добавление выбранного объекта в последовательность"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Tab: показ подсказки (только если отображается значок подсказки)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Клавиша «Ввод»: подтверждение ответа, когда кнопка «ОК» активна"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7716,13 +7765,13 @@ msgstr ""
 "Для этого упражнения необходим звук, поэтому оно будет воспроизводить звуки, "
 "даже если они отключены в основной конфигурации."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Выйти"
 
 # https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%B8_%D1%81%D0%B2%D0%B5%D1%82%D0%B0 --aspotashev
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Продолжить"
@@ -7750,29 +7799,10 @@ msgstr "Это животное обладает однопалыми копыт
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Курица"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"Курица «кудахчет». У домашних куриц есть крылья, но они не приспособлены для "
-"полётов на большие расстояния. На головах у них гребешок."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "У этого животного на голове гребешок."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "Корова"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7783,10 +7813,29 @@ msgstr ""
 "вкуса благодаря наличию примерно 20000 рецепторов. Они могут чувствовать "
 "запахи на расстоянии в 8 км."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Это животное имеет около 20000 вкусовых рецепторов."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "Сова"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"Сова говорит «угу-угу». Сова прекрасно видит и слышит ночью. Она ночная "
+"птица."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Это животное летает по ночам."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7830,10 +7879,48 @@ msgstr ""
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
+msgid "Sheep"
+msgstr "Овца"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:82
+msgctxt "board1|"
+msgid ""
+"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
+"can be sheared and used to produce textile fibre."
+msgstr ""
+"Овца «блеет». Большинство пород овец используются для производства шерсти. "
+"Из состриженной шерсти делают ткань или пряжу."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:85
+msgctxt "board1|"
+msgid "This animal produces wool."
+msgstr "Это животное производит шерсть."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "Собака"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"Собака «лает». Собаки, вероятно, являются древнейшим одомашненным видом. Они "
+"— потомки волка."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Это животное является потомком волка."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
 msgid "Duck"
 msgstr "Утка"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:82
+#: activities/explore_farm_animals/resource/board/board1.qml:106
 msgctxt "board1|"
 msgid ""
 "The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
@@ -7843,67 +7930,29 @@ msgstr ""
 "водонепроницаемыми перьями и перепончатыми лапами, которые позволяют им "
 "плавать в воде."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:85
+#: activities/explore_farm_animals/resource/board/board1.qml:109
 msgctxt "board1|"
 msgid "This animal has webbed feet and can swim on the water."
 msgstr "Это животное имеет перепончатые лапы и может плавать в воде."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "Сова"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"Сова говорит «угу-угу». Сова прекрасно видит и слышит ночью. Она ночная "
-"птица."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Это животное летает по ночам."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "Собака"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"Собака «лает». Собаки, вероятно, являются древнейшим одомашненным видом. Они "
-"— потомки волка."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Это животное является потомком волка."
-
 #: activities/explore_farm_animals/resource/board/board1.qml:117
 msgctxt "board1|"
-msgid "Sheep"
-msgstr "Овца"
+msgid "Chicken"
+msgstr "Курица"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:118
 msgctxt "board1|"
 msgid ""
-"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
-"can be sheared and used to produce textile fibre."
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
 msgstr ""
-"Овца «блеет». Большинство пород овец используются для производства шерсти. "
-"Из состриженной шерсти делают ткань или пряжу."
+"Курица «кудахчет». У домашних куриц есть крылья, но они не приспособлены для "
+"полётов на большие расстояния. На головах у них гребешок."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:121
 msgctxt "board1|"
-msgid "This animal produces wool."
-msgstr "Это животное производит шерсть."
+msgid "This animal has a comb on its head."
+msgstr "У этого животного на голове гребешок."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -7957,7 +8006,7 @@ msgstr ""
 "Щёлкай по ключам, чтобы узнать больше о памятниках культуры, а затем укажи "
 "места, где они находятся."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "Фотографии взяты из Википедии."
@@ -7965,30 +8014,10 @@ msgstr "Фотографии взяты из Википедии."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "Чичен-Ица"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"Чичен-Ица, что означает «Устье колодца племени Ица» или «Рот колодца "
-"колдунов воды», — это город Майя на полуострове Юкатан в Мексике, между "
-"Вальядолидом и Меридой. Он был основан ещё до времён Колумба и, по всей "
-"видимости, продолжительное время являлся религиозным центром полуострова "
-"Юкатан."
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "Колизей"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -8004,30 +8033,13 @@ msgstr ""
 "стадионов. Колизей стал первым постоянным амфитеатром, воздвигнутым в Риме, "
 "и самой удивительной ареной античности."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "Статуя Христа-Искупителя"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"Христос-Искупитель — статуя Иисуса Христа в стиле ар-деко, расположенная в "
-"Рио-де-Жанейро, Бразилия. Является не только всемирным символом "
-"христианства, но и культурной иконой Рио-де-Жанейро и Бразилии в целом."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "Великая Китайская стена"
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -8040,13 +8052,77 @@ msgstr ""
 "пустыни, луга, горы и плоскогорья, растянувшись на 13 170 миль (21 196 "
 "километров) с запада на восток Китая."
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "Петра"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"Петра — древний город и крупный археологический центр в провинции Маан в "
+"южной части Иордании, который славится своей скальной архитектурой и "
+"системой водоснабжения. Основан предположительно ещё в 312 г. до н. э. как "
+"столица Набатейского царства. Является символом Иордании и её наиболее "
+"посещаемой достопримечательностью."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "Тадж-Махал, Индия"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"Тадж-Махал — мавзолей из белого мрамора, расположенный на южном берегу реки "
+"Ямуна в индийском городе Агра. Он был основан в 1632 году по приказу "
+"падишаха Могольской империи Шах-Джахана как гробница для любимой жены Мумтаз-"
+"Махал."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "Тадж-Махал"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "Чичен-Ица"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"Чичен-Ица, что означает «Устье колодца племени Ица» или «Рот колодца "
+"колдунов воды», — это город Майя на полуострове Юкатан в Мексике, между "
+"Вальядолидом и Меридой. Он был основан ещё до времён Колумба и, по всей "
+"видимости, продолжительное время являлся религиозным центром полуострова "
+"Юкатан."
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "Мачу-Пикчу"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8064,49 +8140,22 @@ msgstr ""
 "природа, вырубив прямо в скалах. Этот район, располагающийся в верховьях "
 "Амазонки на восточных склонах Анд, отличается богатой флорой и фауной."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "Петра"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"Петра — древний город и крупный археологический центр в провинции Маан в "
-"южной части Иордании, который славится своей скальной архитектурой и "
-"системой водоснабжения. Основан предположительно ещё в 312 г. до н. э. как "
-"столица Набатейского царства. Является символом Иордании и её наиболее "
-"посещаемой достопримечательностью."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "Тадж-Махал, Индия"
+msgid "Christ the Redeemer"
+msgstr "Статуя Христа-Искупителя"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"Тадж-Махал — мавзолей из белого мрамора, расположенный на южном берегу реки "
-"Ямуна в индийском городе Агра. Он был основан в 1632 году по приказу "
-"падишаха Могольской империи Шах-Джахана как гробница для любимой жены Мумтаз-"
-"Махал."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "Тадж-Махал"
+"Христос-Искупитель — статуя Иисуса Христа в стиле ар-деко, расположенная в "
+"Рио-де-Жанейро, Бразилия. Является не только всемирным символом "
+"христианства, но и культурной иконой Рио-де-Жанейро и Бразилии в целом."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8140,10 +8189,51 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Кутб-Минар"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"Кутб-Минар — самый высокий в мире кирпичный минарет и второй по высоте "
+"минарет Индии после Фатех Бурдж в Мохали. Минарет Кутб-Минар высотой 74 "
+"метра является средоточием комплекса исторических памятников разных эпох и "
+"включён в список объектов всемирного наследия ЮНЕСКО. Этот минарет "
+"расположен в районе Мехраули в Дели, Индия, и построен из красного песчаника "
+"и мрамора."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Ранг Гар"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"Ранг Гар — двухэтажное здание в Рупахи Патар, когда-то служившее королевским "
+"спортивным павильоном, в котором на глазах у высших чинов и дворян царства "
+"Ахом проходили различные мероприятия, в том числе бои буйволов и спортивные "
+"состязания, например, во время праздника Ронгали Биху в столице Рангпур."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Хава-Махал"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8158,36 +8248,13 @@ msgstr ""
 "построен из красного и розового песчаника, расположен рядом с городским "
 "дворцом и примыкает к женским комнатам."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "Ворота Индии"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"Ворота Индии — одна из уникальных достопримечательностей Индии, "
-"расположенная в Мумбае. Эта грандиозная конструкция была возведена в 1924 "
-"году на пирсе Веллингтона (ранее известном как пристань Аполлона) в районе "
-"Колаба, и от неё открывается прекрасный вид на гавань Мумбая и Аравийское "
-"море. Ворота Индии являются одной из главных достопримечательностей для "
-"туристов, приезжающих в Индию в первый раз."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Великая ступа"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8202,13 +8269,32 @@ msgstr ""
 "похожей на зонт конструкцией, символизирующей власть. Чхатра восславляет "
 "покоящиеся в ступе мощи и укрывает их."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Мемориал Виктории"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Мемориал Виктории был построен, чтобы увековечить момент расцвета могущества "
+"Британской империи в Индии. Он являет собой архитектурную кульминацию города "
+"Калькутта и сочетает лучшее из британской и могольской архитектуры. При "
+"постройке мемориала был использован белый мрамор из Макраны."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Аджанта"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8227,13 +8313,13 @@ msgstr ""
 "жесты, позы и движение. С 1983 года пещеры являются объектом всемирного "
 "наследия ЮНЕСКО."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Храм солнца в Конараке"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8244,31 +8330,36 @@ msgstr ""
 "солнца. Он имеет форму гигантской колесницы и знаменит своей изысканной "
 "резьбой по камню, которая покрывает всё сооружение."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Майсурский дворец"
+msgid "Gateway of India"
+msgstr "Ворота Индии"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"Майсурский дворец, или дворец Амба Вилас — один из самых крупных и эффектных "
-"культурных памятников в Индии. Он был построен королевской семьёй Водеяров в "
-"14-м веке в сердце города Майсур."
+"Ворота Индии — одна из уникальных достопримечательностей Индии, "
+"расположенная в Мумбае. Эта грандиозная конструкция была возведена в 1924 "
+"году на пирсе Веллингтона (ранее известном как пристань Аполлона) в районе "
+"Колаба, и от неё открывается прекрасный вид на гавань Мумбая и Аравийское "
+"море. Ворота Индии являются одной из главных достопримечательностей для "
+"туристов, приезжающих в Индию в первый раз."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Чарминар"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8282,65 +8373,23 @@ msgstr ""
 "постройки Чарминар стал главным символом города. Чарминар представляет собой "
 "массивное строение с четырьмя минаретами."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Мемориал Виктории"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Мемориал Виктории был построен, чтобы увековечить момент расцвета могущества "
-"Британской империи в Индии. Он являет собой архитектурную кульминацию города "
-"Калькутта и сочетает лучшее из британской и могольской архитектуры. При "
-"постройке мемориала был использован белый мрамор из Макраны."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Ранг Гар"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"Ранг Гар — двухэтажное здание в Рупахи Патар, когда-то служившее королевским "
-"спортивным павильоном, в котором на глазах у высших чинов и дворян царства "
-"Ахом проходили различные мероприятия, в том числе бои буйволов и спортивные "
-"состязания, например, во время праздника Ронгали Биху в столице Рангпур."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Кутб-Минар"
+msgid "Mysore Palace"
+msgstr "Майсурский дворец"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"Кутб-Минар — самый высокий в мире кирпичный минарет и второй по высоте "
-"минарет Индии после Фатех Бурдж в Мохали. Минарет Кутб-Минар высотой 74 "
-"метра является средоточием комплекса исторических памятников разных эпох и "
-"включён в список объектов всемирного наследия ЮНЕСКО. Этот минарет "
-"расположен в районе Мехраули в Дели, Индия, и построен из красного песчаника "
-"и мрамора."
+"Майсурский дворец, или дворец Амба Вилас — один из самых крупных и эффектных "
+"культурных памятников в Индии. Он был построен королевской семьёй Водеяров в "
+"14-м веке в сердце города Майсур."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8355,54 +8404,10 @@ msgstr "Щёлкни по месту, где находится памятник
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Мон-Сен-Мишель"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"Мон-Сен-Мишель — скалистый остров, расположенный в Нормандии в устье реки "
-"Куэнон, недалеко от города Авранш. Наивысшая точка острова — шпиль на "
-"колокольне аббатства — 170 метров над уровнем моря. В настоящий момент на "
-"острове живёт менее 50 человек. Уникальность Мон-Сен-Мишеля состоит в том, "
-"что он полностью окружён водой и добраться к нему по суше можно только во "
-"время отлива."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "Крепость Каркасон"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"Каркасон — одна из самых популярных туристических достопримечательностей во "
-"Франции, наряду с Мон-Сен-Мишель и собором Парижской Богоматери. Ежегодно "
-"эту крепость посещают около 4 миллионов туристов. Ансамбль Каркасон является "
-"характерным образцом средневековой архитектуры и расположен на скалистом "
-"отроге над рекой Од к юго-востоку от нового города."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "Реймсский собор"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8420,51 +8425,54 @@ msgstr ""
 "собор в сердце провинции Шампань стал настоящей Меккой для туристов: он "
 "привлекает около полутора миллионов посетителей в год."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Мон-Сен-Мишель"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"Мон-Сен-Мишель — скалистый остров, расположенный в Нормандии в устье реки "
+"Куэнон, недалеко от города Авранш. Наивысшая точка острова — шпиль на "
+"колокольне аббатства — 170 метров над уровнем моря. В настоящий момент на "
+"острове живёт менее 50 человек. Уникальность Мон-Сен-Мишеля состоит в том, "
+"что он полностью окружён водой и добраться к нему по суше можно только во "
+"время отлива."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "Эйфелева башня"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"Эта всемирно известная металлическая башня была построена для Всемирной "
+"выставки в Париже в 1889 году, приуроченной к столетию Великой французской "
+"революции. На момент своего торжественного открытия Эйфелева башня была "
+"самым высоким сооружением в мире."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Пон-дю-Гар"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"Акведук Пон-дю-Гар, перекинутый через реку Гардон, был построен незадолго до "
-"христианской эры как часть 50-километрового водопровода, который вёл в город "
-"Ним. Акведук имеет три яруса, его длина составляет 275 метров, а высота — "
-"почти 50. Это настоящий технический и художественный шедевр."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Амфитеатр в Арле"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Этот римский амфитеатр восходит к первому веку до нашей эры и был возведён "
-"для гладиаторских боёв и гонок на колесницах в античные времена. Амфитеатр "
-"много раз перестраивали, окончательный вид он приобрёл в 19-м веке."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Замок Шамбор"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8479,13 +8487,36 @@ msgstr ""
 "чтобы побывать внутри. Это выдающееся архитектурное творение — конечно, "
 "больше, чем просто замок. Это мечта короля, воплощённая в реальность."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Замок Шенонсо"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"В долине Луары множество замков, и замок Шенонсо — один из них. Он славится "
+"удивительной архитектурой и имеет огромное историческое значение, поэтому "
+"неудивительно, что он притягивает тысячи туристов со всего мира. Замок "
+"Шенонсо историки иногда называют «дамским замком», потому что с ним связаны "
+"судьбы многих влиятельных женщин, которые в течение многих веков занимались "
+"его строительством и благоустройством."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Рокамадур"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8500,6 +8531,26 @@ msgstr ""
 "Недаром это местечко знаменито на всю Европу, ведь оно словно бросает вызов "
 "всем законам гравитации. Точнее всего Рокамадур описывает местная поговорка: "
 "«на реке дома, на домах храмы, на храмах скалы, на скалах крепость»."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Пон-дю-Гар"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"Акведук Пон-дю-Гар, перекинутый через реку Гардон, был построен незадолго до "
+"христианской эры как часть 50-километрового водопровода, который вёл в город "
+"Ним. Акведук имеет три яруса, его длина составляет 275 метров, а высота — "
+"почти 50. Это настоящий технический и художественный шедевр."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8523,43 +8574,41 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Замок Шенонсо"
+msgid "Arles Amphitheatre"
+msgstr "Амфитеатр в Арле"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"В долине Луары множество замков, и замок Шенонсо — один из них. Он славится "
-"удивительной архитектурой и имеет огромное историческое значение, поэтому "
-"неудивительно, что он притягивает тысячи туристов со всего мира. Замок "
-"Шенонсо историки иногда называют «дамским замком», потому что с ним связаны "
-"судьбы многих влиятельных женщин, которые в течение многих веков занимались "
-"его строительством и благоустройством."
+"Этот римский амфитеатр восходит к первому веку до нашей эры и был возведён "
+"для гладиаторских боёв и гонок на колесницах в античные времена. Амфитеатр "
+"много раз перестраивали, окончательный вид он приобрёл в 19-м веке."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "Эйфелева башня"
+msgid "Cité de Carcassonne"
+msgstr "Крепость Каркасон"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"Эта всемирно известная металлическая башня была построена для Всемирной "
-"выставки в Париже в 1889 году, приуроченной к столетию Великой французской "
-"революции. На момент своего торжественного открытия Эйфелева башня была "
-"самым высоким сооружением в мире."
+"Каркасон — одна из самых популярных туристических достопримечательностей во "
+"Франции, наряду с Мон-Сен-Мишель и собором Парижской Богоматери. Ежегодно "
+"эту крепость посещают около 4 миллионов туристов. Ансамбль Каркасон является "
+"характерным образцом средневековой архитектуры и расположен на скалистом "
+"отроге над рекой Од к юго-востоку от нового города."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8574,45 +8623,39 @@ msgstr "Щёлкни по месту, где находится памятник
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Замок Нойшванштайн"
+msgid "Schwerin Palace"
+msgstr "Шверинский замок"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"Самый сказочный замок на свете называется Нойшванштайн и находится на "
-"скалистом холме недалеко от Фюссена на юго-западе Баварии. Этот замок "
-"послужил прототипом для замков Спящей красавицы в парках Диснейленда. "
-"Нойшванштайн был построен королём Баварии Людвигом II, который в 1886 году "
-"был признан сумасшедшим, когда замок был почти закончен, а несколько дней "
-"спустя был найден мёртвым. Нойшванштайн является самым фотографируемым "
-"зданием в стране и одной из самых популярных туристических "
-"достопримечательностей Германии."
+"Эта романтичная сказочная крепость с многочисленными башнями, куполами и "
+"крыльями отражается в водах озера Шверин. Строительство этого замка, "
+"символизирующего могущество династии Фридриха Франца II, было завершено в "
+"1857 году."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Императорские термы в Трире"
+msgid "Berlin Cathedral"
+msgstr "Берлинский кафедральный собор"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"Императорские термы, расположенные в Трире, — это большой римский банный "
-"комплекс в Германии. В списке всемирного наследия ЮНЕСКО обозначен в составе "
-"римских памятников, собора Святого Петра и церкви Богоматери в Трире."
+"Берлинский кафедральный собор — самая большая церковь города, являющаяся "
+"важным центром протестантской церкви Германии. Влияние собора простирается "
+"далеко за пределы прихода и города, и из года в год он привлекает тысячи "
+"посетителей из Германии и из-за рубежа."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8640,47 +8683,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "Берлинский кафедральный собор"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"Берлинский кафедральный собор — самая большая церковь города, являющаяся "
-"важным центром протестантской церкви Германии. Влияние собора простирается "
-"далеко за пределы прихода и города, и из года в год он привлекает тысячи "
-"посетителей из Германии и из-за рубежа."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Шверинский замок"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Эта романтичная сказочная крепость с многочисленными башнями, куполами и "
-"крыльями отражается в водах озера Шверин. Строительство этого замка, "
-"символизирующего могущество династии Фридриха Франца II, было завершено в "
-"1857 году."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "Базилика Константина"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8693,13 +8699,13 @@ msgstr ""
 "Захватчики построили поселение внутри разрушенных руин. В 12-м веке апсида "
 "была преобразована в башню, ставшую жилищем для архиепископа Трира."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "Вормсский собор"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8711,6 +8717,49 @@ msgstr ""
 "стиле в немецком городе Вормс. Вормсский собор представляет собой строение "
 "из песчаника с отдельными коническими башнями. Он строился в несколько "
 "этапов на протяжении 12-го века и был в основном закончен к 1181 году."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Императорские термы в Трире"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"Императорские термы, расположенные в Трире, — это большой римский банный "
+"комплекс в Германии. В списке всемирного наследия ЮНЕСКО обозначен в составе "
+"римских памятников, собора Святого Петра и церкви Богоматери в Трире."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Замок Нойшванштайн"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"Самый сказочный замок на свете называется Нойшванштайн и находится на "
+"скалистом холме недалеко от Фюссена на юго-западе Баварии. Этот замок "
+"послужил прототипом для замков Спящей красавицы в парках Диснейленда. "
+"Нойшванштайн был построен королём Баварии Людвигом II, который в 1886 году "
+"был признан сумасшедшим, когда замок был почти закончен, а несколько дней "
+"спустя был найден мёртвым. Нойшванштайн является самым фотографируемым "
+"зданием в стране и одной из самых популярных туристических "
+"достопримечательностей Германии."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8725,78 +8774,28 @@ msgstr "Щёлкни по месту, где находится памятник
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Государственный заповедник Кабрильо"
+msgid "Statue of Liberty"
+msgstr "Статуя Свободы"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"Государственный заповедник Кабрильо, расположенный в Сан-Диего, Калифорния, "
-"создан в память о Хуане Родригесе Кабрильо — первом европейце, высадившемся "
-"на западном побережье США. Кабрильо, португалец по происхождению, отправился "
-"покорять Новый Свет под испанским флагом. Он прибыл в залив Сан-Диего в "
-"сентябре 1542 года, через три месяца после отправления с западного побережья "
-"Мексики."
+"Наверное, самый известный памятник и символ Соединённых Штатов — статуя "
+"Свободы, которая стоит на крошечном острове в Нью-Йорке. Статуя была "
+"подарком от народа Франции в октябре 1886 года."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Каньон-де-Шей"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"Каньон-де-Шей — заповедник в США. Основан 1 апреля 1931 года как "
-"подразделение Национальной службы парков США. Расположен на северо-востоке "
-"штата Аризона в пределах резервации навахо. Здесь, на 84 тысячах акров "
-"парковой зоны, сохранились руины индейцев анасази, а также позднее занявших "
-"эти земли навахо. Кроме того, в Каньон-де-Шей находятся уникальные "
-"геологические образования, включая Спайдер Рок — 800-футовый монолит из "
-"песчаника, который зловеще возвышается со дна каньона."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "Кастильо-де-Сан-Маркос"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"Оборонительная крепость Кастильо-де-Сан-Маркос в городе Сент-Огастин, "
-"Флорида, была построена к 1695 году, когда Флорида была частью испанской "
-"территории. При постройке использовался редкий материал — ракушечный "
-"известняк. Форт Кастильо, имеющий форму звезды, — самая старая каменная "
-"крепость страны."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Касл-Клинтон"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8812,32 +8811,35 @@ msgstr ""
 "для исполнительских видов искусства и представляет собой важный объект "
 "культурно-исторического наследия Нью-Йорка."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "Место рождения Джорджа Вашингтона"
+msgid "Mount Rushmore"
+msgstr "Гора Рашмор"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"Памятник «Место рождения Джорджа Вашингтона» располагается в округе "
-"Уэстморленд, Вирджиния, США. Джордж Вашингтон родился здесь 22 февраля 1732 "
-"года и жил здесь до трёх лет, после чего возвращался сюда уже подростком."
+"Рашмор — гора в горном массиве Блэк-Хилс к юго-западу от города Кистоун в "
+"Южной Дакоте, США. Гора известна тем, что в её гранитной породе высечен "
+"гигантский барельеф высотой 18,6 метра, содержащий скульптурные портреты "
+"четырёх президентов США: Джорджа Вашингтона, Томаса Джефферсона, Теодора "
+"Рузвельта и Авраама Линкольна."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Мемориал Линкольна"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8854,35 +8856,13 @@ msgstr ""
 "—1865). Мемориал, возводившийся в 1914—1922 годах, символизирует веру "
 "Линкольна в то, что все люди должны быть свободны."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Гора Рашмор"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"Рашмор — гора в горном массиве Блэк-Хилс к юго-западу от города Кистоун в "
-"Южной Дакоте, США. Гора известна тем, что в её гранитной породе высечен "
-"гигантский барельеф высотой 18,6 метра, содержащий скульптурные портреты "
-"четырёх президентов США: Джорджа Вашингтона, Томаса Джефферсона, Теодора "
-"Рузвельта и Авраама Линкольна."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Исторический памятник Навахо"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -8905,31 +8885,80 @@ msgstr ""
 "экологического кризиса пуэбло были вынуждены мигрировать на юг, а территории "
 "их обитания были позднее заняты племенами навахо."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "Статуя Свободы"
+msgid "George Washington Birthplace"
+msgstr "Место рождения Джорджа Вашингтона"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"Наверное, самый известный памятник и символ Соединённых Штатов — статуя "
-"Свободы, которая стоит на крошечном острове в Нью-Йорке. Статуя была "
-"подарком от народа Франции в октябре 1886 года."
+"Памятник «Место рождения Джорджа Вашингтона» располагается в округе "
+"Уэстморленд, Вирджиния, США. Джордж Вашингтон родился здесь 22 февраля 1732 "
+"года и жил здесь до трёх лет, после чего возвращался сюда уже подростком."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Каньон-де-Шей"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"Каньон-де-Шей — заповедник в США. Основан 1 апреля 1931 года как "
+"подразделение Национальной службы парков США. Расположен на северо-востоке "
+"штата Аризона в пределах резервации навахо. Здесь, на 84 тысячах акров "
+"парковой зоны, сохранились руины индейцев анасази, а также позднее занявших "
+"эти земли навахо. Кроме того, в Каньон-де-Шей находятся уникальные "
+"геологические образования, включая Спайдер Рок — 800-футовый монолит из "
+"песчаника, который зловеще возвышается со дна каньона."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Государственный заповедник Кабрильо"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"Государственный заповедник Кабрильо, расположенный в Сан-Диего, Калифорния, "
+"создан в память о Хуане Родригесе Кабрильо — первом европейце, высадившемся "
+"на западном побережье США. Кабрильо, португалец по происхождению, отправился "
+"покорять Новый Свет под испанским флагом. Он прибыл в залив Сан-Диего в "
+"сентябре 1542 года, через три месяца после отправления с западного побережья "
+"Мексики."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Форт-Самтер"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -8942,6 +8971,26 @@ msgstr ""
 "Битвой за Форт-Самтер, произошедшей 12 апреля 1861 года, началась "
 "Гражданская война в США. В 1948 году форт был объявлен национальным "
 "памятником США."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "Кастильо-де-Сан-Маркос"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"Оборонительная крепость Кастильо-де-Сан-Маркос в городе Сент-Огастин, "
+"Флорида, была построена к 1695 году, когда Флорида была частью испанской "
+"территории. При постройке использовался редкий материал — ракушечный "
+"известняк. Форт Кастильо, имеющий форму звезды, — самая старая каменная "
+"крепость страны."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9009,10 +9058,31 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "Розовая пирамида"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"Розовая пирамида — одна из лучших попыток фараона Снофру построить первую в "
+"мире пирамиду с ровными гранями. Высота пирамиды — 104 метра, это четвёртая "
+"по высоте пирамида Египта. Материал пирамиды — красный известняк, именно он "
+"придаёт ей такой цвет."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "Пирамида в Медуме"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9030,27 +9100,6 @@ msgstr ""
 "считают, что эту пирамиду мог заложить его предшественник Хуни. В какой-то "
 "момент строительства ступени пирамиды были заполнены известняком, что "
 "обозначило первую попытку древних египтян построить настоящую пирамиду."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "Розовая пирамида"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"Розовая пирамида — одна из лучших попыток фараона Снофру построить первую в "
-"мире пирамиду с ровными гранями. Высота пирамиды — 104 метра, это четвёртая "
-"по высоте пирамида Египта. Материал пирамиды — красный известняк, именно он "
-"придаёт ей такой цвет."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9094,10 +9143,34 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "Терракотовая армия"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"Терракотовая армия — собрание тысяч глиняных фигур солдат, лошадей и "
+"колесниц в натуральную величину, похороненных вместе с первым императором "
+"Китая Цинь Шихуанди, чтобы сопровождать его в загробной жизни. Эти фигуры, "
+"обнаруженные в 1974 году неподалёку от Сианя, датируются приблизительно 210 "
+"годом до нашей эры и известны своей невероятной детализацией: каждый из "
+"воинов уникален, что позволяет им представлять разнообразные звания и роли в "
+"древней китайской армии."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "Статуя Будды в Лэшане"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9121,13 +9194,13 @@ msgstr ""
 "воплощающая в себе безмятежность и мастерство, стала символом духовных и "
 "художественных достижений."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Дворец Потала"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9149,30 +9222,6 @@ msgstr ""
 "расположены административные помещения, и Красный дворец, посвященный "
 "изучению религии и молитве. Дворец Потала воплощает духовное и историческое "
 "наследие Тибета."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "Терракотовая армия"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"Терракотовая армия — собрание тысяч глиняных фигур солдат, лошадей и "
-"колесниц в натуральную величину, похороненных вместе с первым императором "
-"Китая Цинь Шихуанди, чтобы сопровождать его в загробной жизни. Эти фигуры, "
-"обнаруженные в 1974 году неподалёку от Сианя, датируются приблизительно 210 "
-"годом до нашей эры и известны своей невероятной детализацией: каждый из "
-"воинов уникален, что позволяет им представлять разнообразные звания и роли в "
-"древней китайской армии."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -9248,10 +9297,132 @@ msgstr "Щёлкни по месту, где находится памятник
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
+msgid "Duomo Di Milano"
+msgstr "Миланский собор"
+
+#: activities/explore_monuments/resource/board/board8.qml:18
+msgctxt "board8|"
+msgid ""
+"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
+"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
+"six centuries, it is one of the largest cathedrals in the world and a symbol "
+"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
+"with countless statues, spires, and gargoyles, reflecting the grandeur of "
+"Gothic architecture. Visitors can explore its stunning interiors, featuring "
+"beautiful stained glass windows and intricate marble details, or ascend to "
+"the rooftop for breathtaking views of the city and the Alps. The Duomo "
+"stands as a testament to Italy's rich history and architectural brilliance."
+msgstr ""
+"Миланский собор (центр Милана, Италия) — культовый готический шедевр. "
+"Строительство заняло почти шесть веков, этот собор является одним из "
+"крупнейших в мире и выступает символом художественного и культурного "
+"наследия Милана. Его замысловатый фасад украшен бесчисленными статуями, "
+"шпилями и горгульями, отражающими величие готической архитектуры. Посетители "
+"могут осмотреть его завораживающие интерьеры с прекрасными витражами и "
+"изящными мраморными деталями, а также подняться на крышу, чтобы полюбоваться "
+"захватывающими видами города и Альп. Миланский собор воплощает в себе "
+"богатую историю Италии и её архитектурное великолепие."
+
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "Собор Святого Марка"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"Собор Святого Марка (Венеция, Италия) — культовый шедевр византийской "
+"архитектуры и одна из самых известных достопримечательностей города. Собор, "
+"первоначально построенный в 828 году для хранения мощей святого Марка "
+"Евангелиста, был перестроен в своём нынешнем виде в XI веке. Известный своим "
+"роскошным дизайном, собор характеризуется сочетанием восточных и западных "
+"влияний, что выражается в пяти куполах, замысловатых мозаиках и богато "
+"украшенном фасаде со статуями и резьбой. Интерьер щедро декорировали "
+"золотыми мозаиками и мраморными полами, чтобы наглядно показать богатство и "
+"могущество Венецианской республики. Собор примыкает к площади Святого Марка "
+"и по сей день остаётся символом исторического, культурного и религиозного "
+"наследия Венеции."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "Пизанская башня"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"Пизанская башня (Пиза, Италия) — всемирно известное архитектурное чудо. "
+"Построенная как отдельно стоящая колокольня для городского собора, она "
+"знаменита своим незапланированным наклоном из-за нестабильности грунта "
+"основания. Строительство башни началось в 1173 году и продолжалось почти 200 "
+"лет, в течение которых предпринимались усилия по стабилизации ее наклона. "
+"Высота башни составляет приблизительно 56 метров (183 фута), она состоит из "
+"восьми этажей в романском стиле, включая колокольню, и украшена искусно "
+"вырезанными колоннами и арками. Башня признана объектом Всемирного наследия "
+"ЮНЕСКО и по сегодняшний день остаётся символом стойкости и изобретательности."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "Флорентийский собор"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"Флорентийский собор (Флоренция, Италия) является признанным шедевром "
+"готической архитектуры эпохи Возрождения. Его официальное название — "
+"кафедральный собор Санта-Мария-дель-Фьоре. Строительство было завершено в "
+"1436 году. Собор славится своим массивным покрытым красной черепицей "
+"куполом, который спроектировал Филиппо Брунеллески. Этот купол и в наши дни "
+"остаётся чудом инженерной мысли и символом города. Изящный мраморный фасад "
+"собора, добавленный в XIX веке, служит дополнением к его богато украшенному "
+"интерьеру и художественным сокровищам. Здание собора (вместе с колокольней "
+"Джотто и баптистерием Святого Иоанна) входит в состав объекта Всемирного "
+"наследия ЮНЕСКО, ежегодно привлекая миллионы посетителей благодаря своему "
+"историческому, культурному и архитектурному значению."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
 msgid "The Pantheon"
 msgstr "Пантеон"
 
-#: activities/explore_monuments/resource/board/board8.qml:18
+#: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
 "The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
@@ -9278,128 +9449,6 @@ msgstr ""
 "симметрию, вдохновляя архитекторов на протяжении веков. Гармоничные "
 "пропорции Пантеона и его историческое значение делают его неподвластным "
 "времени шедевром классической архитектуры."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
-msgid "Duomo Di Milano"
-msgstr "Миланский собор"
-
-#: activities/explore_monuments/resource/board/board8.qml:29
-msgctxt "board8|"
-msgid ""
-"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
-"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
-"six centuries, it is one of the largest cathedrals in the world and a symbol "
-"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
-"with countless statues, spires, and gargoyles, reflecting the grandeur of "
-"Gothic architecture. Visitors can explore its stunning interiors, featuring "
-"beautiful stained glass windows and intricate marble details, or ascend to "
-"the rooftop for breathtaking views of the city and the Alps. The Duomo "
-"stands as a testament to Italy's rich history and architectural brilliance."
-msgstr ""
-"Миланский собор (центр Милана, Италия) — культовый готический шедевр. "
-"Строительство заняло почти шесть веков, этот собор является одним из "
-"крупнейших в мире и выступает символом художественного и культурного "
-"наследия Милана. Его замысловатый фасад украшен бесчисленными статуями, "
-"шпилями и горгульями, отражающими величие готической архитектуры. Посетители "
-"могут осмотреть его завораживающие интерьеры с прекрасными витражами и "
-"изящными мраморными деталями, а также подняться на крышу, чтобы полюбоваться "
-"захватывающими видами города и Альп. Миланский собор воплощает в себе "
-"богатую историю Италии и её архитектурное великолепие."
-
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "Флорентийский собор"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"Флорентийский собор (Флоренция, Италия) является признанным шедевром "
-"готической архитектуры эпохи Возрождения. Его официальное название — "
-"кафедральный собор Санта-Мария-дель-Фьоре. Строительство было завершено в "
-"1436 году. Собор славится своим массивным покрытым красной черепицей "
-"куполом, который спроектировал Филиппо Брунеллески. Этот купол и в наши дни "
-"остаётся чудом инженерной мысли и символом города. Изящный мраморный фасад "
-"собора, добавленный в XIX веке, служит дополнением к его богато украшенному "
-"интерьеру и художественным сокровищам. Здание собора (вместе с колокольней "
-"Джотто и баптистерием Святого Иоанна) входит в состав объекта Всемирного "
-"наследия ЮНЕСКО, ежегодно привлекая миллионы посетителей благодаря своему "
-"историческому, культурному и архитектурному значению."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "Пизанская башня"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"Пизанская башня (Пиза, Италия) — всемирно известное архитектурное чудо. "
-"Построенная как отдельно стоящая колокольня для городского собора, она "
-"знаменита своим незапланированным наклоном из-за нестабильности грунта "
-"основания. Строительство башни началось в 1173 году и продолжалось почти 200 "
-"лет, в течение которых предпринимались усилия по стабилизации ее наклона. "
-"Высота башни составляет приблизительно 56 метров (183 фута), она состоит из "
-"восьми этажей в романском стиле, включая колокольню, и украшена искусно "
-"вырезанными колоннами и арками. Башня признана объектом Всемирного наследия "
-"ЮНЕСКО и по сегодняшний день остаётся символом стойкости и изобретательности."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
-msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "Собор Святого Марка"
-
-#: activities/explore_monuments/resource/board/board8.qml:62
-msgctxt "board8|"
-msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
-msgstr ""
-"Собор Святого Марка (Венеция, Италия) — культовый шедевр византийской "
-"архитектуры и одна из самых известных достопримечательностей города. Собор, "
-"первоначально построенный в 828 году для хранения мощей святого Марка "
-"Евангелиста, был перестроен в своём нынешнем виде в XI веке. Известный своим "
-"роскошным дизайном, собор характеризуется сочетанием восточных и западных "
-"влияний, что выражается в пяти куполах, замысловатых мозаиках и богато "
-"украшенном фасаде со статуями и резьбой. Интерьер щедро декорировали "
-"золотыми мозаиками и мраморными полами, чтобы наглядно показать богатство и "
-"могущество Венецианской республики. Собор примыкает к площади Святого Марка "
-"и по сей день остаётся символом исторического, культурного и религиозного "
-"наследия Венеции."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9445,65 +9494,10 @@ msgstr "Щёлкни по месту, где находится памятник
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Замок Химэдзи"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"Замок Химэдзи — прекрасный сохранившийся образец японской замковой "
-"архитектуры начала XVII века. Он состоит из 83 зданий с развитыми системами "
-"обороны и неординарными защитными устройствами, датируемыми началом периода "
-"сёгуната. Это шедевр деревянной архитектуры, одновременно функциональный и "
-"эстетически привлекательный; замок выглядит элегантно (визуальная лёгкость "
-"сочетается с надёжностью выбеленных стен), а массы строений и множество "
-"многослойных крыш словно ведут сложную игру друг с другом."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "Мемориальный парк мира в Хиросиме"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"Мемориальный парк мира в японском городе Хиросима — символ мира и "
-"напоминание о разрушительных последствиях войны. Он посвящён жертвам атомной "
-"бомбардировки 6 августа 1945 года. В парке находится несколько памятников, в "
-"том числе культовый «Атомный купол», который когда-то был правительственным "
-"зданием, а теперь является объектом Всемирного наследия ЮНЕСКО. В парке "
-"также расположен Мемориальный музей мира в Хиросиме; он рассказывает "
-"посетителям о событиях, связанных с бомбардировкой, и пропагандирует мир, "
-"отказ от насилия и важность ядерного разоружения. Это место для серьёзных "
-"размышлений, хранящее память о погибших и призывающее к миру во всём мире."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "Святилище Аракура Фудзи Сэнгэн"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9527,6 +9521,61 @@ msgstr ""
 "посещают святилище, чтобы отпугнуть зло, помолиться о семейном счастье и "
 "благополучных родах. Весной там цветут вишнёвые деревья, и толпы людей "
 "собираются, чтобы насладиться потрясающим видом на гору Фудзи."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Замок Химэдзи"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"Замок Химэдзи — прекрасный сохранившийся образец японской замковой "
+"архитектуры начала XVII века. Он состоит из 83 зданий с развитыми системами "
+"обороны и неординарными защитными устройствами, датируемыми началом периода "
+"сёгуната. Это шедевр деревянной архитектуры, одновременно функциональный и "
+"эстетически привлекательный; замок выглядит элегантно (визуальная лёгкость "
+"сочетается с надёжностью выбеленных стен), а массы строений и множество "
+"многослойных крыш словно ведут сложную игру друг с другом."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "Мемориальный парк мира в Хиросиме"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"Мемориальный парк мира в японском городе Хиросима — символ мира и "
+"напоминание о разрушительных последствиях войны. Он посвящён жертвам атомной "
+"бомбардировки 6 августа 1945 года. В парке находится несколько памятников, в "
+"том числе культовый «Атомный купол», который когда-то был правительственным "
+"зданием, а теперь является объектом Всемирного наследия ЮНЕСКО. В парке "
+"также расположен Мемориальный музей мира в Хиросиме; он рассказывает "
+"посетителям о событиях, связанных с бомбардировкой, и пропагандирует мир, "
+"отказ от насилия и важность ядерного разоружения. Это место для серьёзных "
+"размышлений, хранящее память о погибших и призывающее к миру во всём мире."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9624,17 +9673,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Ягуар"
+msgid "Narwhal"
+msgstr "Нарвал"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"Ягуар обладает самой мощной челюстью среди всех кошачьих — он может вскрыть "
-"даже панцирь черепахи!"
+"Нарвалы — это киты, живущие в Северном Ледовитом океане. У нарвалов длинные "
+"бивни. Эти бивни напоминают рог сказочного единорога."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9656,26 +9705,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "Жираф"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"Жирафы живут в Африке и являются самыми высокими млекопитающими в мире. Одни "
-"только их ноги, которые обычно составляют около 1,8 метра в длину, выше "
-"среднего роста человека."
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "Бизон"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9688,20 +9721,36 @@ msgstr ""
 "колонизаторы убивали их ради забавы и для расчистки земли, а не охотой "
 "коренных народов."
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "Жираф"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"Жирафы живут в Африке и являются самыми высокими млекопитающими в мире. Одни "
+"только их ноги, которые обычно составляют около 1,8 метра в длину, выше "
+"среднего роста человека."
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Нарвал"
+msgid "Jaguar"
+msgstr "Ягуар"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"Нарвалы — это киты, живущие в Северном Ледовитом океане. У нарвалов длинные "
-"бивни. Эти бивни напоминают рог сказочного единорога."
+"Ягуар обладает самой мощной челюстью среди всех кошачьих — он может вскрыть "
+"даже панцирь черепахи!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9716,25 +9765,10 @@ msgstr "Щёлкни по месту, где живёт это животное.
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Хамелеон"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"Хамелеон живёт в Африке и на Мадагаскаре, известен благодаря способности за "
-"несколько секунд менять цвет кожи."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "Белый медведь"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9743,43 +9777,13 @@ msgstr ""
 "Белый медведь — одно из крупнейших хищных млекопитающих. Он весит до тонны, "
 "а в длину достигает 3 метров!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Кенгуру"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"Кенгуру живёт в Австралии и известен благодаря сумке на животе, в которой "
-"держит детёнышей."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "Красный ара"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"Красный ара — большой и яркий попугай, который живёт в Южной Америке и может "
-"выучить до 100 слов!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "Лось"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9789,6 +9793,51 @@ msgstr ""
 "Лось, самый крупный представитель семейства оленевых, ест до 25 кг в день. "
 "Однако добыть еду бывает непросто, поэтому иногда лосю приходится вставать "
 "на задние ноги: при этом он может дотянуться до веток на высоте до 4 метров."
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "Красный ара"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"Красный ара — большой и яркий попугай, который живёт в Южной Америке и может "
+"выучить до 100 слов!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Хамелеон"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"Хамелеон живёт в Африке и на Мадагаскаре, известен благодаря способности за "
+"несколько секунд менять цвет кожи."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Кенгуру"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"Кенгуру живёт в Австралии и известен благодаря сумке на животе, в которой "
+"держит детёнышей."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9803,10 +9852,25 @@ msgstr "Щёлкни по месту, где живёт это животное.
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Панда"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"Панда — медведь с чёрно-белым мехом, который живёт на некоторых горных "
+"хребтах в центральном Китае. В основном питается бамбуком."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Крокодил"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9815,13 +9879,13 @@ msgstr ""
 "Крокодил — большая рептилия-амфибия. Обитает в основном в крупных "
 "тропических реках, где ведёт себя как хищник-засадчик."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "Комодский варан"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -9829,21 +9893,6 @@ msgid ""
 msgstr ""
 "Комодский варан — крупнейшая из ныне живущих ящериц (длиной до 3 метров). "
 "Населяет острова Индонезии."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Коала"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"Коалы — травоядные сумчатые, которые живут в эвкалиптовых лесах на востоке "
-"Австралии."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9863,17 +9912,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Панда"
+msgid "Koala"
+msgstr "Коала"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"Панда — медведь с чёрно-белым мехом, который живёт на некоторых горных "
-"хребтах в центральном Китае. В основном питается бамбуком."
+"Коалы — травоядные сумчатые, которые живут в эвкалиптовых лесах на востоке "
+"Австралии."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -9941,7 +9990,7 @@ msgstr ""
 "На третьем уровне ты должен будешь выбрать месторасположение, которое "
 "соответствует описанию на экране."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr ""
@@ -9951,60 +10000,75 @@ msgstr ""
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Австралия"
+msgid "Scotland and Ireland"
+msgstr "Шотландия и Ирландия"
 
 #: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
+"Folk music of this region is called celtic music. It often incorporates a "
+"narrative poem or story. Typical instruments include bagpipes, fiddles, "
+"flutes, harps, and accordions."
 msgstr ""
-"Аборигены были первыми жителями Австралии. Они поют и играют на таких "
-"инструментах, как диджериду. Этот инструмент изготавливается из брёвен и "
-"достигает до 5 метров в длину."
+"Фольклорная музыка этого региона называется кельтской музыкой. Она часто "
+"сопровождается рассказом или стихами. Типичные инструменты — волынки, "
+"скрипки, флейты, арфы и аккордеоны."
 
 #: activities/explore_world_music/resource/board/board1.qml:32
 #: activities/explore_world_music/resource/board/board1.qml:36
 msgctxt "board1|"
-msgid "Africa"
-msgstr "Африка"
+msgid "European Classical Music"
+msgstr "Европейская классическая музыка"
 
 #: activities/explore_world_music/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
 msgstr ""
-"Музыка — неотъемлемая часть повседневной жизни в Африке. В африканской "
-"музыке широко используются барабаны. Африканцы верят, что барабан — это "
-"священный и магический инструмент."
+"Европа — родина классической музыки. Знаменитые композиторы, такие как Бах, "
+"Бетховен и Моцарт, навсегда изменили историю музыки."
 
 #: activities/explore_world_music/resource/board/board1.qml:44
 #: activities/explore_world_music/resource/board/board1.qml:48
 msgctxt "board1|"
-msgid "Middle East"
-msgstr "Ближний Восток"
+msgid "United States of America"
+msgstr "Соединённые Штаты Америки"
 
 #: activities/explore_world_music/resource/board/board1.qml:45
 msgctxt "board1|"
 msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
 msgstr ""
-"Музыка составляет важную часть ближневосточной культуры. Существуют особые "
-"песни, которые призывают верующих на молитву. Лютня — это музыкальный "
-"инструмент, который был изобретён тысячи лет назад и используется до сих пор."
+"В США зародились многие музыкальные жанры, но Америка, возможно, наиболее "
+"знаменита рок-н-роллом. В этом жанре объединяются вокальные способности "
+"певца и искусство игры на гитаре и барабанах."
 
 #: activities/explore_world_music/resource/board/board1.qml:56
 #: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
+msgid "Italy"
+msgstr "Италия"
+
+#: activities/explore_world_music/resource/board/board1.qml:57
+msgctxt "board1|"
+msgid ""
+"Italy is famous for its Opera. Opera is a musical theater where actors tell "
+"a story by acting and singing. Opera singers, both male and female, learn "
+"special techniques to sing operas."
+msgstr ""
+"Италия известна своей оперой. Опера — это музыкальный театр, где актёры "
+"рассказывают историю через игру и пение. Оперные певцы, мужчины и женщины, "
+"осваивают особые техники для пения опер."
+
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
+msgctxt "board1|"
 msgid "Japan"
 msgstr "Япония"
 
-#: activities/explore_world_music/resource/board/board1.qml:57
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
 "Taiko drumming comes from Japan. This type of drumming was originally used "
@@ -10016,62 +10080,30 @@ msgstr ""
 "громко и эффектно и сопровождается радостными возгласами толпы и самих "
 "музыкантов."
 
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
-msgid "Scotland and Ireland"
-msgstr "Шотландия и Ирландия"
-
-#: activities/explore_world_music/resource/board/board1.qml:69
-msgctxt "board1|"
-msgid ""
-"Folk music of this region is called celtic music. It often incorporates a "
-"narrative poem or story. Typical instruments include bagpipes, fiddles, "
-"flutes, harps, and accordions."
-msgstr ""
-"Фольклорная музыка этого региона называется кельтской музыкой. Она часто "
-"сопровождается рассказом или стихами. Типичные инструменты — волынки, "
-"скрипки, флейты, арфы и аккордеоны."
-
 #: activities/explore_world_music/resource/board/board1.qml:80
 #: activities/explore_world_music/resource/board/board1.qml:84
 msgctxt "board1|"
-msgid "Italy"
-msgstr "Италия"
+msgid "Middle East"
+msgstr "Ближний Восток"
 
 #: activities/explore_world_music/resource/board/board1.qml:81
 msgctxt "board1|"
 msgid ""
-"Italy is famous for its Opera. Opera is a musical theater where actors tell "
-"a story by acting and singing. Opera singers, both male and female, learn "
-"special techniques to sing operas."
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
 msgstr ""
-"Италия известна своей оперой. Опера — это музыкальный театр, где актёры "
-"рассказывают историю через игру и пение. Оперные певцы, мужчины и женщины, "
-"осваивают особые техники для пения опер."
+"Музыка составляет важную часть ближневосточной культуры. Существуют особые "
+"песни, которые призывают верующих на молитву. Лютня — это музыкальный "
+"инструмент, который был изобретён тысячи лет назад и используется до сих пор."
 
 #: activities/explore_world_music/resource/board/board1.qml:92
 #: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Европейская классическая музыка"
-
-#: activities/explore_world_music/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
-msgstr ""
-"Европа — родина классической музыки. Знаменитые композиторы, такие как Бах, "
-"Бетховен и Моцарт, навсегда изменили историю музыки."
-
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
-msgctxt "board1|"
 msgid "Mexico"
 msgstr "Мексика"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10082,21 +10114,38 @@ msgstr ""
 "трубах и скрипках. Музыкальные коллективы играют в этом жанре по случаю "
 "многих событий, таких как свадьбы и вечеринки."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Африка"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"Музыка — неотъемлемая часть повседневной жизни в Африке. В африканской "
+"музыке широко используются барабаны. Африканцы верят, что барабан — это "
+"священный и магический инструмент."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "Соединённые Штаты Америки"
+msgid "Australia"
+msgstr "Австралия"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"В США зародились многие музыкальные жанры, но Америка, возможно, наиболее "
-"знаменита рок-н-роллом. В этом жанре объединяются вокальные способности "
-"певца и искусство игры на гитаре и барабанах."
+"Аборигены были первыми жителями Австралии. Они поют и играют на таких "
+"инструментах, как диджериду. Этот инструмент изготавливается из брёвен и "
+"достигает до 5 метров в длину."
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18141,12 +18190,12 @@ msgstr ""
 "На флаге, привязанном к самолёту, написана буква. Выбери все слова, которые "
 "содержат эту букву, и нажми кнопку «ОК»."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "К сожалению, перевода на твой язык пока нет."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18158,7 +18207,7 @@ msgstr ""
 "странице <a href=\"https://kde.ru/translation\">https://kde.ru/translation</"
 "a> (или на другие языки — на странице <a href=\"%2\">%2</a>)."
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18802,7 +18851,15 @@ msgstr ""
 "Прослушай последовательность звуков и повтори её, нажимая на бруски "
 "ксилофона. Ты можешь прослушать мелодию ещё раз, нажав кнопку повтора."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "Цифры от 1 до 6 выделяют/снимают выделение соответствующих точек"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18811,13 +18868,13 @@ msgstr ""
 "Для этого упражнения необходим звук, поэтому оно будет воспроизводить звуки, "
 "даже если они отключены в основной конфигурации."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Выйти"
 
 # https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%B8_%D1%81%D0%B2%D0%B5%D1%82%D0%B0 --aspotashev
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Продолжить"

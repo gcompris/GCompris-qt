@@ -229,6 +229,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -265,6 +269,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5274,7 +5279,7 @@ msgstr "Spasi: pilih benda"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Tab: ulangi pertanyaan"
@@ -5771,7 +5776,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Temukan bebek merah muda"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5780,12 +5785,12 @@ msgstr ""
 "Kegiatan ini memerlukan suara, sehingga akan memutar beberapa suara bahkan "
 "ketika suara audio atau efek dinonaktifkan dalam pengaturan utama."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Keluar"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Lanjutkan"
@@ -7969,7 +7974,51 @@ msgstr ""
 "Pada tingkat tiga, ditampilkan teks secara acak dan kamu harus mengeklik "
 "gambar hewan sesuai dengan teks tersebut."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Panah: memindahkan benda yang dipilih"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "Spasi: tambahkan pola yang dipilih ke hiasan dinding"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Tab: melihat petunjuk (hanya ketika ikon petunjuk terlihat)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Enter: setujui jawaban kamu ketika tombol OK terlihat"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7978,12 +8027,12 @@ msgstr ""
 "Kegiatan ini memerlukan suara, sehingga akan memutar beberapa suara bahkan "
 "ketika suara audio atau efek dinonaktifkan dalam pengaturan utama."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Keluar"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Lanjutkan"
@@ -8011,29 +8060,10 @@ msgstr "Hewan ini memiliki kuku berujung tunggal."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Ayam"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"Ayam berbunyi 'keok, keok'. Ayam peliharaan memiliki sayap, tetapi tidak "
-"mampu terbang dengan jarak jauh. Ayam memiliki jengger di kepalanya."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "Hewan ini memiliki jengger di kepalanya."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "Sapi"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -8044,10 +8074,29 @@ msgstr ""
 "mencapai 330°. Mereka memiliki indera perasa yang berkembang dengan baik, "
 "yaitu sekitar 20.000 pengecap. Sapi dapat mendeteksi bau sejauh 8 km."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Hewan ini memiliki sekitar 20.000 pengecap."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "Burung hantu"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"Burung hantu berbunyi 'hoo. hoo.'. Burung hantu adalah burung malam hari, "
+"mereka memiliki penglihatan dan pendengaran yang sangat baik di malam hari."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Burung ini adalah hewan malam hari."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -8091,10 +8140,48 @@ msgstr "Hewan ini berkubang di lumpur untuk mengontrol suhu tubuhnya."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
+msgid "Sheep"
+msgstr "Domba"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:82
+msgctxt "board1|"
+msgid ""
+"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
+"can be sheared and used to produce textile fibre."
+msgstr ""
+"Domba bersuara 'mbeek, mbeek'. Sebagian besar keturunan domba memiliki bulu "
+"tebal. Bulunya diambil dan digunakan untuk membuat serat tekstil."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:85
+msgctxt "board1|"
+msgid "This animal produces wool."
+msgstr "Hewan ini menghasilkan wol."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "Anjing"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"Anjing bersuara 'guk guk'. Anjing merupakan spesies peliharaan tertua. "
+"Anjing termasuk keturunan serigala."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Hewan ini adalah keturunan serigala."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
 msgid "Duck"
 msgstr "Bebek"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:82
+#: activities/explore_farm_animals/resource/board/board1.qml:106
 msgctxt "board1|"
 msgid ""
 "The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
@@ -8104,67 +8191,29 @@ msgstr ""
 "Mereka memiliki bulu tahan air dan kaki berselaput yang mempermudah mereka "
 "berenang di air."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:85
+#: activities/explore_farm_animals/resource/board/board1.qml:109
 msgctxt "board1|"
 msgid "This animal has webbed feet and can swim on the water."
 msgstr "Hewan ini memiliki kaki yang berselaput dan bisa berenang di air."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "Burung hantu"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"Burung hantu berbunyi 'hoo. hoo.'. Burung hantu adalah burung malam hari, "
-"mereka memiliki penglihatan dan pendengaran yang sangat baik di malam hari."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Burung ini adalah hewan malam hari."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "Anjing"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"Anjing bersuara 'guk guk'. Anjing merupakan spesies peliharaan tertua. "
-"Anjing termasuk keturunan serigala."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Hewan ini adalah keturunan serigala."
-
 #: activities/explore_farm_animals/resource/board/board1.qml:117
 msgctxt "board1|"
-msgid "Sheep"
-msgstr "Domba"
+msgid "Chicken"
+msgstr "Ayam"
 
 #: activities/explore_farm_animals/resource/board/board1.qml:118
 msgctxt "board1|"
 msgid ""
-"The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
-"can be sheared and used to produce textile fibre."
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
 msgstr ""
-"Domba bersuara 'mbeek, mbeek'. Sebagian besar keturunan domba memiliki bulu "
-"tebal. Bulunya diambil dan digunakan untuk membuat serat tekstil."
+"Ayam berbunyi 'keok, keok'. Ayam peliharaan memiliki sayap, tetapi tidak "
+"mampu terbang dengan jarak jauh. Ayam memiliki jengger di kepalanya."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:121
 msgctxt "board1|"
-msgid "This animal produces wool."
-msgstr "Hewan ini menghasilkan wol."
+msgid "This animal has a comb on its head."
+msgstr "Hewan ini memiliki jengger di kepalanya."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -8218,7 +8267,7 @@ msgstr ""
 "Klik pada salah satu tempat untuk mempelajari tentang monumen dan kemudian "
 "temukan di peta."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "Foto diambil dari Wikipedia."
@@ -8226,10 +8275,96 @@ msgstr "Foto diambil dari Wikipedia."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
+msgid "Colosseum"
+msgstr "Colosseum"
+
+#: activities/explore_monuments/resource/board/board1.qml:20
+msgctxt "board1|"
+msgid ""
+"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
+"buildings. Even 2000 years after it was built, and despite centuries when "
+"the abandoned building was pillaged for building materials, it is instantly "
+"recognizable as a classical template for the stadia of today. It was the "
+"first permanent amphitheatre to be raised in Rome, and the most impressive "
+"arena the Classical world had yet seen."
+msgstr ""
+"Colosseum atau Coliseum saat ini adalah bangunan Klasik Roma yang paling "
+"dikenal. Bahkan 2000 tahun setelah dibangun, dan meskipun berabad-abad "
+"ketika bangunan yang ditinggalkan dijarah untuk bahan bangunan, bangunan "
+"tersebut dapat langsung dikenali sebagai contoh klasik untuk stadion masa "
+"kini. Bangunan tersebut adalah bangunan flavian amphitheatre pertama yang "
+"buat di Roma, dan arena paling mengesankan yang pernah dilihat dalam dunia "
+"klasik."
+
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid "The Great Wall of China"
+msgstr "Tembok Besar China"
+
+#: activities/explore_monuments/resource/board/board1.qml:31
+msgctxt "board1|"
+msgid ""
+"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
+"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
+"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
+"east to west of China."
+msgstr ""
+"Tembok Besar China terdaftar sebagai Warisan Dunia oleh UNESCO pada tahun "
+"1987. Bentuknya seperti naga raksasa, jalurnya naik turun melintasi padang "
+"pasir, padang rumput, pegunungan dan dataran tinggi, membentang sekitar "
+"13.170 mil (21.196 kilometer) dari timur ke barat Cina."
+
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "Petra"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"Petra adalah kota bersejarah dan arkeologi di propinsi Ma'an, Yordania "
+"Selatan yang terkenal dengan arsitektur batu-potong dan sistem saluran "
+"airnya. Didirikan pada awal 312 SM sebagai ibu kota Nabataeans Arab, tempat "
+"ini adalah simbol Yordania, dan juga objek wisata paling ramai di Yordania."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "Taj Mahal, India"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"Taj Mahal adalah sebuah monumen marmer putih yang terletak di tepi selatan "
+"sungai Yamuna di kota Agra di India. Bangunan ini dikerjakan pada tahun 1632 "
+"atas perintah kaisar Mughal Shah Jahan untuk makam istri ketiganya yang "
+"paling ia sayangi, bernama Mumtaz Mahal."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "Taj Mahal"
+
+#: activities/explore_monuments/resource/board/board1.qml:63
+#: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
 msgid "Chichén Itzá"
 msgstr "Chichen Itza"
 
-#: activities/explore_monuments/resource/board/board1.qml:20
+#: activities/explore_monuments/resource/board/board1.qml:64
 #, fuzzy
 #| msgctxt "board1|"
 #| msgid ""
@@ -8249,73 +8384,13 @@ msgstr ""
 "Didirikan sebelum masa Christopher Colombus dan mungkin dijadikan sebagai "
 "pusat agama Yucatan untuk sementara waktu."
 
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid "Colosseum"
-msgstr "Colosseum"
-
-#: activities/explore_monuments/resource/board/board1.qml:31
-msgctxt "board1|"
-msgid ""
-"The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
-"buildings. Even 2000 years after it was built, and despite centuries when "
-"the abandoned building was pillaged for building materials, it is instantly "
-"recognizable as a classical template for the stadia of today. It was the "
-"first permanent amphitheatre to be raised in Rome, and the most impressive "
-"arena the Classical world had yet seen."
-msgstr ""
-"Colosseum atau Coliseum saat ini adalah bangunan Klasik Roma yang paling "
-"dikenal. Bahkan 2000 tahun setelah dibangun, dan meskipun berabad-abad "
-"ketika bangunan yang ditinggalkan dijarah untuk bahan bangunan, bangunan "
-"tersebut dapat langsung dikenali sebagai contoh klasik untuk stadion masa "
-"kini. Bangunan tersebut adalah bangunan flavian amphitheatre pertama yang "
-"buat di Roma, dan arena paling mengesankan yang pernah dilihat dalam dunia "
-"klasik."
-
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "Kristus Sang Penebus"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"Christ the Redeemer atau Kristus sang Penebus adalah patung Art Deco Yesus "
-"Kristus di Rio de Janeiro, Brazil. Sebuah simbol Kekristenan di seluruh "
-"dunia, patung tersebut juga menjadi ikon budaya Rio de Janeiro dan Brazil."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
-msgctxt "board1|"
-msgid "The Great Wall of China"
-msgstr "Tembok Besar China"
-
-#: activities/explore_monuments/resource/board/board1.qml:53
-msgctxt "board1|"
-msgid ""
-"The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
-"gigantic dragon, it winds up and down across deserts, grasslands, mountains "
-"and plateaus, stretching approximately 13170 miles (21196 kilometers) from "
-"east to west of China."
-msgstr ""
-"Tembok Besar China terdaftar sebagai Warisan Dunia oleh UNESCO pada tahun "
-"1987. Bentuknya seperti naga raksasa, jalurnya naik turun melintasi padang "
-"pasir, padang rumput, pegunungan dan dataran tinggi, membentang sekitar "
-"13.170 mil (21.196 kilometer) dari timur ke barat Cina."
-
-#: activities/explore_monuments/resource/board/board1.qml:63
-#: activities/explore_monuments/resource/board/board1.qml:66
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "Machu Picchu"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8333,48 +8408,22 @@ msgstr ""
 "sambung menyambung. Keadaan alami, di lereng timur Andes, meliputi lembah "
 "atas Amazon dengan kekayaan dan keragaman flora dan fauna."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "Petra"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"Petra adalah kota bersejarah dan arkeologi di propinsi Ma'an, Yordania "
-"Selatan yang terkenal dengan arsitektur batu-potong dan sistem saluran "
-"airnya. Didirikan pada awal 312 SM sebagai ibu kota Nabataeans Arab, tempat "
-"ini adalah simbol Yordania, dan juga objek wisata paling ramai di Yordania."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "Taj Mahal, India"
+msgid "Christ the Redeemer"
+msgstr "Kristus Sang Penebus"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"Taj Mahal adalah sebuah monumen marmer putih yang terletak di tepi selatan "
-"sungai Yamuna di kota Agra di India. Bangunan ini dikerjakan pada tahun 1632 "
-"atas perintah kaisar Mughal Shah Jahan untuk makam istri ketiganya yang "
-"paling ia sayangi, bernama Mumtaz Mahal."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "Taj Mahal"
+"Christ the Redeemer atau Kristus sang Penebus adalah patung Art Deco Yesus "
+"Kristus di Rio de Janeiro, Brazil. Sebuah simbol Kekristenan di seluruh "
+"dunia, patung tersebut juga menjadi ikon budaya Rio de Janeiro dan Brazil."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8408,10 +8457,52 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Menara Qutub"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"Qutub Minar setinggi 74 meter, adalah menara batu bata tertinggi di dunia, "
+"dan menara tertinggi kedua di India setelah Fateh Burj di Mohali. Menara ini "
+"dibangun pada abad pertengahan bersama monumen kuno yang mengelilinginya, "
+"dengan membentuk Kompleks Qutb, Qutub Minar merupakan Situs Warisan Dunia "
+"UNESCO. Menara ini terletak di daerah Mehrauli Delhi, terbuat dari batu "
+"pasir merah dan marmer."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Rang Ghar"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"Rang Ghar adalah bangunan bertingkat dua yang pernah berfungsi sebagai "
+"paviliun olahraga kerajaan tempat raja Ahom dan para bangsawan untuk "
+"menonton suatu pertandingan, seperti pertarungan kerbau dan olahraga lainnya "
+"di Rupahi Pathar - terutama pada festival Rongali Bihu di ibukota Ahom di "
+"Rangpur."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Hawa Mahal"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8426,36 +8517,13 @@ msgstr ""
 "luar. Dibangun dari batu pasir merah dan merah muda, bangunan tersebut "
 "berada di pinggir Istana Kota, dan meluas ke zenana, atau kamar wanita."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "Gapura India"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"Gateway of India adalah salah satu landmark paling unik di India yang "
-"terletak di kota Mumbai. Struktur besarnya dibangun pada tahun 1924. "
-"Terletak di ujung Apollo Bunder, pintu gerbangnya menghadap ke pelabuhan "
-"Mumbai, yang dibatasi oleh Laut Arab di distrik Colaba. Gateway of India "
-"adalah sebuah monumen yang menandai pelabuhan utama India dan merupakan daya "
-"tarik wisata bagi pengunjung yang tiba di India untuk pertama kalinya."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Stupa Agung"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8471,13 +8539,32 @@ msgstr ""
 "seperti payung yang melambangkan derajat yang tinggi, tujuannya adalah untuk "
 "menghormati dan melindungi relik di dalam stupa."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Victoria Memorial"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Monumen Victoria Memorial dibangun untuk memperingati puncak kejayaan "
+"Kerajaan Inggris di India. Monumen ini mewakili puncak arsitektur kota "
+"Kolkata, dan memadukan arsitektur terbaik Inggris dan Mughal. Aula Victoria "
+"Memorial dibangun dengan butiran marmer Makrana putih."
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Gua Ajanta"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8496,13 +8583,13 @@ msgstr ""
 "yang menghadirkan emosi melalui isyarat, pose, dan bentuk. Sejak 1983, gua-"
 "gua tersebut telah menjadi Situs Warisan Dunia UNESCO."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Candi Konark Sun"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8514,32 +8601,36 @@ msgstr ""
 "raksasa, kuil ini terkenal keindahannya dengan ukiran batu yang menutupi "
 "seluruh struktur bangunannya."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Istana Mysore"
+msgid "Gateway of India"
+msgstr "Gapura India"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"Istana Mysore atau Mysore Mharaja adalah salah satu monumen terbesar dan "
-"paling spektakuler di India. Juga dikenal sebagai Amba Vilas, terletak di "
-"jantung kota Mysore. Istana ini awalnya dibangun oleh raja-raja dari wangsa "
-"Wodeyar pada abad ke-14."
+"Gateway of India adalah salah satu landmark paling unik di India yang "
+"terletak di kota Mumbai. Struktur besarnya dibangun pada tahun 1924. "
+"Terletak di ujung Apollo Bunder, pintu gerbangnya menghadap ke pelabuhan "
+"Mumbai, yang dibatasi oleh Laut Arab di distrik Colaba. Gateway of India "
+"adalah sebuah monumen yang menandai pelabuhan utama India dan merupakan daya "
+"tarik wisata bagi pengunjung yang tiba di India untuk pertama kalinya."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Charminar"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8554,66 +8645,24 @@ msgstr ""
 "ini. Charminar adalah sebuah bangunan yang besar dan menakjubkan dengan "
 "empat menara."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Victoria Memorial"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Monumen Victoria Memorial dibangun untuk memperingati puncak kejayaan "
-"Kerajaan Inggris di India. Monumen ini mewakili puncak arsitektur kota "
-"Kolkata, dan memadukan arsitektur terbaik Inggris dan Mughal. Aula Victoria "
-"Memorial dibangun dengan butiran marmer Makrana putih."
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Rang Ghar"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"Rang Ghar adalah bangunan bertingkat dua yang pernah berfungsi sebagai "
-"paviliun olahraga kerajaan tempat raja Ahom dan para bangsawan untuk "
-"menonton suatu pertandingan, seperti pertarungan kerbau dan olahraga lainnya "
-"di Rupahi Pathar - terutama pada festival Rongali Bihu di ibukota Ahom di "
-"Rangpur."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Menara Qutub"
+msgid "Mysore Palace"
+msgstr "Istana Mysore"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"Qutub Minar setinggi 74 meter, adalah menara batu bata tertinggi di dunia, "
-"dan menara tertinggi kedua di India setelah Fateh Burj di Mohali. Menara ini "
-"dibangun pada abad pertengahan bersama monumen kuno yang mengelilinginya, "
-"dengan membentuk Kompleks Qutb, Qutub Minar merupakan Situs Warisan Dunia "
-"UNESCO. Menara ini terletak di daerah Mehrauli Delhi, terbuat dari batu "
-"pasir merah dan marmer."
+"Istana Mysore atau Mysore Mharaja adalah salah satu monumen terbesar dan "
+"paling spektakuler di India. Juga dikenal sebagai Amba Vilas, terletak di "
+"jantung kota Mysore. Istana ini awalnya dibangun oleh raja-raja dari wangsa "
+"Wodeyar pada abad ke-14."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8628,55 +8677,10 @@ msgstr "Klik sesuai lokasi di mana monumen tersebut berada."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Mont-Saint-Michel"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"Mont Saint-Michel adalah sebuah pulau pasang surut berbatu yang terletak di "
-"Normandia, di mulut Sungai Couesnon, dekat kota Avranches. Titik tertinggi "
-"pulau ini adalah ujung lancip menara di puncak menara lonceng Abbey, 170 "
-"meter di atas permukaan laut. Saat ini terdapat kurang 50 orang yang tinggal "
-"di pulau tersebut. Fitur unik dari Mont Saint-Michel adalah bahwa ia benar-"
-"benar dikelilingi oleh air dan hanya dapat diakses saat air surut."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "Cité de Carcassonne"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"Dikunjungi lebih dari 4 juta pengunjung setiap tahunnya, Carcassonne adalah "
-"salah satu tujuan wisata paling bergengsi di Prancis, setara dengan Mont "
-"Saint Michel dan Paris 'Notre-Dame. Merupakan Situs Warisan Dunia UNESCO "
-"sejak 1997, Carcassonne adalah representasi dramatis arsitektur abad "
-"pertengahan yang bertengger di atas tebing Sungai Aude, sebelah tenggara "
-"kota baru."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "Katedral Reims"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8694,52 +8698,53 @@ msgstr ""
 "untuk menampung dan menyambut wisatawan di wilayah Champagne sebanyak "
 "1,500,000 yang berkunjung setiap tahunnya."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Mont-Saint-Michel"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"Mont Saint-Michel adalah sebuah pulau pasang surut berbatu yang terletak di "
+"Normandia, di mulut Sungai Couesnon, dekat kota Avranches. Titik tertinggi "
+"pulau ini adalah ujung lancip menara di puncak menara lonceng Abbey, 170 "
+"meter di atas permukaan laut. Saat ini terdapat kurang 50 orang yang tinggal "
+"di pulau tersebut. Fitur unik dari Mont Saint-Michel adalah bahwa ia benar-"
+"benar dikelilingi oleh air dan hanya dapat diakses saat air surut."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "Menara Eiffel"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"Menara metalik yang terkenal di dunia ini dibangun untuk Pameran "
+"Internasional Paris pada tahun 1889 memperingati seratus tahun Revolusi "
+"Prancis. Pada saat peresmiannya merupakan monumen tertinggi di dunia."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Pont du Gard"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"Pont du Gard dibangun sesaat sebelum era Kristen mengizinkan saluran air "
-"untuk warga Nîmes (yang panjangnya hampir 50 km) digunakan untuk "
-"menyeberangi sungai Gardon. Arsitek dan insinyur hidrolik Romawi yang "
-"merancang jembatan ini, tingginya hampir 50 m dan mempunyai tiga tingkat - "
-"ukuran terpanjangnya 275 m - sebuah karya teknik yang artistik."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Amfiteater Arles"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Arles Amphitheatre dibuat pada abad pertama SM yang pada awalnya merupakan "
-"tempat pertempuran gladiator dan balap kereta pada zaman kuno. Bangunan ini "
-"dimodifikasi berkali-kali, hingga akhirnya direnovasi pada abad ke-19."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Istana Puri Chambord"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8755,13 +8760,35 @@ msgstr ""
 "Bangunan ini adalah impian dari seorang Raja yang dapat diwujudkan menjadi "
 "kenyataan."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Château de Chenonceau"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"Chateau de Chenonceau adalah salah satu dari banyak lembah Loire Chateaux "
+"yang memiliki arsitektur sejarah menakjubkan yang menarik ribuan turis dari "
+"seluruh dunia. Chateau de Chenonceau kadang-kadang disebut Ladies Castle "
+"oleh beberapa sejarawan karena banyak tokoh wanita Prancis yang mempengaruhi "
+"pembangunan dan perkembangan Chateau selama berabad-abad."
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Rocamadour"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8777,6 +8804,27 @@ msgstr ""
 "gagah berani terbaik yang bisa diibaratkan oleh pepatah lama setempat: "
 "\"rumah-rumah di sungai, gereja-gereja di rumah-rumah, batu-batu di gereja-"
 "gereja, istana di atas batu karang\"."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Pont du Gard"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"Pont du Gard dibangun sesaat sebelum era Kristen mengizinkan saluran air "
+"untuk warga Nîmes (yang panjangnya hampir 50 km) digunakan untuk "
+"menyeberangi sungai Gardon. Arsitek dan insinyur hidrolik Romawi yang "
+"merancang jembatan ini, tingginya hampir 50 m dan mempunyai tiga tingkat - "
+"ukuran terpanjangnya 275 m - sebuah karya teknik yang artistik."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8800,41 +8848,42 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Château de Chenonceau"
+msgid "Arles Amphitheatre"
+msgstr "Amfiteater Arles"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"Chateau de Chenonceau adalah salah satu dari banyak lembah Loire Chateaux "
-"yang memiliki arsitektur sejarah menakjubkan yang menarik ribuan turis dari "
-"seluruh dunia. Chateau de Chenonceau kadang-kadang disebut Ladies Castle "
-"oleh beberapa sejarawan karena banyak tokoh wanita Prancis yang mempengaruhi "
-"pembangunan dan perkembangan Chateau selama berabad-abad."
+"Arles Amphitheatre dibuat pada abad pertama SM yang pada awalnya merupakan "
+"tempat pertempuran gladiator dan balap kereta pada zaman kuno. Bangunan ini "
+"dimodifikasi berkali-kali, hingga akhirnya direnovasi pada abad ke-19."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "Menara Eiffel"
+msgid "Cité de Carcassonne"
+msgstr "Cité de Carcassonne"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"Menara metalik yang terkenal di dunia ini dibangun untuk Pameran "
-"Internasional Paris pada tahun 1889 memperingati seratus tahun Revolusi "
-"Prancis. Pada saat peresmiannya merupakan monumen tertinggi di dunia."
+"Dikunjungi lebih dari 4 juta pengunjung setiap tahunnya, Carcassonne adalah "
+"salah satu tujuan wisata paling bergengsi di Prancis, setara dengan Mont "
+"Saint Michel dan Paris 'Notre-Dame. Merupakan Situs Warisan Dunia UNESCO "
+"sejak 1997, Carcassonne adalah representasi dramatis arsitektur abad "
+"pertengahan yang bertengger di atas tebing Sungai Aude, sebelah tenggara "
+"kota baru."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8849,45 +8898,39 @@ msgstr "Klik sesuai lokasi di mana monumen yang tersebut berada."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Kastil Neuschwanstein"
+msgid "Schwerin Palace"
+msgstr "Istana Schwerin"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"Kastil yang bernuansa dongeng, Neuschwanstein terletak di bukit terjal dekat "
-"Füssen di barat daya Bayern. Kastil tersebut menjadi inspirasi untuk bentuk "
-"kastil Putri Tidur di taman rekreasi Disneyland. Kastil ini didirikan oleh "
-"Raja Ludwig II dari Bayern yang mengalami gangguan jiwa ketika kastil ini "
-"hampir selesai dibangun pada tahun 1886 dan beliau meninggal dunia beberapa "
-"hari kemudian. Neuschwanstein menjadi salah satu bangunan yang paling "
-"populer bagi fotografer dan wisatawan di Jerman."
+"Benteng bernuansa dongeng yang romantis ini, dengan berbagai tower, kubah, "
+"dan sayap, yang bayangannya dipantulkan pada Danau Schwerin. Istana ini "
+"selesai dibangun pada tahun 1857 dan menjadi simbol kekuatan dinasti yang "
+"mendirikannya, Friedrich Franz II."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Pemandian Kekaisaran Trier"
+msgid "Berlin Cathedral"
+msgstr "Katedral Berlin"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"Trier Imperial Baths adalah kompleks pemandian orang Romawi yang terletak di "
-"Trier, Jerman. Kompleks ini bersama dengan Monumen Romawi, Katedral St. "
-"Peter, dan Gereja Our Lad di Tier ditetapkan sebagai Situs Warisan Dunia "
-"oleh UNESCO."
+"Katedral Berlin adalah gereja terbesar di Kota Berlin, dan menjadi titik "
+"tengah gereja protestan di Jerman. Menjangkau jauh melampaui batas paroki "
+"dan Kota Berlin, katedral ini menarik ribuan pengunjung, dari tahun ke "
+"tahun, dari Jerman dan luar negeri."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8916,47 +8959,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "Katedral Berlin"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"Katedral Berlin adalah gereja terbesar di Kota Berlin, dan menjadi titik "
-"tengah gereja protestan di Jerman. Menjangkau jauh melampaui batas paroki "
-"dan Kota Berlin, katedral ini menarik ribuan pengunjung, dari tahun ke "
-"tahun, dari Jerman dan luar negeri."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Istana Schwerin"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Benteng bernuansa dongeng yang romantis ini, dengan berbagai tower, kubah, "
-"dan sayap, yang bayangannya dipantulkan pada Danau Schwerin. Istana ini "
-"selesai dibangun pada tahun 1857 dan menjadi simbol kekuatan dinasti yang "
-"mendirikannya, Friedrich Franz II."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "Aula Palatina"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8970,13 +8976,13 @@ msgstr ""
 "XII, bagian apse dari reruntuhan aula ini diubah menjadi menara untuk "
 "mengakomodir Uskup Agung di Trier."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "Katedral Worms"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8988,6 +8994,49 @@ msgstr ""
 "adalah katedral berarsitektur Romawi di kota Worms Jerman. Katedral yang "
 "menggunakan batuan pasir dengan menara berbentuk kerucut yang khas ini, "
 "dibangun secara bertahap pada abad XII dan selesai dibangun tahun 1181."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Pemandian Kekaisaran Trier"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"Trier Imperial Baths adalah kompleks pemandian orang Romawi yang terletak di "
+"Trier, Jerman. Kompleks ini bersama dengan Monumen Romawi, Katedral St. "
+"Peter, dan Gereja Our Lad di Tier ditetapkan sebagai Situs Warisan Dunia "
+"oleh UNESCO."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Kastil Neuschwanstein"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"Kastil yang bernuansa dongeng, Neuschwanstein terletak di bukit terjal dekat "
+"Füssen di barat daya Bayern. Kastil tersebut menjadi inspirasi untuk bentuk "
+"kastil Putri Tidur di taman rekreasi Disneyland. Kastil ini didirikan oleh "
+"Raja Ludwig II dari Bayern yang mengalami gangguan jiwa ketika kastil ini "
+"hampir selesai dibangun pada tahun 1886 dan beliau meninggal dunia beberapa "
+"hari kemudian. Neuschwanstein menjadi salah satu bangunan yang paling "
+"populer bagi fotografer dan wisatawan di Jerman."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -9002,80 +9051,29 @@ msgstr "Klik sesuai lokasi di mana monumen yang tersebut berada."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Cabrillo"
+msgid "Statue of Liberty"
+msgstr "Patung Liberty"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"Terletak pada Point Loma di San Diego, California, Monumen Nasional Cabrillo "
-"didirikan untuk memperingati kedatangan Juan Rodriguez Cabrillo, yang "
-"merupakan orang eropa pertama yang mendarat di Pantai Barat Amerika Serikat. "
-"Lahir di Portugis, Cabrillo membawa bendera Spanyol dalam proses "
-"penaklukannya pada Dunia Baru. Dia tiba di Teluk San Diego pada bulan "
-"September 1542, tiga bulan setelah berangkat dari Barra de Navidad di pantai "
-"barat Meksiko."
+"Konon monumen dan simbol Amerika yang paling terkenal adalah Patung Liberty, "
+"yang berada di pulau kecilnya sendiri di Kota New York. Patung tersebut "
+"merupakan hadiah dari masyarakat Prancis dan dipersembahkan pada bulan "
+"Oktober 1886."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Ngarai Chelly"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"Reruntuhan berwarna merah yang tenang dari Canyon de Chelly di timur laut "
-"Arizona adalah bagian dari Taman Nasional dan wilayah milik Bangsa Navajo, "
-"ditetapkan sebagai monumen nasional pada tahun 1931. Berbagai situs "
-"bersejarah peninggalan masyarakat pribumi amerika awal tersimpan pada "
-"wilayah seluas hampir 84.000 hektar milik  taman nasional tersebut, dan "
-"Canyon de Chelly juga menawarkan berbagai formasi geologi wilayah barat "
-"daya, termasuk Spider Rock, puncak bukit pasir setinggi 800 kaki yang "
-"berdiri dari dasar lantai ngarai."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "Kastil San Marcos"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"Dengan luas lebih dari 20 hektar terletak di St. Augustine, Florida, "
-"Castillo de San Marcos selesai dibangun sebagai benteng pertahanan kota pada "
-"tahun 1695, ketika Florida masih merupakan wilayah Spanyol. Dibangun dari "
-"batu gamping coquina yang langka, Castillo berbentuk bintang ini juga "
-"merupakan benteng batu tertua di negara tersebut."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Kastil Clinton"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -9090,34 +9088,36 @@ msgstr ""
 "dibangun sebagai benteng untuk melindungi New York dari invasi Inggris "
 "selama Perang 1812, dan pada tahun 1946 ditetapkan sebagai monumen nasional."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "Tempat lahir George Washington"
+msgid "Mount Rushmore"
+msgstr "Gunung Rushmore"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"Monumen nasional tempat kelahiran George Washington ini berada di wilayah "
-"Westmoreland, Virginia, Amerika Serikat. Awalnya ditetapkan oleh John "
-"Washington, kakek buyut George Washington, George Washington lahir di sini "
-"pada tanggal 22 Februari 1732. Dia tinggal di sini sampai usia tiga tahun, "
-"kemudian kembali lagi saat remaja."
+"Mount Rushmore berdiri sebagai tempat pemujaan demokrasi, sebuah monumen dan "
+"peringatan bagi George Washington, dari kelahiran, masa pertumbuhan dan cita-"
+"citanya untuk negara. Mount Rushmore melambangkan kejayaan bangsa melalui "
+"kebesaran para pemimpinnya. Patung epic Mount Rushmore menggambarkan wajah "
+"empat presiden Amerika yang agung yang melambangkan sejarah besar bangsa, "
+"keteguhan, dan prestasi yang abadi."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Tugu Lincoln"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -9136,36 +9136,13 @@ msgstr ""
 "ruang samping dengan tulisan Alamat Pelantikan Kedua Lincoln dan bisa "
 "dibilang sebagai pidatonya yang paling terkenal, berjudul Gettysburg Address."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Gunung Rushmore"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"Mount Rushmore berdiri sebagai tempat pemujaan demokrasi, sebuah monumen dan "
-"peringatan bagi George Washington, dari kelahiran, masa pertumbuhan dan cita-"
-"citanya untuk negara. Mount Rushmore melambangkan kejayaan bangsa melalui "
-"kebesaran para pemimpinnya. Patung epic Mount Rushmore menggambarkan wajah "
-"empat presiden Amerika yang agung yang melambangkan sejarah besar bangsa, "
-"keteguhan, dan prestasi yang abadi."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Navajo"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -9191,32 +9168,84 @@ msgstr ""
 "Keet Seel dan Betatakin. Lebih jauh ke barat, terdapat situs Rumah Prasasti, "
 "namun saat ini sedang ditutup untuk umum."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "Patung Liberty"
+msgid "George Washington Birthplace"
+msgstr "Tempat lahir George Washington"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"Konon monumen dan simbol Amerika yang paling terkenal adalah Patung Liberty, "
-"yang berada di pulau kecilnya sendiri di Kota New York. Patung tersebut "
-"merupakan hadiah dari masyarakat Prancis dan dipersembahkan pada bulan "
-"Oktober 1886."
+"Monumen nasional tempat kelahiran George Washington ini berada di wilayah "
+"Westmoreland, Virginia, Amerika Serikat. Awalnya ditetapkan oleh John "
+"Washington, kakek buyut George Washington, George Washington lahir di sini "
+"pada tanggal 22 Februari 1732. Dia tinggal di sini sampai usia tiga tahun, "
+"kemudian kembali lagi saat remaja."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Ngarai Chelly"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"Reruntuhan berwarna merah yang tenang dari Canyon de Chelly di timur laut "
+"Arizona adalah bagian dari Taman Nasional dan wilayah milik Bangsa Navajo, "
+"ditetapkan sebagai monumen nasional pada tahun 1931. Berbagai situs "
+"bersejarah peninggalan masyarakat pribumi amerika awal tersimpan pada "
+"wilayah seluas hampir 84.000 hektar milik  taman nasional tersebut, dan "
+"Canyon de Chelly juga menawarkan berbagai formasi geologi wilayah barat "
+"daya, termasuk Spider Rock, puncak bukit pasir setinggi 800 kaki yang "
+"berdiri dari dasar lantai ngarai."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Cabrillo"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"Terletak pada Point Loma di San Diego, California, Monumen Nasional Cabrillo "
+"didirikan untuk memperingati kedatangan Juan Rodriguez Cabrillo, yang "
+"merupakan orang eropa pertama yang mendarat di Pantai Barat Amerika Serikat. "
+"Lahir di Portugis, Cabrillo membawa bendera Spanyol dalam proses "
+"penaklukannya pada Dunia Baru. Dia tiba di Teluk San Diego pada bulan "
+"September 1542, tiga bulan setelah berangkat dari Barra de Navidad di pantai "
+"barat Meksiko."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Fort Sumter"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9230,6 +9259,26 @@ msgstr ""
 "ketika Perang Saudara bergejolak. Di dalam Fort Sumter, sejumlah pameran "
 "menawarkan perspektif tentang sejarah Amerika Serikat, khususnya perpecahan "
 "antara Utara dan Selatan yang akhirnya menimbulkan perang saudara."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "Kastil San Marcos"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"Dengan luas lebih dari 20 hektar terletak di St. Augustine, Florida, "
+"Castillo de San Marcos selesai dibangun sebagai benteng pertahanan kota pada "
+"tahun 1695, ketika Florida masih merupakan wilayah Spanyol. Dibangun dari "
+"batu gamping coquina yang langka, Castillo berbentuk bintang ini juga "
+"merupakan benteng batu tertua di negara tersebut."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9301,10 +9350,34 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "Piramida Merah"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"Piramida Merah adalah salah satu usaha terbaik dan sukses oleh Firaun "
+"Sneferu dalam membangun piramida yang memiliki sisi licin pertama di dunia "
+"selama periode Mesir Kuno. Piramida ini memiliki ketinggian 104 meter, "
+"menjadikannya piramida terbesar keempat di Mesir. Piramida ini dibangun "
+"menggunakan batu kapur merah sehingga dinamakan Piramida merah. Orang-orang "
+"lokal di Mesir menyebutnya sebagai el-heram el-watwaat yang artinya Piramida "
+"Kelelawar."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "Piramida Meidum"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9323,30 +9396,6 @@ msgstr ""
 "Sneferu, Huni. Pada beberapa titik ketika masa pembangunan, tangga-tangga "
 "pada piramida dipenuhi dengan batu kapur, dan menjadi titik awal usaha "
 "Bangsa Mesir kuno untuk membuat bangunan berbentuk piramida sejati."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "Piramida Merah"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"Piramida Merah adalah salah satu usaha terbaik dan sukses oleh Firaun "
-"Sneferu dalam membangun piramida yang memiliki sisi licin pertama di dunia "
-"selama periode Mesir Kuno. Piramida ini memiliki ketinggian 104 meter, "
-"menjadikannya piramida terbesar keempat di Mesir. Piramida ini dibangun "
-"menggunakan batu kapur merah sehingga dinamakan Piramida merah. Orang-orang "
-"lokal di Mesir menyebutnya sebagai el-heram el-watwaat yang artinya Piramida "
-"Kelelawar."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9390,10 +9439,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "Tentara Terakota"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"Tentara Terracotta adalah kumpulan ribuan tentara tanah liat seukuran "
+"manusia, kuda, dan kereta yang dimakamkan bersama kaisar pertama China, Qin "
+"Shi Huang, untuk menemaninya di akhirat. Ditemukan pada tahun 1974 di dekat "
+"Xi'an, angka-angka tanggal kembali ke sekitar 210 SM dan dirayakan untuk "
+"detail yang luar biasa mereka, dengan masing-masing prajurit unik dibuat "
+"untuk mewakili jajaran beragam dan peran tentara Cina kuno."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "Buddha Raksasa Leshan"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9416,13 +9488,13 @@ msgstr ""
 "sistem drainase tersembunyi untuk mencegah erosi. Ekspresi tenangnya dan "
 "pengerjaan yang rumit menjadikannya simbol pencapaian spiritual dan artistik."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Istana Potala"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9444,29 +9516,6 @@ msgstr ""
 "menjadi Istana Putih, perumahan administrasi, dan Istana Merah, "
 "didedikasikan untuk studi agama dan doa. Istana Potala berdiri sebagai bukti "
 "warisan spiritual dan sejarah Tibet."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "Tentara Terakota"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"Tentara Terracotta adalah kumpulan ribuan tentara tanah liat seukuran "
-"manusia, kuda, dan kereta yang dimakamkan bersama kaisar pertama China, Qin "
-"Shi Huang, untuk menemaninya di akhirat. Ditemukan pada tahun 1974 di dekat "
-"Xi'an, angka-angka tanggal kembali ke sekitar 210 SM dan dirayakan untuk "
-"detail yang luar biasa mereka, dengan masing-masing prajurit unik dibuat "
-"untuk mewakili jajaran beragam dan peran tentara Cina kuno."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -9540,10 +9589,133 @@ msgstr "Klik pada lokasi monumen yang diberikan."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
+msgid "Duomo Di Milano"
+msgstr "Katedral Milan"
+
+#: activities/explore_monuments/resource/board/board8.qml:18
+msgctxt "board8|"
+msgid ""
+"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
+"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
+"six centuries, it is one of the largest cathedrals in the world and a symbol "
+"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
+"with countless statues, spires, and gargoyles, reflecting the grandeur of "
+"Gothic architecture. Visitors can explore its stunning interiors, featuring "
+"beautiful stained glass windows and intricate marble details, or ascend to "
+"the rooftop for breathtaking views of the city and the Alps. The Duomo "
+"stands as a testament to Italy's rich history and architectural brilliance."
+msgstr ""
+"Duomo di Milano, juga dikenal sebagai Katedral Milan, adalah mahakarya Gotik "
+"ikonik yang terletak di jantung kota Milan, Italia. Dibangun selama hampir "
+"enam abad, ini adalah salah satu katedral terbesar di dunia dan simbol "
+"warisan seni dan budaya Milan. Fasadnya yang rumit dihiasi dengan patung, "
+"menara, dan gargoyle yang tak terhitung jumlahnya, mencerminkan kemegahan "
+"arsitektur Gotik. Pengunjung dapat menjelajahi interiornya yang menakjubkan, "
+"menampilkan jendela kaca patri yang indah dan detail marmer yang rumit, atau "
+"naik ke atap untuk pemandangan kota dan Pegunungan Alpen yang menakjubkan. "
+"Duomo berdiri sebagai bukti sejarah yang kaya dan kecemerlangan arsitektur "
+"Italia."
+
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "Basilika Santo Markus"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"Basilika Santo Markus, yang terletak di Venesia, Italia, adalah mahakarya "
+"arsitektur Bizantium yang ikonik dan salah satu landmark paling terkenal di "
+"kota ini. Awalnya dibangun pada tahun 828 untuk menampung relik Santo Markus "
+"Penginjil, basilika ini dibangun kembali dalam bentuknya yang sekarang pada "
+"abad ke-11. Dikenal karena desainnya yang mewah, basilika ini menampilkan "
+"perpaduan pengaruh Timur dan Barat, terlihat pada kelima kubahnya, mosaik "
+"yang rumit, dan fasad penuh hiasan yang dihiasi dengan patung dan ukiran. "
+"Interiornya dihiasi dengan mewah dengan mosaik emas dan lantai marmer, "
+"menampilkan kekayaan dan kekuatan Republik Venesia. Berdekatan dengan "
+"Lapangan Santo Markus, basilika ini tetap menjadi simbol warisan sejarah, "
+"budaya, dan kepercayaan Venesia."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "Menara Miring Pisa"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"Menara Miring Pisa, yang terletak di kota Pisa, Italia, adalah keajaiban "
+"arsitektur yang terkenal secara global. Dibangun sebagai menara lonceng yang "
+"berdiri sendiri untuk katedral kota, menara ini terkenal dengan "
+"kemiringannya yang tidak disengaja, yang disebabkan oleh tanah fondasi yang "
+"tidak stabil. Dimulai pada tahun 1173, pembangunan menara berlangsung hampir "
+"200 tahun, di mana upaya dilakukan untuk menstabilkan kemiringannya. Berdiri "
+"setinggi kurang lebih 56 meter (183 kaki), desain Romanesque menara ini "
+"memiliki delapan lantai, termasuk ruang lonceng, dihiasi dengan kolom dan "
+"lengkungan yang diukir dengan rumit. Diakui sebagai Situs Warisan Dunia "
+"UNESCO, menara ini tetap menjadi simbol ketahanan dan kecerdikan."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "Katedral Florence"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"Katedral Florence, secara resmi dikenal sebagai Cattedrale di Santa Maria "
+"del Fiore, adalah mahakarya arsitektur Gotik dan Renaisans yang terkenal "
+"yang terletak di Florence, Italia. Selesai pada tahun 1436, katedral ini "
+"terkenal dengan kubah ubin merah besar yang dirancang oleh Filippo "
+"Brunelleschi, yang tetap menjadi keajaiban teknik dan simbol kota. Fasad "
+"marmer katedral yang rumit, ditambahkan pada abad ke-19, melengkapi "
+"interiornya yang didekorasi dengan kaya dan harta karun artistik. Bersama "
+"dengan Campanile Giotto dan Baptistery of St. John, katedral ini merupakan "
+"bagian dari Situs Warisan Dunia UNESCO, menarik jutaan pengunjung setiap "
+"tahun karena signifikansi sejarah, budaya, dan arsitekturnya."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
 msgid "The Pantheon"
 msgstr "Pantheon"
 
-#: activities/explore_monuments/resource/board/board8.qml:18
+#: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
 "The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
@@ -9569,129 +9741,6 @@ msgstr ""
 "di dunia, menampilkan teknik dan simetri yang luar biasa, menginspirasi "
 "arsitek selama berabad-abad. Proporsi harmonis dan signifikansi sejarah "
 "Pantheon menjadikannya mahakarya arsitektur klasik yang abadi."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
-msgid "Duomo Di Milano"
-msgstr "Katedral Milan"
-
-#: activities/explore_monuments/resource/board/board8.qml:29
-msgctxt "board8|"
-msgid ""
-"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
-"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
-"six centuries, it is one of the largest cathedrals in the world and a symbol "
-"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
-"with countless statues, spires, and gargoyles, reflecting the grandeur of "
-"Gothic architecture. Visitors can explore its stunning interiors, featuring "
-"beautiful stained glass windows and intricate marble details, or ascend to "
-"the rooftop for breathtaking views of the city and the Alps. The Duomo "
-"stands as a testament to Italy's rich history and architectural brilliance."
-msgstr ""
-"Duomo di Milano, juga dikenal sebagai Katedral Milan, adalah mahakarya Gotik "
-"ikonik yang terletak di jantung kota Milan, Italia. Dibangun selama hampir "
-"enam abad, ini adalah salah satu katedral terbesar di dunia dan simbol "
-"warisan seni dan budaya Milan. Fasadnya yang rumit dihiasi dengan patung, "
-"menara, dan gargoyle yang tak terhitung jumlahnya, mencerminkan kemegahan "
-"arsitektur Gotik. Pengunjung dapat menjelajahi interiornya yang menakjubkan, "
-"menampilkan jendela kaca patri yang indah dan detail marmer yang rumit, atau "
-"naik ke atap untuk pemandangan kota dan Pegunungan Alpen yang menakjubkan. "
-"Duomo berdiri sebagai bukti sejarah yang kaya dan kecemerlangan arsitektur "
-"Italia."
-
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "Katedral Florence"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"Katedral Florence, secara resmi dikenal sebagai Cattedrale di Santa Maria "
-"del Fiore, adalah mahakarya arsitektur Gotik dan Renaisans yang terkenal "
-"yang terletak di Florence, Italia. Selesai pada tahun 1436, katedral ini "
-"terkenal dengan kubah ubin merah besar yang dirancang oleh Filippo "
-"Brunelleschi, yang tetap menjadi keajaiban teknik dan simbol kota. Fasad "
-"marmer katedral yang rumit, ditambahkan pada abad ke-19, melengkapi "
-"interiornya yang didekorasi dengan kaya dan harta karun artistik. Bersama "
-"dengan Campanile Giotto dan Baptistery of St. John, katedral ini merupakan "
-"bagian dari Situs Warisan Dunia UNESCO, menarik jutaan pengunjung setiap "
-"tahun karena signifikansi sejarah, budaya, dan arsitekturnya."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "Menara Miring Pisa"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"Menara Miring Pisa, yang terletak di kota Pisa, Italia, adalah keajaiban "
-"arsitektur yang terkenal secara global. Dibangun sebagai menara lonceng yang "
-"berdiri sendiri untuk katedral kota, menara ini terkenal dengan "
-"kemiringannya yang tidak disengaja, yang disebabkan oleh tanah fondasi yang "
-"tidak stabil. Dimulai pada tahun 1173, pembangunan menara berlangsung hampir "
-"200 tahun, di mana upaya dilakukan untuk menstabilkan kemiringannya. Berdiri "
-"setinggi kurang lebih 56 meter (183 kaki), desain Romanesque menara ini "
-"memiliki delapan lantai, termasuk ruang lonceng, dihiasi dengan kolom dan "
-"lengkungan yang diukir dengan rumit. Diakui sebagai Situs Warisan Dunia "
-"UNESCO, menara ini tetap menjadi simbol ketahanan dan kecerdikan."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
-msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "Basilika Santo Markus"
-
-#: activities/explore_monuments/resource/board/board8.qml:62
-msgctxt "board8|"
-msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
-msgstr ""
-"Basilika Santo Markus, yang terletak di Venesia, Italia, adalah mahakarya "
-"arsitektur Bizantium yang ikonik dan salah satu landmark paling terkenal di "
-"kota ini. Awalnya dibangun pada tahun 828 untuk menampung relik Santo Markus "
-"Penginjil, basilika ini dibangun kembali dalam bentuknya yang sekarang pada "
-"abad ke-11. Dikenal karena desainnya yang mewah, basilika ini menampilkan "
-"perpaduan pengaruh Timur dan Barat, terlihat pada kelima kubahnya, mosaik "
-"yang rumit, dan fasad penuh hiasan yang dihiasi dengan patung dan ukiran. "
-"Interiornya dihiasi dengan mewah dengan mosaik emas dan lantai marmer, "
-"menampilkan kekayaan dan kekuatan Republik Venesia. Berdekatan dengan "
-"Lapangan Santo Markus, basilika ini tetap menjadi simbol warisan sejarah, "
-"budaya, dan kepercayaan Venesia."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9738,66 +9787,10 @@ msgstr "Klik pada lokasi monumen yang diberikan."
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Istana Himeji"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"Istana Himeji adalah contoh terbaik dari arsitektur istana Jepang awal abad "
-"ke-17 yang masih ada, terdiri dari 83 bangunan dengan sistem pertahanan yang "
-"sangat maju dan perangkat perlindungan yang cerdik yang berasal dari awal "
-"periode Shogun. Ini adalah mahakarya konstruksi kayu, menggabungkan fungsi "
-"dengan daya tarik estetika, baik dalam penampilan elegannya yang disatukan "
-"oleh dinding tanah plester putih maupun dalam kehalusan hubungan antara "
-"massa bangunan dan lapisan atap ganda."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "Taman Peringatan Perdamaian Hiroshima"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"Taman Peringatan Perdamaian Hiroshima adalah simbol perdamaian dan pengingat "
-"akan konsekuensi perang yang menghancurkan. Terletak di Hiroshima, Jepang, "
-"taman ini memperingati para korban bom atom pada 6 Agustus 1945. Taman ini "
-"menampilkan beberapa monumen, termasuk Kubah Bom Atom yang ikonik, yang "
-"dulunya merupakan gedung pemerintah dan sekarang berdiri sebagai Situs "
-"Warisan Dunia UNESCO. Taman ini juga menampung Museum Peringatan Perdamaian "
-"Hiroshima, yang mengedukasi pengunjung tentang peristiwa seputar pemboman "
-"dan mempromosikan pesan perdamaian, nir-kekerasan, dan pentingnya pelucutan "
-"senjata nuklir. Ini berfungsi sebagai ruang khidmat untuk refleksi, "
-"menghormati nyawa yang hilang dan mengadvokasi perdamaian global."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "Kuil Arakura Fuji Sengen"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9822,6 +9815,62 @@ msgstr ""
 "menangkal kejahatan, berdoa untuk kebahagiaan keluarga, dan persalinan yang "
 "aman. Di musim semi, pohon sakura mekar dan orang banyak berkumpul untuk "
 "menikmati pemandangan Gunung Fuji yang menakjubkan."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Istana Himeji"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"Istana Himeji adalah contoh terbaik dari arsitektur istana Jepang awal abad "
+"ke-17 yang masih ada, terdiri dari 83 bangunan dengan sistem pertahanan yang "
+"sangat maju dan perangkat perlindungan yang cerdik yang berasal dari awal "
+"periode Shogun. Ini adalah mahakarya konstruksi kayu, menggabungkan fungsi "
+"dengan daya tarik estetika, baik dalam penampilan elegannya yang disatukan "
+"oleh dinding tanah plester putih maupun dalam kehalusan hubungan antara "
+"massa bangunan dan lapisan atap ganda."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "Taman Peringatan Perdamaian Hiroshima"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"Taman Peringatan Perdamaian Hiroshima adalah simbol perdamaian dan pengingat "
+"akan konsekuensi perang yang menghancurkan. Terletak di Hiroshima, Jepang, "
+"taman ini memperingati para korban bom atom pada 6 Agustus 1945. Taman ini "
+"menampilkan beberapa monumen, termasuk Kubah Bom Atom yang ikonik, yang "
+"dulunya merupakan gedung pemerintah dan sekarang berdiri sebagai Situs "
+"Warisan Dunia UNESCO. Taman ini juga menampung Museum Peringatan Perdamaian "
+"Hiroshima, yang mengedukasi pengunjung tentang peristiwa seputar pemboman "
+"dan mempromosikan pesan perdamaian, nir-kekerasan, dan pentingnya pelucutan "
+"senjata nuklir. Ini berfungsi sebagai ruang khidmat untuk refleksi, "
+"menghormati nyawa yang hilang dan mengadvokasi perdamaian global."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9908,18 +9957,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Jaguar"
+msgid "Narwhal"
+msgstr "Ikan Narwhal"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"Rahang jaguar berkembang dengan baik. Karena itu, ia memiliki gigitan "
-"terkuat dari semua binatang jenis kucing, bahkan mampu menghancurkan kulit "
-"kura-kura!"
+"Ikan narwhal adalah paus yang hidup di samudera Artik dan mempunyai tanduk "
+"panjang dan runcing. Tanduk ini mengingatkan orang pada mitos tanduk unicorn."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9941,25 +9989,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "Jerapah"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"Jerapah hidup di Afrika dan merupakan mamalia tertinggi di dunia. Kakinya "
-"saja, umumnya 1,8 meter, lebih panjang dari pada tinggi manusia pada umumnya!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "Bison"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9968,20 +10001,36 @@ msgid ""
 "hunting by indigenous peoples."
 msgstr ""
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "Jerapah"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"Jerapah hidup di Afrika dan merupakan mamalia tertinggi di dunia. Kakinya "
+"saja, umumnya 1,8 meter, lebih panjang dari pada tinggi manusia pada umumnya!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Ikan Narwhal"
+msgid "Jaguar"
+msgstr "Jaguar"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"Ikan narwhal adalah paus yang hidup di samudera Artik dan mempunyai tanduk "
-"panjang dan runcing. Tanduk ini mengingatkan orang pada mitos tanduk unicorn."
+"Rahang jaguar berkembang dengan baik. Karena itu, ia memiliki gigitan "
+"terkuat dari semua binatang jenis kucing, bahkan mampu menghancurkan kulit "
+"kura-kura!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9996,25 +10045,10 @@ msgstr "Klik pada tempat di mana hewan tersebut  hidup."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Bunglon"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"Bunglon hidup di Afrika dan Madagascar, hewan ini terkenal karena kemampuan "
-"mengubah warna kulitnya dalam beberapa detik."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "Beruang kutub"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -10023,43 +10057,13 @@ msgstr ""
 "Beruang kutub adalah salah satu mamalia predator terbesar. Beratnya bisa "
 "mencapai 1 ton dan tingginya bisa lebih dari 3 meter!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Kangguru"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"Kangguru hidup di Australia dan dikenal karena kantong pada perutnya yang "
-"digunakan untuk menggendong bayinya."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "Makaw skarlet"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"Makaw skarlet hidup di Amerika Selatan, hewan ini merupakan burung beo besar "
-"yang berwarna cerah dan mampu mempelajari sampai 100 kata!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "Moose"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -10069,6 +10073,51 @@ msgstr ""
 "Sebagai rusa terbesar, moose makan lebih dari 25 kg perhari. Jadi, kadang-"
 "kadang moose harus berdiri pada hanya kedua kaki belakangnya untuk meraih "
 "cabang-cabang pohon yang tingginya mencapai 4 meter!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "Makaw skarlet"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"Makaw skarlet hidup di Amerika Selatan, hewan ini merupakan burung beo besar "
+"yang berwarna cerah dan mampu mempelajari sampai 100 kata!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Bunglon"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"Bunglon hidup di Afrika dan Madagascar, hewan ini terkenal karena kemampuan "
+"mengubah warna kulitnya dalam beberapa detik."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Kangguru"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"Kangguru hidup di Australia dan dikenal karena kantong pada perutnya yang "
+"digunakan untuk menggendong bayinya."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -10083,10 +10132,25 @@ msgstr "Klik pada tempat di mana hewan tersebut  hidup."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Panda"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"Panda adalah beruang berbulu hitam dan putih yang hidup di beberapa daerah "
+"gunung di Cina tengah. Sebagian besar panda memakan daun bambu."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Buaya"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -10095,13 +10159,13 @@ msgstr ""
 "Buaya adalah reptil besar yang hidup pada dua alam. Sebagian besar buaya "
 "hidup di sungai wilayah tropis. Buaya adalah predator penyergap."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "Komodo"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -10109,21 +10173,6 @@ msgid ""
 msgstr ""
 "Komodo adalah kadal besar (sampai 3 meter). Habitatnya adalah pulau-pulau di "
 "Indonesia."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Koala"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"Koala adalah hewan herbivora berkantung (marsupial) yang hidup di hutan kayu "
-"putih di Australia bagian timur."
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -10143,17 +10192,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Panda"
+msgid "Koala"
+msgstr "Koala"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"Panda adalah beruang berbulu hitam dan putih yang hidup di beberapa daerah "
-"gunung di Cina tengah. Sebagian besar panda memakan daun bambu."
+"Koala adalah hewan herbivora berkantung (marsupial) yang hidup di hutan kayu "
+"putih di Australia bagian timur."
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -10223,7 +10272,7 @@ msgstr ""
 "Pada tingkat tiga, kamu harus memilih lokasi yang cocok dengan deskripsi "
 "teks di layar."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr ""
@@ -10232,78 +10281,10 @@ msgstr ""
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Australia"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"Aborigin adalah penduduk pertama yang hidup di Australia. Mereka menyanyi "
-"dan bermain instrumen musik menggunakan didgeridoo. Didgeridoo terbuat dari "
-"batang kayu yang panjangnya bisa mencapai 5 meter!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "Afrika"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"Musik adalah bagian dari kehidupan sehari-hari di Afrika. Musik Afrika "
-"menampilkan banyak jenis drum dan mereka menganggap alat musik sakral dan "
-"mistik."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "Timur Tengah"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"Musik merupakan bagian penting dari budaya Timur Tengah. Lagu-lagu khusus "
-"dimainkan sebagai pengundang umat untuk berdoa. Kecapi merupakan alat musik "
-"yang sudah ditemukan 1.000 tahun yang lalu dan sekarang masih digunakan."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "Jepang"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"Taiko drum berasal dari Jepang. Jenis drum ini awalnya digunakan untuk "
-"menakut-nakuti musuh dalam pertempuran. Bunyinya sangat keras, dan "
-"pertunjukannya sangat seru dengan keramaian para pemain yang bersorak-sorai "
-"dan menyanyi!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "Skotlandia dan Irlandia"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -10314,13 +10295,44 @@ msgstr ""
 "gabungan puisi naratif atau cerita. Instrumen tipikal termasuk bagpipe, "
 "biola, seruling, kecapi, dan akordion."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "Musik klasik eropa"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"Eropa adalah rumah musik klasik. Komponis terkenal seperti Bach, Beethoven, "
+"dan Mozart telah mengubah sejarah musik."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "Amerika Serikat"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"Amerika Serikat juga mempunyai banyak variasi genre musik. Yang sangat "
+"terkenal adalah musik rock n'roll. Musik ini terdiri dari penyanyi, gitar "
+"dan drum."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "Italia"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -10332,28 +10344,48 @@ msgstr ""
 "Penyanyi opera, baik pria maupun wanita, belajar teknik khusus untuk "
 "menyanyikan opera."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Musik klasik eropa"
+msgid "Japan"
+msgstr "Jepang"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"Eropa adalah rumah musik klasik. Komponis terkenal seperti Bach, Beethoven, "
-"dan Mozart telah mengubah sejarah musik."
+"Taiko drum berasal dari Jepang. Jenis drum ini awalnya digunakan untuk "
+"menakut-nakuti musuh dalam pertempuran. Bunyinya sangat keras, dan "
+"pertunjukannya sangat seru dengan keramaian para pemain yang bersorak-sorai "
+"dan menyanyi!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "Timur Tengah"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"Musik merupakan bagian penting dari budaya Timur Tengah. Lagu-lagu khusus "
+"dimainkan sebagai pengundang umat untuk berdoa. Kecapi merupakan alat musik "
+"yang sudah ditemukan 1.000 tahun yang lalu dan sekarang masih digunakan."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "Meksiko"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10364,21 +10396,38 @@ msgstr ""
 "terompet, dan biola. Band-band ini bermain dalam banyak kesempatan, termasuk "
 "dalam pernikahan dan pesta."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Afrika"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"Musik adalah bagian dari kehidupan sehari-hari di Afrika. Musik Afrika "
+"menampilkan banyak jenis drum dan mereka menganggap alat musik sakral dan "
+"mistik."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "Amerika Serikat"
+msgid "Australia"
+msgstr "Australia"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"Amerika Serikat juga mempunyai banyak variasi genre musik. Yang sangat "
-"terkenal adalah musik rock n'roll. Musik ini terdiri dari penyanyi, gitar "
-"dan drum."
+"Aborigin adalah penduduk pertama yang hidup di Australia. Mereka menyanyi "
+"dan bermain instrumen musik menggunakan didgeridoo. Didgeridoo terbuat dari "
+"batang kayu yang panjangnya bisa mencapai 5 meter!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18473,12 +18522,12 @@ msgstr ""
 "Huruf ditampilkan pada bendera yang menempel pada pesawat. Pilih semua kata "
 "dalam daftar yang berisi huruf yang disebutkan dan kemudian tekan tombol OK."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "Kami mohon maaf, kami belum memiliki terjemahan untuk bahasamu."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18488,7 +18537,7 @@ msgstr ""
 "GCompris dikembangkan oleh komunitas KDE, kamu bisa menerjemahkan GCompris "
 "dengan bergabung pada sebuah tim penerjemahan di <a href=\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -19152,7 +19201,15 @@ msgstr ""
 "gambang. Kamu bisa mendengarkan lagi urutan suara dengan mengklik tombol "
 "ulangi yang berbentuk bibir."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "Digit: 1 hingga 6 pilih/batal sesuai dengan titik yang dipilih"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -19161,12 +19218,12 @@ msgstr ""
 "Kegiatan ini memerlukan suara, sehingga akan memutar beberapa suara bahkan "
 "ketika suara audio atau efek dinonaktifkan dalam pengaturan utama."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Keluar"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Lanjutkan"

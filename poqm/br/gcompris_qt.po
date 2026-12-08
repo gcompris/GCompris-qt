@@ -200,6 +200,10 @@ msgstr ""
 #: activities/details/ActivityInfo.qml:27
 #: activities/drawing_wheels/ActivityInfo.qml:28
 #: activities/enumerate/ActivityInfo.qml:25
+#: activities/explore_farm_animals/ActivityInfo.qml:27
+#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_world_animals/ActivityInfo.qml:30
+#: activities/explore_world_music/ActivityInfo.qml:27
 #: activities/fifteen/ActivityInfo.qml:24
 #: activities/find_the_day/ActivityInfo.qml:25
 #: activities/frieze/ActivityInfo.qml:23
@@ -236,6 +240,7 @@ msgstr ""
 #: activities/maze/ActivityInfo.qml:28
 #: activities/mazeinvisible/ActivityInfo.qml:28
 #: activities/mazerelative/ActivityInfo.qml:29
+#: activities/melody/ActivityInfo.qml:25
 #: activities/memory-case-association-tux/ActivityInfo.qml:25
 #: activities/memory-case-association/ActivityInfo.qml:25
 #: activities/memory-enumerate/ActivityInfo.qml:24
@@ -5167,7 +5172,7 @@ msgstr "Barrenn-esaouiñ: dibab un dra"
 
 #: activities/click_on_letter/ActivityInfo.qml:28
 #: activities/click_on_letter_up/ActivityInfo.qml:28
-#: activities/colors/ActivityInfo.qml:28
+#: activities/colors/ActivityInfo.qml:28 activities/melody/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Tab: repeat the question"
 msgstr "Tab: adselaou ar goulenn"
@@ -5660,7 +5665,7 @@ msgctxt "colors|"
 msgid "Find the pink duck"
 msgstr "Kav an houad roz"
 
-#: activities/colors/FindIt.qml:273
+#: activities/colors/FindIt.qml:276
 msgctxt "FindIt|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -5670,12 +5675,12 @@ msgstr ""
 "zoken ma n'eo ket bet dibabet kaout ar mouezhioù pe an efedoù-son er "
 "c'hefluniañ pennañ."
 
-#: activities/colors/FindIt.qml:274
+#: activities/colors/FindIt.qml:277
 msgctxt "FindIt|"
 msgid "Quit"
 msgstr "Mont kuit"
 
-#: activities/colors/FindIt.qml:275
+#: activities/colors/FindIt.qml:278
 msgctxt "FindIt|"
 msgid "Continue"
 msgstr "Kenderc'hel"
@@ -7833,7 +7838,51 @@ msgstr ""
 "E live 2 e vo klevet garm un loen dre zegouezh ha dit-te da gavout peseurt "
 "loen a c'harm evel-se."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:312
+#: activities/explore_farm_animals/ActivityInfo.qml:28
+#: activities/explore_monuments/ActivityInfo.qml:26
+#: activities/explore_world_animals/ActivityInfo.qml:31
+#: activities/explore_world_music/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: move the selected item"
+msgctxt "ActivityInfo|"
+msgid "Arrows: move the selection cursor through the items"
+msgstr "Biroù: dilec'h an dra dibabet"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:29
+#: activities/explore_monuments/ActivityInfo.qml:27
+#: activities/explore_world_animals/ActivityInfo.qml:32
+#: activities/explore_world_music/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space: add selected token to the frieze"
+msgctxt "ActivityInfo|"
+msgid "Space: click on selected item, or close the information panel"
+msgstr "Barrenn-esaouiñ: ouzhpennañ un elfenn dibabet d'ar frizenn"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:30
+#: activities/explore_monuments/ActivityInfo.qml:28
+#: activities/explore_world_animals/ActivityInfo.qml:33
+#: activities/explore_world_music/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: view the hint (only when the hint icon is visible)"
+msgctxt "ActivityInfo|"
+msgid "Tab: click on the repeat button when it is visible"
+msgstr "Tab: gwelout an titour (p'emañ skeudennig an titour war-wel hepken)"
+
+#: activities/explore_farm_animals/ActivityInfo.qml:31
+#: activities/explore_monuments/ActivityInfo.qml:29
+#: activities/explore_world_animals/ActivityInfo.qml:34
+#: activities/explore_world_music/ActivityInfo.qml:31
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: click on the OK button when it is visible"
+msgstr "Mont-tre: gwiriañ da respont p'emañ war-wel ar bouton OK"
+
+#: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -7843,12 +7892,12 @@ msgstr ""
 "zoken ma n'eo ket bet dibabet kaout ar mouezhioù pe an efedoù-son er "
 "c'hefluniañ pennañ."
 
-#: activities/explore_farm_animals/ExploreLevels.qml:313
+#: activities/explore_farm_animals/ExploreLevels.qml:384
 msgctxt "ExploreLevels|"
 msgid "Quit"
 msgstr "Mont kuit"
 
-#: activities/explore_farm_animals/ExploreLevels.qml:314
+#: activities/explore_farm_animals/ExploreLevels.qml:385
 msgctxt "ExploreLevels|"
 msgid "Continue"
 msgstr "Kenderc'hel"
@@ -7876,29 +7925,10 @@ msgstr "Un ivinenn hepken zo da boteier al loen-se."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:33
 msgctxt "board1|"
-msgid "Chicken"
-msgstr "Yar"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:34
-msgctxt "board1|"
-msgid ""
-"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
-"of long-distance flight. They have a comb on their head."
-msgstr ""
-"Godal a ra ar yar. Ar yer doñv n'int ket gouest da nijal pell daoust d'o "
-"divaskell. Ur gribenn zo war o fenn."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:37
-msgctxt "board1|"
-msgid "This animal has a comb on its head."
-msgstr "Al loen-mañ zo ur gribenn war e benn."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:45
-msgctxt "board1|"
 msgid "Cow"
 msgstr "Buoc'h"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:46
+#: activities/explore_farm_animals/resource/board/board1.qml:34
 msgctxt "board1|"
 msgid ""
 "The cow goes 'moo'. Cows have a wide field of view of 330°. They have a well-"
@@ -7909,10 +7939,29 @@ msgstr ""
 "20 000 begenn bennak war o zeot eo uhel live an tañva evite. Gouest int da "
 "glevout c'hwezhioù ken pell hag 8 km ac'hann."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:49
+#: activities/explore_farm_animals/resource/board/board1.qml:37
 msgctxt "board1|"
 msgid "This animal has around 20,000 taste buds."
 msgstr "Al loen-mañ en deus tost da 20 000 begenn d'an teod."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid "Owl"
+msgstr "Kaouenn"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:46
+msgctxt "board1|"
+msgid ""
+"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
+"and hearing at night."
+msgstr ""
+"\"C'hou, c'hou!\" a lâr ar gaouenn. E-kreiz an noz eo barrek da welout "
+"sklaer hag ur c'hleved eus ar c'hentañ he deus."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:49
+msgctxt "board1|"
+msgid "This animal is a nocturnal bird."
+msgstr "Un evn-noz eo al loen-mañ."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:57
 msgctxt "board1|"
@@ -7956,68 +8005,10 @@ msgstr "Rodellañ a ra al loen-mañ er fank a-benn kontroliñ gwrez e gorf."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:81
 msgctxt "board1|"
-msgid "Duck"
-msgstr "Houad"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:82
-msgctxt "board1|"
-msgid ""
-"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
-"feathers and webbed feet which enable them to swim on the water."
-msgstr ""
-"Kwak-kwak a gri an houad. Evned-dour eo an houidi peurliesañ. Dizintrus eo o "
-"fluñv hag o zreid-palm a sikour anezhe da neuial war rez an dour."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:85
-msgctxt "board1|"
-msgid "This animal has webbed feet and can swim on the water."
-msgstr ""
-"Treid roeñvek zo gant al loen-mañ, gouest eo da neuial war-rez en dour."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:93
-msgctxt "board1|"
-msgid "Owl"
-msgstr "Kaouenn"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:94
-msgctxt "board1|"
-msgid ""
-"The owl goes 'hoot'. Owls are nocturnal birds, they have excellent vision "
-"and hearing at night."
-msgstr ""
-"\"C'hou, c'hou!\" a lâr ar gaouenn. E-kreiz an noz eo barrek da welout "
-"sklaer hag ur c'hleved eus ar c'hentañ he deus."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:97
-msgctxt "board1|"
-msgid "This animal is a nocturnal bird."
-msgstr "Un evn-noz eo al loen-mañ."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:105
-msgctxt "board1|"
-msgid "Dog"
-msgstr "Ki"
-
-#: activities/explore_farm_animals/resource/board/board1.qml:106
-msgctxt "board1|"
-msgid ""
-"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
-"are descendants of the wolf."
-msgstr ""
-"Harzhal a ra ar c'hi. Unan eus ar spesad kentañ-doñvaet eo ar chas, moarvat. "
-"Diskennidi ar bleiz int."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:109
-msgctxt "board1|"
-msgid "This animal is a descendant of the wolf."
-msgstr "Diskennad ar bleiz eo al loen-mañ."
-
-#: activities/explore_farm_animals/resource/board/board1.qml:117
-msgctxt "board1|"
 msgid "Sheep"
 msgstr "Dañvad"
 
-#: activities/explore_farm_animals/resource/board/board1.qml:118
+#: activities/explore_farm_animals/resource/board/board1.qml:82
 msgctxt "board1|"
 msgid ""
 "The sheep goes 'baa'. Most sheep breeds bear a fleece of wool. The fleece "
@@ -8026,10 +8017,68 @@ msgstr ""
 "Begeliat a ra an dañvad. Ur feur--c'hloan zo gant an darn vrasañ eus an "
 "deñved. Ar feur a c'hell bezañ touzet d'ober danvez-dilhad."
 
-#: activities/explore_farm_animals/resource/board/board1.qml:121
+#: activities/explore_farm_animals/resource/board/board1.qml:85
 msgctxt "board1|"
 msgid "This animal produces wool."
 msgstr "Al loen-mañ a ra gloan."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:93
+msgctxt "board1|"
+msgid "Dog"
+msgstr "Ki"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:94
+msgctxt "board1|"
+msgid ""
+"The dog goes 'woof'. Dogs are probably the oldest domesticated species. They "
+"are descendants of the wolf."
+msgstr ""
+"Harzhal a ra ar c'hi. Unan eus ar spesad kentañ-doñvaet eo ar chas, moarvat. "
+"Diskennidi ar bleiz int."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:97
+msgctxt "board1|"
+msgid "This animal is a descendant of the wolf."
+msgstr "Diskennad ar bleiz eo al loen-mañ."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid "Duck"
+msgstr "Houad"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:106
+msgctxt "board1|"
+msgid ""
+"The duck goes 'quack'. Ducks are mostly aquatic birds. They have waterproof "
+"feathers and webbed feet which enable them to swim on the water."
+msgstr ""
+"Kwak-kwak a gri an houad. Evned-dour eo an houidi peurliesañ. Dizintrus eo o "
+"fluñv hag o zreid-palm a sikour anezhe da neuial war rez an dour."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:109
+msgctxt "board1|"
+msgid "This animal has webbed feet and can swim on the water."
+msgstr ""
+"Treid roeñvek zo gant al loen-mañ, gouest eo da neuial war-rez en dour."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:117
+msgctxt "board1|"
+msgid "Chicken"
+msgstr "Yar"
+
+#: activities/explore_farm_animals/resource/board/board1.qml:118
+msgctxt "board1|"
+msgid ""
+"The chicken goes 'cluck'. Domestic chickens have wings, but are not capable "
+"of long-distance flight. They have a comb on their head."
+msgstr ""
+"Godal a ra ar yar. Ar yer doñv n'int ket gouest da nijal pell daoust d'o "
+"divaskell. Ur gribenn zo war o fenn."
+
+#: activities/explore_farm_animals/resource/board/board1.qml:121
+msgctxt "board1|"
+msgid "This animal has a comb on its head."
+msgstr "Al loen-mañ zo ur gribenn war e benn."
 
 #: activities/explore_farm_animals/resource/board/board1.qml:131
 msgctxt "board1|"
@@ -8084,7 +8133,7 @@ msgstr ""
 "Klik war an alc'hwezioù evit deskiñ hiroc'h diwar-benn ar savadurioù ha "
 "klask anavezout goude pelec'h emaint war ar gartenn."
 
-#: activities/explore_monuments/ActivityInfo.qml:25
+#: activities/explore_monuments/ActivityInfo.qml:30
 msgctxt "ActivityInfo|"
 msgid "Photos taken from Wikipedia."
 msgstr "Eus Wikimedia Commons e teu ar fotoioù."
@@ -8092,29 +8141,10 @@ msgstr "Eus Wikimedia Commons e teu ar fotoioù."
 #: activities/explore_monuments/resource/board/board1.qml:19
 #: activities/explore_monuments/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Chichén Itzá"
-msgstr "Chichén Itzá"
-
-#: activities/explore_monuments/resource/board/board1.qml:20
-msgctxt "board1|"
-msgid ""
-"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
-"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
-"established before the period of Christopher Columbus and probably served as "
-"the religion center of Yucatan for a while."
-msgstr ""
-"Chichén Itzá a sinifi e penn ar waz Itza. Ur ger v/Maya eo e ragenez ar "
-"Yukatan e bro-Vec'hiko, etre Valladolid ha Merida. Savet e voe a-raok "
-"donedigezh Kristof Goulm (Colomb e galleg flour) en Amerika ha moarvat e "
-"servijas evel kreizenn relijiel ar Yukatan e-pad ur prantad."
-
-#: activities/explore_monuments/resource/board/board1.qml:30
-#: activities/explore_monuments/resource/board/board1.qml:33
-msgctxt "board1|"
 msgid "Colosseum"
 msgstr "Kolize"
 
-#: activities/explore_monuments/resource/board/board1.qml:31
+#: activities/explore_monuments/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
 "The Colosseum or Coliseum is today the most recognizable of Rome's Classical "
@@ -8131,31 +8161,13 @@ msgstr ""
 "añfiteatr padus kentañ bet savet e Roma eo, ha fromusañ arenoù ar bed klasel "
 "a-viskoazh."
 
-#: activities/explore_monuments/resource/board/board1.qml:41
-#: activities/explore_monuments/resource/board/board1.qml:44
-msgctxt "board1|"
-msgid "Christ the Redeemer"
-msgstr "Ar C'hrist dasprener"
-
-#: activities/explore_monuments/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
-"Brazil. A symbol of Christianity across the world, the statue has also "
-"become a cultural icon of both Rio de Janeiro and Brazil."
-msgstr ""
-"Un delwenn eus Jezus Krist e stumm Art Deco e Rio de Janeiro e Brazil eo ar "
-"C'hrist dasprener. Un arouez eus ar gristeniezh er bed a-bezh an hini eo, "
-"deuet eo an delwenn-mañ da vezañ un arouez sevenadurel kement evit Rio de "
-"Janeiro ha Brazil."
-
-#: activities/explore_monuments/resource/board/board1.qml:52
-#: activities/explore_monuments/resource/board/board1.qml:55
+#: activities/explore_monuments/resource/board/board1.qml:30
+#: activities/explore_monuments/resource/board/board1.qml:33
 msgctxt "board1|"
 msgid "The Great Wall of China"
 msgstr "Ar Voger Veur e Sina."
 
-#: activities/explore_monuments/resource/board/board1.qml:53
+#: activities/explore_monuments/resource/board/board1.qml:31
 msgctxt "board1|"
 msgid ""
 "The Great Wall was listed as a World Heritage by UNESCO in 1987. Just like a "
@@ -8168,13 +8180,76 @@ msgstr ""
 "menezioù ha plateizoù, betek kaout un hirder tost da 21.200 kilometr eus "
 "reter da gornog bro Sina."
 
+#: activities/explore_monuments/resource/board/board1.qml:41
+#: activities/explore_monuments/resource/board/board1.qml:44
+msgctxt "board1|"
+msgid "Petra"
+msgstr "Petra"
+
+#: activities/explore_monuments/resource/board/board1.qml:42
+msgctxt "board1|"
+msgid ""
+"Petra is a historical and archaeological city in the southern Jordanian "
+"governorate of Ma'an that is famous for its rock-cut architecture and water "
+"conduit system. Established possibly as early as 312 BC as the capital city "
+"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
+"visited tourist attraction."
+msgstr ""
+"Ur gêr istorel hag arkeologel eus mererezh Ma'an e kreisteiz Jordania eo "
+"Petra. Brudet eo evit he savadurioù kleuziet er maen ha sistem he sanioù. "
+"Marteze eo bet savet ken abred ha 312 a-raok J.K. d'ober kêr-benn an "
+"Nabataeaned, un arouez eus Jordania eo, hag ivez al lec'h muiañ bizitet gant "
+"an douristed er vro."
+
+#: activities/explore_monuments/resource/board/board1.qml:52
+msgctxt "board1|"
+msgid "Taj Mahal, India"
+msgstr "Taj Mahal, India"
+
+#: activities/explore_monuments/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The Taj Mahal is a white marble mausoleum located on the southern bank of "
+"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
+"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
+"of three, Mumtaz Mahal."
+msgstr ""
+"Ur mozoleon e marbr gwenn eo an Taj Mahal, war ribl kreisteiz ar stêr Yamuna "
+"e kêr Agra e bro India. Diwar gourc'hemenn an impalaer Mughal anvet Shah "
+"Jahan e voe savet e 1632 d'ober annez da vez an hini garetañ eus e deir "
+"vaouez, Mumtaz Mahal."
+
+#: activities/explore_monuments/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Taj Mahal"
+msgstr "Taj Mahal"
+
 #: activities/explore_monuments/resource/board/board1.qml:63
 #: activities/explore_monuments/resource/board/board1.qml:66
+msgctxt "board1|"
+msgid "Chichén Itzá"
+msgstr "Chichén Itzá"
+
+#: activities/explore_monuments/resource/board/board1.qml:64
+msgctxt "board1|"
+msgid ""
+"Chichen Itza, meaning “at the mouth of the Itza well”, is a Mayan City on "
+"the Yucatan Peninsula in Mexico, between Valladolid and Merida. It was "
+"established before the period of Christopher Columbus and probably served as "
+"the religion center of Yucatan for a while."
+msgstr ""
+"Chichén Itzá a sinifi e penn ar waz Itza. Ur ger v/Maya eo e ragenez ar "
+"Yukatan e bro-Vec'hiko, etre Valladolid ha Merida. Savet e voe a-raok "
+"donedigezh Kristof Goulm (Colomb e galleg flour) en Amerika ha moarvat e "
+"servijas evel kreizenn relijiel ar Yukatan e-pad ur prantad."
+
+#: activities/explore_monuments/resource/board/board1.qml:74
+#: activities/explore_monuments/resource/board/board1.qml:77
 msgctxt "board1|"
 msgid "Machu Picchu"
 msgstr "Machu Picchu"
 
-#: activities/explore_monuments/resource/board/board1.qml:64
+#: activities/explore_monuments/resource/board/board1.qml:75
 msgctxt "board1|"
 msgid ""
 "The Machu Picchu stands 2430 meters above sea-level, in the middle of a "
@@ -8193,49 +8268,23 @@ msgstr ""
 "se, war reter menezioù an Andoù, a zo enni ivez lodenn uhelañ diazad an "
 "Amazon, gant plant ha loened liesseurt-kenañ."
 
-#: activities/explore_monuments/resource/board/board1.qml:74
-#: activities/explore_monuments/resource/board/board1.qml:77
-msgctxt "board1|"
-msgid "Petra"
-msgstr "Petra"
-
-#: activities/explore_monuments/resource/board/board1.qml:75
-msgctxt "board1|"
-msgid ""
-"Petra is a historical and archaeological city in the southern Jordanian "
-"governorate of Ma'an that is famous for its rock-cut architecture and water "
-"conduit system. Established possibly as early as 312 BC as the capital city "
-"of the Arab Nabataeans, it is a symbol of Jordan, as well as Jordan's most-"
-"visited tourist attraction."
-msgstr ""
-"Ur gêr istorel hag arkeologel eus mererezh Ma'an e kreisteiz Jordania eo "
-"Petra. Brudet eo evit he savadurioù kleuziet er maen ha sistem he sanioù. "
-"Marteze eo bet savet ken abred ha 312 a-raok J.K. d'ober kêr-benn an "
-"Nabataeaned, un arouez eus Jordania eo, hag ivez al lec'h muiañ bizitet gant "
-"an douristed er vro."
-
 #: activities/explore_monuments/resource/board/board1.qml:85
+#: activities/explore_monuments/resource/board/board1.qml:88
 msgctxt "board1|"
-msgid "Taj Mahal, India"
-msgstr "Taj Mahal, India"
+msgid "Christ the Redeemer"
+msgstr "Ar C'hrist dasprener"
 
 #: activities/explore_monuments/resource/board/board1.qml:86
 msgctxt "board1|"
 msgid ""
-"The Taj Mahal is a white marble mausoleum located on the southern bank of "
-"the Yamuna River in the Indian city of Agra. It was commissioned in 1632 by "
-"the Mughal emperor Shah Jahan reigned to house the tomb of his favorite wife "
-"of three, Mumtaz Mahal."
+"Christ the Redeemer is an Art Deco statue of Jesus Christ in Rio de Janeiro, "
+"Brazil. A symbol of Christianity across the world, the statue has also "
+"become a cultural icon of both Rio de Janeiro and Brazil."
 msgstr ""
-"Ur mozoleon e marbr gwenn eo an Taj Mahal, war ribl kreisteiz ar stêr Yamuna "
-"e kêr Agra e bro India. Diwar gourc'hemenn an impalaer Mughal anvet Shah "
-"Jahan e voe savet e 1632 d'ober annez da vez an hini garetañ eus e deir "
-"vaouez, Mumtaz Mahal."
-
-#: activities/explore_monuments/resource/board/board1.qml:88
-msgctxt "board1|"
-msgid "Taj Mahal"
-msgstr "Taj Mahal"
+"Un delwenn eus Jezus Krist e stumm Art Deco e Rio de Janeiro e Brazil eo ar "
+"C'hrist dasprener. Un arouez eus ar gristeniezh er bed a-bezh an hini eo, "
+"deuet eo an delwenn-mañ da vezañ un arouez sevenadurel kement evit Rio de "
+"Janeiro ha Brazil."
 
 #: activities/explore_monuments/resource/board/board1.qml:98
 msgctxt "board1|"
@@ -8269,10 +8318,51 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board2.qml:29
 #: activities/explore_monuments/resource/board/board2.qml:32
 msgctxt "board2|"
+msgid "Qutub Minar"
+msgstr "Qutub Minar"
+
+#: activities/explore_monuments/resource/board/board2.qml:30
+msgctxt "board2|"
+msgid ""
+"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
+"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
+"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
+"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
+"area of Delhi, is made of red sandstone and marble."
+msgstr ""
+"74 metr uhelder zo gant Qutub Minar, uhelañ minared ar bed a-bezh graet e "
+"brikennoù, hag an eil uhelañ en India goude Fateh Burj e Mohali. Asambles "
+"gant savadurioù kozh-kenañ hag eus ar grenn-amzer en e dro e vez graet "
+"kemplezh Qutub anezhañ, unan eus lec'hioù glad mab-den evit an UNESCO. An "
+"tour lec'hiet e tachenn Mehrauli e Dehli a zo graet e maen-traezh ruz ha "
+"marbr."
+
+#: activities/explore_monuments/resource/board/board2.qml:40
+#: activities/explore_monuments/resource/board/board2.qml:43
+msgctxt "board2|"
+msgid "Rang Ghar"
+msgstr "Rang Ghar"
+
+#: activities/explore_monuments/resource/board/board2.qml:41
+msgctxt "board2|"
+msgid ""
+"The Rang Ghar is a two-storied building which once served as the royal "
+"sports-pavilion where Ahom kings and nobles were spectators at games like "
+"buffalo fights and other sports at Rupahi Pathar - particularly during the "
+"Rongali Bihu festival in the Ahom capital of Rangpur."
+msgstr ""
+"Daou live en deus ar Rang Ghar, bet gwechall pavilhon-sport ar rouaned Ahom "
+"hag an noblañs evit arvestiñ c'hoarioù evel emgannoù bualed ha sportoù all e "
+"Rupahi Pathar, dreist-holl e-pad gouel ar Rongali Bihu e kêrbenn an Ahomed,  "
+"Rangpur."
+
+#: activities/explore_monuments/resource/board/board2.qml:51
+#: activities/explore_monuments/resource/board/board2.qml:54
+msgctxt "board2|"
 msgid "Hawa Mahal"
 msgstr "Hawa Mahal"
 
-#: activities/explore_monuments/resource/board/board2.qml:30
+#: activities/explore_monuments/resource/board/board2.qml:52
 msgctxt "board2|"
 msgid ""
 "Hawa Mahal is a palace in Jaipur, India, so named because it was essentially "
@@ -8288,36 +8378,13 @@ msgstr ""
 "vord palez ar gêr, ha kenderc'hel a ra betek ar zenana, kambreier ar "
 "maouezed."
 
-#: activities/explore_monuments/resource/board/board2.qml:40
-#: activities/explore_monuments/resource/board/board2.qml:43
-msgctxt "board2|"
-msgid "Gateway of India"
-msgstr "Dor-borzh veur India"
-
-#: activities/explore_monuments/resource/board/board2.qml:41
-msgctxt "board2|"
-msgid ""
-"The Gateway of India is one of India's most unique landmarks situated in the "
-"city of Mumbai. The colossal structure was constructed in 1924. Located at "
-"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
-"by the Arabian Sea in the Colaba district. The Gateway of India is a "
-"monument that marks India's chief ports and is a major tourist attraction "
-"for visitors who arrive in India for the first time."
-msgstr ""
-"Dor-borzh veur India zo ur savadur hep e bar e-touez re India, lec'hiet e "
-"kêr Mumbai. E 1924 e voe savet. Ar savadur ramzel-se emañ e beg Apollo "
-"Bunder, skeiñ a ra war porzh-mor Mumbai, bevennet gant mor Arabia e distrig "
-"Kolaba. Savadur dor-borzh veur India zo dibar e-touez porzhioù pennañ India: "
-"ul lec'h bizitet kenañ gant an douristed o tegouezhout e bro India evit ar "
-"wezh kentañ an hini eo."
-
-#: activities/explore_monuments/resource/board/board2.qml:51
-#: activities/explore_monuments/resource/board/board2.qml:54
+#: activities/explore_monuments/resource/board/board2.qml:62
+#: activities/explore_monuments/resource/board/board2.qml:65
 msgctxt "board2|"
 msgid "Great Stupa"
 msgstr "Ar Stupa meur"
 
-#: activities/explore_monuments/resource/board/board2.qml:52
+#: activities/explore_monuments/resource/board/board2.qml:63
 msgctxt "board2|"
 msgid ""
 "The Great Stupa at Sanchi is the oldest stone structure in India and was "
@@ -8332,13 +8399,32 @@ msgstr ""
 "War e uhelañ e kaver ar chatra, frammet evel un disheolier, evit aroueziañ "
 "ur renk uhel, gantañ ar pal enoriñ ha goudoriñ ar relegoù."
 
-#: activities/explore_monuments/resource/board/board2.qml:62
-#: activities/explore_monuments/resource/board/board2.qml:65
+#: activities/explore_monuments/resource/board/board2.qml:73
+#: activities/explore_monuments/resource/board/board2.qml:76
+msgctxt "board2|"
+msgid "Victoria Memorial"
+msgstr "Kounlec'h Victoria"
+
+#: activities/explore_monuments/resource/board/board2.qml:74
+msgctxt "board2|"
+msgid ""
+"The Victoria Memorial was built to commemorate the peak of the British "
+"Empire in India. It represents the architectural climax of Kolkata city, and "
+"blends the best of the British and Mughal architecture. The Victoria "
+"Memorial hall was built with white Makrana marbles."
+msgstr ""
+"Savet e voe Kounlec'h Victoria evit lidañ barr impalaeriezh Breizh-Veur e "
+"bro India. Diskouez a ra saverezh kêr Calcutta en he barr, en ur veskañ "
+"stummoù gwellañ eus savadurioù ar Vreizh-Veuriz hag ar Vogoled. Gant marbr "
+"gwenn Makrana eo bet graet hall Kounlec'h Victoria. "
+
+#: activities/explore_monuments/resource/board/board2.qml:84
+#: activities/explore_monuments/resource/board/board2.qml:87
 msgctxt "board2|"
 msgid "Ajanta Caves"
 msgstr "Mogevioù Ajanta"
 
-#: activities/explore_monuments/resource/board/board2.qml:63
+#: activities/explore_monuments/resource/board/board2.qml:85
 msgctxt "board2|"
 msgid ""
 "The Ajanta Caves are about 29 rock-cut Buddhist cave monuments which date "
@@ -8357,13 +8443,13 @@ msgstr ""
 "stumm, an emzalc'h hag ar jestr. Abaoe 1983 eo bet anvet ar mogevioù-se gant "
 "an UNESCO evel ul lec'h eus glad mab-den."
 
-#: activities/explore_monuments/resource/board/board2.qml:73
-#: activities/explore_monuments/resource/board/board2.qml:76
+#: activities/explore_monuments/resource/board/board2.qml:95
+#: activities/explore_monuments/resource/board/board2.qml:98
 msgctxt "board2|"
 msgid "Konark Sun Temple"
 msgstr "Templ an heol e Konark"
 
-#: activities/explore_monuments/resource/board/board2.qml:74
+#: activities/explore_monuments/resource/board/board2.qml:96
 msgctxt "board2|"
 msgid ""
 "The Konark Sun Temple (also spelled Konarak) is a 13th-century Hindu temple "
@@ -8374,32 +8460,36 @@ msgstr ""
 "Konarak). Stummet eo evel ar c'harr ramzel, brudet eo evit ar "
 "c'hizelladurioù a c'holo ar savadur a-bezh."
 
-#: activities/explore_monuments/resource/board/board2.qml:84
-#: activities/explore_monuments/resource/board/board2.qml:87
+#: activities/explore_monuments/resource/board/board2.qml:106
+#: activities/explore_monuments/resource/board/board2.qml:109
 msgctxt "board2|"
-msgid "Mysore Palace"
-msgstr "Palez Mysore"
+msgid "Gateway of India"
+msgstr "Dor-borzh veur India"
 
-#: activities/explore_monuments/resource/board/board2.qml:85
+#: activities/explore_monuments/resource/board/board2.qml:107
 msgctxt "board2|"
 msgid ""
-"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
-"spectacular monuments in India. Also known as Amba Vilas, it is located in "
-"the heart of the city of Mysore. The palace was initially built by the "
-"Wodeyar kings in the 14th century."
+"The Gateway of India is one of India's most unique landmarks situated in the "
+"city of Mumbai. The colossal structure was constructed in 1924. Located at "
+"the tip of Apollo Bunder, the gateway overlooks the Mumbai harbor, bordered "
+"by the Arabian Sea in the Colaba district. The Gateway of India is a "
+"monument that marks India's chief ports and is a major tourist attraction "
+"for visitors who arrive in India for the first time."
 msgstr ""
-"Unan eus ar savadurioù brasañ ha bamusañ India eo palez Mysore pe c'hoazh "
-"palez Maharaja Mysore. Anavezet eo ivez dindan an anv Amba Vilas. E kreiskêr "
-"Mysore emañ. Savet e oa bet er penn-kentañ-tout gant rouaned Wodeyar er "
-"14vet kantved."
+"Dor-borzh veur India zo ur savadur hep e bar e-touez re India, lec'hiet e "
+"kêr Mumbai. E 1924 e voe savet. Ar savadur ramzel-se emañ e beg Apollo "
+"Bunder, skeiñ a ra war porzh-mor Mumbai, bevennet gant mor Arabia e distrig "
+"Kolaba. Savadur dor-borzh veur India zo dibar e-touez porzhioù pennañ India: "
+"ul lec'h bizitet kenañ gant an douristed o tegouezhout e bro India evit ar "
+"wezh kentañ an hini eo."
 
-#: activities/explore_monuments/resource/board/board2.qml:95
-#: activities/explore_monuments/resource/board/board2.qml:98
+#: activities/explore_monuments/resource/board/board2.qml:117
+#: activities/explore_monuments/resource/board/board2.qml:120
 msgctxt "board2|"
 msgid "Charminar"
 msgstr "Charminar"
 
-#: activities/explore_monuments/resource/board/board2.qml:96
+#: activities/explore_monuments/resource/board/board2.qml:118
 msgctxt "board2|"
 msgid ""
 "The Charminar in Hyderabad was constructed in 1591 by Mohammed Quli Qutab "
@@ -8413,65 +8503,24 @@ msgstr ""
 "eo deuet kêr Hyderabad da vezañ heñvelstêr gant ar savadur. Bras ha bamus eo "
 "ar Charminar gant e bevar minared."
 
-#: activities/explore_monuments/resource/board/board2.qml:106
-#: activities/explore_monuments/resource/board/board2.qml:109
-msgctxt "board2|"
-msgid "Victoria Memorial"
-msgstr "Kounlec'h Victoria"
-
-#: activities/explore_monuments/resource/board/board2.qml:107
-msgctxt "board2|"
-msgid ""
-"The Victoria Memorial was built to commemorate the peak of the British "
-"Empire in India. It represents the architectural climax of Kolkata city, and "
-"blends the best of the British and Mughal architecture. The Victoria "
-"Memorial hall was built with white Makrana marbles."
-msgstr ""
-"Savet e voe Kounlec'h Victoria evit lidañ barr impalaeriezh Breizh-Veur e "
-"bro India. Diskouez a ra saverezh kêr Calcutta en he barr, en ur veskañ "
-"stummoù gwellañ eus savadurioù ar Vreizh-Veuriz hag ar Vogoled. Gant marbr "
-"gwenn Makrana eo bet graet hall Kounlec'h Victoria. "
-
-#: activities/explore_monuments/resource/board/board2.qml:117
-#: activities/explore_monuments/resource/board/board2.qml:120
-msgctxt "board2|"
-msgid "Rang Ghar"
-msgstr "Rang Ghar"
-
-#: activities/explore_monuments/resource/board/board2.qml:118
-msgctxt "board2|"
-msgid ""
-"The Rang Ghar is a two-storied building which once served as the royal "
-"sports-pavilion where Ahom kings and nobles were spectators at games like "
-"buffalo fights and other sports at Rupahi Pathar - particularly during the "
-"Rongali Bihu festival in the Ahom capital of Rangpur."
-msgstr ""
-"Daou live en deus ar Rang Ghar, bet gwechall pavilhon-sport ar rouaned Ahom "
-"hag an noblañs evit arvestiñ c'hoarioù evel emgannoù bualed ha sportoù all e "
-"Rupahi Pathar, dreist-holl e-pad gouel ar Rongali Bihu e kêrbenn an Ahomed,  "
-"Rangpur."
-
 #: activities/explore_monuments/resource/board/board2.qml:128
 #: activities/explore_monuments/resource/board/board2.qml:131
 msgctxt "board2|"
-msgid "Qutub Minar"
-msgstr "Qutub Minar"
+msgid "Mysore Palace"
+msgstr "Palez Mysore"
 
 #: activities/explore_monuments/resource/board/board2.qml:129
 msgctxt "board2|"
 msgid ""
-"Qutub Minar, at 74 meters, is the tallest brick minaret in the world, and "
-"the second tallest minar in India after Fateh Burj at Mohali. Along with the "
-"ancient and medieval monuments surrounding it, they form the Qutb Complex, "
-"which is a UNESCO World Heritage Site. The tower, located in the Mehrauli "
-"area of Delhi, is made of red sandstone and marble."
+"Mysore Palace or Mysore Maharaja Palace is one of the largest and most "
+"spectacular monuments in India. Also known as Amba Vilas, it is located in "
+"the heart of the city of Mysore. The palace was initially built by the "
+"Wodeyar kings in the 14th century."
 msgstr ""
-"74 metr uhelder zo gant Qutub Minar, uhelañ minared ar bed a-bezh graet e "
-"brikennoù, hag an eil uhelañ en India goude Fateh Burj e Mohali. Asambles "
-"gant savadurioù kozh-kenañ hag eus ar grenn-amzer en e dro e vez graet "
-"kemplezh Qutub anezhañ, unan eus lec'hioù glad mab-den evit an UNESCO. An "
-"tour lec'hiet e tachenn Mehrauli e Dehli a zo graet e maen-traezh ruz ha "
-"marbr."
+"Unan eus ar savadurioù brasañ ha bamusañ India eo palez Mysore pe c'hoazh "
+"palez Maharaja Mysore. Anavezet eo ivez dindan an anv Amba Vilas. E kreiskêr "
+"Mysore emañ. Savet e oa bet er penn-kentañ-tout gant rouaned Wodeyar er "
+"14vet kantved."
 
 #: activities/explore_monuments/resource/board/board2.qml:141
 msgctxt "board2|"
@@ -8486,54 +8535,10 @@ msgstr "Klik war al lec'h m'emañ ar savadur kinniget."
 #: activities/explore_monuments/resource/board/board3.qml:18
 #: activities/explore_monuments/resource/board/board3.qml:21
 msgctxt "board3|"
-msgid "Mont-Saint-Michel"
-msgstr "Menez Sant-Mikael"
-
-#: activities/explore_monuments/resource/board/board3.qml:19
-msgctxt "board3|"
-msgid ""
-"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
-"of the Couesnon River, near the city of Avranches. The highest point of the "
-"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
-"sea level. There are currently less than 50 people living on the island. The "
-"unique feature of Mont Saint-Michel is that it is completely surrounded by "
-"water and can only be accessed at low tide."
-msgstr ""
-"Un enezenn roc'hellek eo menez Sant-Mikael pa vez uhel ar mor, lec'hiet eo e "
-"Normandi e beg ar stêr Gouenon, nepell eus kêr Avranches. Uhelañ poent an "
-"enezenn eo korzenn kloc'hdi an abati, 170 metr a-us da live ar mor. Evit ar "
-"mare eo nebeutoc'h eget 50 den a vev war an enezenn. Ur perzh dezhañ e-unan "
-"en deus menez Sant-Mikael: n'haller ket mont warnañ nemet pa vez izel ar mor."
-
-#: activities/explore_monuments/resource/board/board3.qml:29
-#: activities/explore_monuments/resource/board/board3.qml:32
-msgctxt "board3|"
-msgid "Cité de Carcassonne"
-msgstr "Kêr Carcassonne"
-
-#: activities/explore_monuments/resource/board/board3.qml:30
-msgctxt "board3|"
-msgid ""
-"With more than 4 million visitors each year, Carcassonne is among the most "
-"prestigious tourist destinations in France, on a par with Mont Saint Michel "
-"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
-"is a dramatic representation of medieval architecture perched on a rocky "
-"spur that towers above the River Aude, southeast of the new town."
-msgstr ""
-"Gant muioc'h eget 4 milion a vizitourien pep bloaz eo Carcassonne e-touez "
-"palioù brudetañ an douristed e bro-C'hall, a live gant menez Sant-Mikael hag "
-"Itron-Varia Bariz. Abaoe 1997 eo bet lakaet Carcassonne war roll glad mab-"
-"den gant an UNESCO. Diskouez a ra en un doare bamus tier ha mogerioù-kreñv "
-"ar grenn-amzer war ur gentrell roc'hellek a-us d'ar stêr Aude, er mervent "
-"d'ar gêr nevez."
-
-#: activities/explore_monuments/resource/board/board3.qml:40
-#: activities/explore_monuments/resource/board/board3.qml:43
-msgctxt "board3|"
 msgid "Reims Cathedral"
 msgstr "Iliz-veur Reims"
 
-#: activities/explore_monuments/resource/board/board3.qml:41
+#: activities/explore_monuments/resource/board/board3.qml:19
 msgctxt "board3|"
 msgid ""
 "By size, Reims Cathedral is quite an extraordinary construction: designed to "
@@ -8550,53 +8555,52 @@ msgstr ""
 "roll glad Mab-den. Gant 1500000 a zen pep bloaz o vizitañ anezhi ez eo pal "
 "kentañ an douristed er rannvro Champagn."
 
+#: activities/explore_monuments/resource/board/board3.qml:29
+#: activities/explore_monuments/resource/board/board3.qml:32
+msgctxt "board3|"
+msgid "Mont-Saint-Michel"
+msgstr "Menez Sant-Mikael"
+
+#: activities/explore_monuments/resource/board/board3.qml:30
+msgctxt "board3|"
+msgid ""
+"Mont Saint-Michel is a rocky tidal island located in Normandy, at the mouth "
+"of the Couesnon River, near the city of Avranches. The highest point of the "
+"island is the spire at the top of the Abbey’s bell tower, 170 meters above "
+"sea level. There are currently less than 50 people living on the island. The "
+"unique feature of Mont Saint-Michel is that it is completely surrounded by "
+"water and can only be accessed at low tide."
+msgstr ""
+"Un enezenn roc'hellek eo menez Sant-Mikael pa vez uhel ar mor, lec'hiet eo e "
+"Normandi e beg ar stêr Gouenon, nepell eus kêr Avranches. Uhelañ poent an "
+"enezenn eo korzenn kloc'hdi an abati, 170 metr a-us da live ar mor. Evit ar "
+"mare eo nebeutoc'h eget 50 den a vev war an enezenn. Ur perzh dezhañ e-unan "
+"en deus menez Sant-Mikael: n'haller ket mont warnañ nemet pa vez izel ar mor."
+
+#: activities/explore_monuments/resource/board/board3.qml:40
+#: activities/explore_monuments/resource/board/board3.qml:43
+msgctxt "board3|"
+msgid "Eiffel Tower"
+msgstr "Tour Eiffel"
+
+#: activities/explore_monuments/resource/board/board3.qml:41
+msgctxt "board3|"
+msgid ""
+"The world-famous metallic tower was built for the Paris International "
+"Exhibition in 1889 for the centenary of the French Revolution. At the time "
+"of its inauguration, it was the world’s tallest monument."
+msgstr ""
+"An tour metal brudet er bed a-bezh a voe savet evit Diskouezadeg Etrevroadel "
+"Pariz e 1889 da geñver kant vloaz an Dispac'h Meur. Da vare al lid digeriñ e "
+"oa brasañ monumant ar bed."
+
 #: activities/explore_monuments/resource/board/board3.qml:51
 #: activities/explore_monuments/resource/board/board3.qml:54
-msgctxt "board3|"
-msgid "Pont du Gard"
-msgstr "Pont ar Gard"
-
-#: activities/explore_monuments/resource/board/board3.qml:52
-msgctxt "board3|"
-msgid ""
-"The Pont du Gard was built shortly before the Christian era to allow the "
-"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
-"The Roman architects and hydraulic engineers who designed this bridge, which "
-"stands almost 50 m high and is on three levels – the longest measuring 275 m "
-"– created a technical as well as an artistic masterpiece."
-msgstr ""
-"Nebeut amzer a-raok mare Jezus-Krist e voe savet pont ar Gard evit lakaat "
-"dourbont Nîmes (tost da 50 km hirder dezhañ) da dreuziñ ar stêr Gardon. An "
-"ijinourien roman a zo deuet a-benn da sevel ar dourbont-mañ o deus krouet ur "
-"benn-oberenn arzel ha teknikel war an dro: ken uhel hag 50 m pe dost eo, war "
-"dri live, al live hirañ o vuchañ 275 m."
-
-#: activities/explore_monuments/resource/board/board3.qml:62
-#: activities/explore_monuments/resource/board/board3.qml:65
-msgctxt "board3|"
-msgid "Arles Amphitheatre"
-msgstr "Añfiteatr Arles"
-
-#: activities/explore_monuments/resource/board/board3.qml:63
-msgctxt "board3|"
-msgid ""
-"This Roman amphitheatre dates back to the first century BC and was "
-"originally the setting for gladiator battles and chariot races during "
-"Antiquity. Modified many times, it was finally renovated during the 19th "
-"century."
-msgstr ""
-"Eus mare ar c'hantved kentañ a-raok Jezus-Krist eo an añfiteatr roman-mañ. "
-"Graet e oa bet er penn-kentañ evit emgannoù gladiatored ha redadegoù kirri "
-"en Henamzer. Adstummet e voe meur a wech, betek e adnevezadur e-pad an 19vet "
-"kantved."
-
-#: activities/explore_monuments/resource/board/board3.qml:73
-#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Château de Chambord"
 msgstr "Kastell Chambord"
 
-#: activities/explore_monuments/resource/board/board3.qml:74
+#: activities/explore_monuments/resource/board/board3.qml:52
 msgctxt "board3|"
 msgid ""
 "Prestigious, majestic, colossal, extravagant, are these adjectives enough to "
@@ -8610,13 +8614,35 @@ msgstr ""
 "Liger evit ar re oc'h ergerzhout e domani. Ar savadur dispar-mañ n'eo ket ur "
 "c'hastell nemetken, kentoc'h hunvre ur roue deuet da wir."
 
-#: activities/explore_monuments/resource/board/board3.qml:84
-#: activities/explore_monuments/resource/board/board3.qml:87
+#: activities/explore_monuments/resource/board/board3.qml:62
+#: activities/explore_monuments/resource/board/board3.qml:65
+msgctxt "board3|"
+msgid "Château de Chenonceau"
+msgstr "Kastell Chenonceau"
+
+#: activities/explore_monuments/resource/board/board3.qml:63
+msgctxt "board3|"
+msgid ""
+"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
+"amazing architecture and historical significance drawing thousands of "
+"tourists from all over the world. Château de Chenonceau is sometimes called "
+"the Ladies Castle by some historians due to feminine figures having greatly "
+"influenced the construction and development of this French Château over the "
+"centuries."
+msgstr ""
+"Unan eus kestell niverus al Liger eo kastell Chenonceau, dezhañ war an dro "
+"ur saverezh estonus hag ur pouez istorel. Bizitet e vez gant miliadoù a "
+"douristed o tont eus ar bed a-bezh. A-wechoù e vez graet Kastell ar Damezed "
+"eus kastell Chenonceau gant an istorourien, rak maouezed brudet o deus "
+"levezonet stumm ha diorren ar savadur-mañ a-hed ar c'hantvedoù. "
+
+#: activities/explore_monuments/resource/board/board3.qml:73
+#: activities/explore_monuments/resource/board/board3.qml:76
 msgctxt "board3|"
 msgid "Rocamadour"
 msgstr "Rocamadour"
 
-#: activities/explore_monuments/resource/board/board3.qml:85
+#: activities/explore_monuments/resource/board/board3.qml:74
 msgctxt "board3|"
 msgid ""
 "When coming from Cahors by road, Rocamadour suddenly appears clinging "
@@ -8632,6 +8658,27 @@ msgstr ""
 "nerzh-dedennañ. Gwellañ doare da ezteurel an islonk ez eo Kastell-meur ar "
 "Feiz zo moarvat ober gant un lavar kozh eus ar vro: \"Tiez war ar stêr, "
 "ilizoù war an tiez, reier war an ilizoù, ur c'hastell war ar roc'h\"."
+
+#: activities/explore_monuments/resource/board/board3.qml:84
+#: activities/explore_monuments/resource/board/board3.qml:87
+msgctxt "board3|"
+msgid "Pont du Gard"
+msgstr "Pont ar Gard"
+
+#: activities/explore_monuments/resource/board/board3.qml:85
+msgctxt "board3|"
+msgid ""
+"The Pont du Gard was built shortly before the Christian era to allow the "
+"aqueduct of Nîmes (which is almost 50 km long) to cross the Gardon river. "
+"The Roman architects and hydraulic engineers who designed this bridge, which "
+"stands almost 50 m high and is on three levels – the longest measuring 275 m "
+"– created a technical as well as an artistic masterpiece."
+msgstr ""
+"Nebeut amzer a-raok mare Jezus-Krist e voe savet pont ar Gard evit lakaat "
+"dourbont Nîmes (tost da 50 km hirder dezhañ) da dreuziñ ar stêr Gardon. An "
+"ijinourien roman a zo deuet a-benn da sevel ar dourbont-mañ o deus krouet ur "
+"benn-oberenn arzel ha teknikel war an dro: ken uhel hag 50 m pe dost eo, war "
+"dri live, al live hirañ o vuchañ 275 m."
 
 #: activities/explore_monuments/resource/board/board3.qml:95
 #: activities/explore_monuments/resource/board/board3.qml:98
@@ -8654,41 +8701,43 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board3.qml:106
 #: activities/explore_monuments/resource/board/board3.qml:109
 msgctxt "board3|"
-msgid "Château de Chenonceau"
-msgstr "Kastell Chenonceau"
+msgid "Arles Amphitheatre"
+msgstr "Añfiteatr Arles"
 
 #: activities/explore_monuments/resource/board/board3.qml:107
 msgctxt "board3|"
 msgid ""
-"The Château de Chenonceau is among many of Loire Valley Châteaux that boast "
-"amazing architecture and historical significance drawing thousands of "
-"tourists from all over the world. Château de Chenonceau is sometimes called "
-"the Ladies Castle by some historians due to feminine figures having greatly "
-"influenced the construction and development of this French Château over the "
-"centuries."
+"This Roman amphitheatre dates back to the first century BC and was "
+"originally the setting for gladiator battles and chariot races during "
+"Antiquity. Modified many times, it was finally renovated during the 19th "
+"century."
 msgstr ""
-"Unan eus kestell niverus al Liger eo kastell Chenonceau, dezhañ war an dro "
-"ur saverezh estonus hag ur pouez istorel. Bizitet e vez gant miliadoù a "
-"douristed o tont eus ar bed a-bezh. A-wechoù e vez graet Kastell ar Damezed "
-"eus kastell Chenonceau gant an istorourien, rak maouezed brudet o deus "
-"levezonet stumm ha diorren ar savadur-mañ a-hed ar c'hantvedoù. "
+"Eus mare ar c'hantved kentañ a-raok Jezus-Krist eo an añfiteatr roman-mañ. "
+"Graet e oa bet er penn-kentañ evit emgannoù gladiatored ha redadegoù kirri "
+"en Henamzer. Adstummet e voe meur a wech, betek e adnevezadur e-pad an 19vet "
+"kantved."
 
 #: activities/explore_monuments/resource/board/board3.qml:117
 #: activities/explore_monuments/resource/board/board3.qml:120
 msgctxt "board3|"
-msgid "Eiffel Tower"
-msgstr "Tour Eiffel"
+msgid "Cité de Carcassonne"
+msgstr "Kêr Carcassonne"
 
 #: activities/explore_monuments/resource/board/board3.qml:118
 msgctxt "board3|"
 msgid ""
-"The world-famous metallic tower was built for the Paris International "
-"Exhibition in 1889 for the centenary of the French Revolution. At the time "
-"of its inauguration, it was the world’s tallest monument."
+"With more than 4 million visitors each year, Carcassonne is among the most "
+"prestigious tourist destinations in France, on a par with Mont Saint Michel "
+"and Paris’ Notre-Dame. A UNESCO World Heritage Site since 1997, Carcassonne "
+"is a dramatic representation of medieval architecture perched on a rocky "
+"spur that towers above the River Aude, southeast of the new town."
 msgstr ""
-"An tour metal brudet er bed a-bezh a voe savet evit Diskouezadeg Etrevroadel "
-"Pariz e 1889 da geñver kant vloaz an Dispac'h Meur. Da vare al lid digeriñ e "
-"oa brasañ monumant ar bed."
+"Gant muioc'h eget 4 milion a vizitourien pep bloaz eo Carcassonne e-touez "
+"palioù brudetañ an douristed e bro-C'hall, a live gant menez Sant-Mikael hag "
+"Itron-Varia Bariz. Abaoe 1997 eo bet lakaet Carcassonne war roll glad mab-"
+"den gant an UNESCO. Diskouez a ra en un doare bamus tier ha mogerioù-kreñv "
+"ar grenn-amzer war ur gentrell roc'hellek a-us d'ar stêr Aude, er mervent "
+"d'ar gêr nevez."
 
 #: activities/explore_monuments/resource/board/board3.qml:130
 msgctxt "board3|"
@@ -8703,44 +8752,39 @@ msgstr "Klik war al lec'h m'emañ ar savadur kinniget."
 #: activities/explore_monuments/resource/board/board4.qml:18
 #: activities/explore_monuments/resource/board/board4.qml:21
 msgctxt "board4|"
-msgid "Neuschwanstein Castle"
-msgstr "Kastell Neuschwanstein"
+msgid "Schwerin Palace"
+msgstr "Palez Schwerin"
 
 #: activities/explore_monuments/resource/board/board4.qml:19
 msgctxt "board4|"
 msgid ""
-"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
-"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
-"Beauty castles in the Disneyland parks. The castle was commissioned by King "
-"Ludwig II of Bavaria who was declared insane when the castle was almost "
-"completed in 1886 and found dead a few days later. Neuschwanstein is the "
-"most photographed building in the country and one of the most popular "
-"tourist attractions in Germany."
+"This romantic fairytale fortress, with all its many towers, domes and wings, "
+"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
+"symbolized the powerful dynasty of its founder, Friedrich Franz II."
 msgstr ""
-"N'eus ket faltaziusañ kastell eget Neuschwanstein war ur menez torosennek "
-"nepell eus Füssen e mervent Bavaria. Awenet en deus kestell ar Goantenn e "
-"koad ar c'housk, er parkoù-dudi Dysneyland. Savet e voe ar c'hastell diwar "
-"urzhioù ar roue Ludwig II eus Bavaria, ha hemañ bet disklaeriet evel den "
-"foll pa oa tost echu sevel ar c'hastell e 1886 ha kavet marv un toullad "
-"devezhioù diwezhatoc'h. Ar savadur muiañ-poltrejet er vro eo Neuschwanstein "
-"hag unan eus al lec'hioù muiañ bizitet gant an douristed e bro Alamagn."
+"Ur stumm faltazius zo gant ar c'hreñvlec'h romantel-mañ, gant e dourioù, e "
+"volzioù hag e gazelioù niverus, askedet e dourioù lenn Schwerin. Echuet e oa "
+"bet sevel anezhañ e 1857. Arouez lignez c'halloudus e grouer eo, Friedrich "
+"Franz II."
 
 #: activities/explore_monuments/resource/board/board4.qml:29
 #: activities/explore_monuments/resource/board/board4.qml:32
 msgctxt "board4|"
-msgid "Trier Imperial Baths"
-msgstr "Kibelldioù impalaerel Trier"
+msgid "Berlin Cathedral"
+msgstr "Iliz-veur Berlin"
 
 #: activities/explore_monuments/resource/board/board4.qml:30
 msgctxt "board4|"
 msgid ""
-"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
-"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
-"Church of Our Lady in Trier UNESCO World Heritage Site."
+"The Cathedral of Berlin is the largest church in the city, and it serves as "
+"a vital center for the Protestant church of Germany. Reaching out well "
+"beyond the borders of the parish and of Berlin, the cathedral attracts "
+"thousands of visitors, year after year, from Germany and abroad."
 msgstr ""
-"Ur c'hemplezh kibelldioù bras eus mare ar Romaned eo re impalaerel Trier e "
-"bro Alamagn. War roll glad mab-den an UNESCO emañ, asambles gant savadurioù "
-"roman all e Trier: Iliz-veur Sant Per hag Iliz Itron-Varia Drier."
+"Brasañ iliz ar gêr eo iliz-veur Berlin. Servjiout a ra evel kreizenn vuhezel "
+"evit iliz Protestanded bro Alamagn. Kalz pelloc'h eget bevennoù ar parrez ha "
+"re Verlin e tedenn an iliz-veur, gant miliadoù a vizitourien pep bloaz o "
+"tont eus bro Alamagn ha pelloc'h c'hoazh."
 
 #: activities/explore_monuments/resource/board/board4.qml:40
 #: activities/explore_monuments/resource/board/board4.qml:43
@@ -8767,47 +8811,10 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board4.qml:51
 #: activities/explore_monuments/resource/board/board4.qml:54
 msgctxt "board4|"
-msgid "Berlin Cathedral"
-msgstr "Iliz-veur Berlin"
-
-#: activities/explore_monuments/resource/board/board4.qml:52
-msgctxt "board4|"
-msgid ""
-"The Cathedral of Berlin is the largest church in the city, and it serves as "
-"a vital center for the Protestant church of Germany. Reaching out well "
-"beyond the borders of the parish and of Berlin, the cathedral attracts "
-"thousands of visitors, year after year, from Germany and abroad."
-msgstr ""
-"Brasañ iliz ar gêr eo iliz-veur Berlin. Servjiout a ra evel kreizenn vuhezel "
-"evit iliz Protestanded bro Alamagn. Kalz pelloc'h eget bevennoù ar parrez ha "
-"re Verlin e tedenn an iliz-veur, gant miliadoù a vizitourien pep bloaz o "
-"tont eus bro Alamagn ha pelloc'h c'hoazh."
-
-#: activities/explore_monuments/resource/board/board4.qml:62
-#: activities/explore_monuments/resource/board/board4.qml:65
-msgctxt "board4|"
-msgid "Schwerin Palace"
-msgstr "Palez Schwerin"
-
-#: activities/explore_monuments/resource/board/board4.qml:63
-msgctxt "board4|"
-msgid ""
-"This romantic fairytale fortress, with all its many towers, domes and wings, "
-"is reflected in the waters of Lake Schwerin. It was completed in 1857 and "
-"symbolized the powerful dynasty of its founder, Friedrich Franz II."
-msgstr ""
-"Ur stumm faltazius zo gant ar c'hreñvlec'h romantel-mañ, gant e dourioù, e "
-"volzioù hag e gazelioù niverus, askedet e dourioù lenn Schwerin. Echuet e oa "
-"bet sevel anezhañ e 1857. Arouez lignez c'halloudus e grouer eo, Friedrich "
-"Franz II."
-
-#: activities/explore_monuments/resource/board/board4.qml:73
-#: activities/explore_monuments/resource/board/board4.qml:76
-msgctxt "board4|"
 msgid "Aula Palatina"
 msgstr "Aula Palatina"
 
-#: activities/explore_monuments/resource/board/board4.qml:74
+#: activities/explore_monuments/resource/board/board4.qml:52
 msgctxt "board4|"
 msgid ""
 "The long, high-ceilinged brick structure was the throne hall of the Roman "
@@ -8820,13 +8827,13 @@ msgstr ""
 "Er rivin disto e voe savet tiez gant an alouberien. En 12vet kantved e voe "
 "kemmet an apsid en un tour evit reiñ bod da Arc'heskop Trier."
 
-#: activities/explore_monuments/resource/board/board4.qml:84
-#: activities/explore_monuments/resource/board/board4.qml:87
+#: activities/explore_monuments/resource/board/board4.qml:62
+#: activities/explore_monuments/resource/board/board4.qml:65
 msgctxt "board4|"
 msgid "Worms Cathedral"
 msgstr "Iliz-veur Worms"
 
-#: activities/explore_monuments/resource/board/board4.qml:85
+#: activities/explore_monuments/resource/board/board4.qml:63
 msgctxt "board4|"
 msgid ""
 "Worms Cathedral (Wormser Dom) also known as the Cathedral of St Peter is a "
@@ -8838,6 +8845,48 @@ msgstr ""
 "romanek e kêr Worms e bro Alamagn. Ar savadur graet gant maen-traezh ha "
 "dezhañ tourioù kernennek a voe savet e meur a vare e-pad  an daouzekvet "
 "kantved ha peurechuet e 1181."
+
+#: activities/explore_monuments/resource/board/board4.qml:73
+#: activities/explore_monuments/resource/board/board4.qml:76
+msgctxt "board4|"
+msgid "Trier Imperial Baths"
+msgstr "Kibelldioù impalaerel Trier"
+
+#: activities/explore_monuments/resource/board/board4.qml:74
+msgctxt "board4|"
+msgid ""
+"The Trier Imperial Baths are a large Roman bath complex in Trier, Germany. "
+"It is designated as part of the Roman Monuments, Cathedral of St. Peter and "
+"Church of Our Lady in Trier UNESCO World Heritage Site."
+msgstr ""
+"Ur c'hemplezh kibelldioù bras eus mare ar Romaned eo re impalaerel Trier e "
+"bro Alamagn. War roll glad mab-den an UNESCO emañ, asambles gant savadurioù "
+"roman all e Trier: Iliz-veur Sant Per hag Iliz Itron-Varia Drier."
+
+#: activities/explore_monuments/resource/board/board4.qml:84
+#: activities/explore_monuments/resource/board/board4.qml:87
+msgctxt "board4|"
+msgid "Neuschwanstein Castle"
+msgstr "Kastell Neuschwanstein"
+
+#: activities/explore_monuments/resource/board/board4.qml:85
+msgctxt "board4|"
+msgid ""
+"The ultimate fairytale castle, Neuschwanstein is situated on a rugged hill "
+"near Füssen in southwest Bavaria. It was the inspiration for the Sleeping "
+"Beauty castles in the Disneyland parks. The castle was commissioned by King "
+"Ludwig II of Bavaria who was declared insane when the castle was almost "
+"completed in 1886 and found dead a few days later. Neuschwanstein is the "
+"most photographed building in the country and one of the most popular "
+"tourist attractions in Germany."
+msgstr ""
+"N'eus ket faltaziusañ kastell eget Neuschwanstein war ur menez torosennek "
+"nepell eus Füssen e mervent Bavaria. Awenet en deus kestell ar Goantenn e "
+"koad ar c'housk, er parkoù-dudi Dysneyland. Savet e voe ar c'hastell diwar "
+"urzhioù ar roue Ludwig II eus Bavaria, ha hemañ bet disklaeriet evel den "
+"foll pa oa tost echu sevel ar c'hastell e 1886 ha kavet marv un toullad "
+"devezhioù diwezhatoc'h. Ar savadur muiañ-poltrejet er vro eo Neuschwanstein "
+"hag unan eus al lec'hioù muiañ bizitet gant an douristed e bro Alamagn."
 
 #: activities/explore_monuments/resource/board/board4.qml:97
 msgctxt "board4|"
@@ -8852,78 +8901,28 @@ msgstr "Klik war al lec'h m'emañ ar savadur kinniget."
 #: activities/explore_monuments/resource/board/board5.qml:18
 #: activities/explore_monuments/resource/board/board5.qml:21
 msgctxt "board5|"
-msgid "Cabrillo"
-msgstr "Cabrillo"
+msgid "Statue of Liberty"
+msgstr "Delwenn ar Frankiz"
 
 #: activities/explore_monuments/resource/board/board5.qml:19
 msgctxt "board5|"
 msgid ""
-"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
-"commemorates the first European to land on the West Coast of the United "
-"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
-"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
-"in September 1542, three months after departing from Barra de Navidad on the "
-"west coast of Mexico."
+"Perhaps the best-known monument and symbol of the United States is the "
+"Statue of Liberty, which sits on its own tiny island in New York City. The "
+"statue was a gift from the people of France and was dedicated in October "
+"1886."
 msgstr ""
-"E Point Loma e San Diego emañ Monumant broadel Cabrillo e Kalifornia, "
-"kounaat a ra an Europad kentañ o touarañ war aodoù kornôg ar Stadoù-Unanet: "
-"Juan Rodriguez Cabrillo. Hemañ, ganet e Portugal, en deus bet aloubet "
-"tachennoù ar Bed Nevez dindan banniel bro-Spagn. Degouezhout a reas e bae "
-"San Diego e miz Gwengolo 1542, tri miz goude bezañ kuitaet Barra de Navidad "
-"war aodoù kornôg Mec'hiko."
+"Moarvat eo Delwenn ar Frankiz anavetañ savadur hag arouez ar Stadoù-Unanet, "
+"emañ war hec'h enezennig dezhi hec'h-unan e kêr New York. Ur prof digant "
+"pobl bro-C'hall eo an delwenn, gouestlet e voe e miz Here 1886."
 
 #: activities/explore_monuments/resource/board/board5.qml:29
 #: activities/explore_monuments/resource/board/board5.qml:32
 msgctxt "board5|"
-msgid "Canyon de Chelly"
-msgstr "Kanion Chelly"
-
-#: activities/explore_monuments/resource/board/board5.qml:30
-msgctxt "board5|"
-msgid ""
-"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
-"part of the National Park Service and the Navajo Nation, having been "
-"established as a national monument in 1931. A number of important early "
-"Native American sites are preserved in the nearly 84000 acres of parkland, "
-"and Canyon de Chelly also offers an array of Southwestern geological "
-"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
-"rises eerily from the bottom of the canyon floor."
-msgstr ""
-"Rivinoù ruz kanion de Chelly e biz Arizona zo ul lodenn eus Servijoù ar "
-"parkoù broadel kenkoulz hag unan eus broad an Navajo, deuet da vezañ ur "
-"monumant broadel e 1931. Meur a lec'h-bevañ kozh eus an Amerindianed zo "
-"gwarezet, tost da 84 000 devezh-arad a barkeier, ha kanion de Chelly a "
-"ziskouez ur skouer eus holl furmadurioù geologek ar mervent, en o zouez "
-"Spider Rock, un uhelenn e maen-traezh 250 metrad anezhi, o sevel nec'hus eus "
-"strad ar c'hanion."
-
-#: activities/explore_monuments/resource/board/board5.qml:40
-#: activities/explore_monuments/resource/board/board5.qml:43
-msgctxt "board5|"
-msgid "Castillo de San Marcos"
-msgstr "Castillo de San Marcos"
-
-#: activities/explore_monuments/resource/board/board5.qml:41
-msgctxt "board5|"
-msgid ""
-"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
-"Marcos was completed as the city's defensive fort in 1695, when Florida was "
-"still a Spanish territory. Constructed out of the rare coquina limestone, "
-"the star-shaped Castillo also is the oldest masonry fort in the country."
-msgstr ""
-"Lec'hiet war un dachenn brasoc'h eget 20 devezh-arat en St. Augustine e "
-"Florida, Castillo de San Marcos a voe peurechuet e 1695 d'ober kreñvlec'h ar "
-"gêr, d'ar mare ma oa bepred Florida un tiriad spagnolat. Savet diwar ar maen-"
-"raz ral anvet coquina, stummet evel ur steredenn, eo Castillo koshañ "
-"kreñvlec'h mañsonet ar vro."
-
-#: activities/explore_monuments/resource/board/board5.qml:51
-#: activities/explore_monuments/resource/board/board5.qml:54
-msgctxt "board5|"
 msgid "Castle Clinton"
 msgstr "Kastell Clinton"
 
-#: activities/explore_monuments/resource/board/board5.qml:52
+#: activities/explore_monuments/resource/board/board5.qml:30
 msgctxt "board5|"
 msgid ""
 "This round, sandstone fort sitting at the bottom of Manhattan Island "
@@ -8938,34 +8937,36 @@ msgstr ""
 "New York rak un aloubadur saoz e-pad ar Brezel 1812, ha dediet evel monumant "
 "broadel e 1946."
 
-#: activities/explore_monuments/resource/board/board5.qml:62
-#: activities/explore_monuments/resource/board/board5.qml:65
+#: activities/explore_monuments/resource/board/board5.qml:40
+#: activities/explore_monuments/resource/board/board5.qml:43
 msgctxt "board5|"
-msgid "George Washington Birthplace"
-msgstr "Lec'h ganedigezh George Washington"
+msgid "Mount Rushmore"
+msgstr "Menez Rushmore"
 
-#: activities/explore_monuments/resource/board/board5.qml:63
+#: activities/explore_monuments/resource/board/board5.qml:41
 msgctxt "board5|"
 msgid ""
-"The George Washington Birthplace National Monument is in Westmoreland "
-"County, Virginia, United States. Originally settled by John Washington, "
-"George Washington's great-grandfather, George Washington was born here on "
-"February 22, 1732. He lived here until age three, returning later as a "
-"teenager."
+"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
+"George Washington, this country's birth, growth and ideals. Mount Rushmore "
+"symbolizes the greatness of this nation through the greatness of its "
+"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
+"exalted American presidents that symbolize this nation's rich history, "
+"rugged determination and lasting achievements."
 msgstr ""
-"E kontelezh Westmoreland e Virginia er Stadoù-Unanet emañ Monumant broadel "
-"lec'h ganedigezh George Washington. Aze e oa bet John Washington, tad-kuñv "
-"George Washington, oc'h en em staliañ. Genel a reas George Washington eno "
-"d'an 22 a viz C'hwevrer 1732. Betek e dri bloaz e vevas aze, ha distreiñ du-"
-"hont en-dro pa oa krennard."
+"Ul lec'h meur evit an demokratelezh eo menez Rushmore, ur monumant hag ur "
+"c'hounlec'h da George Washington, da c'hanedigezh e vro, he c'hresk hag "
+"hec'h uhelvennadoù. Aroueziañ a ra menez Rushmore meurded ar vroad dre "
+"veurded he fennoù-bras. Kizelladur meur menez Rushmore a daolenn dremmoù ar "
+"pevar frezidant amerikan meur, pere zo arouez istor pinvidik ar vroad, he "
+"youl kadarn hag he c'hurioù padus."
 
-#: activities/explore_monuments/resource/board/board5.qml:73
-#: activities/explore_monuments/resource/board/board5.qml:76
+#: activities/explore_monuments/resource/board/board5.qml:51
+#: activities/explore_monuments/resource/board/board5.qml:54
 msgctxt "board5|"
 msgid "Lincoln Memorial"
 msgstr "Kounlec'h Lincoln"
 
-#: activities/explore_monuments/resource/board/board5.qml:74
+#: activities/explore_monuments/resource/board/board5.qml:52
 msgctxt "board5|"
 msgid ""
 "Built in white stone with 36 iconic columns, The Lincoln Memorial is one of "
@@ -8985,36 +8986,13 @@ msgstr ""
 "enskrivadurioù eus prezegennoù Lincoln da geñver e eil lid-digeriñ evel "
 "prezidant ha prezegenn Gettysburg, marteze e brezegenn vrudetañ."
 
-#: activities/explore_monuments/resource/board/board5.qml:84
-#: activities/explore_monuments/resource/board/board5.qml:87
-msgctxt "board5|"
-msgid "Mount Rushmore"
-msgstr "Menez Rushmore"
-
-#: activities/explore_monuments/resource/board/board5.qml:85
-msgctxt "board5|"
-msgid ""
-"Mt. Rushmore stands as a shrine of democracy, a monument and memorial to "
-"George Washington, this country's birth, growth and ideals. Mount Rushmore "
-"symbolizes the greatness of this nation through the greatness of its "
-"leaders. The epic sculpture of Mount Rushmore depicts the faces of four "
-"exalted American presidents that symbolize this nation's rich history, "
-"rugged determination and lasting achievements."
-msgstr ""
-"Ul lec'h meur evit an demokratelezh eo menez Rushmore, ur monumant hag ur "
-"c'hounlec'h da George Washington, da c'hanedigezh e vro, he c'hresk hag "
-"hec'h uhelvennadoù. Aroueziañ a ra menez Rushmore meurded ar vroad dre "
-"veurded he fennoù-bras. Kizelladur meur menez Rushmore a daolenn dremmoù ar "
-"pevar frezidant amerikan meur, pere zo arouez istor pinvidik ar vroad, he "
-"youl kadarn hag he c'hurioù padus."
-
-#: activities/explore_monuments/resource/board/board5.qml:95
-#: activities/explore_monuments/resource/board/board5.qml:98
+#: activities/explore_monuments/resource/board/board5.qml:62
+#: activities/explore_monuments/resource/board/board5.qml:65
 msgctxt "board5|"
 msgid "Navajo"
 msgstr "Navajo"
 
-#: activities/explore_monuments/resource/board/board5.qml:96
+#: activities/explore_monuments/resource/board/board5.qml:63
 msgctxt "board5|"
 msgid ""
 "Navajo National Monument is a National Monument located within the northwest "
@@ -9039,31 +9017,82 @@ msgstr ""
 "an enskrivañ avat, pelloc'h er c'hornôg, n'eo ket digor d'an dud evit ar "
 "poent."
 
-#: activities/explore_monuments/resource/board/board5.qml:106
-#: activities/explore_monuments/resource/board/board5.qml:109
+#: activities/explore_monuments/resource/board/board5.qml:73
+#: activities/explore_monuments/resource/board/board5.qml:76
 msgctxt "board5|"
-msgid "Statue of Liberty"
-msgstr "Delwenn ar Frankiz"
+msgid "George Washington Birthplace"
+msgstr "Lec'h ganedigezh George Washington"
 
-#: activities/explore_monuments/resource/board/board5.qml:107
+#: activities/explore_monuments/resource/board/board5.qml:74
 msgctxt "board5|"
 msgid ""
-"Perhaps the best-known monument and symbol of the United States is the "
-"Statue of Liberty, which sits on its own tiny island in New York City. The "
-"statue was a gift from the people of France and was dedicated in October "
-"1886."
+"The George Washington Birthplace National Monument is in Westmoreland "
+"County, Virginia, United States. Originally settled by John Washington, "
+"George Washington's great-grandfather, George Washington was born here on "
+"February 22, 1732. He lived here until age three, returning later as a "
+"teenager."
 msgstr ""
-"Moarvat eo Delwenn ar Frankiz anavetañ savadur hag arouez ar Stadoù-Unanet, "
-"emañ war hec'h enezennig dezhi hec'h-unan e kêr New York. Ur prof digant "
-"pobl bro-C'hall eo an delwenn, gouestlet e voe e miz Here 1886."
+"E kontelezh Westmoreland e Virginia er Stadoù-Unanet emañ Monumant broadel "
+"lec'h ganedigezh George Washington. Aze e oa bet John Washington, tad-kuñv "
+"George Washington, oc'h en em staliañ. Genel a reas George Washington eno "
+"d'an 22 a viz C'hwevrer 1732. Betek e dri bloaz e vevas aze, ha distreiñ du-"
+"hont en-dro pa oa krennard."
 
-#: activities/explore_monuments/resource/board/board5.qml:117
-#: activities/explore_monuments/resource/board/board5.qml:120
+#: activities/explore_monuments/resource/board/board5.qml:84
+#: activities/explore_monuments/resource/board/board5.qml:87
+msgctxt "board5|"
+msgid "Canyon de Chelly"
+msgstr "Kanion Chelly"
+
+#: activities/explore_monuments/resource/board/board5.qml:85
+msgctxt "board5|"
+msgid ""
+"The stoic red ruins of Canyon de Chelly in northeastern Arizona are at once "
+"part of the National Park Service and the Navajo Nation, having been "
+"established as a national monument in 1931. A number of important early "
+"Native American sites are preserved in the nearly 84000 acres of parkland, "
+"and Canyon de Chelly also offers an array of Southwestern geological "
+"formations, including Spider Rock, an 800-foot-tall sandstone spire that "
+"rises eerily from the bottom of the canyon floor."
+msgstr ""
+"Rivinoù ruz kanion de Chelly e biz Arizona zo ul lodenn eus Servijoù ar "
+"parkoù broadel kenkoulz hag unan eus broad an Navajo, deuet da vezañ ur "
+"monumant broadel e 1931. Meur a lec'h-bevañ kozh eus an Amerindianed zo "
+"gwarezet, tost da 84 000 devezh-arad a barkeier, ha kanion de Chelly a "
+"ziskouez ur skouer eus holl furmadurioù geologek ar mervent, en o zouez "
+"Spider Rock, un uhelenn e maen-traezh 250 metrad anezhi, o sevel nec'hus eus "
+"strad ar c'hanion."
+
+#: activities/explore_monuments/resource/board/board5.qml:95
+#: activities/explore_monuments/resource/board/board5.qml:98
+msgctxt "board5|"
+msgid "Cabrillo"
+msgstr "Cabrillo"
+
+#: activities/explore_monuments/resource/board/board5.qml:96
+msgctxt "board5|"
+msgid ""
+"Situated on Point Loma in San Diego, California, Cabrillo National Monument "
+"commemorates the first European to land on the West Coast of the United "
+"States, Juan Rodriguez Cabrillo. Portuguese by birth, Cabrillo carried the "
+"Spanish flag in his conquests of the New World. He arrived at San Diego Bay "
+"in September 1542, three months after departing from Barra de Navidad on the "
+"west coast of Mexico."
+msgstr ""
+"E Point Loma e San Diego emañ Monumant broadel Cabrillo e Kalifornia, "
+"kounaat a ra an Europad kentañ o touarañ war aodoù kornôg ar Stadoù-Unanet: "
+"Juan Rodriguez Cabrillo. Hemañ, ganet e Portugal, en deus bet aloubet "
+"tachennoù ar Bed Nevez dindan banniel bro-Spagn. Degouezhout a reas e bae "
+"San Diego e miz Gwengolo 1542, tri miz goude bezañ kuitaet Barra de Navidad "
+"war aodoù kornôg Mec'hiko."
+
+#: activities/explore_monuments/resource/board/board5.qml:106
+#: activities/explore_monuments/resource/board/board5.qml:109
 msgctxt "board5|"
 msgid "Fort Sumter"
 msgstr "Kreñvlec'h Sumter"
 
-#: activities/explore_monuments/resource/board/board5.qml:118
+#: activities/explore_monuments/resource/board/board5.qml:107
 msgctxt "board5|"
 msgid ""
 "Originally built as a defensive structure following the War of 1812, it was "
@@ -9078,6 +9107,26 @@ msgstr ""
 "barzh kreñvlec'h Sumter e kaver meur a ziskouezadegoù gant savboentoù diwar-"
 "benn istor ar Stadoù-Unanet, dreist-holl an dispartioù etre an Norzh hag ar "
 "Su betek mont d'ober brezel an eil ouzh egile."
+
+#: activities/explore_monuments/resource/board/board5.qml:117
+#: activities/explore_monuments/resource/board/board5.qml:120
+msgctxt "board5|"
+msgid "Castillo de San Marcos"
+msgstr "Castillo de San Marcos"
+
+#: activities/explore_monuments/resource/board/board5.qml:118
+msgctxt "board5|"
+msgid ""
+"Set on more than 20 acres in St. Augustine, Florida, the Castillo de San "
+"Marcos was completed as the city's defensive fort in 1695, when Florida was "
+"still a Spanish territory. Constructed out of the rare coquina limestone, "
+"the star-shaped Castillo also is the oldest masonry fort in the country."
+msgstr ""
+"Lec'hiet war un dachenn brasoc'h eget 20 devezh-arat en St. Augustine e "
+"Florida, Castillo de San Marcos a voe peurechuet e 1695 d'ober kreñvlec'h ar "
+"gêr, d'ar mare ma oa bepred Florida un tiriad spagnolat. Savet diwar ar maen-"
+"raz ral anvet coquina, stummet evel ur steredenn, eo Castillo koshañ "
+"kreñvlec'h mañsonet ar vro."
 
 #: activities/explore_monuments/resource/board/board5.qml:130
 msgctxt "board5|"
@@ -9147,10 +9196,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board6.qml:39
 #: activities/explore_monuments/resource/board/board6.qml:42
 msgctxt "board6|"
+msgid "Red Pyramid"
+msgstr "Ar biramidenn ruz"
+
+#: activities/explore_monuments/resource/board/board6.qml:40
+msgctxt "board6|"
+msgid ""
+"The Red Pyramid was one of the finest and most successful attempts by "
+"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
+"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
+"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
+"red limestone stones, hence the name. The local people of Egypt called it as "
+"el-heram el-watwaat meaning the Bat Pyramid."
+msgstr ""
+"Unan eus finañ ha gwellañ taolioù-esae ar faraon Sneferu o sevel ar "
+"biramidenn gentañ he c'hostezioù flour da vare an Egipt kozh eo ar "
+"biramidenn ruz. Gant he 104 metrad a uhelder eo homañ war ar renk pevar eus "
+"brasañ piramidennoù ar bed o vezañ e bro-Egipt. Savet eo bet gant maen-raz "
+"ruz, sed aze hec'h anv. An dud en Egipt o vevañ tost diouti a ra el-heram el-"
+"watwaat anezhi, ar pezh a sinifi piramidenn al logod dall."
+
+#: activities/explore_monuments/resource/board/board6.qml:50
+#: activities/explore_monuments/resource/board/board6.qml:53
+msgctxt "board6|"
 msgid "Pyramid of Meidum"
 msgstr "Piramidenn Meidum"
 
-#: activities/explore_monuments/resource/board/board6.qml:40
+#: activities/explore_monuments/resource/board/board6.qml:51
 msgctxt "board6|"
 msgid ""
 "Five miles south of Saqqara in Egypt stands the mysterious tower-like "
@@ -9169,29 +9241,6 @@ msgstr ""
 "diagentour Sneferu, Huni. D'ur c'houlz 'zo e-pad he saverezh e voe leuniet "
 "derezioù ar biramidenn gant maen-raz, ar pezh a verk kentañ taol-esae an "
 "Egiptiz kozh da sevel ur wir a biramidenn."
-
-#: activities/explore_monuments/resource/board/board6.qml:50
-#: activities/explore_monuments/resource/board/board6.qml:53
-msgctxt "board6|"
-msgid "Red Pyramid"
-msgstr "Ar biramidenn ruz"
-
-#: activities/explore_monuments/resource/board/board6.qml:51
-msgctxt "board6|"
-msgid ""
-"The Red Pyramid was one of the finest and most successful attempts by "
-"Pharaoh Sneferu in building world’s first ever smooth sided pyramid during "
-"the Ancient Egypt period. The height of the pyramid is 104 meters making it "
-"the world’s 4th largest pyramid in Egypt. The pyramid has been built with "
-"red limestone stones, hence the name. The local people of Egypt called it as "
-"el-heram el-watwaat meaning the Bat Pyramid."
-msgstr ""
-"Unan eus finañ ha gwellañ taolioù-esae ar faraon Sneferu o sevel ar "
-"biramidenn gentañ he c'hostezioù flour da vare an Egipt kozh eo ar "
-"biramidenn ruz. Gant he 104 metrad a uhelder eo homañ war ar renk pevar eus "
-"brasañ piramidennoù ar bed o vezañ e bro-Egipt. Savet eo bet gant maen-raz "
-"ruz, sed aze hec'h anv. An dud en Egipt o vevañ tost diouti a ra el-heram el-"
-"watwaat anezhi, ar pezh a sinifi piramidenn al logod dall."
 
 #: activities/explore_monuments/resource/board/board6.qml:63
 msgctxt "board6|"
@@ -9235,10 +9284,33 @@ msgstr ""
 #: activities/explore_monuments/resource/board/board7.qml:28
 #: activities/explore_monuments/resource/board/board7.qml:31
 msgctxt "board7|"
+msgid "Terracotta Army"
+msgstr "Arme ar soudarded pri"
+
+#: activities/explore_monuments/resource/board/board7.qml:29
+msgctxt "board7|"
+msgid ""
+"The Terracotta Army is a collection of thousands of life-sized clay "
+"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
+"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
+"figures date back to approximately 210 BCE and are celebrated for their "
+"incredible detail, with each warrior uniquely crafted to represent the "
+"diverse ranks and roles of an ancient Chinese army."
+msgstr ""
+"Arme ar soudarded pri zo un dastumad delwennoù soudarded, kezeg ha kirri-pri "
+"ken bras o fatromoù. Douaret e oant bet asambles gant kentañ impalaer Sina, "
+"Qin Shi Huang, evit ambroug anezhañ en tremenvan. Dizoloet e voent en 1974 e-"
+"kichen Xi'an, met amzeriet ken pell a 210 a-raok J.K. Brudet int abalamour "
+"d'o feuraozadur digredus, gant pep soudard kizellet dibar d'ar re all a-benn "
+"ezteuler renkoù ha perzhioù disheñvel an arme sinat a-gozh."
+
+#: activities/explore_monuments/resource/board/board7.qml:39
+#: activities/explore_monuments/resource/board/board7.qml:42
+msgctxt "board7|"
 msgid "Leshan Giant Buddha"
 msgstr "Boudha ramzel Leshan"
 
-#: activities/explore_monuments/resource/board/board7.qml:29
+#: activities/explore_monuments/resource/board/board7.qml:40
 msgctxt "board7|"
 msgid ""
 "The Leshan Giant Buddha, located in Sichuan Province, China, is a colossal "
@@ -9262,13 +9334,13 @@ msgstr ""
 "an delwenn ha barregezh ar saverien a ra deus outi un arouez speredel hag "
 "arzel klok."
 
-#: activities/explore_monuments/resource/board/board7.qml:39
-#: activities/explore_monuments/resource/board/board7.qml:42
+#: activities/explore_monuments/resource/board/board7.qml:50
+#: activities/explore_monuments/resource/board/board7.qml:53
 msgctxt "board7|"
 msgid "Potala Palace"
 msgstr "Palez Potala"
 
-#: activities/explore_monuments/resource/board/board7.qml:40
+#: activities/explore_monuments/resource/board/board7.qml:51
 msgctxt "board7|"
 msgid ""
 "The Potala Palace, perched on Red Hill in Lhasa, Tibet, is an iconic symbol "
@@ -9290,29 +9362,6 @@ msgstr ""
 "Gwenn, ennañ rannoù melestradurel, hag ar Palez Ruz, gouestlet d'ar studioù "
 "relijiel ha d'ar pediñ. Kement ha testamant hêrezh speredel hag istorel an "
 "Tibet eo Palez Potala."
-
-#: activities/explore_monuments/resource/board/board7.qml:50
-#: activities/explore_monuments/resource/board/board7.qml:53
-msgctxt "board7|"
-msgid "Terracotta Army"
-msgstr "Arme ar soudarded pri"
-
-#: activities/explore_monuments/resource/board/board7.qml:51
-msgctxt "board7|"
-msgid ""
-"The Terracotta Army is a collection of thousands of life-sized clay "
-"soldiers, horses, and chariots buried with China's first emperor, Qin Shi "
-"Huang, to accompany him in the afterlife. Discovered in 1974 near Xi'an, the "
-"figures date back to approximately 210 BCE and are celebrated for their "
-"incredible detail, with each warrior uniquely crafted to represent the "
-"diverse ranks and roles of an ancient Chinese army."
-msgstr ""
-"Arme ar soudarded pri zo un dastumad delwennoù soudarded, kezeg ha kirri-pri "
-"ken bras o fatromoù. Douaret e oant bet asambles gant kentañ impalaer Sina, "
-"Qin Shi Huang, evit ambroug anezhañ en tremenvan. Dizoloet e voent en 1974 e-"
-"kichen Xi'an, met amzeriet ken pell a 210 a-raok J.K. Brudet int abalamour "
-"d'o feuraozadur digredus, gant pep soudard kizellet dibar d'ar re all a-benn "
-"ezteuler renkoù ha perzhioù disheñvel an arme sinat a-gozh."
 
 #: activities/explore_monuments/resource/board/board7.qml:61
 #: activities/explore_monuments/resource/board/board7.qml:64
@@ -9385,10 +9434,130 @@ msgstr "Klik war al lec'h m'emañ ar savadur kinniget."
 #: activities/explore_monuments/resource/board/board8.qml:17
 #: activities/explore_monuments/resource/board/board8.qml:20
 msgctxt "board8|"
+msgid "Duomo Di Milano"
+msgstr "Duomo Di Milano"
+
+#: activities/explore_monuments/resource/board/board8.qml:18
+msgctxt "board8|"
+msgid ""
+"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
+"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
+"six centuries, it is one of the largest cathedrals in the world and a symbol "
+"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
+"with countless statues, spires, and gargoyles, reflecting the grandeur of "
+"Gothic architecture. Visitors can explore its stunning interiors, featuring "
+"beautiful stained glass windows and intricate marble details, or ascend to "
+"the rooftop for breathtaking views of the city and the Alps. The Duomo "
+"stands as a testament to Italy's rich history and architectural brilliance."
+msgstr ""
+"Duomo di Milano, anavezet ivez evel Iliz-Veur Milan, zo ur bennoberenn "
+"c'hotek lec'hiet e-kreizig-kreiz Milano en Italia. E-doug tost da c'hwec'h "
+"kantved e voe savet, unan eus brasañ ilizoù-meur ar bed ez eo hag ur arouez "
+"eus hêrezh arzel hag sevenadurel Milano. Kinklet eo he zalbenn gant "
+"delwennoù, rodelloù ha gargoulioù diniver, ezteurel a ra meurded ar "
+"savouriezh gotek. Bez' e c'hell ar vizitourien gweladenniñ  diabarzhioù "
+"boemus leun a brenestroù e gwer livet brav-eston ha munudoù marmor luziet, "
+"pe c'hoazh pignat betek leurenn an doenn a-benn kaout ur sell souezhus-eston "
+"war ar gêr hag an Alpoù. Ur gwir testeni eus pinvidigezh istor Italia ha "
+"kened he savouriezeh eo an Duomo."
+
+#: activities/explore_monuments/resource/board/board8.qml:28
+#: activities/explore_monuments/resource/board/board8.qml:31
+msgctxt "board8|"
+msgid "St Mark's Basilica"
+msgstr "Penniliz Sant Mark"
+
+#: activities/explore_monuments/resource/board/board8.qml:29
+msgctxt "board8|"
+msgid ""
+"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
+"Byzantine architecture and one of the city's most famous landmarks. "
+"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
+"was rebuilt in its current form in the 11th century. Known for its opulent "
+"design, the basilica features a blend of Eastern and Western influences, "
+"evident in its five domes, intricate mosaics, and ornate facade adorned with "
+"statues and carvings. The interior is richly decorated with gold mosaics and "
+"marble floors, showcasing the wealth and power of the Venetian Republic. "
+"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
+"cultural, and religious heritage."
+msgstr ""
+"E Venezia e Bro-Italia emañ Penniliz Sant Mark,  ur bennoberenn skouerius "
+"eus ar savouriezh bizantat hag unan eus merkoù brudetañ ar gêr. Savet e voe "
+"a-orin evit degemer relegoù Sant Mark an Avielour, hag adsavet er stumm "
+"m'emañ c'hoazh en 11vet kantved. Anavezet mat eo  ar benniliz evit he stumm-"
+"krouiñ pinvidik, ur meskaj eus levezonoù ar C'hornôg hag ar Reter, anat gant "
+"he femp bolz, marelladurioù cheuc'h ha talbennoù kinklet gant delwennoù ha "
+"kizelladurioù. Kinklet bras eo an diabarzh gant marelladurioù alaouret ha "
+"leurioù marmor, diskouez a ra pinvidigezh ha galloud republik Venezia. Stok "
+"ouzh park Sant Mark emañ, ur simbol eus hêrezh istorel, sevenadurel ha "
+"reljiel Venezia ez eo bepred."
+
+#: activities/explore_monuments/resource/board/board8.qml:39
+#: activities/explore_monuments/resource/board/board8.qml:42
+msgctxt "board8|"
+msgid "Leaning Tower of Pisa"
+msgstr "Tour a-dreuz Pisa"
+
+#: activities/explore_monuments/resource/board/board8.qml:40
+msgctxt "board8|"
+msgid ""
+"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
+"globally renowned architectural marvel. Constructed as the freestanding bell "
+"tower for the city's cathedral, it is famous for its unintended tilt, caused "
+"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
+"nearly 200 years, during which efforts were made to stabilize its "
+"inclination. Standing at approximately 56 meters (183 feet), the tower's "
+"Romanesque design features eight stories, including a bell chamber, adorned "
+"with intricately carved columns and arches. Recognized as a UNESCO World "
+"Heritage Site, it remains a symbol of resilience and ingenuity."
+msgstr ""
+"E kêr Pisa e Bro-Italia emañ tour a-dreuz Pisa, ur burzhud savouriezhel "
+"brudet er bed a-bezh. Savet e voe d'ober un tour-iliz distag ouzh iliz-veur "
+"ar gêr, hag anavezet mat eo dre e ahel dic'hortoz, abalamour d'ul leur-"
+"diazez distabil. Kroget e voe e 1173, padout a reas tost da 200 vloaz al "
+"labour-sevel evit an tour, keit ma voe graet strivoù evit klask mont a-enep "
+"e stouadur. War-dro 56 metrad (183 troatad) uhelder zo anezhañ, dezhañ eizh "
+"live, en o zouez ur c'hloc'hdi kinklet gant kolonennoù kizellet ha gwaregoù-"
+"bolz. War roll glad mab-den an UNESCO emañ, bepred un arouez eus dalc'husted "
+"hag ijin."
+
+#: activities/explore_monuments/resource/board/board8.qml:50
+#: activities/explore_monuments/resource/board/board8.qml:53
+msgctxt "board8|"
+msgid "Florence Cathedral"
+msgstr "Iliz-veur Firenze"
+
+#: activities/explore_monuments/resource/board/board8.qml:51
+msgctxt "board8|"
+msgid ""
+"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
+"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
+"located in Florence, Italy. Completed in 1436, it is famous for its massive "
+"red-tiled dome designed by Filippo Brunelleschi, which remains an "
+"engineering marvel and a symbol of the city. The cathedral's intricate "
+"marble facade, added in the 19th century, complements its richly decorated "
+"interior and artistic treasures. Together with Giotto’s Campanile and the "
+"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
+"drawing millions of visitors annually for its historical, cultural, and "
+"architectural significance."
+msgstr ""
+"Iliz-veur Firenze, anvet ofisiel Cattedrale di Santa Maria del Fiore, zo ur "
+"bennoberenn vrudet eus ar savouriezh gotek hag an Azginivelezh, lec'hiet e "
+"Firenze en Italia. Peurechuet e voe e 1436, anavezet eo mat evit he bras a "
+"volz e teol ruz ijinet gant Filippo Brunelleschi, ur marvailh a savouriezh "
+"hag arouez ar gêr. Talbenn e marmor an iliz-veur, bet ouzhpennet en 19vet "
+"kantved a binvidika he diabarzhioù kinklet cheuc'h hag he zeñzorioù arzel. A-"
+"gevret gant Campanile Giotto ha Iliz-Badez Sant Yann emañ-hi war roll glad "
+"mab-den an UNESCO, o tesachañ milionoù bizitourien pep bloaz abalamour d'he "
+"sinifiañs istorel, sevenadurel ha savouriezhel."
+
+#: activities/explore_monuments/resource/board/board8.qml:61
+#: activities/explore_monuments/resource/board/board8.qml:64
+msgctxt "board8|"
 msgid "The Pantheon"
 msgstr "Ar Pantheon"
 
-#: activities/explore_monuments/resource/board/board8.qml:18
+#: activities/explore_monuments/resource/board/board8.qml:62
 msgctxt "board8|"
 msgid ""
 "The Pantheon in Rome, Italy, is an iconic ancient temple built around 126 AD "
@@ -9415,126 +9584,6 @@ msgstr ""
 "simetriezh dibar, bet o levezoniñ tisavourien e-pad kantvedoù. Kenfeurioù "
 "hesonus ha ster istorel ar savadur a lak ar Pantheon da vezañ ur bennoberenn "
 "diamzer eus ar savouriezh klasel."
-
-#: activities/explore_monuments/resource/board/board8.qml:28
-#: activities/explore_monuments/resource/board/board8.qml:31
-msgctxt "board8|"
-msgid "Duomo Di Milano"
-msgstr "Duomo Di Milano"
-
-#: activities/explore_monuments/resource/board/board8.qml:29
-msgctxt "board8|"
-msgid ""
-"The Duomo di Milano, also known as the Milan Cathedral, is an iconic Gothic "
-"masterpiece located in the heart of Milan, Italy. Constructed over nearly "
-"six centuries, it is one of the largest cathedrals in the world and a symbol "
-"of Milan's artistic and cultural heritage. Its intricate façade is adorned "
-"with countless statues, spires, and gargoyles, reflecting the grandeur of "
-"Gothic architecture. Visitors can explore its stunning interiors, featuring "
-"beautiful stained glass windows and intricate marble details, or ascend to "
-"the rooftop for breathtaking views of the city and the Alps. The Duomo "
-"stands as a testament to Italy's rich history and architectural brilliance."
-msgstr ""
-"Duomo di Milano, anavezet ivez evel Iliz-Veur Milan, zo ur bennoberenn "
-"c'hotek lec'hiet e-kreizig-kreiz Milano en Italia. E-doug tost da c'hwec'h "
-"kantved e voe savet, unan eus brasañ ilizoù-meur ar bed ez eo hag ur arouez "
-"eus hêrezh arzel hag sevenadurel Milano. Kinklet eo he zalbenn gant "
-"delwennoù, rodelloù ha gargoulioù diniver, ezteurel a ra meurded ar "
-"savouriezh gotek. Bez' e c'hell ar vizitourien gweladenniñ  diabarzhioù "
-"boemus leun a brenestroù e gwer livet brav-eston ha munudoù marmor luziet, "
-"pe c'hoazh pignat betek leurenn an doenn a-benn kaout ur sell souezhus-eston "
-"war ar gêr hag an Alpoù. Ur gwir testeni eus pinvidigezh istor Italia ha "
-"kened he savouriezeh eo an Duomo."
-
-#: activities/explore_monuments/resource/board/board8.qml:39
-#: activities/explore_monuments/resource/board/board8.qml:42
-msgctxt "board8|"
-msgid "Florence Cathedral"
-msgstr "Iliz-veur Firenze"
-
-#: activities/explore_monuments/resource/board/board8.qml:40
-msgctxt "board8|"
-msgid ""
-"The Florence Cathedral, officially known as the Cattedrale di Santa Maria "
-"del Fiore, is a renowned masterpiece of Gothic and Renaissance architecture "
-"located in Florence, Italy. Completed in 1436, it is famous for its massive "
-"red-tiled dome designed by Filippo Brunelleschi, which remains an "
-"engineering marvel and a symbol of the city. The cathedral's intricate "
-"marble facade, added in the 19th century, complements its richly decorated "
-"interior and artistic treasures. Together with Giotto’s Campanile and the "
-"Baptistery of St. John, it forms part of a UNESCO World Heritage Site, "
-"drawing millions of visitors annually for its historical, cultural, and "
-"architectural significance."
-msgstr ""
-"Iliz-veur Firenze, anvet ofisiel Cattedrale di Santa Maria del Fiore, zo ur "
-"bennoberenn vrudet eus ar savouriezh gotek hag an Azginivelezh, lec'hiet e "
-"Firenze en Italia. Peurechuet e voe e 1436, anavezet eo mat evit he bras a "
-"volz e teol ruz ijinet gant Filippo Brunelleschi, ur marvailh a savouriezh "
-"hag arouez ar gêr. Talbenn e marmor an iliz-veur, bet ouzhpennet en 19vet "
-"kantved a binvidika he diabarzhioù kinklet cheuc'h hag he zeñzorioù arzel. A-"
-"gevret gant Campanile Giotto ha Iliz-Badez Sant Yann emañ-hi war roll glad "
-"mab-den an UNESCO, o tesachañ milionoù bizitourien pep bloaz abalamour d'he "
-"sinifiañs istorel, sevenadurel ha savouriezhel."
-
-#: activities/explore_monuments/resource/board/board8.qml:50
-#: activities/explore_monuments/resource/board/board8.qml:53
-msgctxt "board8|"
-msgid "Leaning Tower of Pisa"
-msgstr "Tour a-dreuz Pisa"
-
-#: activities/explore_monuments/resource/board/board8.qml:51
-msgctxt "board8|"
-msgid ""
-"The Leaning Tower of Pisa, located in the Italian city of Pisa, is a "
-"globally renowned architectural marvel. Constructed as the freestanding bell "
-"tower for the city's cathedral, it is famous for its unintended tilt, caused "
-"by unstable foundation soil. Begun in 1173, the tower's construction spanned "
-"nearly 200 years, during which efforts were made to stabilize its "
-"inclination. Standing at approximately 56 meters (183 feet), the tower's "
-"Romanesque design features eight stories, including a bell chamber, adorned "
-"with intricately carved columns and arches. Recognized as a UNESCO World "
-"Heritage Site, it remains a symbol of resilience and ingenuity."
-msgstr ""
-"E kêr Pisa e Bro-Italia emañ tour a-dreuz Pisa, ur burzhud savouriezhel "
-"brudet er bed a-bezh. Savet e voe d'ober un tour-iliz distag ouzh iliz-veur "
-"ar gêr, hag anavezet mat eo dre e ahel dic'hortoz, abalamour d'ul leur-"
-"diazez distabil. Kroget e voe e 1173, padout a reas tost da 200 vloaz al "
-"labour-sevel evit an tour, keit ma voe graet strivoù evit klask mont a-enep "
-"e stouadur. War-dro 56 metrad (183 troatad) uhelder zo anezhañ, dezhañ eizh "
-"live, en o zouez ur c'hloc'hdi kinklet gant kolonennoù kizellet ha gwaregoù-"
-"bolz. War roll glad mab-den an UNESCO emañ, bepred un arouez eus dalc'husted "
-"hag ijin."
-
-#: activities/explore_monuments/resource/board/board8.qml:61
-#: activities/explore_monuments/resource/board/board8.qml:64
-msgctxt "board8|"
-msgid "St Mark's Basilica"
-msgstr "Penniliz Sant Mark"
-
-#: activities/explore_monuments/resource/board/board8.qml:62
-msgctxt "board8|"
-msgid ""
-"St. Mark's Basilica, located in Venice, Italy, is an iconic masterpiece of "
-"Byzantine architecture and one of the city's most famous landmarks. "
-"Originally built in 828 to house the relics of St. Mark the Evangelist, it "
-"was rebuilt in its current form in the 11th century. Known for its opulent "
-"design, the basilica features a blend of Eastern and Western influences, "
-"evident in its five domes, intricate mosaics, and ornate facade adorned with "
-"statues and carvings. The interior is richly decorated with gold mosaics and "
-"marble floors, showcasing the wealth and power of the Venetian Republic. "
-"Adjacent to St. Mark's Square, it remains a symbol of Venice's historical, "
-"cultural, and religious heritage."
-msgstr ""
-"E Venezia e Bro-Italia emañ Penniliz Sant Mark,  ur bennoberenn skouerius "
-"eus ar savouriezh bizantat hag unan eus merkoù brudetañ ar gêr. Savet e voe "
-"a-orin evit degemer relegoù Sant Mark an Avielour, hag adsavet er stumm "
-"m'emañ c'hoazh en 11vet kantved. Anavezet mat eo  ar benniliz evit he stumm-"
-"krouiñ pinvidik, ur meskaj eus levezonoù ar C'hornôg hag ar Reter, anat gant "
-"he femp bolz, marelladurioù cheuc'h ha talbennoù kinklet gant delwennoù ha "
-"kizelladurioù. Kinklet bras eo an diabarzh gant marelladurioù alaouret ha "
-"leurioù marmor, diskouez a ra pinvidigezh ha galloud republik Venezia. Stok "
-"ouzh park Sant Mark emañ, ur simbol eus hêrezh istorel, sevenadurel ha "
-"reljiel Venezia ez eo bepred."
 
 #: activities/explore_monuments/resource/board/board8.qml:72
 #: activities/explore_monuments/resource/board/board8.qml:75
@@ -9580,65 +9629,10 @@ msgstr "Klik war al lec'h m'emañ ar savadur kinniget."
 #: activities/explore_monuments/resource/board/board9.qml:17
 #: activities/explore_monuments/resource/board/board9.qml:20
 msgctxt "board9|"
-msgid "Himeji Castle"
-msgstr "Kastell Himeji"
-
-#: activities/explore_monuments/resource/board/board9.qml:18
-msgctxt "board9|"
-msgid ""
-"Himeji-jo is the finest surviving example of early 17th-century Japanese "
-"castle architecture, comprising 83 buildings with highly developed systems "
-"of defence and ingenious protection devices dating from the beginning of the "
-"Shogun period. It is a masterpiece of construction in wood, combining "
-"function with aesthetic appeal, both in its elegant appearance unified by "
-"the white plastered earthen walls and in the subtlety of the relationships "
-"between the building masses and the multiple roof layers."
-msgstr ""
-"Gwellañ skouer bepred war-wel eo Himeji-jo eus savouriezh ar c'hestell e Bro-"
-"Japan e deroù ar 17vet kantved, eno ez eus 83 savadur gant doareoù-difenn "
-"ijinet brav hag hevelep ardivinkoù-gwarez eus penn-kentañ mare ar Shogun. Ur "
-"bennoberenn eus ar sevel e koad eo, mesket enni karg ha kaerded, unvanet "
-"ivez un tres cheuc'h gant mogerioù douar goloet gwenn ha liammoù soutil etre "
-"tolz ar savadurioù ha liveoù liesseurt an toennoù."
-
-#: activities/explore_monuments/resource/board/board9.qml:28
-#: activities/explore_monuments/resource/board/board9.qml:31
-msgctxt "board9|"
-msgid "Hiroshima Peace Memorial Park"
-msgstr "Park-koun Hiroshima evit ar Peoc'h"
-
-#: activities/explore_monuments/resource/board/board9.qml:29
-msgctxt "board9|"
-msgid ""
-"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
-"devastating consequences of war. Located in Hiroshima, Japan, the park "
-"commemorates the victims of the atomic bombing on August 6, 1945. The park "
-"features several monuments, including the iconic Atomic Bomb Dome, which was "
-"once a government building and now stands as a UNESCO World Heritage Site. "
-"The park also houses the Hiroshima Peace Memorial Museum, which educates "
-"visitors about the events surrounding the bombing and promotes a message of "
-"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
-"a solemn space for reflection, honoring the lives lost and advocating for "
-"global peace."
-msgstr ""
-"Arouez ar peoc'h ha koun-lec'h dilerc'hioù noazus ar brezel eo Park-koun ar "
-"peoc'h, lec'hiet e Hiroshima e Bro-Japan. Degas a ra soñj e reuzidi ar "
-"vombezadeg atomek c'hoarvezet d'ar 6 a viz Eost 1945. Meur a vonumant e "
-"kinnig ar park, en o zouez Bolz ar vombezenn atomek, bet gwechall ur savadur "
-"d'ar gouarnamant hag emañ bremañ war roll glad mab-den an UNESCO. Enderc'hel "
-"a ra ivez Mirdi Hiroshima evit Koun ar peoc'h, lec'h ma tesker d'ar "
-"vizitourien an darvoudoù o tennañ d'ar vombezadeg hag e kemenner peoc'h, "
-"nann-feulster, ha pouezuster an dizarmañ nukleel. Servijout a ra da lec'h "
-"solenn evit ar preder, enoriñ ar buhezioù kollet ha plediñ evit ar peoc'h "
-"hollek."
-
-#: activities/explore_monuments/resource/board/board9.qml:39
-#: activities/explore_monuments/resource/board/board9.qml:42
-msgctxt "board9|"
 msgid "Arakura Fuji Sengen Shrine"
 msgstr "Neved Arakura Fuji Sengen"
 
-#: activities/explore_monuments/resource/board/board9.qml:40
+#: activities/explore_monuments/resource/board/board9.qml:18
 msgctxt "board9|"
 msgid ""
 "The shrine was founded in 705 to enshrine the deity of the site. Following "
@@ -9662,6 +9656,61 @@ msgstr ""
 "droug , pediñ evit levenez o familhoù ha ganedigezhioù yac'h. En nevez-amzer "
 "e vleuñv ar gwez kerez hag en em dolp an dud e-leizh evit plijadur ar sell "
 "ouzh ar Menez Fuji."
+
+#: activities/explore_monuments/resource/board/board9.qml:28
+#: activities/explore_monuments/resource/board/board9.qml:31
+msgctxt "board9|"
+msgid "Himeji Castle"
+msgstr "Kastell Himeji"
+
+#: activities/explore_monuments/resource/board/board9.qml:29
+msgctxt "board9|"
+msgid ""
+"Himeji-jo is the finest surviving example of early 17th-century Japanese "
+"castle architecture, comprising 83 buildings with highly developed systems "
+"of defence and ingenious protection devices dating from the beginning of the "
+"Shogun period. It is a masterpiece of construction in wood, combining "
+"function with aesthetic appeal, both in its elegant appearance unified by "
+"the white plastered earthen walls and in the subtlety of the relationships "
+"between the building masses and the multiple roof layers."
+msgstr ""
+"Gwellañ skouer bepred war-wel eo Himeji-jo eus savouriezh ar c'hestell e Bro-"
+"Japan e deroù ar 17vet kantved, eno ez eus 83 savadur gant doareoù-difenn "
+"ijinet brav hag hevelep ardivinkoù-gwarez eus penn-kentañ mare ar Shogun. Ur "
+"bennoberenn eus ar sevel e koad eo, mesket enni karg ha kaerded, unvanet "
+"ivez un tres cheuc'h gant mogerioù douar goloet gwenn ha liammoù soutil etre "
+"tolz ar savadurioù ha liveoù liesseurt an toennoù."
+
+#: activities/explore_monuments/resource/board/board9.qml:39
+#: activities/explore_monuments/resource/board/board9.qml:42
+msgctxt "board9|"
+msgid "Hiroshima Peace Memorial Park"
+msgstr "Park-koun Hiroshima evit ar Peoc'h"
+
+#: activities/explore_monuments/resource/board/board9.qml:40
+msgctxt "board9|"
+msgid ""
+"Hiroshima Peace Memorial Park is a symbol of peace and a reminder of the "
+"devastating consequences of war. Located in Hiroshima, Japan, the park "
+"commemorates the victims of the atomic bombing on August 6, 1945. The park "
+"features several monuments, including the iconic Atomic Bomb Dome, which was "
+"once a government building and now stands as a UNESCO World Heritage Site. "
+"The park also houses the Hiroshima Peace Memorial Museum, which educates "
+"visitors about the events surrounding the bombing and promotes a message of "
+"peace, nonviolence, and the importance of nuclear disarmament. It serves as "
+"a solemn space for reflection, honoring the lives lost and advocating for "
+"global peace."
+msgstr ""
+"Arouez ar peoc'h ha koun-lec'h dilerc'hioù noazus ar brezel eo Park-koun ar "
+"peoc'h, lec'hiet e Hiroshima e Bro-Japan. Degas a ra soñj e reuzidi ar "
+"vombezadeg atomek c'hoarvezet d'ar 6 a viz Eost 1945. Meur a vonumant e "
+"kinnig ar park, en o zouez Bolz ar vombezenn atomek, bet gwechall ur savadur "
+"d'ar gouarnamant hag emañ bremañ war roll glad mab-den an UNESCO. Enderc'hel "
+"a ra ivez Mirdi Hiroshima evit Koun ar peoc'h, lec'h ma tesker d'ar "
+"vizitourien an darvoudoù o tennañ d'ar vombezadeg hag e kemenner peoc'h, "
+"nann-feulster, ha pouezuster an dizarmañ nukleel. Servijout a ra da lec'h "
+"solenn evit ar preder, enoriñ ar buhezioù kollet ha plediñ evit ar peoc'h "
+"hollek."
 
 #: activities/explore_monuments/resource/board/board9.qml:50
 #: activities/explore_monuments/resource/board/board9.qml:53
@@ -9761,17 +9810,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:19
 #: activities/explore_world_animals/resource/board/board1.qml:22
 msgctxt "board1|"
-msgid "Jaguar"
-msgstr "Jagoar"
+msgid "Narwhal"
+msgstr "Narwal"
 
 #: activities/explore_world_animals/resource/board/board1.qml:20
 msgctxt "board1|"
 msgid ""
-"The jaguar's jaw is well developed. Because of this, it has the strongest "
-"bite of all the felines, being able to break even a tortoise shell!"
+"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
+"tusks remind many people of the mythical unicorn's horn."
 msgstr ""
-"Gwall gresket eo jave ar jagoar. Abalamour da se en deus kreñvañ dantadur an "
-"holl gizhier, gouest da derriñ un doenn-vaot zoken!"
+"Ballumed gant un hirdant o vevañ e meurvor arktikel eo an narwaled. Gant an "
+"hirdant-se e soñj an dud e korn an unkorneg mojennel."
 
 #: activities/explore_world_animals/resource/board/board1.qml:30
 #: activities/explore_world_animals/resource/board/board1.qml:33
@@ -9793,25 +9842,10 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board1.qml:41
 #: activities/explore_world_animals/resource/board/board1.qml:44
 msgctxt "board1|"
-msgid "Giraffe"
-msgstr "Jirafenn"
-
-#: activities/explore_world_animals/resource/board/board1.qml:42
-msgctxt "board1|"
-msgid ""
-"The giraffe lives in Africa and is the tallest mammal in the world. Just "
-"their legs, which are usually 1.8 meters long, are taller than most humans!"
-msgstr ""
-"En Afrika e vev ar jirafenned. Ar bronneged uhelañ er bed ez int. O favioù "
-"hepken, 1,8 metr o hirder, a zo brasoc'h eget an darn vuiañ eus an dud!"
-
-#: activities/explore_world_animals/resource/board/board1.qml:52
-#: activities/explore_world_animals/resource/board/board1.qml:55
-msgctxt "board1|"
 msgid "Bison"
 msgstr "Bizon"
 
-#: activities/explore_world_animals/resource/board/board1.qml:53
+#: activities/explore_world_animals/resource/board/board1.qml:42
 msgctxt "board1|"
 msgid ""
 "Bisons live on the plains of North America and were hunted by the Native "
@@ -9820,20 +9854,35 @@ msgid ""
 "hunting by indigenous peoples."
 msgstr ""
 
+#: activities/explore_world_animals/resource/board/board1.qml:52
+#: activities/explore_world_animals/resource/board/board1.qml:55
+msgctxt "board1|"
+msgid "Giraffe"
+msgstr "Jirafenn"
+
+#: activities/explore_world_animals/resource/board/board1.qml:53
+msgctxt "board1|"
+msgid ""
+"The giraffe lives in Africa and is the tallest mammal in the world. Just "
+"their legs, which are usually 1.8 meters long, are taller than most humans!"
+msgstr ""
+"En Afrika e vev ar jirafenned. Ar bronneged uhelañ er bed ez int. O favioù "
+"hepken, 1,8 metr o hirder, a zo brasoc'h eget an darn vuiañ eus an dud!"
+
 #: activities/explore_world_animals/resource/board/board1.qml:63
 #: activities/explore_world_animals/resource/board/board1.qml:66
 msgctxt "board1|"
-msgid "Narwhal"
-msgstr "Narwal"
+msgid "Jaguar"
+msgstr "Jagoar"
 
 #: activities/explore_world_animals/resource/board/board1.qml:64
 msgctxt "board1|"
 msgid ""
-"Narwhals are whales that live in the Arctic Ocean and have long tusks. These "
-"tusks remind many people of the mythical unicorn's horn."
+"The jaguar's jaw is well developed. Because of this, it has the strongest "
+"bite of all the felines, being able to break even a tortoise shell!"
 msgstr ""
-"Ballumed gant un hirdant o vevañ e meurvor arktikel eo an narwaled. Gant an "
-"hirdant-se e soñj an dud e korn an unkorneg mojennel."
+"Gwall gresket eo jave ar jagoar. Abalamour da se en deus kreñvañ dantadur an "
+"holl gizhier, gouest da derriñ un doenn-vaot zoken!"
 
 #: activities/explore_world_animals/resource/board/board1.qml:76
 msgctxt "board1|"
@@ -9848,25 +9897,10 @@ msgstr "Klik war al lec'h ma vev al loen kinniget."
 #: activities/explore_world_animals/resource/board/board2.qml:19
 #: activities/explore_world_animals/resource/board/board2.qml:22
 msgctxt "board2|"
-msgid "Chameleon"
-msgstr "Kameleon"
-
-#: activities/explore_world_animals/resource/board/board2.qml:20
-msgctxt "board2|"
-msgid ""
-"The chameleon lives in Africa and Madagascar and is well-known for its "
-"ability to change its skin color in a couple of seconds."
-msgstr ""
-"En Afrika ha Madagaskar e vev ar c'hameleon. Anavezet mat eo evit bezañ "
-"gouest da cheñch liv e groc'henn en un eilenn pe ziv."
-
-#: activities/explore_world_animals/resource/board/board2.qml:30
-#: activities/explore_world_animals/resource/board/board2.qml:33
-msgctxt "board2|"
 msgid "Polar bear"
 msgstr "Arzh gwenn"
 
-#: activities/explore_world_animals/resource/board/board2.qml:31
+#: activities/explore_world_animals/resource/board/board2.qml:20
 msgctxt "board2|"
 msgid ""
 "The polar bear is one of the world's largest predatory mammals. It weighs up "
@@ -9875,43 +9909,13 @@ msgstr ""
 "Unan eus brasañ preizherien ar bed e-touez ar vronneged eo an arzh gwenn. "
 "Ken pounner hag un donenn e c'hall pouezañ, ha bezañ ken bras ha 3 metr!"
 
-#: activities/explore_world_animals/resource/board/board2.qml:41
-#: activities/explore_world_animals/resource/board/board2.qml:44
-msgctxt "board2|"
-msgid "Kangaroo"
-msgstr "Kangourou"
-
-#: activities/explore_world_animals/resource/board/board2.qml:42
-msgctxt "board2|"
-msgid ""
-"The kangaroo lives in Australia and is well-known for the pouch on its belly "
-"used to cradle baby kangaroos."
-msgstr ""
-"En Aostralia e vev ar c'hangourou, anavezet mat eo evit ar c'hodell war e "
-"gof implijet da zesevel ar babigoù kangourou."
-
-#: activities/explore_world_animals/resource/board/board2.qml:52
-#: activities/explore_world_animals/resource/board/board2.qml:55
-msgctxt "board2|"
-msgid "Scarlet macaw"
-msgstr "Ara skarlek"
-
-#: activities/explore_world_animals/resource/board/board2.qml:53
-msgctxt "board2|"
-msgid ""
-"The scarlet macaw lives in South America and is a big and bright colored "
-"parrot, able to learn up to 100 words!"
-msgstr ""
-"En Su-Amerika e vev ar makaw skarlek, ur pezh-mell peroked a bep seurt liv "
-"splann, gouest da zeskiñ kement ha 100 ger!"
-
-#: activities/explore_world_animals/resource/board/board2.qml:63
-#: activities/explore_world_animals/resource/board/board2.qml:66
+#: activities/explore_world_animals/resource/board/board2.qml:30
+#: activities/explore_world_animals/resource/board/board2.qml:33
 msgctxt "board2|"
 msgid "Moose"
 msgstr "Orignal"
 
-#: activities/explore_world_animals/resource/board/board2.qml:64
+#: activities/explore_world_animals/resource/board/board2.qml:31
 msgctxt "board2|"
 msgid ""
 "Being the largest of all the deers, the moose eats as much as 25 kg per day. "
@@ -9921,6 +9925,51 @@ msgstr ""
 "Dre ma 'z eo ar brasañ eus ar c'hirvi e tebr an orignal kement ha 25 kg "
 "bemdez. Met n'eo ket aes atav, rak rankout a ra a-wechoù sevel war e izili "
 "diadreñv evit tapout skourroù ken uhel ha 4 metrad!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:41
+#: activities/explore_world_animals/resource/board/board2.qml:44
+msgctxt "board2|"
+msgid "Scarlet macaw"
+msgstr "Ara skarlek"
+
+#: activities/explore_world_animals/resource/board/board2.qml:42
+msgctxt "board2|"
+msgid ""
+"The scarlet macaw lives in South America and is a big and bright colored "
+"parrot, able to learn up to 100 words!"
+msgstr ""
+"En Su-Amerika e vev ar makaw skarlek, ur pezh-mell peroked a bep seurt liv "
+"splann, gouest da zeskiñ kement ha 100 ger!"
+
+#: activities/explore_world_animals/resource/board/board2.qml:52
+#: activities/explore_world_animals/resource/board/board2.qml:55
+msgctxt "board2|"
+msgid "Chameleon"
+msgstr "Kameleon"
+
+#: activities/explore_world_animals/resource/board/board2.qml:53
+msgctxt "board2|"
+msgid ""
+"The chameleon lives in Africa and Madagascar and is well-known for its "
+"ability to change its skin color in a couple of seconds."
+msgstr ""
+"En Afrika ha Madagaskar e vev ar c'hameleon. Anavezet mat eo evit bezañ "
+"gouest da cheñch liv e groc'henn en un eilenn pe ziv."
+
+#: activities/explore_world_animals/resource/board/board2.qml:63
+#: activities/explore_world_animals/resource/board/board2.qml:66
+msgctxt "board2|"
+msgid "Kangaroo"
+msgstr "Kangourou"
+
+#: activities/explore_world_animals/resource/board/board2.qml:64
+msgctxt "board2|"
+msgid ""
+"The kangaroo lives in Australia and is well-known for the pouch on its belly "
+"used to cradle baby kangaroos."
+msgstr ""
+"En Aostralia e vev ar c'hangourou, anavezet mat eo evit ar c'hodell war e "
+"gof implijet da zesevel ar babigoù kangourou."
 
 #: activities/explore_world_animals/resource/board/board2.qml:76
 msgctxt "board2|"
@@ -9935,10 +9984,25 @@ msgstr "Klik war al lec'h ma vev al loen kinniget."
 #: activities/explore_world_animals/resource/board/board3.qml:19
 #: activities/explore_world_animals/resource/board/board3.qml:22
 msgctxt "board3|"
+msgid "Panda"
+msgstr "Panda"
+
+#: activities/explore_world_animals/resource/board/board3.qml:20
+msgctxt "board3|"
+msgid ""
+"The panda is a bear with black and white fur that lives in a few mountain "
+"ranges in central China. Pandas mostly eat bamboo."
+msgstr ""
+"Un arzh e feur gwenn-ha-du eo ar panda. Bevañ a ra en un nebeut menezioù e "
+"kreiz Sina. Debriñ a ra bambou dreist-holl."
+
+#: activities/explore_world_animals/resource/board/board3.qml:30
+#: activities/explore_world_animals/resource/board/board3.qml:33
+msgctxt "board3|"
 msgid "Crocodile"
 msgstr "Krokodil"
 
-#: activities/explore_world_animals/resource/board/board3.qml:20
+#: activities/explore_world_animals/resource/board/board3.qml:31
 msgctxt "board3|"
 msgid ""
 "The crocodile is a large amphibious reptile. It lives mostly in large "
@@ -9947,13 +10011,13 @@ msgstr ""
 "Ur stlejvil amfibian bras eo ar c'hrokodil. Bevañ a ra dreist-holl e stêrioù "
 "bras an trovanoù, lec'h ma preizh e spi."
 
-#: activities/explore_world_animals/resource/board/board3.qml:30
-#: activities/explore_world_animals/resource/board/board3.qml:33
+#: activities/explore_world_animals/resource/board/board3.qml:41
+#: activities/explore_world_animals/resource/board/board3.qml:44
 msgctxt "board3|"
 msgid "Komodo dragon"
 msgstr "Aerouant Komodo"
 
-#: activities/explore_world_animals/resource/board/board3.qml:31
+#: activities/explore_world_animals/resource/board/board3.qml:42
 msgctxt "board3|"
 msgid ""
 "The Komodo dragon is the largest living lizard (up to 3 meters). It lives in "
@@ -9961,21 +10025,6 @@ msgid ""
 msgstr ""
 "Brasañ glazard bev ar bed eo aerouant Komodo (betek 3 metr a hirder). "
 "Annezet eo en inizi Indonezia."
-
-#: activities/explore_world_animals/resource/board/board3.qml:41
-#: activities/explore_world_animals/resource/board/board3.qml:44
-msgctxt "board3|"
-msgid "Koala"
-msgstr "Koala"
-
-#: activities/explore_world_animals/resource/board/board3.qml:42
-msgctxt "board3|"
-msgid ""
-"Koalas are herbivore marsupials that live in the eucalyptus forests of "
-"eastern Australia."
-msgstr ""
-"Ur geotdebrer eus familh al loened godellek eo ar c'hoala. Bevañ a ra e "
-"koadeier eukaliptus reter Aostralia"
 
 #: activities/explore_world_animals/resource/board/board3.qml:52
 #: activities/explore_world_animals/resource/board/board3.qml:55
@@ -9995,17 +10044,17 @@ msgstr ""
 #: activities/explore_world_animals/resource/board/board3.qml:63
 #: activities/explore_world_animals/resource/board/board3.qml:66
 msgctxt "board3|"
-msgid "Panda"
-msgstr "Panda"
+msgid "Koala"
+msgstr "Koala"
 
 #: activities/explore_world_animals/resource/board/board3.qml:64
 msgctxt "board3|"
 msgid ""
-"The panda is a bear with black and white fur that lives in a few mountain "
-"ranges in central China. Pandas mostly eat bamboo."
+"Koalas are herbivore marsupials that live in the eucalyptus forests of "
+"eastern Australia."
 msgstr ""
-"Un arzh e feur gwenn-ha-du eo ar panda. Bevañ a ra en un nebeut menezioù e "
-"kreiz Sina. Debriñ a ra bambou dreist-holl."
+"Ur geotdebrer eus familh al loened godellek eo ar c'hoala. Bevañ a ra e "
+"koadeier eukaliptus reter Aostralia"
 
 #: activities/explore_world_animals/resource/board/board3.qml:76
 msgctxt "board3|"
@@ -10072,7 +10121,7 @@ msgstr ""
 "En trede live eo dav dit dibab al lec'h a glot gant testenn an deskrivadenn "
 "war ar skramm."
 
-#: activities/explore_world_music/ActivityInfo.qml:27
+#: activities/explore_world_music/ActivityInfo.qml:32
 msgctxt "ActivityInfo|"
 msgid "Images from https://commons.wikimedia.org/wiki, https://archive.org"
 msgstr ""
@@ -10081,79 +10130,10 @@ msgstr ""
 #: activities/explore_world_music/resource/board/board1.qml:20
 #: activities/explore_world_music/resource/board/board1.qml:24
 msgctxt "board1|"
-msgid "Australia"
-msgstr "Aostralia"
-
-#: activities/explore_world_music/resource/board/board1.qml:21
-msgctxt "board1|"
-msgid ""
-"Aboriginals were the first people to live in Australia. They sing and play "
-"instruments, like the didgeridoo. It is made from a log and can be up to "
-"five meters long!"
-msgstr ""
-"An dud kentañ a veve en Aostralia eo an Henvroidi. Kanet ha sonet e vez "
-"benvegoù evel an didjeridou gante. Diouzh un hanochenn e vez savet ha 5 metr "
-"e c'hall tizhout e hirder!"
-
-#: activities/explore_world_music/resource/board/board1.qml:32
-#: activities/explore_world_music/resource/board/board1.qml:36
-msgctxt "board1|"
-msgid "Africa"
-msgstr "Afrika"
-
-#: activities/explore_world_music/resource/board/board1.qml:33
-msgctxt "board1|"
-msgid ""
-"Music is a part of everyday life in Africa. African music features a great "
-"variety of drums, and they believe it is a sacred and magical instrument."
-msgstr ""
-"Ul lodenn eus ar vuhez pemdeziek eo ar sonerezh en Afrika. Gant sonerezh "
-"Afrika ez eus ur bern taboulinoù. Benvegoù hud ha sakr eo an taboulinoù evit "
-"tud Afrika."
-
-#: activities/explore_world_music/resource/board/board1.qml:44
-#: activities/explore_world_music/resource/board/board1.qml:48
-msgctxt "board1|"
-msgid "Middle East"
-msgstr "Reter Kreiz"
-
-#: activities/explore_world_music/resource/board/board1.qml:45
-msgctxt "board1|"
-msgid ""
-"Music is a very important part of middle eastern culture. Specific songs are "
-"played to call worshipers to prayer. The lute is an instrument invented "
-"thousands of years ago and still in use today."
-msgstr ""
-"Pouezus kenañ eo ar sonerezh e sevenadur ar Reter Kreiz. Kanaouennoù "
-"arbennik a vez kanet da lakaat ar feizidi da bediñ. Ijinet eo bet al luded "
-"miliadoù a vloazioù zo ha graet e vez gant ar benvegoù-se hiziv an deiz "
-"c'hoazh."
-
-#: activities/explore_world_music/resource/board/board1.qml:56
-#: activities/explore_world_music/resource/board/board1.qml:60
-msgctxt "board1|"
-msgid "Japan"
-msgstr "Japan"
-
-#: activities/explore_world_music/resource/board/board1.qml:57
-msgctxt "board1|"
-msgid ""
-"Taiko drumming comes from Japan. This type of drumming was originally used "
-"to scare enemies in battle. It is very loud, and performances are very "
-"exciting with crowds cheering and performers yelling!"
-msgstr ""
-"Eus Bro Japan e teu taboulinoù mod Taiko. Da spontañ an enebourion e oa "
-"implijet an taboulinoù-se da gentañ. Boud kenañ ez int hag entanus eo ar "
-"sonadegoù taboulinoù gant an arvesterion o huchal hag an daboulinerion o "
-"safariñ!"
-
-#: activities/explore_world_music/resource/board/board1.qml:68
-#: activities/explore_world_music/resource/board/board1.qml:72
-msgctxt "board1|"
 msgid "Scotland and Ireland"
 msgstr "Bro Skos hag Iwerzhon"
 
-#: activities/explore_world_music/resource/board/board1.qml:69
+#: activities/explore_world_music/resource/board/board1.qml:21
 msgctxt "board1|"
 msgid ""
 "Folk music of this region is called celtic music. It often incorporates a "
@@ -10164,13 +10144,44 @@ msgstr ""
 "Enkorfet e vez ur varzhoneg pe un istor ennañ alies. Biniaouioù, fleütoù, "
 "telennoù hag akordeoñs eo e venvegoù boas."
 
-#: activities/explore_world_music/resource/board/board1.qml:80
-#: activities/explore_world_music/resource/board/board1.qml:84
+#: activities/explore_world_music/resource/board/board1.qml:32
+#: activities/explore_world_music/resource/board/board1.qml:36
+msgctxt "board1|"
+msgid "European Classical Music"
+msgstr "Sonerezh klasel Europa"
+
+#: activities/explore_world_music/resource/board/board1.qml:33
+msgctxt "board1|"
+msgid ""
+"Europe is the home of classical music. Famous composers like Bach, "
+"Beethoven, and Mozart forever changed music history."
+msgstr ""
+"Lec'h orin ar sonerezh klasel eo Europa. Kemmet eo bet Istor ar sonerezh da "
+"viken gant sonaozourion evel Bach, Beethoven, ha Mozart."
+
+#: activities/explore_world_music/resource/board/board1.qml:44
+#: activities/explore_world_music/resource/board/board1.qml:48
+msgctxt "board1|"
+msgid "United States of America"
+msgstr "Stadoù Unanet Amerika"
+
+#: activities/explore_world_music/resource/board/board1.qml:45
+msgctxt "board1|"
+msgid ""
+"USA also has a wide variety of musical genres, but perhaps it is most famous "
+"for rock n' roll music. This music features vocalists, guitars, and drums."
+msgstr ""
+"Gant Stadoù Unanet Amerika ez eus ur bern doareoù sonerezh, koulskoude, "
+"avat, ez eo ar rock n' roll ar sonerezh anavezetañ. Tud a gan, gitaroù ha "
+"taboulinoù ez eus gant ar sonerezh-se."
+
+#: activities/explore_world_music/resource/board/board1.qml:56
+#: activities/explore_world_music/resource/board/board1.qml:60
 msgctxt "board1|"
 msgid "Italy"
 msgstr "Italia"
 
-#: activities/explore_world_music/resource/board/board1.qml:81
+#: activities/explore_world_music/resource/board/board1.qml:57
 msgctxt "board1|"
 msgid ""
 "Italy is famous for its Opera. Opera is a musical theater where actors tell "
@@ -10182,28 +10193,49 @@ msgstr ""
 "a vez desket gant ar ganerion hag ar c'hanerezed da vezañ barrek da ganañ "
 "operaoù."
 
-#: activities/explore_world_music/resource/board/board1.qml:92
-#: activities/explore_world_music/resource/board/board1.qml:96
+#: activities/explore_world_music/resource/board/board1.qml:68
+#: activities/explore_world_music/resource/board/board1.qml:72
 msgctxt "board1|"
-msgid "European Classical Music"
-msgstr "Sonerezh klasel Europa"
+msgid "Japan"
+msgstr "Japan"
 
-#: activities/explore_world_music/resource/board/board1.qml:93
+#: activities/explore_world_music/resource/board/board1.qml:69
 msgctxt "board1|"
 msgid ""
-"Europe is the home of classical music. Famous composers like Bach, "
-"Beethoven, and Mozart forever changed music history."
+"Taiko drumming comes from Japan. This type of drumming was originally used "
+"to scare enemies in battle. It is very loud, and performances are very "
+"exciting with crowds cheering and performers yelling!"
 msgstr ""
-"Lec'h orin ar sonerezh klasel eo Europa. Kemmet eo bet Istor ar sonerezh da "
-"viken gant sonaozourion evel Bach, Beethoven, ha Mozart."
+"Eus Bro Japan e teu taboulinoù mod Taiko. Da spontañ an enebourion e oa "
+"implijet an taboulinoù-se da gentañ. Boud kenañ ez int hag entanus eo ar "
+"sonadegoù taboulinoù gant an arvesterion o huchal hag an daboulinerion o "
+"safariñ!"
 
-#: activities/explore_world_music/resource/board/board1.qml:104
-#: activities/explore_world_music/resource/board/board1.qml:108
+#: activities/explore_world_music/resource/board/board1.qml:80
+#: activities/explore_world_music/resource/board/board1.qml:84
+msgctxt "board1|"
+msgid "Middle East"
+msgstr "Reter Kreiz"
+
+#: activities/explore_world_music/resource/board/board1.qml:81
+msgctxt "board1|"
+msgid ""
+"Music is a very important part of middle eastern culture. Specific songs are "
+"played to call worshipers to prayer. The lute is an instrument invented "
+"thousands of years ago and still in use today."
+msgstr ""
+"Pouezus kenañ eo ar sonerezh e sevenadur ar Reter Kreiz. Kanaouennoù "
+"arbennik a vez kanet da lakaat ar feizidi da bediñ. Ijinet eo bet al luded "
+"miliadoù a vloazioù zo ha graet e vez gant ar benvegoù-se hiziv an deiz "
+"c'hoazh."
+
+#: activities/explore_world_music/resource/board/board1.qml:92
+#: activities/explore_world_music/resource/board/board1.qml:96
 msgctxt "board1|"
 msgid "Mexico"
 msgstr "Mec'hiko"
 
-#: activities/explore_world_music/resource/board/board1.qml:105
+#: activities/explore_world_music/resource/board/board1.qml:93
 msgctxt "board1|"
 msgid ""
 "Mariachi is a famous type of Mexican music. It features guitars, trumpets, "
@@ -10214,21 +10246,38 @@ msgstr ""
 "ha violoñsoù a vez graet ganto. Da geñver degouezhioù a bep seurt e son ar "
 "strolladoù-se, en o zouez euredoù pe festoù."
 
+#: activities/explore_world_music/resource/board/board1.qml:104
+#: activities/explore_world_music/resource/board/board1.qml:108
+msgctxt "board1|"
+msgid "Africa"
+msgstr "Afrika"
+
+#: activities/explore_world_music/resource/board/board1.qml:105
+msgctxt "board1|"
+msgid ""
+"Music is a part of everyday life in Africa. African music features a great "
+"variety of drums, and they believe it is a sacred and magical instrument."
+msgstr ""
+"Ul lodenn eus ar vuhez pemdeziek eo ar sonerezh en Afrika. Gant sonerezh "
+"Afrika ez eus ur bern taboulinoù. Benvegoù hud ha sakr eo an taboulinoù evit "
+"tud Afrika."
+
 #: activities/explore_world_music/resource/board/board1.qml:116
 #: activities/explore_world_music/resource/board/board1.qml:120
 msgctxt "board1|"
-msgid "United States of America"
-msgstr "Stadoù Unanet Amerika"
+msgid "Australia"
+msgstr "Aostralia"
 
 #: activities/explore_world_music/resource/board/board1.qml:117
 msgctxt "board1|"
 msgid ""
-"USA also has a wide variety of musical genres, but perhaps it is most famous "
-"for rock n' roll music. This music features vocalists, guitars, and drums."
+"Aboriginals were the first people to live in Australia. They sing and play "
+"instruments, like the didgeridoo. It is made from a log and can be up to "
+"five meters long!"
 msgstr ""
-"Gant Stadoù Unanet Amerika ez eus ur bern doareoù sonerezh, koulskoude, "
-"avat, ez eo ar rock n' roll ar sonerezh anavezetañ. Tud a gan, gitaroù ha "
-"taboulinoù ez eus gant ar sonerezh-se."
+"An dud kentañ a veve en Aostralia eo an Henvroidi. Kanet ha sonet e vez "
+"benvegoù evel an didjeridou gante. Diouzh un hanochenn e vez savet ha 5 metr "
+"e c'hall tizhout e hirder!"
 
 #: activities/explore_world_music/resource/board/board1.qml:130
 msgctxt "board1|"
@@ -18302,12 +18351,12 @@ msgstr ""
 "War ar banniel staget ouzh ar c'harr-nij ez eus ul lizherenn war-wel. Dibab "
 "er rollan holl c'herioù gant al lizherenn-se enne ha klik goude war OK."
 
-#: activities/letter-in-word/LetterInWord.qml:342
+#: activities/letter-in-word/LetterInWord.qml:346
 msgctxt "LetterInWord|"
 msgid "We are sorry, we don't have yet a translation for your language."
 msgstr "Digarez, n'eo ket bet troet c'hoazh evit da yezh."
 
-#: activities/letter-in-word/LetterInWord.qml:343
+#: activities/letter-in-word/LetterInWord.qml:347
 #, qt-format
 msgctxt "LetterInWord|"
 msgid ""
@@ -18317,7 +18366,7 @@ msgstr ""
 "Diorroet eo GCompris gant kumuniezh KDE. Troit GCompris en ur gemer perzh en "
 "ur strollad treiñ e <a href=\"%2\">%2</a>"
 
-#: activities/letter-in-word/LetterInWord.qml:345
+#: activities/letter-in-word/LetterInWord.qml:349
 msgctxt "LetterInWord|"
 msgid ""
 "We switched to English for this activity but you can select another language "
@@ -18968,7 +19017,15 @@ msgstr ""
 "Selaou an heuliad sonioù ha klask adseniñ anezhañ dre glikañ war stokelloù "
 "ar zilofon. Adselaouet e vez dre glikañ war skeudennig ar genoù."
 
-#: activities/melody/Melody.qml:344
+#: activities/melody/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 4: play the corresponding notes"
+msgstr "Sifroù: 1 da 6 dibab / dizibab ar pikoù reizh"
+
+#: activities/melody/Melody.qml:373
 msgctxt "Melody|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -18978,12 +19035,12 @@ msgstr ""
 "zoken ma n'eo ket bet dibabet kaout ar mouezhioù pe an efedoù-son er "
 "c'hefluniañ pennañ."
 
-#: activities/melody/Melody.qml:345
+#: activities/melody/Melody.qml:374
 msgctxt "Melody|"
 msgid "Quit"
 msgstr "Mont kuit"
 
-#: activities/melody/Melody.qml:346
+#: activities/melody/Melody.qml:375
 msgctxt "Melody|"
 msgid "Continue"
 msgstr "Kenderc'hel"
