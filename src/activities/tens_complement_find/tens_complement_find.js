@@ -10,7 +10,7 @@
 
 var numberOfSubLevel;
 var items;
-
+var indexOfSecondNumberInHolderModel = 2
 // stored values for Client data
 var proposedNumbers = [];
 var questionList = [];
@@ -33,6 +33,11 @@ function initLevel() {
     items.cardListModel.clear();
     items.holderListModel.clear();
     items.selectedIndex = -1;
+    //keyboard controls
+    items.selectedRowIndex = 0;
+    items.selectedColumnIndex = 0;
+    items.listFocus = true;
+    items.focusedIndex = -1;
 
     var currentDataset = items.levels[items.currentLevel];
     var equations = [];
@@ -184,6 +189,7 @@ function initLevel() {
         cards[i].index = i;
         items.cardListModel.append(cards[i]);
     }
+    focusFirstAvailableCard();
     Core.shuffle(equations);
     for(var i = 0 ; i < equations.length ; ++ i) {
         equations[i].rowIndex = i;
@@ -357,4 +363,131 @@ function checkAnswer() {
     else {
         items.badAnswerSound.play()
     }
+}
+
+function focusFirstAvailableCard() {
+    items.focusedIndex = -1;
+    for (var i = 0; i < items.cardListModel.count; i++) {
+        if (items.cardListModel.get(i).visibility) {
+            items.focusedIndex = i;
+            return;
+        }
+    }
+}
+
+// Keyboard Implementation 
+function processKey(event) {
+  switch (event.key) {
+    case Qt.Key_Tab:
+      items.listFocus = !items.listFocus
+      if (items.listFocus)
+        focusFirstAvailableCard();
+      break;
+    case Qt.Key_Enter:
+    case Qt.Key_Return:
+      if (items.okButton.visible && !items.buttonsBlocked)
+        checkAnswer();
+      break;
+    case Qt.Key_Space:
+      spacePressed();
+      break;
+  }
+  
+  if (items.listFocus) {
+    numberGridNavigation(event);
+  } else {
+    computationNavigation(event);
+  }
+}
+
+function spacePressed() {
+    if (items.listFocus) {
+      if (items.focusedIndex != -1 && items.cardListModel.get(items.focusedIndex).visibility)
+        items.selectedIndex = items.focusedIndex;
+    } else {
+      placeCardInSlot(items.selectedRowIndex, items.selectedColumnIndex);
+    }
+}
+
+function placeCardInSlot(row, column) {
+  var slot = items.holderListModel.get(row).addition.get(column);
+  if (!slot.clickable) return;               
+     if (slot.value != "?") {
+         reappearNumberCard(slot.value);
+         items.holderListModel.get(row).addition.setProperty(column, "value", "?");
+         items.holderListModel.get(row).tickVisibility = false;
+     }
+  if(items.selectedIndex !== -1)
+     items.holderListModel.get(row).addition.setProperty(column, "value", getEnteredCard());
+  showOkButton();
+}
+
+// keyboard NumberGrid Navigation
+function numberGridNavigation(event) {
+    var currentIndex = items.focusedIndex;
+    var count = items.cardListModel.count;
+    if (currentIndex === -1 || !items.cardListModel.get(currentIndex).visibility) {
+        focusFirstAvailableCard();
+        return;
+    }
+  
+    var direction = event.key === Qt.Key_Right ? 1 : -1;
+    
+  if (event.key === Qt.Key_Right || event.key === Qt.Key_Left) {
+  // implementation of linear with circular navigation approach 
+  // Skip cards that are not visible and select the next visible card.
+  for (var i = 0; i < count; i++) {
+        currentIndex = (currentIndex + direction + count) % count;
+        var card = items.cardListModel.get(currentIndex);
+        if (card.visibility) {
+            items.focusedIndex = currentIndex;
+            return;
+        }
+    }
+  } else if (event.key === Qt.Key_Up && currentIndex >= items.numberContainerColumns) {
+         currentIndex -= items.numberContainerColumns;
+         if (items.cardListModel.get(currentIndex).visibility) {
+             items.focusedIndex = currentIndex;
+         }
+     }
+     else if (event.key === Qt.Key_Down && currentIndex + items.numberContainerColumns < count) {
+         currentIndex += items.numberContainerColumns;
+         if (items.cardListModel.get(currentIndex).visibility) {
+             items.focusedIndex = currentIndex;
+         }
+     }
+}
+
+// keyboard computation navigation
+function computationNavigation(event) {
+  if (items.levels[items.currentLevel].findBothNumbers) {
+    switch (event.key) {
+      case Qt.Key_Right:
+        if (items.selectedColumnIndex == 0) {
+          items.selectedColumnIndex = indexSecondNumberInHolderModel;
+        }
+        break;
+      case Qt.Key_Left:
+        if (items.selectedColumnIndex == indexSecondNumberInHolderModel) {
+          items.selectedColumnIndex = 0;
+        }
+        break;
+      case Qt.Key_Down:
+        items.selectedRowIndex = (items.selectedRowIndex + 1) % items.holderListModel.count;
+        break;
+      case Qt.Key_Up:
+        items.selectedRowIndex = (items.selectedRowIndex + items.holderListModel.count - 1) % items.holderListModel.count;
+        break;
+    }
+  } else {
+    switch (event.key) {
+        case Qt.Key_Down:
+            items.selectedRowIndex = (items.selectedRowIndex + 1) % items.holderListModel.count;
+            break;
+        case Qt.Key_Up:
+            items.selectedRowIndex = (items.selectedRowIndex + items.holderListModel.count-1) % items.holderListModel.count;
+            break;
+    }
+    items.selectedColumnIndex = items.holderListModel.get(items.selectedRowIndex).firstCardClickable ? 0 : indexOfSecondNumberInHolderModel;
+  }
 }

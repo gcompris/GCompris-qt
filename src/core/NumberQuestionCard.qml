@@ -23,6 +23,7 @@ Item {
     visible: visibility
 
     property bool selected: false
+    property bool highlighted: false
     property int cardSize: Math.min(width, height)
 
     signal clicked
@@ -32,8 +33,8 @@ Item {
         height: selected ? cardSize * 0.9 : cardSize * 0.7
         width: height
         color: isSignSymbol || !clickable ? "transparent" : GCStyle.whiteBg
-        border.color: isSignSymbol || !clickable ? "transparent" : GCStyle.blueBorder
-        border.width: selected ? GCStyle.thickerBorder : GCStyle.thinBorder
+        border.color: isSignSymbol || !clickable ? "transparent" : (highlighted ? GCStyle.highlightColor : GCStyle.blueBorder)
+        border.width: highlighted ? GCStyle.thickBorder : (selected ? GCStyle.thickerBorder : GCStyle.thinBorder)
         radius: GCStyle.halfMargins
         anchors.centerIn: parent
     }

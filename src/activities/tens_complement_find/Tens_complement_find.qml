@@ -57,11 +57,29 @@ ActivityBase {
             property bool isHorizontal: activityBackground.width >= activityBackground.height
             property bool buttonsBlocked: false
             property alias client: client
+            //keyboard controls
+            property bool keyboardControls: false
+            property int selectedRowIndex: 0
+            property int selectedColumnIndex: 0
+            property bool listFocus: true
+            property int focusedIndex: -1
+            property int numberContainerColumns: 3
         }
 
         onStart: { Activity.start(items) }
         onStop: { Activity.stop() }
 
+        Keys.enabled: !items.buttonsBlocked
+        Keys.onPressed: (event) => {
+            if(!items.keyboardControls) {
+                items.keyboardControls = true;
+                if(event.key === Qt.Key_Left || event.key === Qt.Key_Right ||
+                           event.key === Qt.Key_Up || event.key === Qt.Key_Down) {
+                            return;
+                }
+            }
+            Activity.processKey(event);
+        }
         Client {    // Client for gcompris-teachers. Prepare data from activity to server
             id: client
             getDataCallback: function() {
@@ -123,7 +141,9 @@ ActivityBase {
                     height: items.cardSize
                     width: items.cardSize
                     selected: index == items.selectedIndex
+                    highlighted: items.keyboardControls && items.listFocus && index == items.focusedIndex
                     onClicked: {
+                        items.keyboardControls = false;
                         items.selectedIndex = index;
                     }
                 }
@@ -149,6 +169,7 @@ ActivityBase {
                 anchors.verticalCenter: answerHolderArea.verticalCenter // other anchors in states
                 model: holderListModel
                 delegate: AnswerContainer {
+                    holderRowIndex: index
                     height: items.cardSize
                     width: items.cardSize * 6
                 }

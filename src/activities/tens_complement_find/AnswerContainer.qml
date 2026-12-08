@@ -12,7 +12,7 @@ Item {
     id: answerContainer
     readonly property string correctAnswerImage: "qrc:/gcompris/src/core/resource/apply.svg"
     readonly property string wrongAnswerImage: "qrc:/gcompris/src/core/resource/cancel.svg"
-
+    property int holderRowIndex: 0
     // add 1 for numbers and 0.5 for sign symbols
     function numberOfItemsInModel(modelToCheck) {
         var numberOfItems = 0;
@@ -54,7 +54,12 @@ Item {
             delegate: NumberQuestionCard {
                 height: additionList.height
                 width: isSignSymbol ? answerRectangle.cardWidth * 0.5 : answerRectangle.cardWidth
+                highlighted: items.keyboardControls && !items.listFocus && (items.selectedRowIndex === answerContainer.holderRowIndex
+                          && items.selectedColumnIndex === index)
                 onClicked: {
+                    items.keyboardControls = false;
+                    items.selectedRowIndex = answerContainer.holderRowIndex;
+                    items.selectedColumnIndex = index;                  
                     if(value != "?") {
                         Activity.reappearNumberCard(value);
                         value = "?";
