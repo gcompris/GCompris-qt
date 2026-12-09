@@ -284,6 +284,7 @@ msgstr ""
 #: activities/solar_system/ActivityInfo.qml:27
 #: activities/submarine/ActivityInfo.qml:25
 #: activities/sudoku/ActivityInfo.qml:25
+#: activities/tens_complement_find/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid "<b>Keyboard controls:</b>"
 msgstr "<b>Isenqaden n unasiw:</b>"
@@ -26183,6 +26184,29 @@ msgctxt "ActivityInfo|"
 msgid ""
 "Create pairs of numbers equal to ten. Select a number in the list, then "
 "select an empty spot of an operation to move the selected number there."
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:25
+#, fuzzy
+msgctxt "ActivityInfo|"
+msgid "Arrow keys: navigate through the numbers and operations"
+msgstr "Inecaben: inig"
+
+#: activities/tens_complement_find/ActivityInfo.qml:26
+msgctxt "ActivityInfo|"
+msgid "Tab: switch navigation between the numbers list and the operations"
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:27
+msgctxt "ActivityInfo|"
+msgid ""
+"Space: select the highlighted number, or place/remove the selected number in "
+"an operation"
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:28
+msgctxt "ActivityInfo|"
+msgid "Enter: validate the answers when the OK button is visible"
 msgstr ""
 
 #: activities/tens_complement_find/resource/1/Data.qml:56

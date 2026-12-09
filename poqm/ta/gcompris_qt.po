@@ -329,6 +329,7 @@ msgstr ""
 #: activities/solar_system/ActivityInfo.qml:27
 #: activities/submarine/ActivityInfo.qml:25
 #: activities/sudoku/ActivityInfo.qml:25
+#: activities/tens_complement_find/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid "<b>Keyboard controls:</b>"
 msgstr "<b>கீபோர்டு கட்டுப்பாடுகள்:</b>"
@@ -28959,6 +28960,37 @@ msgid ""
 msgstr ""
 "பத்துக்கு சமமான எண்களின் ஜோடிகளை உருவாக்கவும். பட்டியலிலிருந்து சரியான பதிலைத் "
 "தேர்ந்தெடுத்த பின்னர் செயல்பாட்டிலுள்ள காலியான கட்டத்தில் கிளிக் செய்யவும்."
+
+#: activities/tens_complement_find/ActivityInfo.qml:25
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: navigate inside an area"
+msgctxt "ActivityInfo|"
+msgid "Arrow keys: navigate through the numbers and operations"
+msgstr "ஆரோ கீகள்: ஒரு வகைக்குள் செல்வதற்கு"
+
+#: activities/tens_complement_find/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: navigate between the item list and the mosaic"
+msgctxt "ActivityInfo|"
+msgid "Tab: switch navigation between the numbers list and the operations"
+msgstr "டேபு (Tab): பொருட்களில் பட்டியலிற்கும் கண்ணாடி பலகைக்கும் இடையில் செல்வதற்கு"
+
+#: activities/tens_complement_find/ActivityInfo.qml:27
+msgctxt "ActivityInfo|"
+msgid ""
+"Space: select the highlighted number, or place/remove the selected number in "
+"an operation"
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: validate the answers when the OK button is visible"
+msgstr "என்டர்: OK பொத்தான்-உங்கள் பதிலை உறுதிப்படுத்துவதற்கு"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

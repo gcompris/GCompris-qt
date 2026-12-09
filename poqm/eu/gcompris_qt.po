@@ -294,6 +294,7 @@ msgstr ""
 #: activities/solar_system/ActivityInfo.qml:27
 #: activities/submarine/ActivityInfo.qml:25
 #: activities/sudoku/ActivityInfo.qml:25
+#: activities/tens_complement_find/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid "<b>Keyboard controls:</b>"
 msgstr "<b>Teklatu bidezko agintea:</b>"
@@ -28117,6 +28118,37 @@ msgstr ""
 "Sortu hamarren berdinak diren zenbaki bikoteak. Hautatu zerrendako zenbaki "
 "bat, ondoren hautatu eragiketa baten leku huts bat hautatutako zenbakia hara "
 "eramateko."
+
+#: activities/tens_complement_find/ActivityInfo.qml:25
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: navigate inside numbers and operators"
+msgctxt "ActivityInfo|"
+msgid "Arrow keys: navigate through the numbers and operations"
+msgstr "Geziak: zenbakien eta eragileen artean nabigatzea"
+
+#: activities/tens_complement_find/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: navigate between the item list and the mosaic"
+msgctxt "ActivityInfo|"
+msgid "Tab: switch navigation between the numbers list and the operations"
+msgstr "Tab: nabigatu elementu-zerrendaren eta mosaikoaren artean"
+
+#: activities/tens_complement_find/ActivityInfo.qml:27
+msgctxt "ActivityInfo|"
+msgid ""
+"Space: select the highlighted number, or place/remove the selected number in "
+"an operation"
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: validate the answers when the OK button is visible"
+msgstr "Sartu: baliozkotu zure erantzuna «Ados» botoia ikusgai dagoenean"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

@@ -11,7 +11,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?"
 "product=gcompris&keywords=I18N+L10N&component=general\n"
 "POT-Creation-Date: 2014-11-09 17:30+0000\n"
-"PO-Revision-Date: 2026-11-14 21:01+0200\n"
+"PO-Revision-Date: 2026-12-08 13:45+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -305,6 +305,7 @@ msgstr ""
 #: activities/solar_system/ActivityInfo.qml:27
 #: activities/submarine/ActivityInfo.qml:25
 #: activities/sudoku/ActivityInfo.qml:25
+#: activities/tens_complement_find/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid "<b>Keyboard controls:</b>"
 msgstr "<b>Керування за допомогою клавіатури:</b>"
@@ -7786,45 +7787,33 @@ msgstr ""
 #: activities/explore_monuments/ActivityInfo.qml:26
 #: activities/explore_world_animals/ActivityInfo.qml:31
 #: activities/explore_world_music/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: move the selection cursor through the pegs"
 msgctxt "ActivityInfo|"
 msgid "Arrows: move the selection cursor through the items"
-msgstr "Клавіші зі стрілками: пересунути курсор позначення між стрижнями"
+msgstr "Клавіші зі стрілками: пересунути курсор позначення між фішками"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:29
 #: activities/explore_monuments/ActivityInfo.qml:27
 #: activities/explore_world_animals/ActivityInfo.qml:32
 #: activities/explore_world_music/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space: add selected token to the frieze"
 msgctxt "ActivityInfo|"
 msgid "Space: click on selected item, or close the information panel"
-msgstr "Пробіл: додати вибраний елемент на фриз"
+msgstr "Пробіл: клацніть, щоб позначити або закрити панель відомостей"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:30
 #: activities/explore_monuments/ActivityInfo.qml:28
 #: activities/explore_world_animals/ActivityInfo.qml:33
 #: activities/explore_world_music/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: view the hint (only when the hint icon is visible)"
 msgctxt "ActivityInfo|"
 msgid "Tab: click on the repeat button when it is visible"
-msgstr "Tab: переглянути підказку (лише якщо піктограма підказки є видимою)"
+msgstr "Tab: натиснути кнопку повторення, коли вона є видимою"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:31
 #: activities/explore_monuments/ActivityInfo.qml:29
 #: activities/explore_world_animals/ActivityInfo.qml:34
 #: activities/explore_world_music/ActivityInfo.qml:31
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: click on the OK button when it is visible"
-msgstr "Enter: перевірити вашу відповідь, якщо показано кнопку «Гаразд»"
+msgstr "Enter: натиснути кнопку «Гаразд», якщо її показано"
 
 #: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
@@ -18936,12 +18925,9 @@ msgstr ""
 "повторення."
 
 #: activities/melody/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 4: play the corresponding notes"
-msgstr "Цифри: від 1 до 6, вибрати або скасувати вибір відповідних крапок"
+msgstr "Цифри від 1 до 4: відтворити відповідні ноти"
 
 #: activities/melody/Melody.qml:373
 msgctxt "Melody|"
@@ -28025,6 +28011,37 @@ msgid ""
 msgstr ""
 "Створіть пари чисел, які разом складають десять. Виберіть число зі списку, "
 "потім виберіть порожнє місце у дії, що пересунути вибране число на це місце."
+
+#: activities/tens_complement_find/ActivityInfo.qml:25
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: navigate inside numbers and operators"
+msgctxt "ActivityInfo|"
+msgid "Arrow keys: navigate through the numbers and operations"
+msgstr "Клавіші зі стрілками: навігація між числами і операторами"
+
+#: activities/tens_complement_find/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: navigate between the item list and the mosaic"
+msgctxt "ActivityInfo|"
+msgid "Tab: switch navigation between the numbers list and the operations"
+msgstr "Tab: навігація між списком елементів та мозаїкою"
+
+#: activities/tens_complement_find/ActivityInfo.qml:27
+msgctxt "ActivityInfo|"
+msgid ""
+"Space: select the highlighted number, or place/remove the selected number in "
+"an operation"
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: validate the answers when the OK button is visible"
+msgstr "Enter: перевірити вашу відповідь, якщо показано кнопку «Гаразд»"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

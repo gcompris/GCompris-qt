@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-05 20:38+0300\n"
+"PO-Revision-Date: 2026-12-08 17:05+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -290,6 +290,7 @@ msgstr ""
 #: activities/solar_system/ActivityInfo.qml:27
 #: activities/submarine/ActivityInfo.qml:25
 #: activities/sudoku/ActivityInfo.qml:25
+#: activities/tens_complement_find/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid "<b>Keyboard controls:</b>"
 msgstr "<b>Klavye kontrolleri:</b>"
@@ -925,7 +926,7 @@ msgstr ""
 #: activities/smallnumbers2/ActivityInfo.qml:26
 msgctxt "ActivityInfo|"
 msgid "Digits: type your answer"
-msgstr "Basamaklar: Yanıtını yaz"
+msgstr "Rakamlar: Yanıtını yaz"
 
 #: activities/algebra_by/ActivityInfo.qml:27
 #: activities/algebra_div/ActivityInfo.qml:27
@@ -7638,45 +7639,33 @@ msgstr ""
 #: activities/explore_monuments/ActivityInfo.qml:26
 #: activities/explore_world_animals/ActivityInfo.qml:31
 #: activities/explore_world_music/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: move the selection cursor through the pegs"
 msgctxt "ActivityInfo|"
 msgid "Arrows: move the selection cursor through the items"
-msgstr "Oklar: Seçim imlecini kazıklar arasında hareket ettir"
+msgstr "Oklar: Seçim imlecini ögeler arasında hareket ettir"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:29
 #: activities/explore_monuments/ActivityInfo.qml:27
 #: activities/explore_world_animals/ActivityInfo.qml:32
 #: activities/explore_world_music/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space: add selected token to the frieze"
 msgctxt "ActivityInfo|"
 msgid "Space: click on selected item, or close the information panel"
-msgstr "Boşluk: Seçili jetonu frize ekle"
+msgstr "Boşluk: Seçili ögeye tıkla veya bilgi panelini kapat"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:30
 #: activities/explore_monuments/ActivityInfo.qml:28
 #: activities/explore_world_animals/ActivityInfo.qml:33
 #: activities/explore_world_music/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: view the hint (only when the hint icon is visible)"
 msgctxt "ActivityInfo|"
 msgid "Tab: click on the repeat button when it is visible"
-msgstr "Sekme: İpucunu görüntüle (yalnızca ipucu simgesi göründüğünde)"
+msgstr "Sekme: Görünür iken “Yinele” düğmesine tıkla"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:31
 #: activities/explore_monuments/ActivityInfo.qml:29
 #: activities/explore_world_animals/ActivityInfo.qml:34
 #: activities/explore_world_music/ActivityInfo.qml:31
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: click on the OK button when it is visible"
-msgstr "Giriş: OK düğmesi göründüğünde yanıtını doğrula"
+msgstr "Giriş: Görünür iken “OK” düğmesine tıkla"
 
 #: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
@@ -18730,12 +18719,9 @@ msgstr ""
 "Yinele düğmesine tıklayarak ses dizisini yeniden dinleyebilirsin."
 
 #: activities/melody/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 4: play the corresponding notes"
-msgstr "Basamaklar: 1 ile 6 ya karşılık gelen noktaları seç/seçimi kaldır"
+msgstr "1 ile 4 arası rakamlar: İlgili notayı çal"
 
 #: activities/melody/Melody.qml:373
 msgctxt "Melody|"
@@ -27734,6 +27720,37 @@ msgid ""
 msgstr ""
 "10’a eşit sayı çiftleri oluştur. Listeden bir numara seç, ardından seçilen "
 "numarayı oraya taşımak için bir işlemin boş bir yerini seç."
+
+#: activities/tens_complement_find/ActivityInfo.qml:25
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: navigate inside numbers and operators"
+msgctxt "ActivityInfo|"
+msgid "Arrow keys: navigate through the numbers and operations"
+msgstr "Oklar: Sayılar ve işleçler arasında dolaş"
+
+#: activities/tens_complement_find/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: navigate between the item list and the mosaic"
+msgctxt "ActivityInfo|"
+msgid "Tab: switch navigation between the numbers list and the operations"
+msgstr "Sekme: Öge listesi ve mozaik arasında dolaş"
+
+#: activities/tens_complement_find/ActivityInfo.qml:27
+msgctxt "ActivityInfo|"
+msgid ""
+"Space: select the highlighted number, or place/remove the selected number in "
+"an operation"
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: validate the answers when the OK button is visible"
+msgstr "Giriş: OK düğmesi göründüğünde yanıtını doğrula"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

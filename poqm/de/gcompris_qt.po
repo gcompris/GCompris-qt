@@ -315,6 +315,7 @@ msgstr ""
 #: activities/solar_system/ActivityInfo.qml:27
 #: activities/submarine/ActivityInfo.qml:25
 #: activities/sudoku/ActivityInfo.qml:25
+#: activities/tens_complement_find/ActivityInfo.qml:24
 msgctxt "ActivityInfo|"
 msgid "<b>Keyboard controls:</b>"
 msgstr "<b>Tastatursteuerung:</b>"
@@ -28424,6 +28425,38 @@ msgstr ""
 "Bilde Zahlenpaare gleich zehn. Wähle dann eine Nummer in der Liste aus.Wähle "
 "eine leere Stelle einer Operation aus, um die ausgewählte Zahl dorthin zu "
 "verschieben."
+
+#: activities/tens_complement_find/ActivityInfo.qml:25
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Arrows: navigate inside an area"
+msgctxt "ActivityInfo|"
+msgid "Arrow keys: navigate through the numbers and operations"
+msgstr "Pfeiltasten: Navigation in einem Bereich"
+
+#: activities/tens_complement_find/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Tab: navigate between the item list and the mosaic"
+msgctxt "ActivityInfo|"
+msgid "Tab: switch navigation between the numbers list and the operations"
+msgstr "Tabulatortaste: Navigiere zwischen den Gegenständen und dem Mosaik"
+
+#: activities/tens_complement_find/ActivityInfo.qml:27
+msgctxt "ActivityInfo|"
+msgid ""
+"Space: select the highlighted number, or place/remove the selected number in "
+"an operation"
+msgstr ""
+
+#: activities/tens_complement_find/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Enter: validate your answer when the OK button is visible"
+msgctxt "ActivityInfo|"
+msgid "Enter: validate the answers when the OK button is visible"
+msgstr ""
+"Eingabetaste: Überprüfe deine Antwort, wenn der Knopf „OK“ sichtbar ist"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"
