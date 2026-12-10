@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-08 07:19+0100\n"
+"PO-Revision-Date: 2026-12-09 07:05+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -27721,20 +27721,14 @@ msgstr ""
 "izberite prazno mesto operacije in premaknite izbrano število tja."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "Puščice: pomikanje po številih in operatorjih"
+msgstr "Tipke s puščicami: krmarjenje po številih in operatorjih"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tab: preklapljaj med predmetom in mozaikom"
+msgstr "Tab: preklapljanje krmarjenja med seznamom števil in operacijami"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -27742,11 +27736,10 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Preslednica: izberite označeno število oziroma vstavite/odstranite izbrano "
+"število v operaciji"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
 msgstr "Enter: preverite odgovor, ko je viden gumb V redu"

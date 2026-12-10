@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: gcompris\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2014-12-25 01:10+0000\n"
-"PO-Revision-Date: 2026-12-08 09:51+0100\n"
+"PO-Revision-Date: 2026-12-09 10:10+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -28452,21 +28452,15 @@ msgstr ""
 "seleccionat allà."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "Fletxes: per a navegar pels nombres i els operadors"
+msgstr "Tecles de fletxes: per a navegar pels nombres i les operacions"
 
 # skip-rule: kct-tab
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tabulador: per a canviar entre la llista d'elements i el mosaic"
+msgstr "Tabulador: per a navegar entre la llista de números i les operacions"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -28474,14 +28468,13 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Espai: selecciona el número ressaltat, o situa/elimina el número seleccionat "
+"en una operació"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "Retorn: per a validar la resposta quan el botó «OK» sigui visible"
+msgstr "Retorn: per a validar les respostes quan el botó «OK» sigui visible"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

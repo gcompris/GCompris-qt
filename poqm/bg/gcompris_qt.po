@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-08 19:17+0100\n"
+"PO-Revision-Date: 2026-12-09 15:18+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -27911,20 +27911,14 @@ msgstr ""
 "избери празно място на операцията и премести избраното число там."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
 msgstr "Стрелки: придвижване в числата и операторите"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tab: превключване между списъка с предмети и мозайката"
+msgstr "Tab: превключване на навигацията между списъка с числата и операциите"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -27932,11 +27926,10 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Интервал: избиране на откроеното число или поставяне/премахване на избраното "
+"число в операция"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
 msgstr "Enter: потвърждаване на отговора, когато бутонът OK е видим"

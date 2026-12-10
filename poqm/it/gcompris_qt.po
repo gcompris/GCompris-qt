@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_qt\n"
-"PO-Revision-Date: 2026-11-14 19:02+0100\n"
+"PO-Revision-Date: 2026-12-09 17:17+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -7840,47 +7840,35 @@ msgstr ""
 #: activities/explore_monuments/ActivityInfo.qml:26
 #: activities/explore_world_animals/ActivityInfo.qml:31
 #: activities/explore_world_music/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: move the selection cursor through the pegs"
 msgctxt "ActivityInfo|"
 msgid "Arrows: move the selection cursor through the items"
-msgstr "Frecce direzionali: spostano il cursore di selezione tra i pioli"
+msgstr "Frecce direzionali: sposta il cursore di selezione tra gli elementi"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:29
 #: activities/explore_monuments/ActivityInfo.qml:27
 #: activities/explore_world_animals/ActivityInfo.qml:32
 #: activities/explore_world_music/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space: add selected token to the frieze"
 msgctxt "ActivityInfo|"
 msgid "Space: click on selected item, or close the information panel"
-msgstr "Barra spaziatrice: aggiungi la parte selezionata al fregio"
+msgstr ""
+"Barra spaziatrice: fai clic sull'elemento selezionato oppure chiudi il "
+"pannello informativo"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:30
 #: activities/explore_monuments/ActivityInfo.qml:28
 #: activities/explore_world_animals/ActivityInfo.qml:33
 #: activities/explore_world_music/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: view the hint (only when the hint icon is visible)"
 msgctxt "ActivityInfo|"
 msgid "Tab: click on the repeat button when it is visible"
-msgstr ""
-"Tab: visualizza il suggerimento (solo quando l'icona del suggerimento è "
-"visibile)"
+msgstr "Scheda: fai clic sul pulsante di ripetizione quando è visibile"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:31
 #: activities/explore_monuments/ActivityInfo.qml:29
 #: activities/explore_world_animals/ActivityInfo.qml:34
 #: activities/explore_world_music/ActivityInfo.qml:31
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: click on the OK button when it is visible"
-msgstr "Invio: convalida la tua risposta quando il pulsante OK è visibile"
+msgstr "Invio: fai clic sul pulsante OK quando è visibile"
 
 #: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
@@ -19062,12 +19050,9 @@ msgstr ""
 "pulsante Ripeti."
 
 #: activities/melody/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 4: play the corresponding notes"
-msgstr "Cifre: da 1 a 6 seleziona/deseleziona i punti corrispondenti"
+msgstr "Cifre da 1 a 4: suona le note corrispondenti"
 
 #: activities/melody/Melody.qml:373
 msgctxt "Melody|"
@@ -28182,20 +28167,14 @@ msgstr ""
 "selezionato."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "Frecce direzionali: naviga all'interno di numeri e operatori"
+msgstr "Frecce direzionali: naviga tra i numeri e le operazioni"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tab: naviga tra l'elenco degli elementi e il mosaico"
+msgstr "Tab: alterna la navigazione tra l'elenco dei numeri e le operazioni"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -28203,14 +28182,13 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Spazio: seleziona il numero evidenziato, oppure inserisci/rimuovi il numero "
+"selezionato in un'operazione"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "Invio: convalida la tua risposta quando il pulsante OK è visibile"
+msgstr "Invio: convalida le risposte quando il pulsante OK è visibile"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

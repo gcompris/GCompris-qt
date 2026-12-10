@@ -11,7 +11,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?"
 "product=gcompris&keywords=I18N+L10N&component=general\n"
 "POT-Creation-Date: 2014-11-09 17:30+0000\n"
-"PO-Revision-Date: 2026-12-08 13:45+0200\n"
+"PO-Revision-Date: 2026-12-09 08:35+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -28013,20 +28013,14 @@ msgstr ""
 "потім виберіть порожнє місце у дії, що пересунути вибране число на це місце."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "Клавіші зі стрілками: навігація між числами і операторами"
+msgstr "Клавіші зі стрілками: навігація між числами і діями"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tab: навігація між списком елементів та мозаїкою"
+msgstr "Tab: навігація між списком чисел і діями"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -28034,14 +28028,13 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Пробіл: вибрати підсвічене число або розташувати чи вилучити позначене число "
+"у дії"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "Enter: перевірити вашу відповідь, якщо показано кнопку «Гаразд»"
+msgstr "Enter: перевірити відповіді, якщо показано кнопку «Гаразд»"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

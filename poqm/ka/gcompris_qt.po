@@ -26204,20 +26204,14 @@ msgstr ""
 "მოხდეს."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "ისრები: ნავიგაცია რიცხვებში და ოპერატორებში"
+msgstr "ისრები: ნავიგაცია რიცხვებში და ოპერაციებში"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tab: გადასვლა ელემენტების სიასა და მოზაიკას შორის"
+msgstr "Tab: გადასვლა ელემენტების რიცხვების სიასა და ოპერაციებს შორის"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -26227,12 +26221,9 @@ msgid ""
 msgstr ""
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "შეყვანა: გადაამოწმეთ თქვენი პასუხი, როცა ღილაკი 'დიახ' ხილულია"
+msgstr "შეყვანა: გადაამოწმეთ პასუხები, როცა ღილაკი 'დიახ' ხილულია"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"
