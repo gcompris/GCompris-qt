@@ -20,7 +20,10 @@ ActivityInfo {
   goal: qsTr("Understand how a canal lock works.")
   prerequisite: ""
   //: Help manual
-  manual: qsTr("You are in charge of the canal lock. Open the gates and the locks in the right order, so that Tux can travel through the gates in both directions.")
+  manual: qsTr("You are in charge of the canal lock. Open the gates and the locks in the right order, so that Tux can travel through the gates in both directions.") + ("<br><br>") +
+          qsTr("<b>Keyboard controls:</b>") + ("<ul><li>") +
+          qsTr("Arrows: navigate") + ("</li><li>") +
+          qsTr("Space or Enter: click on selected item") + ("</li></ul>")
   credit: ""
   section: "sciences experiment"
   createdInVersion: 0

@@ -5,6 +5,7 @@
  * Authors:
  *   Bruno Coudoin <bruno.coudoin@gcompris.net> (GTK+ version)
  *   Bruno Coudoin <bruno.coudoin@gcompris.net> (Qt Quick port)
+ *   Timothée Giet <animtim@gmail.com> (Global refactoring)
  *
  *   SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -28,10 +29,26 @@ ActivityBase {
         sourceSize.width: width
         sourceSize.height: height
 
-        property int running: 0
+        property int animationRunning: 0
+        readonly property bool buttonsBlocked: animationRunning != 0 || bonus.isPlaying
+
+        readonly property list<Item> clickableItems: [boat, door1, door2, lock1, lock2]
+        property int selectedItemIndex: 0
+        property bool keyboardControls: false
 
         signal start
         signal stop
+
+        onWidthChanged: stopAllAnimations();
+        onHeightChanged: stopAllAnimations();
+
+        function stopAllAnimations() {
+            var animatableItems = [boat, door1, door2, lock1, lock2, water];
+            for(var i = 0; i < animatableItems.length; i++) {
+                animatableItems[i].stopAnimations();
+            }
+            animationRunning = 0;
+        }
 
         Component.onCompleted: {
             activity.start.connect(start)
@@ -66,6 +83,48 @@ ActivityBase {
         // Needed to get keyboard focus on IntroMessage
         Keys.forwardTo: [message]
 
+        Keys.onPressed: (event) => {
+            if(message.visible || activityBackground.buttonsBlocked) {
+                return;
+            } else if(!activityBackground.keyboardControls) {
+                activityBackground.keyboardControls = true;
+                return;
+            }
+            switch(event.key) {
+                case Qt.Key_Left:
+                case Qt.Key_Up:
+                    activityBackground.moveIndexDown();
+                    break;
+                case Qt.Key_Right:
+                case Qt.Key_Down:
+                    activityBackground.moveIndexUp();
+                    break;
+                case Qt.Key_Space:
+                case Qt.Key_Enter:
+                case Qt.Key_Return:
+                    if(keyboardCursor.parent) {
+                        keyboardCursor.parent.itemClicked();
+                    }
+                    break;
+            }
+        }
+
+        function moveIndexUp() {
+            activityBackground.selectedItemIndex++;
+            if(activityBackground.selectedItemIndex >= activityBackground.clickableItems.length) {
+                activityBackground.selectedItemIndex = 0;
+            }
+            keyboardCursor.parent = activityBackground.clickableItems[activityBackground.selectedItemIndex];
+        }
+
+        function moveIndexDown() {
+            activityBackground.selectedItemIndex--;
+            if(activityBackground.selectedItemIndex < 0) {
+                activityBackground.selectedItemIndex = activityBackground.clickableItems.length - 1;
+            }
+            keyboardCursor.parent = activityBackground.clickableItems[activityBackground.selectedItemIndex];
+        }
+
         IntroMessage {
             id: message
             z: 100
@@ -82,7 +141,6 @@ ActivityBase {
             }
         }
 
-        onStart: water.state = 'down'
         onStop: {
             waterSound.stop()
             lockSound.stop()
@@ -120,7 +178,7 @@ ActivityBase {
             anchors.left: activityBackground.left
             anchors.right: activityBackground.right
             anchors.top: canal.bottom
-            anchors.topMargin: -boat.leftPositionY
+            anchors.topMargin: -boat.downPositionY
             anchors.bottom: activityBackground.bottom
         }
 
@@ -173,38 +231,65 @@ ActivityBase {
                 color: "#4f76d6"
                 width: canal.paintedWidth * 0.205
                 height: minHeight
-                state: "undef"
 
                 property int maxHeight: canal.paintedHeight * 0.328
                 property int minHeight: canal.paintedHeight * 0.15
                 property int duration: 3500
+                property bool isUp: false
 
-                Behavior on height { NumberAnimation { duration: water.duration } }
-
-                onStateChanged: {
-                    if( water.state == "undef")
-                        return
-                    waterSound.play()
-                    if( water.state == 'up' && boat.state == 'middleDown')
-                        boat.state = 'middleUp'
-                    else if( water.state == 'down' && boat.state == 'middleUp')
-                        boat.state = 'middleDown'
+                function stopAnimations() {
+                    waterUp.stop();
+                    waterDown.stop();
+                    if(water.isUp) {
+                        water.height = Qt.binding(function() { return water.maxHeight; });
+                    } else {
+                        water.height = Qt.binding(function() { return water.minHeight; });
+                    }
                 }
 
-                states: [
-                    State {
-                        name: "undef"
-                        PropertyChanges { water { height: water.minHeight } }
-                    },
-                    State {
-                        name: "down"
-                        PropertyChanges { water { height: water.minHeight } }
-                    },
-                    State {
-                        name: "up"
-                        PropertyChanges { water { height: water.maxHeight } }
+                SequentialAnimation {
+                    id: waterUp
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning++;
+                            water.isUp = true;
+                            waterSound.play();
+                        }
                     }
-                ]
+                    NumberAnimation {
+                        target: water
+                        property: "height"
+                        to: water.maxHeight
+                        duration: water.duration
+                    }
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning--;
+                        }
+                    }
+                }
+
+                SequentialAnimation {
+                    id: waterDown
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning++;
+                            water.isUp = false;
+                            waterSound.play();
+                        }
+                    }
+                    NumberAnimation {
+                        target: water
+                        property: "height"
+                        to: water.minHeight
+                        duration: water.duration
+                    }
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning--;
+                        }
+                    }
+                }
             }
 
             Lock {
@@ -216,30 +301,23 @@ ActivityBase {
                 width: canal.paintedWidth * 0.05
                 minHeight: canal.paintedHeight * 0.05
                 maxHeight: canal.paintedHeight * 0.18
-                duration: 0
+                duration: 400
 
-                MouseArea {
-                    anchors.fill: parent
-                    anchors.margins: -20 * ApplicationInfo.ratio
-                    onClicked: {
-                        if(activityBackground.running)
-                            return
-                        lock1.duration = 400
-                        if(lock1.state == 'close' &&
-                                door2.state == 'close' &&
-                                lock2.state == 'close') {
-                            lockSound.play()
-                            lock1.state = 'open'
-                            water.state = 'down'
-                        } else if(lock1.state == 'open') {
-                            lockSound.play()
-                            lock1.state = 'close'
-                        } else {
-                            crashSound.play()
+                onItemClicked: {
+                    if(!lock1.opened && !door2.opened && !lock2.opened) {
+                        lock1.openLock();
+                        waterDown.restart();
+                        if(boat.isCenter) {
+                            boatMoveDown.restart();
                         }
+                        lockSound.play();
+                    } else if(lock1.opened) {
+                        lock1.closeLock();
+                        lockSound.play();
+                    } else {
+                        crashSound.play();
                     }
                 }
-
             }
 
             Lock {
@@ -251,30 +329,23 @@ ActivityBase {
                 width: canal.paintedWidth * 0.05
                 minHeight: canal.paintedHeight * 0.05
                 maxHeight: canal.paintedHeight * 0.18
-                duration: 0
+                duration: 400
 
-                MouseArea {
-                    anchors.fill: parent
-                    anchors.margins: -20 * ApplicationInfo.ratio
-                    onClicked: {
-                        if(activityBackground.running)
-                            return
-                        lock2.duration = lock1.duration
-                        if(lock2.state == 'close' &&
-                                door1.state == 'close' &&
-                                lock1.state == 'close') {
-                            lockSound.play()
-                            lock2.state = 'open'
-                            water.state = 'up'
-                        } else if(lock2.state == 'open') {
-                            lockSound.play()
-                            lock2.state = 'close'
-                        } else {
-                            crashSound.play()
+                onItemClicked: {
+                    if(!lock2.opened && !door1.opened && !lock1.opened) {
+                        lock2.openLock();
+                        waterUp.restart();
+                        if(boat.isCenter) {
+                            boatMoveUp.restart();
                         }
+                        lockSound.play();
+                    } else if(lock2.opened) {
+                        lock2.closeLock();
+                        lockSound.play();
+                    } else {
+                        crashSound.play();
                     }
                 }
-
             }
 
             Lock {
@@ -286,27 +357,26 @@ ActivityBase {
                 width: canal.paintedWidth * 0.05
                 minHeight: canal.paintedHeight * 0.05
                 maxHeight: canal.paintedHeight * 0.4
-                duration: 0
+                duration: 3500
 
-                MouseArea {
-                    anchors.fill: parent
-                    anchors.margins: -20 * ApplicationInfo.ratio
-                    onClicked: {
-                        if(activityBackground.running)
-                            return
-                        door1.duration = water.duration
-                        if(door1.state == 'close' &&
-                                water.state == 'down') {
-                            door1.state = 'open'
-                            leftLight.state = 'green'
-                            doorOpenSound.play()
-                        } else if(door1.state == 'open') {
-                            door1.state = 'close'
-                            leftLight.state = 'red'
-                            doorCloseSound.play()
-                        } else {
-                            crashSound.play()
-                        }
+                onItemClicked: {
+                    if(!door1.opened && !water.isUp) {
+                        door1.openLock();
+                        leftLight.state = 'green';
+                        doorOpenSound.play();
+                    } else if(door1.opened) {
+                        leftLight.switchLight(false);
+                        door1.closeLock();
+                        leftLight.state = 'red';
+                        doorCloseSound.play();
+                    } else {
+                        crashSound.play();
+                    }
+                }
+
+                onAnimationFinished: {
+                    if(door1.opened) {
+                        leftLight.switchLight(true);
                     }
                 }
             }
@@ -320,34 +390,35 @@ ActivityBase {
                 width: canal.paintedWidth * 0.05
                 minHeight: canal.paintedHeight * 0.15
                 maxHeight: canal.paintedHeight * 0.4
-                duration: 0
+                duration: 3500
 
-                MouseArea {
-                    anchors.fill: parent
-                    anchors.margins: -20 * ApplicationInfo.ratio
-                    onClicked: {
-                        if(activityBackground.running)
-                            return
-                        door2.duration = water.duration
-                        if(door2.state == 'close' &&
-                                water.state == 'up') {
-                            door2.state = 'open'
-                            rightLight.state = 'green'
-                            doorOpenSound.play()
-                        } else if(door2.state == 'open') {
-                            door2.state = 'close'
-                            rightLight.state = 'red'
-                            doorCloseSound.play()
-                        } else {
-                            crashSound.play()
-                        }
+                onItemClicked: {
+                    if(!door2.opened && water.isUp) {
+                        door2.openLock();
+                        rightLight.state = 'green';
+                        doorOpenSound.play();
+                    } else if(door2.opened) {
+                        rightLight.switchLight(false);
+                        door2.closeLock();
+                        rightLight.state = 'red';
+                        doorCloseSound.play();
+                    } else {
+                        crashSound.play();
+                    }
+                }
+
+                onAnimationFinished: {
+                    if(door2.opened) {
+                        rightLight.switchLight(true);
                     }
                 }
             }
 
             Image {
                 id: leftLight
-                source: activity.resourceUrl + "light_red.svg"
+                source: leftLight.isGreen ?
+                            activity.resourceUrl + "light_green.svg" :
+                            activity.resourceUrl + "light_red.svg"
                 anchors.bottom: canal.bottom
                 anchors.bottomMargin: (canal.height - canal.paintedHeight) / 2 +
                                       canal.paintedHeight * 0.46
@@ -355,29 +426,22 @@ ActivityBase {
                 anchors.horizontalCenterOffset: - canal.paintedWidth * 0.18
                 sourceSize.height: canal.paintedHeight * 0.1
 
-                states: [
-                    State {
-                        name: "green"
-                        PropertyChanges {
-                            leftLight {
-                                source: activity.resourceUrl + "light_green.svg"
-                            }
-                        }
-                    },
-                    State {
-                        name: "red"
-                        PropertyChanges {
-                            leftLight {
-                                source: activity.resourceUrl + "light_red.svg"
-                            }
-                        }
+                property bool isGreen: false
+
+                function switchLight(_lightOn) {
+                    if(_lightOn) {
+                        isGreen = true;
+                    } else {
+                        isGreen = false;
                     }
-                ]
+                }
             }
 
             Image {
                 id: rightLight
-                source: activity.resourceUrl + "light_red.svg"
+                source: rightLight.isGreen ?
+                    activity.resourceUrl + "light_green.svg" :
+                    activity.resourceUrl + "light_red.svg"
                 anchors.bottom: canal.bottom
                 anchors.bottomMargin: (canal.height - canal.paintedHeight) / 2 +
                                       canal.paintedHeight * 0.60
@@ -386,24 +450,15 @@ ActivityBase {
                 sourceSize.height: canal.paintedHeight * 0.1
                 mirror: true
 
-                states: [
-                    State {
-                        name: "green"
-                        PropertyChanges {
-                            rightLight {
-                                source: activity.resourceUrl + "light_green.svg"
-                            }
-                        }
-                    },
-                    State {
-                        name: "red"
-                        PropertyChanges {
-                            rightLight {
-                                source: activity.resourceUrl + "light_red.svg"
-                            }
-                        }
+                property bool isGreen: false
+
+                function switchLight(_lightOn) {
+                    if(_lightOn) {
+                        isGreen = true;
+                    } else {
+                        isGreen = false;
                     }
-                ]
+                }
             }
 
             Image {
@@ -412,7 +467,7 @@ ActivityBase {
                 sourceSize.width: water.width * 0.74
                 anchors {
                     bottom: canal.bottom
-                    bottomMargin: leftPositionY
+                    bottomMargin: downPositionY
                     horizontalCenter: canal.horizontalCenter
                     horizontalCenterOffset: leftPositionX
 
@@ -426,91 +481,193 @@ ActivityBase {
                         }
                     }
                 }
-                state: 'left'
 
-                property int leftPositionX: - (canal.paintedWidth / 2) * 0.8
-                property int leftPositionY: (canal.height - canal.paintedHeight) / 2 +
-                                            canal.paintedHeight * 0.37
-                property int middlePositionX: canal.paintedWidth * 0.035
+                property bool isUp: false
+                property bool isLeft: true
+                property bool isCenter: false
+                property bool isRight: false
+                property int leftPositionX: -(canal.paintedWidth / 2) * 0.8
+                property int centerPositionX: canal.paintedWidth * 0.035
                 property int rightPositionX: (canal.paintedWidth / 2) * 0.7
-                property int rightPositionY: (canal.height - canal.paintedHeight) / 2 +
-                                            canal.paintedHeight * 0.55
-                property int duration: 0
+                property int downPositionY: (canal.height - canal.paintedHeight) / 2 +
+                                            canal.paintedHeight * 0.363
+                property int upPositionY: (canal.height - canal.paintedHeight) / 2 +
+                                            canal.paintedHeight * 0.54
+                property int duration: 3500
 
-                Behavior on anchors.horizontalCenterOffset {
-                    NumberAnimation {
-                        duration: boat.duration
-                        onRunningChanged: activityBackground.running ? activityBackground.running++ : activityBackground.running--
+                signal itemClicked
+
+                onItemClicked: {
+                    if((boat.isLeft && door1.opened) || (boat.isRight && door2.opened)) {
+                        boatMoveCenter.restart();
+                    } else if(boat.isCenter && boat.isUp && door2.opened) {
+                        boatMoveRight.restart();
+                    } else if(boat.isCenter && !boat.isUp && door1.opened) {
+                        boatMoveLeft.restart();
                     }
                 }
-                Behavior on anchors.bottomMargin {
+
+                function stopAnimations() {
+                    boatMoveUp.stop();
+                    boatMoveDown.stop();
+                    boatMoveLeft.stop();
+                    boatMoveCenter.stop();
+                    boatMoveRight.stop();
+                    if(boat.isUp) {
+                        boat.anchors.bottomMargin = Qt.binding(function() { return boat.upPositionY; });
+                    } else {
+                        boat.anchors.bottomMargin = Qt.binding(function() { return boat.downPositionY; });
+                    }
+
+                    if(boat.isLeft) {
+                        boat.anchors.horizontalCenterOffset = Qt.binding(function() { return boat.leftPositionX; });
+                    } else if(boat.isCenter) {
+                        boat.anchors.horizontalCenterOffset = Qt.binding(function() { return boat.centerPositionX; });
+                    } else if(boat.isRight) {
+                        boat.anchors.horizontalCenterOffset = Qt.binding(function() { return boat.rightPositionX; });
+                    }
+                }
+
+                SequentialAnimation {
+                    id: boatMoveUp
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning++;
+                            boat.isUp = true;
+                        }
+                    }
                     NumberAnimation {
+                        target: boat.anchors
+                        property: "bottomMargin"
+                        to: boat.upPositionY
                         duration: boat.duration
-                        onRunningChanged: activityBackground.running ? activityBackground.running++ : activityBackground.running--
+                    }
+                    ScriptAction {
+                        script: {
+                            boat.anchors.bottomMargin = Qt.binding(function() { return boat.upPositionY; });
+                            activityBackground.animationRunning--;
+                        }
+                    }
+                }
+
+                SequentialAnimation {
+                    id: boatMoveDown
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning++;
+                            boat.isUp = false;
+                        }
+                    }
+                    NumberAnimation {
+                        target: boat.anchors
+                        property: "bottomMargin"
+                        to: boat.downPositionY
+                        duration: boat.duration
+                    }
+                    ScriptAction {
+                        script: {
+                            boat.anchors.bottomMargin = Qt.binding(function() { return boat.downPositionY; });
+                            activityBackground.animationRunning--;
+                        }
+                    }
+                }
+
+                SequentialAnimation {
+                    id: boatMoveLeft
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning++;
+                            boat.isCenter = false;
+                            boat.isLeft = true;
+                            waterSound.play();
+                        }
+                    }
+                    NumberAnimation {
+                        target: boat.anchors
+                        property: "horizontalCenterOffset"
+                        to: boat.leftPositionX
+                        duration: boat.duration
+                    }
+                    ScriptAction {
+                        script: {
+                            boat.anchors.horizontalCenterOffset = Qt.binding(function() { return boat.leftPositionX; });
+                            activityBackground.animationRunning--;
+                        }
+                    }
+                }
+
+                SequentialAnimation {
+                    id: boatMoveCenter
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning++;
+                            boat.isLeft = false;
+                            boat.isRight = false;
+                            boat.isCenter = true;
+                            waterSound.play();
+                        }
+                    }
+                    NumberAnimation {
+                        target: boat.anchors
+                        property: "horizontalCenterOffset"
+                        to: boat.centerPositionX
+                        duration: boat.duration
+                    }
+                    ScriptAction {
+                        script: {
+                            boat.anchors.horizontalCenterOffset = Qt.binding(function() { return boat.centerPositionX; });
+                            activityBackground.animationRunning--;
+                        }
+                    }
+                }
+
+                SequentialAnimation {
+                    id: boatMoveRight
+                    ScriptAction {
+                        script: {
+                            activityBackground.animationRunning++;
+                            boat.isCenter = false;
+                            boat.isRight = true;
+                            waterSound.play();
+                        }
+                    }
+                    NumberAnimation {
+                        target: boat.anchors
+                        property: "horizontalCenterOffset"
+                        to: boat.rightPositionX
+                        duration: boat.duration
+                    }
+                    ScriptAction {
+                        script: {
+                            boat.anchors.horizontalCenterOffset = Qt.binding(function() { return boat.rightPositionX; });
+                            activityBackground.animationRunning--;
+                        }
                     }
                 }
 
                 MouseArea {
                     anchors.fill: parent
+                    enabled: !activityBackground.buttonsBlocked
                     onClicked: {
-                        if(activityBackground.running)
-                            return
-                        boat.duration = water.duration
-                        var prevState = boat.state
-                        if(boat.state == "left" && door1.opened)
-                            boat.state = "middleDown"
-                        else if(boat.state == "middleUp" && door2.opened)
-                            boat.state = "right"
-                        else if(boat.state == "right" && door2.opened)
-                            boat.state = "middleUp"
-                        else if(boat.state == "middleDown" && door1.opened)
-                            boat.state = "left"
-
-                        if(prevState !== boat.state)
-                            waterSound.play()
-
+                        activityBackground.keyboardControls = false;
+                        boat.itemClicked();
                     }
                 }
-
-                states: [
-                    State {
-                        name: "left"
-                        PropertyChanges {
-                            boat {
-                                anchors.horizontalCenterOffset: boat.leftPositionX
-                                anchors.bottomMargin: boat.leftPositionY
-                            }
-                        }
-                    },
-                    State {
-                        name: "middleDown"
-                        PropertyChanges {
-                            boat {
-                                anchors.horizontalCenterOffset: boat.middlePositionX
-                                anchors.bottomMargin: boat.leftPositionY
-                            }
-                        }
-                    },
-                    State {
-                        name: "middleUp"
-                        PropertyChanges {
-                            boat {
-                                anchors.horizontalCenterOffset: boat.middlePositionX
-                                anchors.bottomMargin: boat.rightPositionY
-                            }
-                        }
-                    },
-                    State {
-                        name: "right"
-                        PropertyChanges {
-                            boat {
-                                anchors.horizontalCenterOffset: boat.rightPositionX
-                                anchors.bottomMargin: boat.rightPositionY
-                            }
-                        }
-                    }
-                ]
             }
+        }
+
+        Rectangle {
+            id: keyboardCursor
+            visible: activityBackground.keyboardControls && !activityBackground.buttonsBlocked
+            anchors.centerIn: parent
+            width: parent.width + GCStyle.baseMargins
+            height: parent.height + GCStyle.baseMargins
+            radius: GCStyle.halfMargins
+            color: "transparent"
+            border.width: GCStyle.midBorder
+            border.color: GCStyle.whiteBorder
+            opacity: 0.7
+            parent: boat
         }
 
         DialogHelp {

@@ -5,6 +5,7 @@
  * Authors:
  *   Bruno Coudoin <bruno.coudoin@gcompris.net> (GTK+ version)
  *   Bruno Coudoin <bruno.coudoin@gcompris.net> (Qt Quick port)
+ *   Timothée Giet <animtim@gmail.com> (Global refactoring)
  *
  *   SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -16,23 +17,90 @@ Rectangle {
     anchors.horizontalCenter: parent.horizontalCenter
     height: maxHeight
     border.width: 0
-    state: "close"
 
     property int minHeight
     property int maxHeight
     property int duration
-    property bool opened: height == minHeight
+    property bool opened: false
 
-    Behavior on height { NumberAnimation { duration: lock.duration } }
+    signal itemClicked()
+    signal animationFinished()
 
-    states: [
-        State {
-            name: "open"
-            PropertyChanges { lock { height: lock.minHeight } }
-        },
-        State {
-            name: "close"
-            PropertyChanges { lock { height: lock.maxHeight } }
+    function closeLock() {
+        close.restart();
+    }
+
+    function openLock() {
+        open.restart();
+    }
+
+    function stopAnimations() {
+        close.stop();
+        open.stop();
+        if(lock.opened) {
+            lock.height = Qt.binding(function() { return lock.minHeight; });
+        } else {
+            lock.height = Qt.binding(function() { return lock.maxHeight; });
         }
-    ]
+        lock.animationFinished();
+    }
+
+    SequentialAnimation {
+        id: close
+        ScriptAction {
+            script: {
+                activityBackground.animationRunning++;
+                lock.opened = false;
+            }
+        }
+        NumberAnimation {
+            target: lock
+            property: "height"
+            to: lock.maxHeight
+            duration: lock.duration
+        }
+        ScriptAction {
+            script: {
+                lock.height = Qt.binding(function() { return lock.maxHeight; });
+                lock.animationFinished();
+                activityBackground.animationRunning--;
+            }
+        }
+    }
+
+    SequentialAnimation {
+        id: open
+        ScriptAction {
+            script: {
+                lock.opened = true;
+                activityBackground.animationRunning++;
+            }
+        }
+        NumberAnimation {
+            target: lock
+            property: "height"
+            to: lock.minHeight
+            duration: lock.duration
+        }
+        ScriptAction {
+            script: {
+                lock.height = Qt.binding(function() { return lock.minHeight; });
+                lock.animationFinished();
+                activityBackground.animationRunning--;
+            }
+        }
+    }
+
+    MouseArea {
+        anchors.bottom: parent.bottom
+        anchors.left: parent.left
+        width: parent.width
+        height: lock.maxHeight
+        enabled: !activityBackground.buttonsBlocked
+        onClicked: {
+            activityBackground.keyboardControls = false;
+            lock.animationFinished();
+            lock.itemClicked();
+        }
+    }
 }
