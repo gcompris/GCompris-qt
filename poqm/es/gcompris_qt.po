@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gcompris_qt\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-12-22 23:51+0100\n"
-"PO-Revision-Date: 2026-12-08 13:13+0100\n"
+"PO-Revision-Date: 2026-12-10 01:11+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -28111,20 +28111,15 @@ msgstr ""
 "número que has seleccionado."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "Flechas: navegar dentro de los números y de los operadores"
+msgstr "Flechas del cursor: navegar por los números y las operaciones"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tabulador: navegar entre la lista de elementos y el mosaico"
+msgstr ""
+"Tabulador: cambiar navegación entre la lista de números y las operaciones"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -28132,14 +28127,13 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Espacio: seleccionar el número resaltado o situar/borrar el número "
+"seleccionado en una operación"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "Intro: validar la respuesta cuando el botón «Aceptar» sea visible"
+msgstr "Intro: validar las respuestas cuando el botón «Aceptar» sea visible"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

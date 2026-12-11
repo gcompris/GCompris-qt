@@ -7664,45 +7664,34 @@ msgstr ""
 #: activities/explore_monuments/ActivityInfo.qml:26
 #: activities/explore_world_animals/ActivityInfo.qml:31
 #: activities/explore_world_music/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: move the selection cursor through the pegs"
 msgctxt "ActivityInfo|"
 msgid "Arrows: move the selection cursor through the items"
-msgstr "Strelice: pomicanje pokazivača odabira kroz klinove"
+msgstr "Strelice: pomicanje pokazivača odabira kroz stavke"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:29
 #: activities/explore_monuments/ActivityInfo.qml:27
 #: activities/explore_world_animals/ActivityInfo.qml:32
 #: activities/explore_world_music/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space: add selected token to the frieze"
 msgctxt "ActivityInfo|"
 msgid "Space: click on selected item, or close the information panel"
-msgstr "Razmaknica: dodaj odabrani simbol nizu"
+msgstr ""
+"Razmaknica: kliknite na odabranu stavku ili zatvorite informacijsku ploču"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:30
 #: activities/explore_monuments/ActivityInfo.qml:28
 #: activities/explore_world_animals/ActivityInfo.qml:33
 #: activities/explore_world_music/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: view the hint (only when the hint icon is visible)"
 msgctxt "ActivityInfo|"
 msgid "Tab: click on the repeat button when it is visible"
-msgstr "Tab: pogledaj savjet (samo kada je ikona savjeta vidljiva)"
+msgstr "Kartica: kliknite na gumb za ponavljanje kada postane vidljiv"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:31
 #: activities/explore_monuments/ActivityInfo.qml:29
 #: activities/explore_world_animals/ActivityInfo.qml:34
 #: activities/explore_world_music/ActivityInfo.qml:31
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: click on the OK button when it is visible"
-msgstr "Enter: potvrdi odgovor kada se prikaže gumb \"U redu\""
+msgstr "Unos: kliknite na gumb OK kada postane vidljiv"
 
 #: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
@@ -18741,12 +18730,9 @@ msgstr ""
 "ksilofona. Možeš ponovno poslušati zvučni niz klikom na gumb za ponavljanje."
 
 #: activities/melody/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 4: play the corresponding notes"
-msgstr "Znamenke: 1 do 6 odaberite/poništite odabir odgovarajućih točaka"
+msgstr "Znamenke od 1 do 4: odsvirajte odgovarajuće tonove"
 
 #: activities/melody/Melody.qml:373
 msgctxt "Melody|"
@@ -27726,20 +27712,14 @@ msgstr ""
 "prazno mjesto operacije kako bi tamo premjestio odabrani broj."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "Strelice: kretanje između brojeva i operatora"
+msgstr "Tipke sa strelicama: kretanje kroz brojeve i operacije"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tab: kretanje između popisa stavki i mozaika"
+msgstr "Tab: prebacivanje navigacije između popisa brojeva i operacija"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -27747,14 +27727,13 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Razmaknica: odaberite istaknuti broj ili postavite/uklonite odabrani broj u "
+"operaciji"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "Enter: potvrdi odgovor kada se prikaže gumb \"U redu\""
+msgstr "Enter: potvrdite odgovore kada je gumb OK vidljiv"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

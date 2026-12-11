@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-14 16:52+0400\n"
+"PO-Revision-Date: 2026-12-10 09:49+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -7474,45 +7474,33 @@ msgstr ""
 #: activities/explore_monuments/ActivityInfo.qml:26
 #: activities/explore_world_animals/ActivityInfo.qml:31
 #: activities/explore_world_music/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: move the selection cursor through the pegs"
 msgctxt "ActivityInfo|"
 msgid "Arrows: move the selection cursor through the items"
-msgstr "الأسهم: حرّك مؤشر التحديد عبر الأوتاد"
+msgstr "الأسهم: حرّك مؤشر التحديد عبر العناصر"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:29
 #: activities/explore_monuments/ActivityInfo.qml:27
 #: activities/explore_world_animals/ActivityInfo.qml:32
 #: activities/explore_world_music/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space: add selected token to the frieze"
 msgctxt "ActivityInfo|"
 msgid "Space: click on selected item, or close the information panel"
-msgstr "مسافة: إضافة القطعة المختارة إلى الزخرفة"
+msgstr "مسافة: انقر على العنصر المحدد، أو أغلق لوحة المعلومات"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:30
 #: activities/explore_monuments/ActivityInfo.qml:28
 #: activities/explore_world_animals/ActivityInfo.qml:33
 #: activities/explore_world_music/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: view the hint (only when the hint icon is visible)"
 msgctxt "ActivityInfo|"
 msgid "Tab: click on the repeat button when it is visible"
-msgstr "مفتاح جدولة: عرض التلميح (إن كان زر التلميح مرئيا)"
+msgstr "جدولة: انقر على زر التكرار عندما يكون ظاهرًا"
 
 #: activities/explore_farm_animals/ActivityInfo.qml:31
 #: activities/explore_monuments/ActivityInfo.qml:29
 #: activities/explore_world_animals/ActivityInfo.qml:34
 #: activities/explore_world_music/ActivityInfo.qml:31
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: click on the OK button when it is visible"
-msgstr "مفتاح الإدخال: تأكيد إجابتك حين يكون زر \"موافق\" ظاهرًا"
+msgstr "إدخال: انقر على زر موافق عندما يكون ظاهرًا"
 
 #: activities/explore_farm_animals/ExploreLevels.qml:383
 msgctxt "ExploreLevels|"
@@ -18344,12 +18332,9 @@ msgstr ""
 "الكسيلوفون. يمكنك الاستماع ثانية بالنقر على زر الإعادة."
 
 #: activities/melody/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 4: play the corresponding notes"
-msgstr "الأرقام: من 1 إلى 6 اختر/اترك النقاط المقابلة"
+msgstr "الأرقام من 1 إلى 4: شغّل النغمات المقابلة"
 
 #: activities/melody/Melody.qml:373
 msgctxt "Melody|"
@@ -27129,35 +27114,26 @@ msgstr ""
 "لتنقله إليها."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "الأسهم: للتنقل في الأعداد والعمليات"
+msgstr "مفاتيح الأسهم: تنقّل عبر الأرقام والعمليات"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "علامة الجدولة: التنقل بين قائمة العناصر والفسيفساء"
+msgstr "جدولة: بدّل التنقل بين قائمة الأرقام والعمليات"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
-msgstr ""
+msgstr "مسافة: حدّد الرقم المميز، أو ضع/أزل الرقم المحدد في عملية"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "مفتاح الإدخال: تأكيد إجابتك حين يكون زر \"موافق\" ظاهرًا"
+msgstr "إدخال: تحقّق من الإجابات عندما يكون زر موافق ظاهرًا"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"

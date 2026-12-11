@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-08 11:09+0100\n"
+"PO-Revision-Date: 2026-12-10 15:40+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -28024,20 +28024,15 @@ msgstr ""
 "daar te plaatsen."
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate inside numbers and operators"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "Pijlen: navigeren binnen getallen en operatoren"
+msgstr "Pijl-toetsen: navigeren door de getallen en operatoren"
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Tab: navigate between the item list and the mosaic"
 msgctxt "ActivityInfo|"
 msgid "Tab: switch navigation between the numbers list and the operations"
-msgstr "Tab: navigeren tussen de lijst met items en het mozaïek "
+msgstr ""
+"Tab: schakel navigeren om tussen de lijst met getallen en de bewerkingen"
 
 #: activities/tens_complement_find/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
@@ -28045,14 +28040,13 @@ msgid ""
 "Space: select the highlighted number, or place/remove the selected number in "
 "an operation"
 msgstr ""
+"Spatie: selecteer het gemarkeerde getal of plaats/verwijder het "
+"geselecteerde getal in een bewerking"
 
 #: activities/tens_complement_find/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Enter: validate your answer when the OK button is visible"
 msgctxt "ActivityInfo|"
 msgid "Enter: validate the answers when the OK button is visible"
-msgstr "Enter: kijken of jouw antwoord goed is wanneer de knop OK zichtbaar is"
+msgstr "Enter: kijk of de antwoorden goed zijn wanneer de knop OK zichtbaar is"
 
 #: activities/tens_complement_find/resource/1/Data.qml:56
 msgctxt "Data|"
