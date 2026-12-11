@@ -23,7 +23,12 @@ ActivityInfo {
   goal: qsTr("Develop a good understanding of note position and naming convention. Prepare for the 'Play Piano' and 'Piano Composition' activities.")
   prerequisite: ""
   //: Help manual
-  manual: qsTr("Identify the notes, play them on the piano keyboard, and achieve a score of 100% to complete the level.")
+  manual: qsTr("Identify the notes, play them on the piano keyboard, and achieve a score of 100% to complete the level.") + ("<br><br>") +
+          qsTr("<b>Keyboard controls:</b>") + ("<ul><li>") +
+          qsTr("Digits 1 to 7: white keys from C to B") + ("</li><li>") +
+          qsTr("Left arrow: move to previous octave") + ("</li><li>") +
+          qsTr("Right arrow: move to next octave") + ("</li><li>") +
+          qsTr('Any key: close "I am Ready" or "New note" messages') + ("</li></ul>")
   credit: ""
   section: "discovery music"
   createdInVersion: 9500

@@ -71,6 +71,11 @@ ActivityBase {
                 else if(event.key === Qt.Key_Right && shiftKeyboardRight.visible) {
                     doubleOctave.currentOctaveNb++
                 }
+            } else if(iAmReady.visible) {
+                iAmReady.visible = false;
+                iAmReady.clicked();
+            } else if(messageBox.visible && items.isTutorialMode) {
+                messageBox.messageBoxClicked();
             }
         }
 
@@ -201,6 +206,12 @@ ActivityBase {
                 return ""
             }
 
+            function messageBoxClicked() {
+                items.multipleStaff.pauseNoteAnimation()
+                items.multipleStaff.musicElementModel.remove(1)
+                Activity.showTutorial()
+            }
+
             onVisibleChanged: {
                 if(Activity.targetNotes[0] === undefined)
                     textItem.text = ""
@@ -214,9 +225,7 @@ ActivityBase {
                 anchors.fill: parent
                 enabled: items.isTutorialMode
                 onClicked: {
-                    items.multipleStaff.pauseNoteAnimation()
-                    items.multipleStaff.musicElementModel.remove(1)
-                    Activity.showTutorial()
+                    messageBox.messageBoxClicked();
                 }
             }
         }
