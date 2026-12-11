@@ -31,7 +31,8 @@ ActivityInfo {
             qsTr("Space: play") + ("</li><li>") +
             qsTr("Digits 1 to 7: white keys") + ("</li><li>") +
             qsTr("F2 to F7: black keys") + ("</li><li>") +
-            qsTr("Backspace or Delete: undo") + ("</li></ul>")
+            qsTr("Backspace or Delete: undo") + ("</li><li>") +
+            qsTr('Any key: close "I am Ready" message') + ("</li></ul>")
   credit: qsTr("The synthesizer original code is from https://github.com/vsr83/miniSynth")
   section: "discovery music"
   createdInVersion: 9500
