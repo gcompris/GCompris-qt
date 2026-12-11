@@ -33,7 +33,8 @@ ActivityInfo {
             qsTr("Space bar: click on the drum") + ("</li><li>") +
             qsTr("Enter or Return: replay the rhythm") + ("</li><li>") +
             qsTr("Up and Down: increase or decrease the tempo") + ("</li><li>") +
-            qsTr("Tab: Start or stop the metronome if it is visible") + ("</li></ul>")
+            qsTr("Tab: Start or stop the metronome if it is visible") + ("</li><li") +
+            qsTr('Any key: close "I am Ready" message') + ("</li></ul>")
   credit: ""
   section: "discovery music"
   createdInVersion: 9500
