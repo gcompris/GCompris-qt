@@ -212,6 +212,7 @@ msgstr ""
 #: activities/braille_fun/ActivityInfo.qml:25
 #: activities/calcudoku/ActivityInfo.qml:24
 #: activities/calendar/ActivityInfo.qml:25
+#: activities/canal_lock/ActivityInfo.qml:24
 #: activities/chronos/ActivityInfo.qml:29
 #: activities/click_on_letter/ActivityInfo.qml:25
 #: activities/click_on_letter_up/ActivityInfo.qml:25
@@ -291,6 +292,7 @@ msgstr ""
 #: activities/money_cents/ActivityInfo.qml:25
 #: activities/mosaic/ActivityInfo.qml:24
 #: activities/multiple_choice_questions/ActivityInfo.qml:25
+#: activities/note_names/ActivityInfo.qml:27
 #: activities/numbers-odd-even/ActivityInfo.qml:24
 #: activities/paintings/ActivityInfo.qml:30
 #: activities/path_decoding/ActivityInfo.qml:24
@@ -319,6 +321,7 @@ msgstr "<b>Valdymas klavišais:</b>"
 
 #: activities/advanced_colors/ActivityInfo.qml:26
 #: activities/algorithm/ActivityInfo.qml:24
+#: activities/canal_lock/ActivityInfo.qml:25
 #: activities/click_on_letter/ActivityInfo.qml:26
 #: activities/click_on_letter_up/ActivityInfo.qml:26
 #: activities/colors/ActivityInfo.qml:26
@@ -3804,7 +3807,15 @@ msgstr ""
 "šliuzus tinkama tvarka, kad Tuksas galėtų keliauti pro vartus abiem "
 "kryptimis."
 
-#: activities/canal_lock/CanalLock.qml:74
+#: activities/canal_lock/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space or Enter: flip the selected card"
+msgctxt "ActivityInfo|"
+msgid "Space or Enter: click on selected item"
+msgstr "Tarpas ar Enter: Atversk pasirinktą kortą"
+
+#: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
 msgid ""
 "Your goal is to lead Tux across the canal lock to get the wooden logs, using "
@@ -3813,7 +3824,7 @@ msgstr ""
 "Tavo tikslas yra padėti Tuksui persikelti per užtvanką ir pervilkti rąstus, "
 "naudojant įvairius vandens šliuzus."
 
-#: activities/canal_lock/CanalLock.qml:77
+#: activities/canal_lock/CanalLock.qml:136
 msgctxt "CanalLock|"
 msgid ""
 "The vertical colored bars represent the water locks, which can be operated "
@@ -3824,7 +3835,7 @@ msgstr ""
 "valdyti paspaudus ant jų. Dviejų tokio pačio tipo šliuzų negalima valdyti "
 "tuo pačiu metu."
 
-#: activities/canal_lock/CanalLock.qml:80
+#: activities/canal_lock/CanalLock.qml:139
 msgctxt "CanalLock|"
 msgid ""
 "The water level inside the lock will change according to the side of the "
@@ -21538,20 +21549,49 @@ msgstr ""
 "Atpažink natas, sugrok jas pianino klaviatūra ir surink 100 %, kad "
 "užbaigtumėte lygį."
 
-#: activities/note_names/NoteNames.qml:208
+#: activities/note_names/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits 1 to 7: white keys"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 7: white keys from C to B"
+msgstr "Kompiuterio klaviatūros skaičiai nuo 1 iki 7: balti klavišai"
+
+#: activities/note_names/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Down arrow: select previous item"
+msgctxt "ActivityInfo|"
+msgid "Left arrow: move to previous octave"
+msgstr "Rodyklė žemyn: pasirinkti ankstesnį elementą"
+
+#: activities/note_names/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Right arrow: move the token to the right"
+msgctxt "ActivityInfo|"
+msgid "Right arrow: move to next octave"
+msgstr "Rodyklė dešinėn: perkelia žetoną dešinėn"
+
+#: activities/note_names/ActivityInfo.qml:31
+msgctxt "ActivityInfo|"
+msgid "Any key: close \"I am Ready\" or \"New note\" messages"
+msgstr ""
+
+#: activities/note_names/NoteNames.qml:219
 #, qt-format
 msgctxt "NoteNames|"
 msgid "New note: %1"
 msgstr "Naujas užrašas: %1"
 
 #. The following translation represents percentage.
-#: activities/note_names/NoteNames.qml:278
+#: activities/note_names/NoteNames.qml:287
 #, qt-format
 msgctxt "NoteNames|"
 msgid "%1%"
 msgstr "%1%"
 
-#: activities/note_names/NoteNames.qml:456
+#: activities/note_names/NoteNames.qml:465
 msgctxt "NoteNames|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
@@ -21561,12 +21601,12 @@ msgstr ""
 "nustatymai „Leisti pamokėles su garsu“ ar „Leisti audio efektus“ bus "
 "išjungti."
 
-#: activities/note_names/NoteNames.qml:457
+#: activities/note_names/NoteNames.qml:466
 msgctxt "NoteNames|"
 msgid "Quit"
 msgstr "Baigti"
 
-#: activities/note_names/NoteNames.qml:458
+#: activities/note_names/NoteNames.qml:467
 msgctxt "NoteNames|"
 msgid "Continue"
 msgstr "Tęsti"
@@ -22772,7 +22812,7 @@ msgid "Delete: erase selected note or everything"
 msgstr "Delete: ištrina pasirinktą natą arba išvalo visą projektą"
 
 #: activities/piano_composition/ActivityInfo.qml:40
-#: activities/play_piano/ActivityInfo.qml:35
+#: activities/play_piano/ActivityInfo.qml:36
 msgctxt "ActivityInfo|"
 msgid ""
 "The synthesizer original code is from https://github.com/vsr83/miniSynth"
@@ -23421,6 +23461,12 @@ msgstr ""
 msgctxt "ActivityInfo|"
 msgid "Backspace or Delete: undo"
 msgstr "Backspace (panaikinti) ar Delete: atšaukia veiksmą"
+
+#: activities/play_piano/ActivityInfo.qml:35
+#: activities/play_rhythm/ActivityInfo.qml:37
+msgctxt "ActivityInfo|"
+msgid "Any key: close \"I am Ready\" message"
+msgstr ""
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

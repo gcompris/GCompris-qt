@@ -192,6 +192,7 @@ msgstr ""
 #: activities/braille_fun/ActivityInfo.qml:25
 #: activities/calcudoku/ActivityInfo.qml:24
 #: activities/calendar/ActivityInfo.qml:25
+#: activities/canal_lock/ActivityInfo.qml:24
 #: activities/chronos/ActivityInfo.qml:29
 #: activities/click_on_letter/ActivityInfo.qml:25
 #: activities/click_on_letter_up/ActivityInfo.qml:25
@@ -271,6 +272,7 @@ msgstr ""
 #: activities/money_cents/ActivityInfo.qml:25
 #: activities/mosaic/ActivityInfo.qml:24
 #: activities/multiple_choice_questions/ActivityInfo.qml:25
+#: activities/note_names/ActivityInfo.qml:27
 #: activities/numbers-odd-even/ActivityInfo.qml:24
 #: activities/paintings/ActivityInfo.qml:30
 #: activities/path_decoding/ActivityInfo.qml:24
@@ -299,6 +301,7 @@ msgstr ""
 
 #: activities/advanced_colors/ActivityInfo.qml:26
 #: activities/algorithm/ActivityInfo.qml:24
+#: activities/canal_lock/ActivityInfo.qml:25
 #: activities/click_on_letter/ActivityInfo.qml:26
 #: activities/click_on_letter_up/ActivityInfo.qml:26
 #: activities/colors/ActivityInfo.qml:26
@@ -3489,14 +3492,19 @@ msgid ""
 "right order, so that Tux can travel through the gates in both directions."
 msgstr ""
 
-#: activities/canal_lock/CanalLock.qml:74
+#: activities/canal_lock/ActivityInfo.qml:26
+msgctxt "ActivityInfo|"
+msgid "Space or Enter: click on selected item"
+msgstr ""
+
+#: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
 msgid ""
 "Your goal is to lead Tux across the canal lock to get the wooden logs, using "
 "the different types of water locks available."
 msgstr ""
 
-#: activities/canal_lock/CanalLock.qml:77
+#: activities/canal_lock/CanalLock.qml:136
 msgctxt "CanalLock|"
 msgid ""
 "The vertical colored bars represent the water locks, which can be operated "
@@ -3504,7 +3512,7 @@ msgid ""
 "simultaneously."
 msgstr ""
 
-#: activities/canal_lock/CanalLock.qml:80
+#: activities/canal_lock/CanalLock.qml:139
 msgctxt "CanalLock|"
 msgid ""
 "The water level inside the lock will change according to the side of the "
@@ -19612,32 +19620,52 @@ msgid ""
 "100% to complete the level."
 msgstr ""
 
-#: activities/note_names/NoteNames.qml:208
+#: activities/note_names/ActivityInfo.qml:28
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 7: white keys from C to B"
+msgstr ""
+
+#: activities/note_names/ActivityInfo.qml:29
+msgctxt "ActivityInfo|"
+msgid "Left arrow: move to previous octave"
+msgstr ""
+
+#: activities/note_names/ActivityInfo.qml:30
+msgctxt "ActivityInfo|"
+msgid "Right arrow: move to next octave"
+msgstr ""
+
+#: activities/note_names/ActivityInfo.qml:31
+msgctxt "ActivityInfo|"
+msgid "Any key: close \"I am Ready\" or \"New note\" messages"
+msgstr ""
+
+#: activities/note_names/NoteNames.qml:219
 #, qt-format
 msgctxt "NoteNames|"
 msgid "New note: %1"
 msgstr ""
 
 #. The following translation represents percentage.
-#: activities/note_names/NoteNames.qml:278
+#: activities/note_names/NoteNames.qml:287
 #, qt-format
 msgctxt "NoteNames|"
 msgid "%1%"
 msgstr ""
 
-#: activities/note_names/NoteNames.qml:456
+#: activities/note_names/NoteNames.qml:465
 msgctxt "NoteNames|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
 "voices or effects are disabled in the main configuration."
 msgstr ""
 
-#: activities/note_names/NoteNames.qml:457
+#: activities/note_names/NoteNames.qml:466
 msgctxt "NoteNames|"
 msgid "Quit"
 msgstr ""
 
-#: activities/note_names/NoteNames.qml:458
+#: activities/note_names/NoteNames.qml:467
 msgctxt "NoteNames|"
 msgid "Continue"
 msgstr ""
@@ -20710,7 +20738,7 @@ msgid "Delete: erase selected note or everything"
 msgstr ""
 
 #: activities/piano_composition/ActivityInfo.qml:40
-#: activities/play_piano/ActivityInfo.qml:35
+#: activities/play_piano/ActivityInfo.qml:36
 msgctxt "ActivityInfo|"
 msgid ""
 "The synthesizer original code is from https://github.com/vsr83/miniSynth"
@@ -21337,6 +21365,12 @@ msgstr ""
 #: activities/play_piano/ActivityInfo.qml:34
 msgctxt "ActivityInfo|"
 msgid "Backspace or Delete: undo"
+msgstr ""
+
+#: activities/play_piano/ActivityInfo.qml:35
+#: activities/play_rhythm/ActivityInfo.qml:37
+msgctxt "ActivityInfo|"
+msgid "Any key: close \"I am Ready\" message"
 msgstr ""
 
 #: activities/play_piano/PlayPiano.qml:196

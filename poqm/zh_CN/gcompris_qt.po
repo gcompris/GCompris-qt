@@ -182,6 +182,7 @@ msgstr "您将看见不同颜色舞动的蝴蝶和一个问题。您必须找出
 #: activities/braille_fun/ActivityInfo.qml:25
 #: activities/calcudoku/ActivityInfo.qml:24
 #: activities/calendar/ActivityInfo.qml:25
+#: activities/canal_lock/ActivityInfo.qml:24
 #: activities/chronos/ActivityInfo.qml:29
 #: activities/click_on_letter/ActivityInfo.qml:25
 #: activities/click_on_letter_up/ActivityInfo.qml:25
@@ -261,6 +262,7 @@ msgstr "您将看见不同颜色舞动的蝴蝶和一个问题。您必须找出
 #: activities/money_cents/ActivityInfo.qml:25
 #: activities/mosaic/ActivityInfo.qml:24
 #: activities/multiple_choice_questions/ActivityInfo.qml:25
+#: activities/note_names/ActivityInfo.qml:27
 #: activities/numbers-odd-even/ActivityInfo.qml:24
 #: activities/paintings/ActivityInfo.qml:30
 #: activities/path_decoding/ActivityInfo.qml:24
@@ -289,6 +291,7 @@ msgstr "<b>键盘控制：</b>"
 
 #: activities/advanced_colors/ActivityInfo.qml:26
 #: activities/algorithm/ActivityInfo.qml:24
+#: activities/canal_lock/ActivityInfo.qml:25
 #: activities/click_on_letter/ActivityInfo.qml:26
 #: activities/click_on_letter_up/ActivityInfo.qml:26
 #: activities/colors/ActivityInfo.qml:26
@@ -3583,14 +3586,22 @@ msgid ""
 msgstr ""
 "您掌管这个运河闸门。按照正确的顺序打开门和闸，让小企鹅从两边都可以驶过闸门。"
 
-#: activities/canal_lock/CanalLock.qml:74
+#: activities/canal_lock/ActivityInfo.qml:26
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Space or Enter: select an item"
+msgctxt "ActivityInfo|"
+msgid "Space or Enter: click on selected item"
+msgstr "空格键或回车键：选择一项"
+
+#: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
 msgid ""
 "Your goal is to lead Tux across the canal lock to get the wooden logs, using "
 "the different types of water locks available."
 msgstr "您的目标是使用不同类型的可用水闸，引导小企鹅跨越运河船闸来得到原木。"
 
-#: activities/canal_lock/CanalLock.qml:77
+#: activities/canal_lock/CanalLock.qml:136
 msgctxt "CanalLock|"
 msgid ""
 "The vertical colored bars represent the water locks, which can be operated "
@@ -3599,7 +3610,7 @@ msgid ""
 msgstr ""
 "垂直颜色栏表示水闸，可以通过点击水闸来操作。 同类的两个水闸不能同时运行。"
 
-#: activities/canal_lock/CanalLock.qml:80
+#: activities/canal_lock/CanalLock.qml:139
 msgctxt "CanalLock|"
 msgid ""
 "The water level inside the lock will change according to the side of the "
@@ -7284,12 +7295,9 @@ msgstr "在第三级中显示随机文字提示, 您必须点击匹配文字的�
 #: activities/explore_monuments/ActivityInfo.qml:26
 #: activities/explore_world_animals/ActivityInfo.qml:31
 #: activities/explore_world_music/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: move the selected item"
 msgctxt "ActivityInfo|"
 msgid "Arrows: move the selection cursor through the items"
-msgstr "箭头：移动选中的项目"
+msgstr ""
 
 #: activities/explore_farm_animals/ActivityInfo.qml:29
 #: activities/explore_monuments/ActivityInfo.qml:27
@@ -17860,12 +17868,9 @@ msgid ""
 msgstr ""
 
 #: activities/melody/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits: 1 to 6 select/deselect the corresponding dots"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 4: play the corresponding notes"
-msgstr "数字 1 到 6: 选择/取消对应点的选择"
+msgstr ""
 
 #: activities/melody/Melody.qml:373
 msgctxt "Melody|"
@@ -20225,32 +20230,61 @@ msgid ""
 "100% to complete the level."
 msgstr "识别音符，在钢琴键盘上弹奏它们，达到 100% 的准确率以通关。"
 
-#: activities/note_names/NoteNames.qml:208
+#: activities/note_names/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Digits 1 to 7: white keys"
+msgctxt "ActivityInfo|"
+msgid "Digits 1 to 7: white keys from C to B"
+msgstr "数字键 1 到 7：白键"
+
+#: activities/note_names/ActivityInfo.qml:29
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Left arrow: move the token to the left"
+msgctxt "ActivityInfo|"
+msgid "Left arrow: move to previous octave"
+msgstr "左箭头：将棋子移动到左边"
+
+#: activities/note_names/ActivityInfo.qml:30
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Right arrow: move the token to the right"
+msgctxt "ActivityInfo|"
+msgid "Right arrow: move to next octave"
+msgstr "右箭头：将棋子移动到右边"
+
+#: activities/note_names/ActivityInfo.qml:31
+msgctxt "ActivityInfo|"
+msgid "Any key: close \"I am Ready\" or \"New note\" messages"
+msgstr ""
+
+#: activities/note_names/NoteNames.qml:219
 #, qt-format
 msgctxt "NoteNames|"
 msgid "New note: %1"
 msgstr ""
 
 #. The following translation represents percentage.
-#: activities/note_names/NoteNames.qml:278
+#: activities/note_names/NoteNames.qml:287
 #, qt-format
 msgctxt "NoteNames|"
 msgid "%1%"
 msgstr "%1%"
 
-#: activities/note_names/NoteNames.qml:456
+#: activities/note_names/NoteNames.qml:465
 msgctxt "NoteNames|"
 msgid ""
 "This activity requires sound, so it will play some sounds even if the audio "
 "voices or effects are disabled in the main configuration."
 msgstr ""
 
-#: activities/note_names/NoteNames.qml:457
+#: activities/note_names/NoteNames.qml:466
 msgctxt "NoteNames|"
 msgid "Quit"
 msgstr "退出"
 
-#: activities/note_names/NoteNames.qml:458
+#: activities/note_names/NoteNames.qml:467
 msgctxt "NoteNames|"
 msgid "Continue"
 msgstr "继续"
@@ -21336,7 +21370,7 @@ msgid "Delete: erase selected note or everything"
 msgstr "删除：删除选中的音符或所有内容"
 
 #: activities/piano_composition/ActivityInfo.qml:40
-#: activities/play_piano/ActivityInfo.qml:35
+#: activities/play_piano/ActivityInfo.qml:36
 msgctxt "ActivityInfo|"
 msgid ""
 "The synthesizer original code is from https://github.com/vsr83/miniSynth"
@@ -21963,6 +21997,12 @@ msgstr ""
 #: activities/play_piano/ActivityInfo.qml:34
 msgctxt "ActivityInfo|"
 msgid "Backspace or Delete: undo"
+msgstr ""
+
+#: activities/play_piano/ActivityInfo.qml:35
+#: activities/play_rhythm/ActivityInfo.qml:37
+msgctxt "ActivityInfo|"
+msgid "Any key: close \"I am Ready\" message"
 msgstr ""
 
 #: activities/play_piano/PlayPiano.qml:196
@@ -26204,12 +26244,9 @@ msgstr ""
 "将数字移动到空槽中。"
 
 #: activities/tens_complement_find/ActivityInfo.qml:25
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Arrows: navigate through the answers"
 msgctxt "ActivityInfo|"
 msgid "Arrow keys: navigate through the numbers and operations"
-msgstr "箭头：浏览答案"
+msgstr ""
 
 #: activities/tens_complement_find/ActivityInfo.qml:26
 msgctxt "ActivityInfo|"
