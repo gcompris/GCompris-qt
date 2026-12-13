@@ -32,6 +32,8 @@ function initLevel() {
     items.buttonsBlocked = true;
     items.keyboardCursor.xPosition = 0;
     items.keyboardCursor.yPosition = 0;
+    items.numpad.resetText();
+
     resetShape();
     if(items.isTutorialMode) {
         // setup level tutorial
@@ -50,10 +52,9 @@ function initLevel() {
             items.tutorialInstruction.index = -1;
             items.tutorialImage.source = "";
         }
-        if(levelProperties.instruction) {
-            items.instruction.text = levelProperties.instruction;
-        }
+        items.instructionTextFromDataset = levelProperties.instruction ?? "";
         items.disableDrawing = levelProperties.disableDrawing ?? false;
+        items.questionMode = levelProperties.questionMode ?? "";
         if(levelProperties.drawInitialShape) {
             levelProperties.drawInitialShape(items.points);
         }
@@ -150,7 +151,7 @@ function computeSides() {
 
 function checkAnswer() {
     items.buttonsBlocked = true;
-    if(levelProperties.validate()) {
+    if(levelProperties.validate(Number(items.userEntry))) {
         items.bonus.good("lion");
     } else {
         items.bonus.bad("lion");

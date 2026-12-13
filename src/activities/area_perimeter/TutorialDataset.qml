@@ -21,7 +21,7 @@ QtObject {
             ],
             introImage: "qrc:/gcompris/src/activities/polygons/resource/polygon.svg",
             instruction: qsTr("Draw a rectangle whose perimeter is 6."),
-            validate: function() {
+            validate: function(userEntry) {
                 // TODO validate it's a rectangle first
                 Activity.computeSides();
                 return (items.polygonSides[0] + items.polygonSides[1] + items.polygonSides[2] + items.polygonSides[3]) == 6;
@@ -30,7 +30,7 @@ QtObject {
         // level 2
         {
             introMessage: [],
-            instruction: qsTr("What is the perimeter of this rectangle?"),
+            questionMode: "findPerimeter",
             disableDrawing: true,
             drawInitialShape: function(points) {
                 var minX = 1;
@@ -51,9 +51,9 @@ QtObject {
                 points.append({"x": lastX,"y": firstY });
                 points.append({"x": firstX,"y": firstY });
             },
-            validate: function() {
+            validate: function(userEntry) {
                 Activity.computeSides();
-                return Activity.inputAnswer == (items.polygonSides[0] + items.polygonSides[1]) * 2;
+                return userEntry == (items.polygonSides[0] + items.polygonSides[1]) * 2;
             }
         },
         // level 3
@@ -63,7 +63,7 @@ QtObject {
             ],
             introImage: "qrc:/gcompris/src/activities/polygons/resource/polygon.svg",
             instruction: qsTr("Draw a rectangle whose area is 6."),
-            validate: function() {
+            validate: function(userEntry) {
                 // TODO validate it's a rectangle first
                 Activity.computeSides();
                 return (items.polygonSides[0] * items.polygonSides[1]) == 6;
@@ -72,7 +72,7 @@ QtObject {
         // level 4
         {
             introMessage: [],
-            instruction: qsTr("What is the area of this rectangle?"),
+            questionMode: "findArea",
             drawInitialShape: function(points) {
                 var minX = 1;
                 var maxX = 10;
@@ -93,9 +93,9 @@ QtObject {
                 points.append({"x": firstX,"y": firstY });
             },
             disableDrawing: true,
-            validate: function() {
+            validate: function(userEntry) {
                 Activity.computeSides();
-                return Activity.inputAnswer == (items.polygonSides[0] * items.polygonSides[1]);
+                return userEntry == (items.polygonSides[0] * items.polygonSides[1]);
             }
         }
     ]

@@ -50,14 +50,17 @@ ActivityBase {
             property alias tutorialDataset: tutorialDataset.item
             property alias tutorialInstruction: tutorialInstruction
             property alias tutorialImage: tutorialImage
-            property alias instruction: instructionPanel.textItem
+            property string instructionTextFromDataset
             property bool disableDrawing: false
             property bool buttonsBlocked: true
             property alias bonus: bonus
+            property alias numpad: numpad
+            property string questionMode
 
             // Properties to check answer
             property list<real> polygonAngles: []
             property list<real> polygonSides: []
+            property string userEntry: ""
 
             // Pen and color properties
             readonly property color gridColor: "#b3b3b3"
@@ -99,6 +102,9 @@ ActivityBase {
                     Activity.keyboardCreatePoint();
                     return;
                 }
+            }
+            else {
+               numpad.updateAnswer(event.key, true);
             }
             if(!items.keyboardControls) {
                 items.keyboardControls = true;
@@ -174,7 +180,8 @@ ActivityBase {
             anchors.right: parent.right
             anchors.left: parent.left
             anchors.bottom: parent.bottom
-            anchors.margins: GCStyle.baseMargins
+            anchors.leftMargin: numpad.columnWidth
+            anchors.rightMargin: numpad.columnWidth
             anchors.bottomMargin: bar.height * 1.3
             anchors.topMargin: items.isTutorialMode ? instructionPanel.height + GCStyle.baseMargins : GCStyle.baseMargins
         }
@@ -288,7 +295,7 @@ ActivityBase {
                         drag.maximumY: items.maxDrag
                         enabled: !items.buttonsBlocked && !items.disableDrawing
 
-                        onClicked: (mouse)=> {
+                        onClicked: (mouse) => {
                             mouse.accepted = true;
                             if(items.keyboardControls) {
                                 Activity.resetKeyboardControls();
@@ -369,28 +376,48 @@ ActivityBase {
 
         GCTextPanel {
             id: instructionPanel
-            panelWidth: parent.width - 2 * GCStyle.halfMargins
+            panelWidth: parent.width - 2 * GCStyle.halfMargins - 2 * numpad.columnWidth
             panelHeight: Math.min(50 * ApplicationInfo.ratio, activityBackground.height * 0.2)
             fixedHeight: true
             anchors.horizontalCenter: parent.horizontalCenter
             anchors.top: parent.top
             anchors.topMargin: GCStyle.halfMargins
             visible: items.isTutorialMode && !tutorialInstruction.visible && items.instruction != ""
+            textItem.text: items.questionMode == "findArea" ?
+                instructionPanel.areaQuestion.arg(items.userEntry) :
+                items.questionMode == "findPerimeter" ? instructionPanel.perimeterQuestion.arg(items.userEntry) :
+                items.instructionTextFromDataset
+
+            property string areaQuestion: qsTr("Input the area of the shape: %1")
+            property string perimeterQuestion: qsTr("Input the perimeter of the shape: %1")
         }
 
         BarButton {
             id: okButton
-            visible: items.isTutorialMode && items.isClosed
+            visible: (items.isTutorialMode && items.isClosed) || (items.disableDrawing && items.userEntry != "")
             anchors {
                 bottom: bar.top
                 right: parent.right
-                rightMargin: GCStyle.baseMargins
+                rightMargin: numpad.opacity == 1 ? numpad.columnWidth + GCStyle.baseMargins : GCStyle.baseMargins
                 bottomMargin: height * 0.5
             }
             source: "qrc:/gcompris/src/core/resource/bar_ok.svg"
             width: GCStyle.bigButtonHeight
             enabled: visible && !items.buttonsBlocked
             onClicked: Activity.checkAnswer();
+        }
+
+        NumPad {
+            id: numpad
+            displayDecimalButton: false
+            onAnswerChanged: {
+                items.userEntry = answer
+            }
+            visible: true
+            maxDigit: 3
+            opacity: items.disableDrawing ? 1 : 0
+            columnWidth: 60 * ApplicationInfo.ratio
+            enableInput: !items.buttonsBlocked && items.disableDrawing
         }
 
         DialogChooseLevel {
@@ -433,5 +460,4 @@ ActivityBase {
             onLoose: items.buttonsBlocked = false
         }
     }
-
 }
