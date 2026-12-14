@@ -29,6 +29,14 @@ Image {
     sourceSize.width: width
     sourceSize.height: height
 
+    function increaseColor() {
+        chooser.currentStep = Math.min(chooser.currentStep + 1, chooser.maxSteps);
+    }
+
+    function decreaseColor() {
+        chooser.currentStep = Math.max(chooser.currentStep - 1, 0);
+    }
+
     Image {
         id: intensityScreen
         source: chooser.modeRGB ? Activity.url + "flashlight2" + chooser.brushHue + ".svg" : "qrc:/gcompris/src/core/resource/empty.svg"
@@ -124,7 +132,10 @@ Image {
             verticalCenter: controlsArea.verticalCenter
             right: controlsArea.right
         }
-        onClicked: chooser.currentStep = Math.min(chooser.currentStep + 1, chooser.maxSteps);
+        onClicked: {
+            items.keyboardControls = false;
+            chooser.increaseColor();
+        }
     }
 
     ColorButton {
@@ -136,6 +147,9 @@ Image {
             verticalCenter: controlsArea.verticalCenter
             left: controlsArea.left
         }
-        onClicked: chooser.currentStep = Math.max(chooser.currentStep - 1, 0);
+        onClicked: {
+            items.keyboardControls = false;
+            chooser.decreaseColor();
+        }
     }
 }

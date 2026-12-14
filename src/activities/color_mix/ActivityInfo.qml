@@ -22,8 +22,11 @@ ActivityInfo {
   //: Help manual
   manual: qsTr("This activity teaches how mixing primary paint colors works (subtractive mixing).") + ("<br><br>") +
           qsTr("Change the color by moving the sliders on the paint tubes or by clicking on the + and - buttons. Then click on the OK button to validate your answer.") + ("<br><br>") +
-          qsTr("Paints and inks absorb different colors of the light falling on it, subtracting it from what you see. The more ink you add, the more light is absorbed, and the darker the resulting color becomes. We can mix just three primary colors to make many new colors. The primary colors for paint/ink are cyan (a special shade of blue), magenta (a special shade of pink), and yellow.")
-
+          qsTr("Paints and inks absorb different colors of the light falling on it, subtracting it from what you see. The more ink you add, the more light is absorbed, and the darker the resulting color becomes. We can mix just three primary colors to make many new colors. The primary colors for paint/ink are cyan (a special shade of blue), magenta (a special shade of pink), and yellow.") + ("<br><br>") +
+          qsTr("<b>Keyboard controls:</b>") + ("<ul><li>") +
+          qsTr("Left and Right arrows: navigate through the color sliders") + ("</li><li>") +
+          qsTr("Up and Down arrows: increase or decrease the selected slider") + ("</li><li>") +
+          qsTr("Space or Enter: validate your answer") + ("</li></ul>")
   credit: ""
   section: "sciences experiment color"
   createdInVersion: 0

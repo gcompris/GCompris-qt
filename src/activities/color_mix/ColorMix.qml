@@ -66,6 +66,10 @@ ActivityBase {
             property alias currentColor2: color2.currentStep
             property alias currentColor3: color3.currentStep
             property alias helpMessageText: helpMessage.text
+
+            readonly property list<ColorChooser> clickableItems: [color1, color2, color3]
+            property int selectedItemIndex: 0
+            property bool keyboardControls: false
         }
 
         onStart: {
@@ -73,6 +77,54 @@ ActivityBase {
         }
         onStop: {
             Activity.stop()
+        }
+
+        Keys.enabled: !items.buttonsBlocked;
+
+        Keys.onPressed: (event) => {
+            if(!items.keyboardControls) {
+                items.keyboardControls = true;
+                return;
+            }
+            switch(event.key) {
+                case Qt.Key_Left:
+                    activityBackground.moveIndexDown();
+                    break;
+                case Qt.Key_Right:
+                    activityBackground.moveIndexUp();
+                    break;
+                case Qt.Key_Up:
+                    if(keyboardCursor.parent) {
+                        keyboardCursor.parent.increaseColor();
+                    }
+                    break;
+                case Qt.Key_Down:
+                    if(keyboardCursor.parent) {
+                        keyboardCursor.parent.decreaseColor();
+                    }
+                    break;
+                case Qt.Key_Space:
+                case Qt.Key_Enter:
+                case Qt.Key_Return:
+                    validate.indirectClicked();
+                    break;
+            }
+        }
+
+        function moveIndexUp() {
+            items.selectedItemIndex++;
+            if(items.selectedItemIndex >= items.clickableItems.length) {
+                items.selectedItemIndex = 0;
+            }
+            keyboardCursor.parent = items.clickableItems[items.selectedItemIndex];
+        }
+
+        function moveIndexDown() {
+            items.selectedItemIndex--;
+            if(items.selectedItemIndex < 0) {
+                items.selectedItemIndex = items.clickableItems.length - 1;
+            }
+            keyboardCursor.parent = items.clickableItems[items.selectedItemIndex];
         }
 
         GCSoundEffect {
@@ -278,6 +330,22 @@ ActivityBase {
                 }
             }
         }
+
+        Rectangle {
+            id: keyboardCursor
+            z: -1
+            visible: items.keyboardControls
+            anchors.centerIn: parent
+            width: parent.width + GCStyle.baseMargins
+            height: parent.height + GCStyle.baseMargins
+            radius: GCStyle.halfMargins
+            color: "transparent"
+            border.width: GCStyle.midBorder
+            border.color: GCStyle.whiteBorder
+            opacity: 0.9
+            parent: color1
+        }
+
 
         DialogHelp {
             id: dialogHelp
