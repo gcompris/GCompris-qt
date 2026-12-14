@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_qt\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-09 05:38-0300\n"
+"PO-Revision-Date: 2026-12-13 05:32-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Language: pt_BR\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: activities/adjacent_numbers/ActivityConfig.qml:19
 #: activities/clickanddraw/ActivityConfig.qml:22
@@ -3860,12 +3860,9 @@ msgstr ""
 "na ordem certa, para que o Tux possa atravessá-las em ambas as direções."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Espaço ou Enter: clica no botão selecionado."
+msgstr "Espaço ou Enter: clica no item selecionado"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21585,33 +21582,25 @@ msgstr ""
 "Identifique as notas, toque-as no piano e atinja 100% para completar o nível."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Dígitos de 1 a 7: teclas brancas"
+msgstr "Dígitos de 1 a 7: teclas brancas de C à B"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Seta para a esquerda: etapa anterior do modelo"
+msgstr "Seta para a esquerda: mover para a oitava anterior"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Seta para a direita: mover a peça para a direita"
+msgstr "Seta para a direita: mover para a próxima oitava"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
 msgstr ""
+"Qualquer tecla: fecha as mensagens \"Estou pronto\" ou \"Nova anotação\""
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23516,7 +23505,7 @@ msgstr "Backspace ou Delete: desfazer"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Qualquer tecla: fecha a mensagem \"Estou pronto\""
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

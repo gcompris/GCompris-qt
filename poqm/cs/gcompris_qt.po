@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-09 16:58+0100\n"
+"PO-Revision-Date: 2026-12-13 22:46+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Qt-Contexts: true\n"
 
 #: activities/adjacent_numbers/ActivityConfig.qml:19
@@ -3748,12 +3748,9 @@ msgstr ""
 "pořadí, aby Tux prošel branami v obou směrech."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Mezerník nebo Enter: kliknutí na vybrané tlačítko."
+msgstr "Mezerník nebo Enter: kliknutí na vybranou položku"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21163,33 +21160,25 @@ msgstr ""
 "úrovně."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Číslice 1 až 7: bílé klávesy"
+msgstr "Čísla 1 až 7: bílé klávesy od C po B"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Šipka vlevo: předchozí krok šablony"
+msgstr "Šipka vlevo: přejít na předchozí oktávu"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Šipka vpravo: přesunout žeton doprava"
+msgstr "Šipka vpravo: přejít na další oktávu"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
 msgstr ""
+"Libovolná klávesa: zavřít hlášení \"Jsem připraven \"nebo \"Nová poznámka\""
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23054,7 +23043,7 @@ msgstr "Backspace nebo Delete: zpět"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Libovolná klávesa: zavřít hlášení \"Jsem připraven\""
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-10 15:40+0100\n"
+"PO-Revision-Date: 2026-12-13 14:35+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -3799,12 +3799,9 @@ msgstr ""
 "volgorde zodat Tux in beide richtingen door de sluis kan gaan."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Spatie of Enter: klik op de geselecteerde knop."
+msgstr "Spatie of Enter: klik op het geselecteerde item"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21477,33 +21474,26 @@ msgstr ""
 "van 100% om het niveau te voltooien."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Nummers 1 tot 7: witte toetsen"
+msgstr "Cijfers 1 tot 7: witte toetsen van C tot B"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Pijl links: vorige stap van sjabloon"
+msgstr "Pijl links: verplaats naar vorige octaaf"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Pijl rechts: verplaats het teken naar rechts"
+msgstr "Pijl rechts: verplaats naar volgende octaaf"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
 msgstr ""
+"Elke willekeurige toets: sluit de berichten \"Ik ben er klaar voor\" of "
+"\"Nieuwe notitie\""
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23412,7 +23402,7 @@ msgstr "Backspace of Delete: ongedaan maken"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Elke willekeurige toets: sluit het bericht \"Ik ben er klaar voor\""
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

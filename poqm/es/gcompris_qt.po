@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gcompris_qt\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-12-22 23:51+0100\n"
-"PO-Revision-Date: 2026-12-10 01:11+0100\n"
+"PO-Revision-Date: 2026-12-14 00:42+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -3827,12 +3827,9 @@ msgstr ""
 "correcto, para que Tux viaje a través de las compuertas en los dos sentidos."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Espacio o Intro: pulsar el botón seleccionado."
+msgstr "Espacio o Intro: pulsar el elemento seleccionado"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21544,33 +21541,24 @@ msgstr ""
 "puntuación del 100 % para completar un nivel."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Dígitos 1 a 7: teclas blancas"
+msgstr "Dígitos 1 a 7: teclas blancas de C a B"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Flecha izquierda: anterior paso de la plantilla"
+msgstr "Flecha izquierda: mover a la octava anterior"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Flecha derecha: mover el objeto a la derecha"
+msgstr "Flecha derecha: mover a la octava siguiente"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "Cualquier tecla: cerrar los mensajes «Estoy preparado» o «Nueva nota»"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23483,7 +23471,7 @@ msgstr "Retroceso o Suprimir: deshacer"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Cualquier tecla: cerrar el mensaje «Estoy preparado»"
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

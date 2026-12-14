@@ -24,7 +24,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-09 07:46+0200\n"
+"PO-Revision-Date: 2026-12-13 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -3804,12 +3804,9 @@ msgstr ""
 "правильном порядке, чтобы Тукс смог пройти через шлюз в обоих направлениях."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Клавиша «Пробел» или «Ввод»: нажатие на выбранную кнопку"
+msgstr "Клавиша «Пробел» или «Ввод»: нажатие на выбранный элемент"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21379,33 +21376,24 @@ msgstr ""
 "Правильно определи ноты и дай 100 % правильных ответов, чтобы пройти уровень."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Цифры от 1 до 7: белые клавиши"
+msgstr "Цифры от 1 до 7: белые клавиши от «до» до «си»"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Стрелка «влево»: предыдущий шаг шаблона"
+msgstr "Стрелка «влево»: переход к предыдущей октаве"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Стрелка «вправо»: перемещение шарика вправо"
+msgstr "Стрелка «вправо»: переход к следующей октаве"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "Любая клавиша: закрытие сообщений «Я готов» и «Новая нота»"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23300,7 +23288,7 @@ msgstr "Клавиша «Backspace» или «Delete»: отмена"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Любая клавиша: закрытие сообщения «Я готов»"
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

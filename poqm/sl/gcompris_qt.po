@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-09 07:05+0100\n"
+"PO-Revision-Date: 2026-12-13 09:59+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -3767,12 +3767,9 @@ msgstr ""
 "redu in spustite Tuxa skozi vrata v obe smeri."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Preslednica ali Enter: kliknite na izbrani gumb."
+msgstr "Preslednica ali Enter: kliknite na izbrani element"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21260,33 +21257,24 @@ msgstr ""
 "rezultat, da dokončate raven."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Številke 1 do 7: bele tipke"
+msgstr "Številke 1 do 7: bele tipke od C do B"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Puščica levo: prejšnji korak predloge"
+msgstr "Puščica levo: premik na prejšnjo oktavo"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Puščica desno: pomakni žeton na desno"
+msgstr "Puščica desno: premik v naslednjo oktavo"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "Katerakoli tipka: zapre sporočila »Pripravljen sem« ali »Nov zapisek«"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23167,7 +23155,7 @@ msgstr "Backspace ali Delete: razveljavi"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Katerakoli tipka: zapre sporočilo »Pripravljen sem«"
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

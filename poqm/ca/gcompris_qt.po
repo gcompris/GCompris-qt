@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: gcompris\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2014-12-25 01:10+0000\n"
-"PO-Revision-Date: 2026-12-09 10:10+0100\n"
+"PO-Revision-Date: 2026-12-13 10:48+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -365,7 +365,7 @@ msgstr "Fletxes: per a navegar"
 #: activities/money_cents/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: select an item"
-msgstr "Espai o Retorn: per a seleccionar"
+msgstr "Espai o Retorn: per a seleccionar un element"
 
 # Nota: https://ca.wikipedia.org/wiki/Corall_(color)
 #. Look at https://gcompris.net/wiki/Advanced_color_translation to see all the advanced colors Color #FF7F50
@@ -3938,12 +3938,9 @@ msgstr ""
 "navegui per les portes en ambdues direccions."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Espai o Retorn: fes clic al botó seleccionat."
+msgstr "Espai o Retorn: fa clic a l'element seleccionat"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21835,33 +21832,24 @@ msgstr ""
 "valoració del 100% per a completar el nivell."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Dígits de l'1 fins al 7: les tecles blanques"
+msgstr "Dígits de l'1 fins al 7: les tecles blanques des de C a B"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Fletxa esquerra: pas anterior de la plantilla"
+msgstr "Fletxa dreta: per a moure's a l'octava anterior"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Fletxa dreta: per a moure la fitxa cap a la dreta"
+msgstr "Fletxa dreta: per a moure's a l'octava següent"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "Qualsevol tecla: tanca el missatge «Estic a punt» o «Nota nova»"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23803,7 +23791,7 @@ msgstr "Retrocés o Suprimir: per a desfer"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Qualsevol tecla: tanca el missatge «Estic a punt»"
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"
@@ -26307,7 +26295,7 @@ msgstr "Fletxes: navega per a seleccionar els botons de les fletxes."
 #: activities/sixteen/ActivityInfo.qml:26
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected button."
-msgstr "Espai o Retorn: fes clic al botó seleccionat."
+msgstr "Espai o Retorn: fa clic al botó seleccionat."
 
 #. Activity title
 #: activities/sketch/ActivityInfo.qml:18

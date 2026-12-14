@@ -11,7 +11,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?"
 "product=gcompris&keywords=I18N+L10N&component=general\n"
 "POT-Creation-Date: 2014-11-09 17:30+0000\n"
-"PO-Revision-Date: 2026-12-09 08:35+0200\n"
+"PO-Revision-Date: 2026-12-13 13:47+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -3828,12 +3828,9 @@ msgstr ""
 "правильному порядку. Пропустіть Тукса через шлюз в обох напрямах."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Пробіл або Enter: натискання вибраної кнопки."
+msgstr "Пробіл або Enter: клацання на позначеному елементі"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21461,33 +21458,25 @@ msgstr ""
 "100%, щоб пройти рівень."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Цифри від 1 до 7: білі клавіші"
+msgstr "Цифри від 1 до 7: білі клавіші від до до сі"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "←: попередній шаблонний крок"
+msgstr "←: перейти до попередньої октави"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "→: пересунути позначку праворуч"
+msgstr "→: перейти до наступної октави"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
 msgstr ""
+"Будь-яка клавіша: закрити повідомлення «Можна починати» або «Нова нота»"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23395,7 +23384,7 @@ msgstr "Backspace або Delete: скасувати"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Будь-яка клавіша: закрити повідомлення «Можна починати»"
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

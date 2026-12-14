@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-09 21:16+0300\n"
+"PO-Revision-Date: 2026-12-13 14:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -3765,12 +3765,9 @@ msgstr ""
 "böylece Tux kapılardan her iki yönde de geçebilir."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Boşluk veya Giriş: Seçili düğmeye tıkla"
+msgstr "Boşluk veya Giriş: Seçili ögeye tıkla"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -21226,33 +21223,24 @@ msgstr ""
 "tümünü doğru yap."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "1–7 arası rakamlar: Beyaz tuşlar"
+msgstr "1–7 arası rakamlar: C’den B’ye kadar beyaz tuşlar"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Sol ok: Önceki şablon adımı"
+msgstr "Sol ok: Önceki oktava dön"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Sağ ok: Jetonu sağa hareket ettirir"
+msgstr "Sağ ok: Sonraki oktava git"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "Herhangi bir düğme: “Hazırım” veya “Yeni nota” iletilerini kapat"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23135,7 +23123,7 @@ msgstr "Sil veya Geri Sil: Geri al"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Herhangi bir düğme: “Hazırım” iletisini kapat"
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"
