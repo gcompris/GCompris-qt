@@ -1,0 +1,8 @@
+- Mnogokotniki
+- Učenje tipkanja
+- Sestavljanka šestnajstih kosov
+- Peg solitaire
+- Šestilo
+- Nova možnost ukazne vrstice za zagon seznama dejavnosti z določenimi nabori podatkov v zaporedju (--with-sequence sequence.json)
+- Veliko uporabnih izboljšav
+- Veliko popravljenih napak

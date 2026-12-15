@@ -1,0 +1,8 @@
+- Polígonos
+- Practica con el teclado
+- El rompecabezas de los dieciséis
+- Solitario
+- Compás
+- Nueva opción de la línea de órdenes para ejecutar una lista de actividades en secuencia con conjuntos de datos específicos (--with-sequence sequence.json).
+- Numerosas mejoras de usabilidad.
+- Muchas correcciones de errores.

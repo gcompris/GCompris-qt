@@ -1,0 +1,8 @@
+- Mnohoúhelníky
+- Procvičení klávesnice
+- Hra Patnáct
+- Solitér s kolíčky
+- Kružítko
+- Nová volba příkazového řádku pro postupné spuštění seznamu úkonů s konkrétními datovými sadami (--with-sequence sequence.json)
+- Mnoho vylepšení použitelnosti
+- Opravena spousta chyb

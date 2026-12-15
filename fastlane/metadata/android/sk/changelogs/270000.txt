@@ -1,0 +1,8 @@
+- Mnohouholníky
+- Precvičovanie s klávesnicou.
+- Hlavolam šestnásť
+- Kolíkový solitér
+- Compass
+- Nová voľba príkazového riadku pre spustenie zoznamu aktivít s konkrétnymi dátovými sadami v poradí (--with-sequence sequence.json)
+- Mnoho vylepšení použiteľnosti
+- Mnoho malých opráv.

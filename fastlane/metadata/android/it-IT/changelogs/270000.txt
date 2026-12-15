@@ -1,0 +1,8 @@
+- Poligoni
+- Esercitazione con la tastiera
+- Il gioco del sedici
+- Solitario con i pioli
+- Compasso
+- Nuova opzione da riga di comando per eseguire un elenco di attività con insiemi di dati specifici in sequenza (--with-sequence sequenza.json)
+- Molti miglioramenti all'usabilità
+- Numerose correzioni di bug

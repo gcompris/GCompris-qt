@@ -1,0 +1,8 @@
+- Veelhoeken
+- Toetsenbordtraining
+- De zestien-puzzel
+- Pin-solitaire
+- Windroos
+- Nieuwe opdrachtregeloptie om een ​​lijst met activiteiten met specifieke gegevenssets achter elkaar uit te voeren (--with-sequence sequence.json)
+- Veel nuttige verbeteringen
+- Vele fouten gerepareerd

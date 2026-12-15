@@ -1,0 +1,8 @@
+- Polígonos
+- Treinamento com o teclado
+- O quebra-cabeça dos dezesseis
+- Resta um
+- Compasso
+- Nova opção de linha de comando para executar uma lista de atividades com conjuntos de dados específicos em sequência (--with-sequence sequence.json)
+- Várias melhorias de usabilidade
+- Várias correções de erros
