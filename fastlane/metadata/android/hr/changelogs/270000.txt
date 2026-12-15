@@ -1,0 +1,8 @@
+- Poligoni
+- Vježbanje korištenja tipkovnice (daktilografija)
+- Slagalica 16
+- Peg solitaire
+- Šestar
+- Nova opcija naredbenog retka za pokretanje popisa aktivnosti s određenim skupovima podataka u nizu (--s-sekvencom sequence.json)
+- Mnoga poboljšanja upotrebljivosti
+- Mnogi ispravci grešaka

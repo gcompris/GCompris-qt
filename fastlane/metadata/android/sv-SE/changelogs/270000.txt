@@ -1,0 +1,8 @@
+- Polygoner
+- Tangentbordsövning
+- Sextonspelet
+- Solitär
+- Kompass
+- Nya kommandoradsväljare för att utföra en lista med aktiviteter och specifika datamängder i en följd (--with-sequence sequence.json)
+- Många användbarhetsförbättringar
+- Många felrättningar

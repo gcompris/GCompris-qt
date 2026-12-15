@@ -1,0 +1,8 @@
+- Çokgenler
+- Klavye antrenmanı
+- On altı yapbozu
+- Solo Test
+- Pergel
+- Belirli veri kümeleriyle etkinliklerin listesini sırayla çalıştırmak için yeni komut satırı seçeneği (--with-sequence silsile.json)
+- Birçok kullanılabilirlik iyileştirmesi
+- Birçok hata düzeltmesi

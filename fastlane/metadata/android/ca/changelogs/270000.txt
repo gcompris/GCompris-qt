@@ -1,0 +1,8 @@
+- Polígons
+- Entrenar amb el teclat
+- El trencaclosques dels setze
+- Solitari
+- Compàs
+- Opció nova de la línia d'ordres per a executar una llista d'activitats amb conjunts de dades específics en seqüència (--with-sequence seqüència.json)
+- Moltes millores en la usabilitat
+- Moltes esmenes d'errors

@@ -1,0 +1,8 @@
+- Polygons
+- Keyboard training
+- The sixteen puzzle
+- Peg solitaire
+- Compass
+- New command-line option to run a list of activities with specific datasets in sequence (--with-sequence sequence.json)
+- Many usability improvements
+- Many bug fixes
