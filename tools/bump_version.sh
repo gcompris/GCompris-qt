@@ -72,9 +72,9 @@ then
     sed -i "s/releaseDate: '[0-9\-]\+'/releaseDate: '$DATE'/" publiccode.yml
     sed -i "s/softwareVersion: '[0-9\.]\+'/softwareVersion: '${major}.${minor}'/" publiccode.yml
     git add publiccode.yml && git commit -m "publiccode, add ${major}.${minor} release"
-    # Add a new release in org.kde.gcompris.appdata.xml with the new date and release
-    sed -i -e "/<releases>/a\ \ \ \ <release version=\"${major}.${minor}\" date=\"$DATE\"/>" org.kde.gcompris.appdata.xml
-    git add org.kde.gcompris.appdata.xml && git commit -m "appdata, add ${major}.${minor} release"
+    # Add a new release in org.kde.gcompris.appdata.xml and org.kde.gcompris-teachers.appdata.xml with the new date and release
+    sed -i -e "/<releases>/a\ \ \ \ <release version=\"${major}.${minor}\" date=\"$DATE\"/>" org.kde.gcompris.appdata.xml org.kde.gcompris-teachers.appdata.xml
+    git add org.kde.gcompris.appdata.xml org.kde.gcompris-teachers.appdata.xml && git commit -m "appdata, add ${major}.${minor} release"
 
     # Update docs/docbook/index.docbook
     sed -i "s=<date>[0-9\-]\+</date>=<date>$DATE</date>=" docs/docbook/index.docbook
