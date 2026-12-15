@@ -262,6 +262,7 @@
     <color type="primary" scheme_preference="dark">#16b8ea</color>
   </branding>
   <releases>
+    <release version="27.0" date="2027-02-18"/>
     <release version="26.0" date="2026-02-04"/>
   </releases>
   <requires>

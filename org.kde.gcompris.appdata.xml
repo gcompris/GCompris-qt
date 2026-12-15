@@ -1171,6 +1171,7 @@
     <value key="KDE::supporters">.</value>
   </custom>
   <releases>
+    <release version="27.0" date="2027-02-18"/>
     <release version="26.2" date="2026-09-23"/>
     <release version="26.1" date="2026-03-11"/>
     <release version="26.0" date="2026-02-04"/>
