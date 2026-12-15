@@ -3684,12 +3684,9 @@ msgstr ""
 "მხრიდან შეძლოს."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Space ან Enter: მონიშნულ ღილაკზე დაწკაპუნება."
+msgstr "Space ან Enter: დააწკაპუნეთ მონიშნულ ელემენტზე"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -20178,28 +20175,19 @@ msgid ""
 msgstr ""
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "ციფრები შუალედიდან 1-7: თეთრი ღილაკები"
+msgstr "ციფრები შუალედიდან 1-7: თეთრი ღილაკები C-დან B-მდე"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "ისარი მარცხნივ: შემდეგი ნიმუშის ნაბიჯი"
+msgstr "ისარი მარცხნივ: გადასვლა წინა ოქტავაზე"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "ისარი მარჯვნივ: ბუშტის გადატანა მარჯვნივ"
+msgstr "ისარი მარჯვნივ: გადასვლა შემდეგ ოქტავაზე"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
