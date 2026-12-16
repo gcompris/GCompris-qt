@@ -201,6 +201,8 @@ msgstr ""
 #: activities/chronos/ActivityInfo.qml:29
 #: activities/click_on_letter/ActivityInfo.qml:25
 #: activities/click_on_letter_up/ActivityInfo.qml:25
+#: activities/color_mix/ActivityInfo.qml:26
+#: activities/color_mix_light/ActivityInfo.qml:26
 #: activities/colors/ActivityInfo.qml:25
 #: activities/comparator/ActivityInfo.qml:27
 #: activities/compass/ActivityInfo.qml:35 activities/crane/ActivityInfo.qml:30
@@ -3554,6 +3556,8 @@ msgid "Arrows: navigate through the answers"
 msgstr "Flèches : se déplacer parmi les réponses"
 
 #: activities/calendar/ActivityInfo.qml:27
+#: activities/color_mix/ActivityInfo.qml:29
+#: activities/color_mix_light/ActivityInfo.qml:29
 #: activities/find_the_day/ActivityInfo.qml:27
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: validate your answer"
@@ -5608,67 +5612,85 @@ msgstr ""
 "l'encre sont le cyan (une sorte de bleu), le magenta (une sorte de rose), et "
 "le jaune."
 
-#: activities/color_mix/ColorMix.qml:100
+#: activities/color_mix/ActivityInfo.qml:27
+#: activities/color_mix_light/ActivityInfo.qml:27
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Up and Down arrows: navigate through the answer list"
+msgctxt "ActivityInfo|"
+msgid "Left and Right arrows: navigate through the color sliders"
+msgstr "Flèches haut et bas : se déplacer parmi les réponses"
+
+#: activities/color_mix/ActivityInfo.qml:28
+#: activities/color_mix_light/ActivityInfo.qml:28
+#, fuzzy
+#| msgctxt "ActivityInfo|"
+#| msgid "Up and Down: increase or decrease the tempo"
+msgctxt "ActivityInfo|"
+msgid "Up and Down arrows: increase or decrease the selected slider"
+msgstr "Flèches du haut et du bas : accélérer ou décélérer le tempo"
+
+#: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"
 msgid "Match the color"
 msgstr "Fais correspondre la couleur"
 
-#: activities/color_mix/ColorMix.qml:241
+#: activities/color_mix/ColorMix.qml:293
 msgctxt "ColorMix|"
 msgid "Not enough red"
 msgstr "Pas assez de rouge"
 
-#: activities/color_mix/ColorMix.qml:243
+#: activities/color_mix/ColorMix.qml:295
 msgctxt "ColorMix|"
 msgid "Too much red"
 msgstr "Trop de rouge"
 
-#: activities/color_mix/ColorMix.qml:246
+#: activities/color_mix/ColorMix.qml:298
 msgctxt "ColorMix|"
 msgid "Not enough green"
 msgstr "Pas assez de vert"
 
-#: activities/color_mix/ColorMix.qml:248
+#: activities/color_mix/ColorMix.qml:300
 msgctxt "ColorMix|"
 msgid "Too much green"
 msgstr "Trop de vert"
 
-#: activities/color_mix/ColorMix.qml:251
+#: activities/color_mix/ColorMix.qml:303
 msgctxt "ColorMix|"
 msgid "Not enough blue"
 msgstr "Pas assez de bleu"
 
-#: activities/color_mix/ColorMix.qml:253
+#: activities/color_mix/ColorMix.qml:305
 msgctxt "ColorMix|"
 msgid "Too much blue"
 msgstr "Trop de bleu"
 
-#: activities/color_mix/ColorMix.qml:257
+#: activities/color_mix/ColorMix.qml:309
 msgctxt "ColorMix|"
 msgid "Not enough magenta"
 msgstr "Pas assez de magenta"
 
-#: activities/color_mix/ColorMix.qml:259
+#: activities/color_mix/ColorMix.qml:311
 msgctxt "ColorMix|"
 msgid "Too much magenta"
 msgstr "Trop de magenta"
 
-#: activities/color_mix/ColorMix.qml:262
+#: activities/color_mix/ColorMix.qml:314
 msgctxt "ColorMix|"
 msgid "Not enough yellow"
 msgstr "Pas assez de jaune"
 
-#: activities/color_mix/ColorMix.qml:264
+#: activities/color_mix/ColorMix.qml:316
 msgctxt "ColorMix|"
 msgid "Too much yellow"
 msgstr "Trop de jaune"
 
-#: activities/color_mix/ColorMix.qml:267
+#: activities/color_mix/ColorMix.qml:319
 msgctxt "ColorMix|"
 msgid "Not enough cyan"
 msgstr "Pas assez de cyan"
 
-#: activities/color_mix/ColorMix.qml:269
+#: activities/color_mix/ColorMix.qml:321
 msgctxt "ColorMix|"
 msgid "Too much cyan"
 msgstr "Trop de cyan"
@@ -22333,33 +22355,33 @@ msgstr ""
 "Fais les glisser et dépose les nombres dans la zone supérieure dans un ordre "
 "croissant ou décroissant, comme demandé."
 
-#: activities/ordering_numbers/ordering.js:65
+#: activities/ordering_numbers/ordering.js:69
 msgctxt "ordering|"
 msgid "Drag and drop the items in ascending order."
 msgstr "Fais glisser les éléments et dépose les dans l'ordre croissant."
 
-#: activities/ordering_numbers/ordering.js:66
+#: activities/ordering_numbers/ordering.js:70
 msgctxt "ordering|"
 msgid "Drag and drop the items in descending order."
 msgstr "Fais glisser les éléments et dépose les dans l'ordre décroissant."
 
-#: activities/ordering_numbers/ordering.js:67
+#: activities/ordering_numbers/ordering.js:71
 msgctxt "ordering|"
 msgid "Drag and drop the letters in alphabetical order."
 msgstr "Fais glisser les lettres et dépose les dans l'ordre alphabétique."
 
-#: activities/ordering_numbers/ordering.js:68
+#: activities/ordering_numbers/ordering.js:72
 msgctxt "ordering|"
 msgid "Drag and drop the letters in reverse alphabetical order."
 msgstr ""
 "Fais glisser les lettres et dépose les dans l'ordre alphabétique inverse."
 
-#: activities/ordering_numbers/ordering.js:69
+#: activities/ordering_numbers/ordering.js:73
 msgctxt "ordering|"
 msgid "Drag and drop the items in chronological order."
 msgstr "Fais glisser les éléments et dépose les dans l'ordre chronologique."
 
-#: activities/ordering_numbers/ordering.js:70
+#: activities/ordering_numbers/ordering.js:74
 msgctxt "ordering|"
 msgid "Drag and drop the words to the upper box to form a meaningful sentence."
 msgstr ""

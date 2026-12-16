@@ -25,6 +25,8 @@ msgstr ""
 #: server/activities/learn_digits/ActivityEditor.qml:13
 #: server/activities/learn_subtractions/ActivityEditor.qml:14
 #: server/activities/multiple_choice_questions/ActivityEditor.qml:13
+#: server/activities/ordering_alphabets/ActivityEditor.qml:14
+#: server/activities/ordering_numbers/ActivityEditor.qml:13
 #: server/activities/target/ActivityEditor.qml:12
 #: server/activities/tens_complement_find/ActivityEditor.qml:13
 #: server/activities/tens_complement_use/ActivityEditor.qml:13
@@ -1453,6 +1455,153 @@ msgctxt "MultipleChoiceEditor|"
 msgid "Mode"
 msgstr "Mod"
 
+#: server/activities/ordering_alphabets/ActivityEditor.qml:16
+msgctxt "ActivityEditor|"
+msgid ""
+"Always provide letters in ascending order (e.g., a, b, c); the sorting mode "
+"option handles reversing to descending (c, b, a)."
+msgstr ""
+
+#: server/activities/ordering_alphabets/ActivityEditor.qml:18
+msgctxt "ActivityEditor|"
+msgid "At least two letters must be entered."
+msgstr ""
+
+#: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:31
+msgctxt "OrderingAlphabetsEditor|"
+msgid "Ascending"
+msgstr ""
+
+#: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:32
+msgctxt "OrderingAlphabetsEditor|"
+msgid "Descending"
+msgstr ""
+
+#: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:37
+msgctxt "OrderingAlphabetsEditor|"
+msgid "Letters to sort"
+msgstr ""
+
+#: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:42
+msgctxt "OrderingAlphabetsEditor|"
+msgid "Sorting mode"
+msgstr ""
+
+#: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:81
+#, fuzzy
+#| msgctxt "AdjacentNumbersEditor|"
+#| msgid "Dataset is empty."
+msgctxt "OrderingAlphabetsEditor|"
+msgid "Dataset is empty."
+msgstr "Goullo eo an teskad roadennoù."
+
+#: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
+#, fuzzy, qt-format
+#| msgctxt "BinaryBulbEditor|"
+#| msgid "\"Numbers to find\" for level %1 must not be empty."
+msgctxt "OrderingAlphabetsEditor|"
+msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
+msgstr "Arabat d'an \"Niveroù da gavout\" evit al live %1 bezañ goullo."
+
+#: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
+#, fuzzy, qt-format
+#| msgctxt "BinaryBulbEditor|"
+#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgctxt "OrderingAlphabetsEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Ret eo mennañ ar fazioù da heul:<ul>%1</ul>"
+
+#: server/activities/ordering_numbers/ActivityEditor.qml:15
+#, fuzzy
+#| msgctxt "AdjacentNumbersEditor|"
+#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
+msgctxt "ActivityEditor|"
+msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
+msgstr ""
+"Ret eo da\"Niveroù-kregiñ\" kaout niveroù hepken ha n'hall ket bezañ goullo."
+
+#: server/activities/ordering_numbers/ActivityEditor.qml:17
+msgctxt "ActivityEditor|"
+msgid ""
+"Always provide numbers in ascending order (1, 2, 3); the sorting mode option "
+"handles reversing to descending (3, 2, 1)."
+msgstr ""
+
+#: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
+#, fuzzy
+#| msgctxt "BinaryBulbDataDisplay|"
+#| msgid "Expected:"
+msgctxt "OrderingNumbersDataDisplay|"
+msgid "Expected:"
+msgstr "Gortozet :"
+
+#: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:107
+#, fuzzy
+#| msgctxt "AdjacentNumbersDataDisplay|"
+#| msgid "Answer:"
+msgctxt "OrderingNumbersDataDisplay|"
+msgid "Answer:"
+msgstr "Respont :"
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:31
+msgctxt "OrderingNumbersEditor|"
+msgid "Ascending"
+msgstr ""
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:32
+msgctxt "OrderingNumbersEditor|"
+msgid "Descending"
+msgstr ""
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:37
+#, fuzzy
+#| msgctxt "BinaryBulbEditor|"
+#| msgid "Numbers to find"
+msgctxt "OrderingNumbersEditor|"
+msgid "Numbers to sort"
+msgstr "Niveroù da gavout"
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:42
+msgctxt "OrderingNumbersEditor|"
+msgid "Sorting mode"
+msgstr ""
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:84
+#, fuzzy
+#| msgctxt "AdjacentNumbersEditor|"
+#| msgid "Dataset is empty."
+msgctxt "OrderingNumbersEditor|"
+msgid "Dataset is empty."
+msgstr "Goullo eo an teskad roadennoù."
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
+#, fuzzy, qt-format
+#| msgctxt "BinaryBulbEditor|"
+#| msgid "\"Numbers to find\" for level %1 must not be empty."
+msgctxt "OrderingNumbersEditor|"
+msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
+msgstr "Arabat d'an \"Niveroù da gavout\" evit al live %1 bezañ goullo."
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
+#, qt-format
+msgctxt "OrderingNumbersEditor|"
+msgid "Level %1: \"Numbers to sort\" must contain numbers only."
+msgstr ""
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
+#, qt-format
+msgctxt "OrderingNumbersEditor|"
+msgid "Level %1: numbers must be in ascending order."
+msgstr ""
+
+#: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
+#, fuzzy, qt-format
+#| msgctxt "BinaryBulbEditor|"
+#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgctxt "OrderingNumbersEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Ret eo mennañ ar fazioù da heul:<ul>%1</ul>"
+
 #: server/activities/reversecount/ReversecountDataDisplay.qml:38
 msgctxt "ReversecountDataDisplay|"
 msgid "Domino mode:"
@@ -2742,67 +2891,67 @@ msgctxt "CreateDbDialog|"
 msgid "Encrypted database (enabled by default)"
 msgstr "Diaz roadennoù sifret (aotreet dre ziouer)"
 
-#: server/dialogs/DatasetEditorDialog.qml:56
+#: server/dialogs/DatasetEditorDialog.qml:57
 msgctxt "DatasetEditorDialog|"
 msgid "Create dataset"
 msgstr "Krouiñ un teskad roadennoù"
 
-#: server/dialogs/DatasetEditorDialog.qml:66
+#: server/dialogs/DatasetEditorDialog.qml:67
 msgctxt "DatasetEditorDialog|"
 msgid "Update dataset"
 msgstr "Hizivaat an teskad roadennoù"
 
-#: server/dialogs/DatasetEditorDialog.qml:81
+#: server/dialogs/DatasetEditorDialog.qml:82
 msgctxt "DatasetEditorDialog|"
 msgid "Dataset name is empty"
 msgstr "Goullo eo anv an teskad roadennoù"
 
-#: server/dialogs/DatasetEditorDialog.qml:88
+#: server/dialogs/DatasetEditorDialog.qml:89
 msgctxt "DatasetEditorDialog|"
 msgid "Difficulty should be between 1 and 6"
 msgstr "Etre 1 ha 6 e rankje bezañ an diaester"
 
-#: server/dialogs/DatasetEditorDialog.qml:242
+#: server/dialogs/DatasetEditorDialog.qml:243
 msgctxt "DatasetEditorDialog|"
 msgid "INVALID DATASET"
 msgstr "TESKAD ROADENNOÙ DIREIZH"
 
-#: server/dialogs/DatasetEditorDialog.qml:345
+#: server/dialogs/DatasetEditorDialog.qml:346
 msgctxt "DatasetEditorDialog|"
 msgid "Editor"
 msgstr "Embanner"
 
-#: server/dialogs/DatasetEditorDialog.qml:349
+#: server/dialogs/DatasetEditorDialog.qml:350
 msgctxt "DatasetEditorDialog|"
 msgid "Raw JSON"
 msgstr "JSON kriz"
 
-#: server/dialogs/DatasetEditorDialog.qml:379
+#: server/dialogs/DatasetEditorDialog.qml:380
 msgctxt "DatasetEditorDialog|"
 msgid "Activity name"
 msgstr "Anv an obererezh"
 
-#: server/dialogs/DatasetEditorDialog.qml:393
+#: server/dialogs/DatasetEditorDialog.qml:394
 msgctxt "DatasetEditorDialog|"
 msgid "Dataset name"
 msgstr "Anv an teskad roadennoù"
 
-#: server/dialogs/DatasetEditorDialog.qml:407
+#: server/dialogs/DatasetEditorDialog.qml:408
 msgctxt "DatasetEditorDialog|"
 msgid "Goal"
 msgstr "Pal"
 
-#: server/dialogs/DatasetEditorDialog.qml:421
+#: server/dialogs/DatasetEditorDialog.qml:422
 msgctxt "DatasetEditorDialog|"
 msgid "Difficulty"
 msgstr "Diaester"
 
-#: server/dialogs/DatasetEditorDialog.qml:519
+#: server/dialogs/DatasetEditorDialog.qml:520
 msgctxt "DatasetEditorDialog|"
 msgid "Instructions"
 msgstr "Titouroù"
 
-#: server/dialogs/DatasetEditorDialog.qml:525
+#: server/dialogs/DatasetEditorDialog.qml:526
 msgctxt "DatasetEditorDialog|"
 msgid "No specific instructions for this editor."
 msgstr "Titour resis ebet evit an embanner-mañ"
