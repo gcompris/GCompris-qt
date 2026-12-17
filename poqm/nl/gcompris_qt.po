@@ -3,8 +3,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-13 14:35+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-16 16:13+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Language: nl\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: activities/adjacent_numbers/ActivityConfig.qml:19
 #: activities/clickanddraw/ActivityConfig.qml:22
@@ -5476,21 +5476,16 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "Pijlen omhoog en omlaag: navigeren door de lijst met antwoorden"
+msgstr "Pijlen omhoog en omlaag: navigeren door de kleurschuifregelaars"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "Pijl omhoog en omlaag: verhoog of verlaag het tempo"
+msgstr ""
+"Pijl omhoog en omlaag: verhoog of verlaag de geselecteerde schuifregelaar"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"

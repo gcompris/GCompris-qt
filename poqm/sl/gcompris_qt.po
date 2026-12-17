@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-13 09:59+0100\n"
+"PO-Revision-Date: 2026-12-16 09:02+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -5459,21 +5459,15 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "Puščice gor in dol: krmarite skozi seznam odgovorov"
+msgstr "Puščici levo in desno: pomikanje po drsnikih za barve"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "Gor ali dol: pospeši ali upočasni tempo"
+msgstr "Puščici gor in dol: povečata ali zmanjšata vrednost izbranega drsnika"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"

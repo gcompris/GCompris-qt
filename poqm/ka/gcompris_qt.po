@@ -5276,21 +5276,15 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "ისრები ზემოთ და ქვემოთ: ნავიგაცია პასუხების სიაში"
+msgstr "ისრები ზემოთ და ქვემოთ: ნავიგაცია ფერის სლაიდერებში"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "მაღლა და დაბლა: ტემპის გაზრდა ან შემცირება"
+msgstr "მაღლა და დაბლა: არჩეული სლაიერის გაზრდა ან შემცირება"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"

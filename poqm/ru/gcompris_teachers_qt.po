@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_teachers_qt\n"
-"PO-Revision-Date: 2026-11-11 22:59+0200\n"
+"PO-Revision-Date: 2026-12-16 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1431,67 +1431,56 @@ msgid ""
 "Always provide letters in ascending order (e.g., a, b, c); the sorting mode "
 "option handles reversing to descending (c, b, a)."
 msgstr ""
+"Всегда указывайте буквы в порядке возрастания (например, а, б, в); обратный "
+"порядок (в, б, а) задаётся параметром «Порядок сортировки»."
 
 #: server/activities/ordering_alphabets/ActivityEditor.qml:18
 msgctxt "ActivityEditor|"
 msgid "At least two letters must be entered."
-msgstr ""
+msgstr "Необходимо ввести не менее двух букв."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:31
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "По возрастанию"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:32
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "По убыванию"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:37
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Letters to sort"
-msgstr ""
+msgstr "Буквы для сортировки"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Sorting mode"
-msgstr "Режим домино:"
+msgstr "Порядок сортировки"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:81
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Dataset is empty."
 msgstr "Набор данных пуст."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
-msgstr "«Числа» для уровня %1 должны содержать не менее двух элементов."
+msgstr ""
+"Уровень %1: поле «Буквы для сортировки» должно содержать не менее 2 букв."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "Требуется исправить следующие ошибки:<ul>%1</ul>"
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:15
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
 msgctxt "ActivityEditor|"
 msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
-msgstr ""
-"«Начальные числа» должны содержать только числа и не могут быть пустыми."
+msgstr "Поле «Числа для сортировки» должно содержать только числа, не менее 2."
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1499,19 +1488,15 @@ msgid ""
 "Always provide numbers in ascending order (1, 2, 3); the sorting mode option "
 "handles reversing to descending (3, 2, 1)."
 msgstr ""
+"Всегда указывайте числа в порядке возрастания (1, 2, 3); обратный порядок "
+"(3, 2, 1) задаётся параметром «Порядок сортировки»."
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
-#, fuzzy
-#| msgctxt "BinaryBulbDataDisplay|"
-#| msgid "Expected:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Expected:"
 msgstr "Ожидаемое:"
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:107
-#, fuzzy
-#| msgctxt "AdjacentNumbersDataDisplay|"
-#| msgid "Answer:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Answer:"
 msgstr "Ответ:"
@@ -1519,63 +1504,49 @@ msgstr "Ответ:"
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:31
 msgctxt "OrderingNumbersEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "По возрастанию"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:32
 msgctxt "OrderingNumbersEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "По убыванию"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:37
-#, fuzzy
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "Numbers to find"
 msgctxt "OrderingNumbersEditor|"
 msgid "Numbers to sort"
-msgstr "Числа для поиска"
+msgstr "Числа для сортировки"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingNumbersEditor|"
 msgid "Sorting mode"
-msgstr "Режим домино:"
+msgstr "Порядок сортировки"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:84
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingNumbersEditor|"
 msgid "Dataset is empty."
 msgstr "Набор данных пуст."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
-msgstr "«Числа» для уровня %1 должны содержать не менее двух элементов."
+msgstr ""
+"Уровень %1: поле «Числа для сортировки» должно содержать не менее 2 чисел."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
 #, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain numbers only."
-msgstr ""
+msgstr "Уровень %1: поле «Числа для сортировки» должно содержать только числа."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
-#, fuzzy, qt-format
-#| msgctxt "ActivityEditor|"
-#| msgid "All numbers must be positive integers"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: numbers must be in ascending order."
-msgstr "Все числа должны быть положительными целыми числами"
+msgstr "Уровень %1: числа должны идти в порядке возрастания."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "Требуется исправить следующие ошибки:<ul>%1</ul>"

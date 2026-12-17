@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_qt\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-13 05:32-0300\n"
+"PO-Revision-Date: 2026-12-16 07:21-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -5576,21 +5576,19 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "Setas para cima e para baixo: navega pela lista de respostas"
+msgstr ""
+"Setas para a esquerda e para a direita: navega pelos controles deslizantes "
+"de cor"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "Setas para cima e para baixo: aumentar ou diminuir o tempo"
+msgstr ""
+"Setas para cima e para baixo: aumentar ou diminuir o controle deslizante "
+"selecionado"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"

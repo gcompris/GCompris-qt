@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-06-18 14:06+0200\n"
+"PO-Revision-Date: 2026-12-16 16:12+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: server/activities/adjacent_numbers/ActivityEditor.qml:13
 #: server/activities/binary_bulb/ActivityEditor.qml:12
@@ -1441,66 +1441,58 @@ msgid ""
 "Always provide letters in ascending order (e.g., a, b, c); the sorting mode "
 "option handles reversing to descending (c, b, a)."
 msgstr ""
+"Geef letters altijd in oplopende volgorde op (bijv. a, b, c); de optie voor "
+"sorteervolgorde maakt het mogelijk om de volgorde om te keren naar aflopend "
+"(c, b, a)."
 
 #: server/activities/ordering_alphabets/ActivityEditor.qml:18
 msgctxt "ActivityEditor|"
 msgid "At least two letters must be entered."
-msgstr ""
+msgstr "Er moeten ten minste twee letters worden ingevoerd."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:31
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "Oplopend"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:32
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "Aflopend"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:37
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Letters to sort"
-msgstr ""
+msgstr "Te sorteren letters"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Sorting mode"
-msgstr "Dominomodus:"
+msgstr "Wijze van sortering"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:81
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Dataset is empty."
 msgstr "Gegevensset is leeg."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
-msgstr "\"Getallen\" voor niveau %1 moet minstens twee items bevatten."
+msgstr "Niveau %1: \"Te sorteren letters\" moet ten minste 2 letters bevatten."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "De volgende fouten moeten gerepareerd worden:<ul>%1</ul>"
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:15
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
 msgctxt "ActivityEditor|"
 msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
-msgstr "\"Startgetallen\"moeten alleen cijfers bevatten, en niet leeg zijn."
+msgstr ""
+"\"Te sorteren getallen\" mag uitsluitend getallen bevatten, en er moeten ten "
+"minste 2 getallen zijn."
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1508,19 +1500,16 @@ msgid ""
 "Always provide numbers in ascending order (1, 2, 3); the sorting mode option "
 "handles reversing to descending (3, 2, 1)."
 msgstr ""
+"Geef getallen altijd in oplopende volgorde op (1, 2, 3); de optie voor "
+"sorteervolgorde maakt het mogelijk om de volgorde om te keren naar aflopend "
+"(3, 2, 1)"
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
-#, fuzzy
-#| msgctxt "BinaryBulbDataDisplay|"
-#| msgid "Expected:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Expected:"
 msgstr "Verwacht:"
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:107
-#, fuzzy
-#| msgctxt "AdjacentNumbersDataDisplay|"
-#| msgid "Answer:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Answer:"
 msgstr "Antwoord:"
@@ -1528,63 +1517,49 @@ msgstr "Antwoord:"
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:31
 msgctxt "OrderingNumbersEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "Oplopend"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:32
 msgctxt "OrderingNumbersEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "Aflopend"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:37
-#, fuzzy
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "Numbers to find"
 msgctxt "OrderingNumbersEditor|"
 msgid "Numbers to sort"
-msgstr "Te vinden getallen"
+msgstr "Te sorteren getallen"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingNumbersEditor|"
 msgid "Sorting mode"
-msgstr "Dominomodus:"
+msgstr "Wijze van sortering"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:84
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingNumbersEditor|"
 msgid "Dataset is empty."
 msgstr "Gegevensset is leeg."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
-msgstr "\"Getallen\" voor niveau %1 moet minstens twee items bevatten."
+msgstr ""
+"Niveau %1: \"Te sorteren getallen\" moet ten minste 2 getallen bevatten."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
 #, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain numbers only."
-msgstr ""
+msgstr "Niveau %1: \"Te sorteren getallen\" moet allen getallen bevatten."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
-#, fuzzy, qt-format
-#| msgctxt "ActivityEditor|"
-#| msgid "All numbers must be positive integers"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: numbers must be in ascending order."
-msgstr "Alle getallen moeten positieve gehele getallen zijn"
+msgstr "Niveau %1: getallen moeten in oplopende volgorde staan."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "De volgende fouten moeten gerepareerd worden:<ul>%1</ul>"
