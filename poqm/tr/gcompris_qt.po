@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-13 14:25+0300\n"
+"PO-Revision-Date: 2026-12-17 21:10+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -5425,21 +5425,15 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "Aşağı ve yukarı oklar: Yanıtlar arasında dolaş"
+msgstr "Aşağı ve yukarı oklar: Renk sürgüleri arasında dolaş"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "Yukarı ve Aşağı: Tempoyu artır veya azalt"
+msgstr "Yukarı ve Aşağı: Seçili sürgüyü artır veya azalt"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"

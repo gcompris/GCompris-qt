@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GCompris\n"
 "POT-Creation-Date: 2019-09-04 13:03+0000\n"
-"PO-Revision-Date: 2026-12-15 09:22+0200\n"
+"PO-Revision-Date: 2026-12-17 08:50+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -5311,21 +5311,15 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "חיצים למעלה ומלטה: לנווט בין התשובות ברשימה"
+msgstr "חיצים למעלה ולמטה: לנווט בין מחווני הצבע"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "למטה ולמעלה: להגביר או להאט את הקצב"
+msgstr "חיצים למטה ולמעלה: להגביר או להלחיש את המחוון הנבחר"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"

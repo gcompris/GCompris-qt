@@ -1382,28 +1382,20 @@ msgid "Letters to sort"
 msgstr ""
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Sorting mode"
-msgstr "骨牌样式"
+msgstr ""
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:81
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Dataset is empty."
 msgstr "数据集为空。"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
-msgstr "第 %1 关的“数字”必须至少包含两个输入项。"
+msgstr ""
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
 #, qt-format
@@ -1412,12 +1404,9 @@ msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr ""
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:15
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
 msgctxt "ActivityEditor|"
 msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
-msgstr "“起始数字”只能包含数字且不得为空。"
+msgstr ""
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1427,12 +1416,9 @@ msgid ""
 msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
-#, fuzzy
-#| msgctxt "TargetDataDisplay|"
-#| msgid "Expected answer:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Expected:"
-msgstr "预期答案："
+msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:107
 msgctxt "OrderingNumbersDataDisplay|"
@@ -1450,36 +1436,25 @@ msgid "Descending"
 msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:37
-#, fuzzy
-#| msgctxt "TargetEditor|"
-#| msgid "Number of darts"
 msgctxt "OrderingNumbersEditor|"
 msgid "Numbers to sort"
-msgstr "飞镖数量"
+msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingNumbersEditor|"
 msgid "Sorting mode"
-msgstr "骨牌样式"
+msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:84
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingNumbersEditor|"
 msgid "Dataset is empty."
 msgstr "数据集为空。"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
-msgstr "第 %1 关的“数字”必须至少包含两个输入项。"
+msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
 #, qt-format
@@ -1488,12 +1463,10 @@ msgid "Level %1: \"Numbers to sort\" must contain numbers only."
 msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
-#, fuzzy, qt-format
-#| msgctxt "ActivityEditor|"
-#| msgid "All numbers must be positive integers"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: numbers must be in ascending order."
-msgstr "所有数字必须是正整数"
+msgstr ""
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
 #, qt-format

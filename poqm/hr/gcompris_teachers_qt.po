@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_teachers\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-08-05 22:53+0200\n"
+"PO-Revision-Date: 2026-12-17 19:22+0100\n"
 "Last-Translator: Igor Dobrača <igor.dobraca@gmail.com>\n"
 "Language-Team: Croatian <kde-i18n-doc@kde.org>\n"
 "Language: hr\n"
@@ -12,6 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 "X-Qt-Contexts: true\n"
 
 #: server/activities/adjacent_numbers/ActivityEditor.qml:13
@@ -1426,67 +1427,56 @@ msgid ""
 "Always provide letters in ascending order (e.g., a, b, c); the sorting mode "
 "option handles reversing to descending (c, b, a)."
 msgstr ""
+"Slova uvijek navodite uzlaznim redoslijedom (npr. a, b, c); opcija načina "
+"sortiranja omogućuje promjenu redoslijeda u silazni (c, b, a)."
 
 #: server/activities/ordering_alphabets/ActivityEditor.qml:18
 msgctxt "ActivityEditor|"
 msgid "At least two letters must be entered."
-msgstr ""
+msgstr "Mora se unijeti najmanje dva slova."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:31
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "Uzlazno"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:32
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "Silazno"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:37
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Letters to sort"
-msgstr ""
+msgstr "Slova za razvrstavanje"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Sorting mode"
-msgstr "Domino način:"
+msgstr "Način sortiranja"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:81
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Dataset is empty."
 msgstr "Skup podataka je prazan."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
-msgstr "\"Brojevi\" za razinu %1 moraju sadržavati barem dva unosa."
+msgstr "Razina %1: \"Slova za sortiranje\" moraju sadržavati barem 2 slova."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
-msgstr "Potrebno je ispraviti sljedeće greške:<ul> %1</ul>"
+msgstr "Sljedeće greške treba ispraviti:<ul>%1</ul>"
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:15
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
 msgctxt "ActivityEditor|"
 msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
 msgstr ""
-"\"Početni brojevi\" moraju sadržavati samo brojeve i ne smiju biti prazni."
+"\"Brojevi za sortiranje\" moraju sadržavati samo brojeve i barem 2 broja."
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1494,19 +1484,15 @@ msgid ""
 "Always provide numbers in ascending order (1, 2, 3); the sorting mode option "
 "handles reversing to descending (3, 2, 1)."
 msgstr ""
+"Brojeve uvijek navodite uzlaznim redoslijedom (1, 2, 3); opcija načina "
+"sortiranja omogućuje promjenu u silazni redoslijed (3, 2, 1)."
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
-#, fuzzy
-#| msgctxt "BinaryBulbDataDisplay|"
-#| msgid "Expected:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Expected:"
 msgstr "Očekivano:"
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:107
-#, fuzzy
-#| msgctxt "AdjacentNumbersDataDisplay|"
-#| msgid "Answer:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Answer:"
 msgstr "Odgovor:"
@@ -1514,66 +1500,51 @@ msgstr "Odgovor:"
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:31
 msgctxt "OrderingNumbersEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "Uzlazno"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:32
 msgctxt "OrderingNumbersEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "Silazno"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:37
-#, fuzzy
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "Numbers to find"
 msgctxt "OrderingNumbersEditor|"
 msgid "Numbers to sort"
-msgstr "Brojevi koje treba pronaći"
+msgstr "Brojevi za sortiranje"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingNumbersEditor|"
 msgid "Sorting mode"
-msgstr "Domino način:"
+msgstr "Način sortiranja"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:84
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingNumbersEditor|"
 msgid "Dataset is empty."
 msgstr "Skup podataka je prazan."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
-msgstr "\"Brojevi\" za razinu %1 moraju sadržavati barem dva unosa."
+msgstr "Razina %1: \"Brojevi za sortiranje\" moraju sadržavati barem 2 broja."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
 #, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain numbers only."
-msgstr ""
+msgstr "Razina %1: „Brojevi za sortiranje” moraju sadržavati samo brojeve."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
-#, fuzzy, qt-format
-#| msgctxt "ActivityEditor|"
-#| msgid "All numbers must be positive integers"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: numbers must be in ascending order."
-msgstr "Svi brojevi moraju biti pozitivni cijeli brojevi"
+msgstr "Razina %1: brojevi moraju biti u rastućem redoslijedu."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
-msgstr "Potrebno je ispraviti sljedeće greške:<ul> %1</ul>"
+msgstr "Potrebno je ispraviti sljedeće pogreške:<ul>%1</ul>"
 
 #: server/activities/reversecount/ReversecountDataDisplay.qml:38
 msgctxt "ReversecountDataDisplay|"

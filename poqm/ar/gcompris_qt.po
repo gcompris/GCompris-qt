@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-10 09:49+0400\n"
+"PO-Revision-Date: 2026-12-17 10:46+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -3707,12 +3707,9 @@ msgstr ""
 "عبر البوّابات من الجهتين."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "المسافة أو الإدخال: انقر على الزر المحدد."
+msgstr "مسافة أو إدخال: انقر على العنصر المحدد"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -20796,33 +20793,24 @@ msgid ""
 msgstr "حدد العلامات، واعزفها على البيانو وسجل 100٪ لإكمال المستوى."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "الأعداد من 1 إلى 7:مفاتيح بيضاء"
+msgstr "الأرقام 1 إلى 7: المفاتيح البيضاء من C إلى B"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "السهم الأيسر: خطوة القالب السابقة"
+msgstr "السهم الأيسر: الانتقال إلى الجواب السابق"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "السهم الأيمن: حرّك العملة إلى اليمين"
+msgstr "السهم الأيمن: الانتقال إلى الجواب التالي"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "أي مفتاح: إغلاق رسائل \"أنا مستعد\" أو \"نغمة جديدة\""
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -22670,7 +22658,7 @@ msgstr "فراغ إلى الوراء أو احذف: تراجع"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "أي مفتاح: إغلاق رسالة \"أنا مستعد\""
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"

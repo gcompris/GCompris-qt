@@ -3591,12 +3591,9 @@ msgstr ""
 "您掌管这个运河闸门。按照正确的顺序打开门和闸，让小企鹅从两边都可以驶过闸门。"
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: select an item"
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "空格键或回车键：选择一项"
+msgstr ""
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -5191,21 +5188,15 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "向上和向下箭头：浏览答案列表"
+msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "向上和向下箭头：浏览答案列表"
+msgstr ""
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"
@@ -20253,28 +20244,19 @@ msgid ""
 msgstr "识别音符，在钢琴键盘上弹奏它们，达到 100% 的准确率以通关。"
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "数字键 1 到 7：白键"
+msgstr ""
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: move the token to the left"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "左箭头：将棋子移动到左边"
+msgstr ""
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "右箭头：将棋子移动到右边"
+msgstr ""
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"

@@ -3760,12 +3760,9 @@ msgstr ""
 "da Tux može proći u oba smjera."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Razmaknica ili Enter: klikni na odabrani gumb."
+msgstr "Razmaknica ili Enter: klikni na odabranu stavku"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -5472,21 +5469,16 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "Strelice gore i dolje: navigacija kroz popis odgovora"
+msgstr "Strelice lijevo i desno: kretanje kroz klizače boja"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "Gore i dolje: povećanje ili smanjenje tempa"
+msgstr ""
+"Strelice gore i dolje: povećavaju ili smanjuju vrijednost odabranog klizača"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"
@@ -21255,33 +21247,24 @@ msgstr ""
 "100% za dovršetak razine."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Znamenke od 1 do 7: bijele tipke"
+msgstr "Znamenke od 1 do 7: bijele tipke od C do H"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Lijeva strelica: prethodni korak predloška"
+msgstr "Strelica ulijevo: prelazak na prethodnu oktavu"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Desna strelica: pomakni žeton udesno"
+msgstr "Strelica udesno: prelazak na sljedeću oktavu"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "Bilo koja tipka: zatvaranje poruka „Spreman sam” ili „Nova bilješka”"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23163,7 +23146,7 @@ msgstr "Backspace ili Delete: poništavanje"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Bilo koja tipka: zatvaranje poruke „Spreman sam”"
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"
