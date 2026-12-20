@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-17 10:46+0400\n"
+"PO-Revision-Date: 2026-12-19 08:20+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -5335,21 +5335,15 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "السهمان للأعلى وللأسفل: للتنقل عبر قائمة الإجابات"
+msgstr "سهمَا اليسار واليمين: تنقّل بين منزلقات الألوان"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "لأعلى ولأسفل: زد الإيقاع أو خفضه"
+msgstr "سهمَا الأعلى والأسفل: زد أو أنقص المنزلق المحدد"
 
 #: activities/color_mix/ColorMix.qml:152
 msgctxt "ColorMix|"

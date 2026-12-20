@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_teachers_qt\n"
-"PO-Revision-Date: 2026-12-16 07:47+0200\n"
+"PO-Revision-Date: 2026-12-19 16:51+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -549,7 +549,7 @@ msgstr "Календарь"
 #: server/activities/DailyReport.qml:184
 msgctxt "DailyReport|"
 msgid "Count"
-msgstr "Количество"
+msgstr "Число"
 
 #: server/activities/DailyReport.qml:193
 msgctxt "DailyReport|"
@@ -2491,7 +2491,7 @@ msgstr "Не удалось удалить группу <b>%1</b> из табл�
 #, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid "Pupil login <b>%1</b> already exists."
-msgstr "Логин ученика <b>%1</b> уже существует."
+msgstr "Имя ученика <b>%1</b> уже существует."
 
 #: server/controllers/database-controller.cpp:500
 #, qt-format
@@ -2626,7 +2626,7 @@ msgstr "Создание новой базы данных"
 #: server/dialogs/CreateDbDialog.qml:92
 msgctxt "CreateDbDialog|"
 msgid "Teacher login"
-msgstr "Логин учителя"
+msgstr "Имя учителя"
 
 #: server/dialogs/CreateDbDialog.qml:108
 msgctxt "CreateDbDialog|"
@@ -2671,7 +2671,7 @@ msgstr "Редактор"
 #: server/dialogs/DatasetEditorDialog.qml:350
 msgctxt "DatasetEditorDialog|"
 msgid "Raw JSON"
-msgstr "Необработанный JSON"
+msgstr "Исходный JSON"
 
 #: server/dialogs/DatasetEditorDialog.qml:380
 msgctxt "DatasetEditorDialog|"
@@ -3062,7 +3062,7 @@ msgstr "Данные"
 #: server/singletons/Master.qml:64
 msgctxt "Master|"
 msgid "Count"
-msgstr "Количество"
+msgstr "Число"
 
 #: server/singletons/Master.qml:66
 msgctxt "Master|"
@@ -3290,12 +3290,12 @@ msgstr "Сеть"
 #: server/views/DevicesView.qml:158
 msgctxt "DevicesView|"
 msgid "Connect devices"
-msgstr "Подключение устройств"
+msgstr "Подключить устройства"
 
 #: server/views/DevicesView.qml:171
 msgctxt "DevicesView|"
 msgid "Send login list"
-msgstr "Отправить список логинов"
+msgstr "Отправить список имён"
 
 #: server/views/DevicesView.qml:195
 msgctxt "DevicesView|"
@@ -3310,7 +3310,7 @@ msgstr "Отключить всех"
 #: server/views/DevicesView.qml:229
 msgctxt "DevicesView|"
 msgid "Server ID:"
-msgstr "Идентификатор сервера:"
+msgstr "ID сервера:"
 
 #: server/views/DevicesView.qml:236
 msgctxt "DevicesView|"
@@ -3330,17 +3330,17 @@ msgstr "Вошли:"
 #: server/views/DevicesView.qml:257
 msgctxt "DevicesView|"
 msgid "Data received:"
-msgstr "Получено данных:"
+msgstr "Получено:"
 
 #: server/views/DevicesView.qml:285
 msgctxt "DevicesView|"
 msgid "Network logs"
-msgstr "Журналы сети"
+msgstr "Журнал сети"
 
 #: server/views/DevicesView.qml:297
 msgctxt "DevicesView|"
 msgid "Clear logs"
-msgstr "Очистить журналы"
+msgstr "Очистить журнал"
 
 #: server/views/DevicesView.qml:317
 #, qt-format
@@ -3366,7 +3366,7 @@ msgstr "Разрешён только просмотр данных"
 #: server/views/LoginView.qml:89
 msgctxt "LoginView|"
 msgid "Teacher login"
-msgstr "Логин учителя"
+msgstr "Имя учителя"
 
 #: server/views/LoginView.qml:110
 msgctxt "LoginView|"
@@ -3572,7 +3572,7 @@ msgstr "IP-адрес сервера"
 #: server/views/SettingsView.qml:211
 msgctxt "SettingsView|"
 msgid "Broadcast IPs"
-msgstr "IP-адреса широковещательной рассылки"
+msgstr "Широковещательные адреса"
 
 #: server/views/SettingsView.qml:218
 msgctxt "SettingsView|"
@@ -3597,7 +3597,7 @@ msgstr "Версия Qt"
 #: server/views/SettingsView.qml:250
 msgctxt "SettingsView|"
 msgid "Teacher login"
-msgstr "Логин учителя"
+msgstr "Имя учителя"
 
 #: server/views/SettingsView.qml:258
 msgctxt "SettingsView|"
@@ -3607,7 +3607,7 @@ msgstr "Файл базы данных"
 #: server/views/SettingsView.qml:265
 msgctxt "SettingsView|"
 msgid "Encrypted database"
-msgstr "Шифровать базу данных"
+msgstr "База данных зашифрована"
 
 #: server/views/SettingsView.qml:266
 msgctxt "SettingsView|"
@@ -3642,4 +3642,4 @@ msgstr "Ученики, выполнившие вход"
 #: server/views/SettingsView.qml:304
 msgctxt "SettingsView|"
 msgid "Activities data received"
-msgstr "Получены данные о упражнениях"
+msgstr "Получено данных об упражнениях"

@@ -1,8 +1,8 @@
-# SPDX-FileCopyrightText: 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-06-30 22:08+0400\n"
+"PO-Revision-Date: 2026-12-19 08:20+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 "X-Qt-Contexts: true\n"
 
 #: server/activities/adjacent_numbers/ActivityEditor.qml:13
@@ -1411,66 +1411,55 @@ msgid ""
 "Always provide letters in ascending order (e.g., a, b, c); the sorting mode "
 "option handles reversing to descending (c, b, a)."
 msgstr ""
+"قدّم الحروف دائمًا بترتيب تصاعدي (مثل: a، b، c)؛ يتولى خيار نمط الفرز عكسها "
+"إلى ترتيب تنازلي (c، b، a)."
 
 #: server/activities/ordering_alphabets/ActivityEditor.qml:18
 msgctxt "ActivityEditor|"
 msgid "At least two letters must be entered."
-msgstr ""
+msgstr "يجب إدخال حرفين على الأقل."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:31
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "تصاعدي"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:32
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "تنازلي"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:37
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Letters to sort"
-msgstr ""
+msgstr "الحروف المطلوب فرزها"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Sorting mode"
-msgstr "وضع الدومينو:"
+msgstr "نمط الفرز"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:81
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Dataset is empty."
 msgstr "مجموعة البيانات فارغة."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
-msgstr "يجب أن يحتوي \"الأرقام\" للمستوى %1 على إدخالين على الأقل."
+msgstr "المستوى %1: يجب أن يحتوي «الحروف المطلوب فرزها» على حرفين على الأقل."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "يجب إصلاح الأخطاء التالية:<ul>%1</ul>"
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:15
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
 msgctxt "ActivityEditor|"
 msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
-msgstr "يجب أن تحتوي \"أرقام البداية\" على أرقام فقط وألا تكون فارغة."
+msgstr "يجب أن يحتوي «الأعداد المطلوب فرزها» على أعداد فقط، وعددين على الأقل."
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1478,19 +1467,15 @@ msgid ""
 "Always provide numbers in ascending order (1, 2, 3); the sorting mode option "
 "handles reversing to descending (3, 2, 1)."
 msgstr ""
+"قدّم الأعداد دائمًا بترتيب تصاعدي (1، 2، 3)؛ يتولى خيار نمط الفرز عكسها إلى "
+"ترتيب تنازلي (3، 2، 1)."
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
-#, fuzzy
-#| msgctxt "BinaryBulbDataDisplay|"
-#| msgid "Expected:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Expected:"
 msgstr "المتوقع:"
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:107
-#, fuzzy
-#| msgctxt "AdjacentNumbersDataDisplay|"
-#| msgid "Answer:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Answer:"
 msgstr "الإجابة:"
@@ -1498,63 +1483,48 @@ msgstr "الإجابة:"
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:31
 msgctxt "OrderingNumbersEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "تصاعدي"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:32
 msgctxt "OrderingNumbersEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "تنازلي"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:37
-#, fuzzy
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "Numbers to find"
 msgctxt "OrderingNumbersEditor|"
 msgid "Numbers to sort"
-msgstr "أرقام للبحث عنها"
+msgstr "الأعداد المطلوب فرزها"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingNumbersEditor|"
 msgid "Sorting mode"
-msgstr "وضع الدومينو:"
+msgstr "نمط الفرز"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:84
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingNumbersEditor|"
 msgid "Dataset is empty."
 msgstr "مجموعة البيانات فارغة."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
-msgstr "يجب أن يحتوي \"الأرقام\" للمستوى %1 على إدخالين على الأقل."
+msgstr "المستوى %1: يجب أن يحتوي «الأعداد المطلوب فرزها» على عددين على الأقل."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
 #, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain numbers only."
-msgstr ""
+msgstr "المستوى %1: يجب أن يحتوي «الأعداد المطلوب فرزها» على أعداد فقط."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
-#, fuzzy, qt-format
-#| msgctxt "ActivityEditor|"
-#| msgid "All numbers must be positive integers"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: numbers must be in ascending order."
-msgstr "يجب أن تكون جميع الأعداد أعدادًا صحيحة موجبة"
+msgstr "المستوى %1: يجب أن تكون الأعداد بترتيب تصاعدي."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "يجب إصلاح الأخطاء التالية:<ul>%1</ul>"
