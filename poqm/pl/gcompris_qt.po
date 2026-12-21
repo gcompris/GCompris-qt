@@ -28973,34 +28973,39 @@ msgstr ""
 "Nowe ustawienie wiersza poleceń, aby wymienić wszystkie aktywności i "
 "rozpocząć nowe"
 
-#: core/ChangeLog.qml:31 core/ChangeLog.qml:48 core/ChangeLog.qml:54
-#: core/ChangeLog.qml:60 core/ChangeLog.qml:69 core/ChangeLog.qml:75
-#: core/ChangeLog.qml:80 core/ChangeLog.qml:86 core/ChangeLog.qml:115
-#: core/ChangeLog.qml:150 core/ChangeLog.qml:153 core/ChangeLog.qml:159
+#: core/ChangeLog.qml:31
+msgctxt "ChangeLog|"
+msgid "Keyboard controls added to multiple activities"
+msgstr ""
+
+#: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
+#: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76
+#: core/ChangeLog.qml:81 core/ChangeLog.qml:87 core/ChangeLog.qml:116
+#: core/ChangeLog.qml:151 core/ChangeLog.qml:154 core/ChangeLog.qml:160
 msgctxt "ChangeLog|"
 msgid "Many usability improvements"
 msgstr "Wiele poprawek do użyteczności"
 
-#: core/ChangeLog.qml:32 core/ChangeLog.qml:37 core/ChangeLog.qml:41
-#: core/ChangeLog.qml:49 core/ChangeLog.qml:55 core/ChangeLog.qml:62
-#: core/ChangeLog.qml:70 core/ChangeLog.qml:76 core/ChangeLog.qml:81
-#: core/ChangeLog.qml:88 core/ChangeLog.qml:97 core/ChangeLog.qml:104
-#: core/ChangeLog.qml:117 core/ChangeLog.qml:155 core/ChangeLog.qml:161
+#: core/ChangeLog.qml:33 core/ChangeLog.qml:38 core/ChangeLog.qml:42
+#: core/ChangeLog.qml:50 core/ChangeLog.qml:56 core/ChangeLog.qml:63
+#: core/ChangeLog.qml:71 core/ChangeLog.qml:77 core/ChangeLog.qml:82
+#: core/ChangeLog.qml:89 core/ChangeLog.qml:98 core/ChangeLog.qml:105
+#: core/ChangeLog.qml:118 core/ChangeLog.qml:156 core/ChangeLog.qml:162
 msgctxt "ChangeLog|"
 msgid "Many bug fixes"
 msgstr "Wiele małych poprawek"
 
-#: core/ChangeLog.qml:45
+#: core/ChangeLog.qml:46
 msgctxt "ChangeLog|"
 msgid "Translation added for Kannada and Tamil"
 msgstr "Dodano tłumaczenie na Kannada oraz Tamil"
 
-#: core/ChangeLog.qml:46
+#: core/ChangeLog.qml:47
 msgctxt "ChangeLog|"
 msgid "New command-line option to set the locale (--locale locale)"
 msgstr "Nowy przełącznik wiersza poleceń do ustawiania języka (--locale język)"
 
-#: core/ChangeLog.qml:47
+#: core/ChangeLog.qml:48
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option to show/hide the Home button (--hide-home-button/--"
@@ -29009,19 +29014,19 @@ msgstr ""
 "Nowy przełącznik wiersza poleceń do pokazywania/ukrywania przycisku domowego "
 "(--hide-home-button/--show-home-button)"
 
-#: core/ChangeLog.qml:59
+#: core/ChangeLog.qml:60
 msgctxt "ChangeLog|"
 msgid "Translation added for Sanskrit"
 msgstr "Dodano tłumaczenie na sanskryt"
 
-#: core/ChangeLog.qml:61 core/ChangeLog.qml:87 core/ChangeLog.qml:96
-#: core/ChangeLog.qml:103 core/ChangeLog.qml:116 core/ChangeLog.qml:134
-#: core/ChangeLog.qml:149 core/ChangeLog.qml:154 core/ChangeLog.qml:160
+#: core/ChangeLog.qml:62 core/ChangeLog.qml:88 core/ChangeLog.qml:97
+#: core/ChangeLog.qml:104 core/ChangeLog.qml:117 core/ChangeLog.qml:135
+#: core/ChangeLog.qml:150 core/ChangeLog.qml:155 core/ChangeLog.qml:161
 msgctxt "ChangeLog|"
 msgid "Many new images"
 msgstr "Wiele nowych obrazów"
 
-#: core/ChangeLog.qml:63
+#: core/ChangeLog.qml:64
 msgctxt "ChangeLog|"
 msgid ""
 "Automatic application of new language when changing it in the menu (no need "
@@ -29030,29 +29035,29 @@ msgstr ""
 "Zmiana na nowy język aplikacji bez konieczności ponownego uruchamiania "
 "GCompris"
 
-#: core/ChangeLog.qml:64
+#: core/ChangeLog.qml:65
 msgctxt "ChangeLog|"
 msgid "Add splash screen at startup"
 msgstr "Dodano ekran powitalny do uruchamiania programu"
 
-#: core/ChangeLog.qml:65
+#: core/ChangeLog.qml:66
 msgctxt "ChangeLog|"
 msgid "New command-line option to switch the renderer (--renderer renderer)"
 msgstr ""
 "Nowy przełącznik wiersza poleceń do zmiany programu wyświetlającego (--"
 "renderer renderer)"
 
-#: core/ChangeLog.qml:74
+#: core/ChangeLog.qml:75
 msgctxt "ChangeLog|"
 msgid "Translation added for Latvian"
 msgstr "Dodano tłumaczenie na łotewski."
 
-#: core/ChangeLog.qml:85
+#: core/ChangeLog.qml:86
 msgctxt "ChangeLog|"
 msgid "Translations added for Bulgarian, Galician and Swahili"
 msgstr "Dodano tłumaczenie na: Bułgarski, Galicyjski oraz Swahili"
 
-#: core/ChangeLog.qml:89
+#: core/ChangeLog.qml:90
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option to directly start an activity at a specific level (--"
@@ -29061,17 +29066,17 @@ msgstr ""
 "Nowe ustawienie wiersza poleceń, (--start-level poziom, do użytku z --launch "
 "aktywność) aby rozpocząć GCompris z danym poziomem trudności"
 
-#: core/ChangeLog.qml:94
+#: core/ChangeLog.qml:95
 msgctxt "ChangeLog|"
 msgid "Translations added for Arabic and Esperanto"
 msgstr "Dodano tłumaczenie na arabski i esperanto"
 
-#: core/ChangeLog.qml:95 core/ChangeLog.qml:102
+#: core/ChangeLog.qml:96 core/ChangeLog.qml:103
 msgctxt "ChangeLog|"
 msgid "Many translation updates"
 msgstr "Wiele uaktualnień do tłumaczenia"
 
-#: core/ChangeLog.qml:101
+#: core/ChangeLog.qml:102
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option (--difficulty {value|min-max}) to start GCompris at "
@@ -29080,22 +29085,22 @@ msgstr ""
 "Nowe ustawienie wiersza poleceń, (--difficulty {wartość|min-maks}) aby "
 "rozpocząć GCompris z danym poziomem trudności"
 
-#: core/ChangeLog.qml:108
+#: core/ChangeLog.qml:109
 msgctxt "ChangeLog|"
 msgid "Fix issue in comparator activity"
 msgstr "Naprawiono błąd w aktywności porównywania"
 
-#: core/ChangeLog.qml:112
+#: core/ChangeLog.qml:113
 msgctxt "ChangeLog|"
 msgid "Map of Spain added for geography activity"
 msgstr "Dodano mapę Hiszpanii do aktywności geograficznych"
 
-#: core/ChangeLog.qml:113
+#: core/ChangeLog.qml:114
 msgctxt "ChangeLog|"
 msgid "Voices added for Ukrainian"
 msgstr "Dodano głosy dla Ukraińskiego"
 
-#: core/ChangeLog.qml:114
+#: core/ChangeLog.qml:115
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option to list all the activities and start on a specific "
@@ -29104,7 +29109,7 @@ msgstr ""
 "Nowe ustawienie wiersza poleceń, aby wymienić wszystkie aktywności i "
 "rozpocząć nowe"
 
-#: core/ChangeLog.qml:121
+#: core/ChangeLog.qml:122
 msgctxt "ChangeLog|"
 msgid ""
 "Reduce the size of the packages for all platforms and of the external word "
@@ -29113,31 +29118,31 @@ msgstr ""
 "Ograniczono rozmiar pakietów dla wszystkich systemów i zewnętrznych zestawów "
 "słów z obrazami"
 
-#: core/ChangeLog.qml:122
+#: core/ChangeLog.qml:123
 msgctxt "ChangeLog|"
 msgid "Improve images quality in several activities"
 msgstr "Ulepszono jakość obrazu w kilku aktywnościach"
 
-#: core/ChangeLog.qml:123
+#: core/ChangeLog.qml:124
 msgctxt "ChangeLog|"
 msgid "Fix some transitions in renewable_energy/watercycle on some platforms"
 msgstr ""
 "Naprawiono pewne przejścia w energii odnawialnej/obiegu wody na niektórych "
 "systemach"
 
-#: core/ChangeLog.qml:124
+#: core/ChangeLog.qml:125
 msgctxt "ChangeLog|"
 msgid "Fix dead keys ignored on Linux for typing activities"
 msgstr "Naprawiono martwe klawisze na Linuksie dla aktywności pisania"
 
-#: core/ChangeLog.qml:125
+#: core/ChangeLog.qml:126
 msgctxt "ChangeLog|"
 msgid "Fix level reset when changing level manually in Logical associations"
 msgstr ""
 "Naprawiono zerowanie się poziomu przy ręcznej zmianie poziomów w logicznych "
 "skojarzeniach"
 
-#: core/ChangeLog.qml:129
+#: core/ChangeLog.qml:130
 msgctxt "ChangeLog|"
 msgid ""
 "Fix Alphabet sequence, Even and odd numbers and Numbers in order activities"
@@ -29145,37 +29150,37 @@ msgstr ""
 "Naprawiono szereg alfabetyczny, liczby parzyste i nieparzyste oraz liczby w "
 "aktywnościach szeregowania"
 
-#: core/ChangeLog.qml:133 core/ChangeLog.qml:141
+#: core/ChangeLog.qml:134 core/ChangeLog.qml:142
 msgctxt "ChangeLog|"
 msgid "Several bug fixes"
 msgstr "Kilka poprawek błędów"
 
-#: core/ChangeLog.qml:135
+#: core/ChangeLog.qml:136
 msgctxt "ChangeLog|"
 msgid "Translation updated for Russian"
 msgstr "Uaktualniono tłumaczenie na rosyjski"
 
-#: core/ChangeLog.qml:136
+#: core/ChangeLog.qml:137
 msgctxt "ChangeLog|"
 msgid "New voices for Norwegian Nynorsk"
 msgstr "Nowe głosy dla norweskiego nynorsk"
 
-#: core/ChangeLog.qml:140
+#: core/ChangeLog.qml:141
 msgctxt "ChangeLog|"
 msgid "Translations added for Breton, Czech and Macedonian"
 msgstr "Dodano tłumaczenie na bretoński, czeski i macedoński."
 
-#: core/ChangeLog.qml:145
+#: core/ChangeLog.qml:146
 msgctxt "ChangeLog|"
 msgid "Translation added for Azerbaijani"
 msgstr "Dodano tłumaczenie na azerbejdżański."
 
-#: core/ChangeLog.qml:146
+#: core/ChangeLog.qml:147
 msgctxt "ChangeLog|"
 msgid "New maps and update of the maps for geography activities"
 msgstr "Nowe mapy i uaktualnienie map dla aktywności geograficznych"
 
-#: core/ChangeLog.qml:147
+#: core/ChangeLog.qml:148
 msgctxt "ChangeLog|"
 msgid ""
 "New dataset containing loops operations for programming maze, and make "
@@ -29184,7 +29189,7 @@ msgstr ""
 "Nowy zestaw danych zawierający działania pętli do zaprogramowania labiryntu "
 "i umożliwienia tłumaczenia obrazów samouczka"
 
-#: core/ChangeLog.qml:148
+#: core/ChangeLog.qml:149
 msgctxt "ChangeLog|"
 msgid ""
 "Addition of a level to teach voltage source loop in analog electricity "
@@ -29193,58 +29198,58 @@ msgstr ""
 "Dodatek poziomu, uczący o pętli źródłowej napięcia w aktywności "
 "elektryczności analogowej"
 
-#: core/ChangeLog.qml:158
+#: core/ChangeLog.qml:159
 msgctxt "ChangeLog|"
 msgid "New Activity Settings menu, with dataset selection"
 msgstr "Nowe menu ustawień aktywności, z wyborem zestawu danych"
 
-#: core/ChangeLog.qml:164
+#: core/ChangeLog.qml:165
 msgctxt "ChangeLog|"
 msgid "New sub-categories to organize activities"
 msgstr "Nowe podkategorie do porządkowania aktywności"
 
-#: core/ChangeLog.qml:165
+#: core/ChangeLog.qml:166
 msgctxt "ChangeLog|"
 msgid "Translation added for Macedonian."
 msgstr "Dodano tłumaczenie na Macedoński."
 
-#: core/ChangeLog.qml:166
+#: core/ChangeLog.qml:167
 msgctxt "ChangeLog|"
 msgid "New activities Programming Maze and Baby Tangram"
 msgstr ""
 "Nowe aktywności takie jak programistyczny labirynt oraz dziecięcy Tanagram"
 
-#: core/ChangeLog.qml:167
+#: core/ChangeLog.qml:168
 msgctxt "ChangeLog|"
 msgid "New background music and volume settings."
 msgstr "Nowa muzyka w tle i ustawienia głośności."
 
-#: core/ChangeLog.qml:168
+#: core/ChangeLog.qml:169
 msgctxt "ChangeLog|"
 msgid "New speed setting in several activities."
 msgstr "Nowe ustawienie szybkości w kilku aktywnościach."
 
-#: core/ChangeLog.qml:169
+#: core/ChangeLog.qml:170
 msgctxt "ChangeLog|"
 msgid "New option in chess to display captured pieces."
 msgstr "Nowa opcja w szachach do wyświetlania pokonanych figur."
 
-#: core/ChangeLog.qml:170
+#: core/ChangeLog.qml:171
 msgctxt "ChangeLog|"
 msgid "New images in Colors, Advanced colors and Target game."
 msgstr "Nowe obrazy w grze kolorów, zaawansowanych kolorów i celu."
 
-#: core/ChangeLog.qml:171
+#: core/ChangeLog.qml:172
 msgctxt "ChangeLog|"
 msgid "New voices for US English."
 msgstr "Nowe głosy dla amerykańskiego."
 
-#: core/ChangeLog.qml:172 core/ChangeLog.qml:180
+#: core/ChangeLog.qml:173 core/ChangeLog.qml:181
 msgctxt "ChangeLog|"
 msgid "Many little fixes and improvements."
 msgstr "Wiele małych poprawek i ulepszeń."
 
-#: core/ChangeLog.qml:173
+#: core/ChangeLog.qml:174
 msgctxt "ChangeLog|"
 msgid ""
 "Translation updated for multiple languages (Breton, Brazilian Portuguese, "
@@ -29253,17 +29258,17 @@ msgstr ""
 "Uaktualniono tłumaczenia na wiele języków (bretoński, brazylijski "
 "portugalski, fiński...)"
 
-#: core/ChangeLog.qml:174
+#: core/ChangeLog.qml:175
 msgctxt "ChangeLog|"
 msgid "Add Russian dataset for Click on letter activity."
 msgstr "Dodano rosyjski zestaw danych do aktywności klikania na litery."
 
-#: core/ChangeLog.qml:175
+#: core/ChangeLog.qml:176
 msgctxt "ChangeLog|"
 msgid "Lang activity now available in Dutch."
 msgstr "Aktywność językowa jest teraz dostępna także po holendersku."
 
-#: core/ChangeLog.qml:176
+#: core/ChangeLog.qml:177
 msgctxt "ChangeLog|"
 msgid ""
 "Merge Norwegian counties Nord-Trøndelag and Sør-Trøndelag into Trøndelag in "
@@ -29272,19 +29277,19 @@ msgstr ""
 "Scalono kraje norweskie Nord-Trøndelag oraz Sør-Trøndelag w Trøndelag w "
 "aktywności krajów."
 
-#: core/ChangeLog.qml:177
+#: core/ChangeLog.qml:178
 msgctxt "ChangeLog|"
 msgid "Fix in braille activities where the cells start at 1, not 0."
 msgstr ""
 "Poprawka w aktywnościach Brailla, gdzie komórki zaczynają się od 1, a nie od "
 "0."
 
-#: core/ChangeLog.qml:178
+#: core/ChangeLog.qml:179
 msgctxt "ChangeLog|"
 msgid "Translation added for Basque, Hungarian and Malayalam."
 msgstr "Dodano tłumaczenie na: Baskijski, Węgierski i Malayalam."
 
-#: core/ChangeLog.qml:179
+#: core/ChangeLog.qml:180
 msgctxt "ChangeLog|"
 msgid ""
 "Loading/saving of creations (Baby Wordprocessor, Balance Box and Piano "
@@ -29293,47 +29298,47 @@ msgstr ""
 "Wczytywanie/zapisywanie prac (Dziecięcy Edytor Tekstu, Pudełko Równowagi i "
 "Kompozycje Pianistyczne)."
 
-#: core/ChangeLog.qml:180
+#: core/ChangeLog.qml:181
 msgctxt "ChangeLog|"
 msgid "Translations added for Scottish Gaelic."
 msgstr "Dodano tłumaczenie na: Szkocki Galicyjski."
 
-#: core/ChangeLog.qml:181
+#: core/ChangeLog.qml:182
 msgctxt "ChangeLog|"
 msgid "License page added in configuration."
 msgstr "Dodano stronę licencji w ustawieniach."
 
-#: core/ChangeLog.qml:181
+#: core/ChangeLog.qml:182
 msgctxt "ChangeLog|"
 msgid "Multiple changes on layouts to improve the ergonomy."
 msgstr "Wiele zmian w układzie w celu poprawy ergonomii."
 
-#: core/ChangeLog.qml:182
+#: core/ChangeLog.qml:183
 msgctxt "ChangeLog|"
 msgid "Lang activity now available in Polish, Swedish and Ukrainian."
 msgstr "Aktywność językowa od teraz dotępna po Polsku, Szwedzku i Ukrainsku."
 
-#: core/ChangeLog.qml:183
+#: core/ChangeLog.qml:184
 msgctxt "ChangeLog|"
 msgid "Search feature."
 msgstr "Funkcja wyszukiwania."
 
-#: core/ChangeLog.qml:184
+#: core/ChangeLog.qml:185
 msgctxt "ChangeLog|"
 msgid "A Changelog."
 msgstr "Dziennik zmian."
 
-#: core/ChangeLog.qml:185
+#: core/ChangeLog.qml:186
 msgctxt "ChangeLog|"
 msgid "Many little fixes."
 msgstr "Wiele małych poprawek."
 
-#: core/ChangeLog.qml:185
+#: core/ChangeLog.qml:186
 msgctxt "ChangeLog|"
 msgid "Lang activity now available in French."
 msgstr "Aktywność językowa jest teraz dostępna także po francusku."
 
-#: core/ChangeLog.qml:186
+#: core/ChangeLog.qml:187
 msgctxt "ChangeLog|"
 msgid ""
 "Adding a loading overlay to let the user know that some actions are taking "
@@ -29342,7 +29347,7 @@ msgstr ""
 "Dodano nakładkę wczytywania, aby dać użytkownikowi poczucie, że w tle coś "
 "się dzieje (na przykład wczytuje się aktywność) i może zająć kilka sekund. "
 
-#: core/ChangeLog.qml:186
+#: core/ChangeLog.qml:187
 msgctxt "ChangeLog|"
 msgid ""
 "Translations added for: Catalan (Valencian), Chinese Traditional, Finnish "
@@ -29352,12 +29357,12 @@ msgstr ""
 "Fiński(przetłumaczono 92%), Rosyjski (przetłumaczono 98%), Slovak "
 "(przetłumaczono 92%), Turecki."
 
-#: core/ChangeLog.qml:187
+#: core/ChangeLog.qml:188
 msgctxt "ChangeLog|"
 msgid "Translations added for: Slovenian, German, Galician."
 msgstr "Dodano tłumaczenie na: Słoweński, Niemiecki, Galicyjski"
 
-#: core/ChangeLog.qml:241
+#: core/ChangeLog.qml:242
 #, qt-format
 msgctxt "ChangeLog|"
 msgid "Version %1:"
