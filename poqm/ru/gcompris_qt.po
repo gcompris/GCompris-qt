@@ -24,7 +24,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-19 09:15+0200\n"
+"PO-Revision-Date: 2026-12-21 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -28754,7 +28754,7 @@ msgstr ""
 #: core/ChangeLog.qml:31
 msgctxt "ChangeLog|"
 msgid "Keyboard controls added to multiple activities"
-msgstr ""
+msgstr "Управление с клавиатуры добавлено во многие упражнения"
 
 #: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
 #: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76

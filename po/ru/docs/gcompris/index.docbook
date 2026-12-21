@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->23 сентября 2026 г.</date>
+>2027-02-18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.2</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -670,7 +670,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Авторские права на программу © Timothée Giet и другие, 2000–2025 </para>
+>Авторские права на программу © Timothée Giet и другие, 2000–2027 </para>
 
 <para
 >Олеся Герасименко<email
