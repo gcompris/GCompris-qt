@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-16 09:02+0100\n"
+"PO-Revision-Date: 2026-12-21 12:53+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -28545,7 +28545,7 @@ msgstr ""
 #: core/ChangeLog.qml:31
 msgctxt "ChangeLog|"
 msgid "Keyboard controls added to multiple activities"
-msgstr ""
+msgstr "V več dejavnosti so dodane kontrole s tipkovnico"
 
 #: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
 #: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76

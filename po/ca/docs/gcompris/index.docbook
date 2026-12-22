@@ -60,13 +60,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->23 de setembre de 2026</date>
+>18 de febrer de 2027</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.2</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -656,7 +656,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Copyright del programa © 2000–2025 Timothée Giet i altres </para>
+>Copyright del programa © 2000–2027 Timothée Giet i altres </para>
 
 <para
 >Traductor de la documentació: &credits.Antoni.Bella;</para

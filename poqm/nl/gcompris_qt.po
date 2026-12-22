@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-16 16:13+0100\n"
+"PO-Revision-Date: 2026-12-21 11:41+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Language: nl\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: activities/adjacent_numbers/ActivityConfig.qml:19
 #: activities/clickanddraw/ActivityConfig.qml:22
@@ -28868,7 +28868,7 @@ msgstr ""
 #: core/ChangeLog.qml:31
 msgctxt "ChangeLog|"
 msgid "Keyboard controls added to multiple activities"
-msgstr ""
+msgstr "Toetsenbordbesturing toegevoegd aan meerdere activiteiten"
 
 #: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
 #: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76

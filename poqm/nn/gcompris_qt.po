@@ -5452,8 +5452,6 @@ msgstr "Piltastar: Bla gjennom svara"
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
 #, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
 msgstr "Pil opp/ned: Auk eller reduser tempoet"
@@ -21321,8 +21319,6 @@ msgstr "Kjenn att alle notane for å fullføra kvart nivå."
 
 #: activities/note_names/ActivityInfo.qml:28
 #, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
 msgstr "Taltastar 1 til 7: Kvite tangentar"
@@ -21335,8 +21331,6 @@ msgstr "Pil ned: Vel førre frukt"
 
 #: activities/note_names/ActivityInfo.qml:30
 #, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
 msgstr "Pil høgre: Flytt kula til høgre"

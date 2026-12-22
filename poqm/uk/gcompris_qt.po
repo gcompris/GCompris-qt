@@ -11,7 +11,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: http://bugzilla.gnome.org/enter_bug.cgi?"
 "product=gcompris&keywords=I18N+L10N&component=general\n"
 "POT-Creation-Date: 2014-11-09 17:30+0000\n"
-"PO-Revision-Date: 2026-12-16 11:12+0200\n"
+"PO-Revision-Date: 2026-12-21 19:04+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -28847,7 +28847,7 @@ msgstr ""
 #: core/ChangeLog.qml:31
 msgctxt "ChangeLog|"
 msgid "Keyboard controls added to multiple activities"
-msgstr ""
+msgstr "До декількох вправ додано можливість керування з клавіатури"
 
 #: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
 #: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76
