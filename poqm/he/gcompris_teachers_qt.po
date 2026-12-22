@@ -1406,6 +1406,8 @@ msgid ""
 "Always provide letters in ascending order (e.g., a, b, c); the sorting mode "
 "option handles reversing to descending (c, b, a)."
 msgstr ""
+"תמיד לספק אותיות בסדר עולה (למשל: א, ב, ג או a, b ,c), אפשרות מצב הסידור "
+"מטפל בהיפוך לסדר יורד (ג, ב, א או c, b, a)."
 
 #: server/activities/ordering_alphabets/ActivityEditor.qml:18
 msgctxt "ActivityEditor|"
@@ -1438,12 +1440,10 @@ msgid "Dataset is empty."
 msgstr "סדרת הנתונים ריקה."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
-msgstr "„מספרים” לשלב %1 חייבים להכיל שתי רשומות לפחות."
+msgstr "שלב %1: „אותיות למיון” חייביות להכיל לפחות 2 אותיות."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
 #, qt-format
@@ -1452,12 +1452,9 @@ msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "השגיאות הבאות דורשות תיקון:<ul>%1</ul>"
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:15
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
 msgctxt "ActivityEditor|"
 msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
-msgstr "„מספרי התחלה” חייב להכיל מספרים בלבד, ולא יכול להיות ריק."
+msgstr "„מספרים למיון” חייבים להכיל מספרים בלבד, ולפחות שניים כאלה."
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1465,6 +1462,8 @@ msgid ""
 "Always provide numbers in ascending order (1, 2, 3); the sorting mode option "
 "handles reversing to descending (3, 2, 1)."
 msgstr ""
+"תמיד לספק מספרים בסדר עולה (למשל: 1, 2, 3), אפשרות מצב הסידור מטפל בהיפוך "
+"לסדר יורד (3, 2 ,1)."
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
 msgctxt "OrderingNumbersDataDisplay|"
@@ -1502,26 +1501,22 @@ msgid "Dataset is empty."
 msgstr "סדרת הנתונים ריקה."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
-msgstr "„מספרים” לשלב %1 חייבים להכיל שתי רשומות לפחות."
+msgstr "שלב %1: „מספרים למיון” חייבים להכיל לפחות 2 מספרים."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
 #, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain numbers only."
-msgstr ""
+msgstr "שלב %1: „מספרים למיון” חייבים להכיל מספרים בלבד."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
-#, fuzzy, qt-format
-#| msgctxt "ActivityEditor|"
-#| msgid "All numbers must be positive integers"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: numbers must be in ascending order."
-msgstr "כל המספרים חייבים להיות שלמים וחיוביים"
+msgstr "שלב %1: המספרים חייבים להיות בסדר עולה."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
 #, qt-format

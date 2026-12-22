@@ -27935,34 +27935,39 @@ msgstr ""
 "ચોક્કસ માહિતી સંગ્રહો સાથે પ્રવૃત્તિઓની યાદીને ક્રમબદ્ધ ચલાવવા માટે નવો કમાન્ડ-લાઇન "
 "વિકલ્પ (--with-sequence sequence.json)"
 
-#: core/ChangeLog.qml:31 core/ChangeLog.qml:48 core/ChangeLog.qml:54
-#: core/ChangeLog.qml:60 core/ChangeLog.qml:69 core/ChangeLog.qml:75
-#: core/ChangeLog.qml:80 core/ChangeLog.qml:86 core/ChangeLog.qml:115
-#: core/ChangeLog.qml:150 core/ChangeLog.qml:153 core/ChangeLog.qml:159
+#: core/ChangeLog.qml:31
+msgctxt "ChangeLog|"
+msgid "Keyboard controls added to multiple activities"
+msgstr ""
+
+#: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
+#: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76
+#: core/ChangeLog.qml:81 core/ChangeLog.qml:87 core/ChangeLog.qml:116
+#: core/ChangeLog.qml:151 core/ChangeLog.qml:154 core/ChangeLog.qml:160
 msgctxt "ChangeLog|"
 msgid "Many usability improvements"
 msgstr "ઘણા ઉપયોગિતા સુધારાઓ"
 
-#: core/ChangeLog.qml:32 core/ChangeLog.qml:37 core/ChangeLog.qml:41
-#: core/ChangeLog.qml:49 core/ChangeLog.qml:55 core/ChangeLog.qml:62
-#: core/ChangeLog.qml:70 core/ChangeLog.qml:76 core/ChangeLog.qml:81
-#: core/ChangeLog.qml:88 core/ChangeLog.qml:97 core/ChangeLog.qml:104
-#: core/ChangeLog.qml:117 core/ChangeLog.qml:155 core/ChangeLog.qml:161
+#: core/ChangeLog.qml:33 core/ChangeLog.qml:38 core/ChangeLog.qml:42
+#: core/ChangeLog.qml:50 core/ChangeLog.qml:56 core/ChangeLog.qml:63
+#: core/ChangeLog.qml:71 core/ChangeLog.qml:77 core/ChangeLog.qml:82
+#: core/ChangeLog.qml:89 core/ChangeLog.qml:98 core/ChangeLog.qml:105
+#: core/ChangeLog.qml:118 core/ChangeLog.qml:156 core/ChangeLog.qml:162
 msgctxt "ChangeLog|"
 msgid "Many bug fixes"
 msgstr "ઘણા બગ ફિક્સ"
 
-#: core/ChangeLog.qml:45
+#: core/ChangeLog.qml:46
 msgctxt "ChangeLog|"
 msgid "Translation added for Kannada and Tamil"
 msgstr "કન્નડ અને તમિલ માટે અનુવાદ ઉમેરવામાં આવ્યો"
 
-#: core/ChangeLog.qml:46
+#: core/ChangeLog.qml:47
 msgctxt "ChangeLog|"
 msgid "New command-line option to set the locale (--locale locale)"
 msgstr "લોકેલ સેટ કરવા માટે નવો કમાન્ડ-લાઈન વિકલ્પ (--locale locale)"
 
-#: core/ChangeLog.qml:47
+#: core/ChangeLog.qml:48
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option to show/hide the Home button (--hide-home-button/--"
@@ -27971,19 +27976,19 @@ msgstr ""
 "હોમ બટન બતાવવા/છુપાવવા માટે નવો કમાન્ડ-લાઈન વિકલ્પ (--hide-home-button/--show-"
 "home-button)"
 
-#: core/ChangeLog.qml:59
+#: core/ChangeLog.qml:60
 msgctxt "ChangeLog|"
 msgid "Translation added for Sanskrit"
 msgstr "સંસ્કૃત માટે અનુવાદ ઉમેરવામાં આવ્યો"
 
-#: core/ChangeLog.qml:61 core/ChangeLog.qml:87 core/ChangeLog.qml:96
-#: core/ChangeLog.qml:103 core/ChangeLog.qml:116 core/ChangeLog.qml:134
-#: core/ChangeLog.qml:149 core/ChangeLog.qml:154 core/ChangeLog.qml:160
+#: core/ChangeLog.qml:62 core/ChangeLog.qml:88 core/ChangeLog.qml:97
+#: core/ChangeLog.qml:104 core/ChangeLog.qml:117 core/ChangeLog.qml:135
+#: core/ChangeLog.qml:150 core/ChangeLog.qml:155 core/ChangeLog.qml:161
 msgctxt "ChangeLog|"
 msgid "Many new images"
 msgstr "ઘણી નવી છબીઓ"
 
-#: core/ChangeLog.qml:63
+#: core/ChangeLog.qml:64
 msgctxt "ChangeLog|"
 msgid ""
 "Automatic application of new language when changing it in the menu (no need "
@@ -27991,27 +27996,27 @@ msgid ""
 msgstr ""
 "મેનુમાં ભાષા બદલતી વખતે નવી ભાષાનો સ્વચાલિત અમલ (GCompris ફરીથી શરૂ કરવાની જરૂર નથી)"
 
-#: core/ChangeLog.qml:64
+#: core/ChangeLog.qml:65
 msgctxt "ChangeLog|"
 msgid "Add splash screen at startup"
 msgstr "શરૂઆતમાં સ્પ્લેશ સ્ક્રીન ઉમેરો"
 
-#: core/ChangeLog.qml:65
+#: core/ChangeLog.qml:66
 msgctxt "ChangeLog|"
 msgid "New command-line option to switch the renderer (--renderer renderer)"
 msgstr "રેન્ડરર બદલવા માટે નવો કમાન્ડ-લાઈન વિકલ્પ (--renderer renderer)"
 
-#: core/ChangeLog.qml:74
+#: core/ChangeLog.qml:75
 msgctxt "ChangeLog|"
 msgid "Translation added for Latvian"
 msgstr "લાતવિયન માટે અનુવાદ ઉમેરવામાં આવ્યો"
 
-#: core/ChangeLog.qml:85
+#: core/ChangeLog.qml:86
 msgctxt "ChangeLog|"
 msgid "Translations added for Bulgarian, Galician and Swahili"
 msgstr "બલ્ગેરિયન, ગેલિસિયન અને સ્વાહિલી માટે અનુવાદ ઉમેરવામાં આવ્યા"
 
-#: core/ChangeLog.qml:89
+#: core/ChangeLog.qml:90
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option to directly start an activity at a specific level (--"
@@ -28020,17 +28025,17 @@ msgstr ""
 "કોઈ ચોક્કસ સ્તર પર પ્રવૃત્તિ શરૂ કરવા માટે નવો કમાન્ડ-લાઈન વિકલ્પ (--start-level "
 "level, જે --launch activity સાથે વાપરવો)"
 
-#: core/ChangeLog.qml:94
+#: core/ChangeLog.qml:95
 msgctxt "ChangeLog|"
 msgid "Translations added for Arabic and Esperanto"
 msgstr "અરબી અને એસ્પેરાન્ટો માટે અનુવાદ ઉમેરવામાં આવ્યા"
 
-#: core/ChangeLog.qml:95 core/ChangeLog.qml:102
+#: core/ChangeLog.qml:96 core/ChangeLog.qml:103
 msgctxt "ChangeLog|"
 msgid "Many translation updates"
 msgstr "ઘણા અનુવાદ અપડેટ્સ"
 
-#: core/ChangeLog.qml:101
+#: core/ChangeLog.qml:102
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option (--difficulty {value|min-max}) to start GCompris at "
@@ -28039,22 +28044,22 @@ msgstr ""
 "ચોક્કસ મુશ્કેલી પર GCompris શરૂ કરવા માટે નવો કમાન્ડ-લાઈન વિકલ્પ (--difficulty "
 "{value|min-max})"
 
-#: core/ChangeLog.qml:108
+#: core/ChangeLog.qml:109
 msgctxt "ChangeLog|"
 msgid "Fix issue in comparator activity"
 msgstr "તુલનાત્મક પ્રવૃત્તિમાં સમસ્યાનું નિરાકરણ"
 
-#: core/ChangeLog.qml:112
+#: core/ChangeLog.qml:113
 msgctxt "ChangeLog|"
 msgid "Map of Spain added for geography activity"
 msgstr "ભૂગોળ પ્રવૃત્તિ માટે સ્પેનનો નકશો ઉમેરવામાં આવ્યો"
 
-#: core/ChangeLog.qml:113
+#: core/ChangeLog.qml:114
 msgctxt "ChangeLog|"
 msgid "Voices added for Ukrainian"
 msgstr "યુક્રેનિયન માટે અવાજો ઉમેરવામાં આવ્યા"
 
-#: core/ChangeLog.qml:114
+#: core/ChangeLog.qml:115
 msgctxt "ChangeLog|"
 msgid ""
 "New command-line option to list all the activities and start on a specific "
@@ -28063,71 +28068,71 @@ msgstr ""
 "બધી પ્રવૃત્તિઓની યાદી બનાવવા અને કોઈ ચોક્કસ પ્રવૃત્તિ પર શરૂ કરવા માટે નવો કમાન્ડ-લાઈન "
 "વિકલ્પ"
 
-#: core/ChangeLog.qml:121
+#: core/ChangeLog.qml:122
 msgctxt "ChangeLog|"
 msgid ""
 "Reduce the size of the packages for all platforms and of the external word "
 "images set"
 msgstr "બધા પ્લેટફોર્મ માટે પેકેજોનું કદ અને બાહ્ય શબ્દ છબીઓના સેટનું કદ ઘટાડવું"
 
-#: core/ChangeLog.qml:122
+#: core/ChangeLog.qml:123
 msgctxt "ChangeLog|"
 msgid "Improve images quality in several activities"
 msgstr "કેટલીક પ્રવૃત્તિઓમાં છબીઓની ગુણવત્તામાં સુધારો"
 
-#: core/ChangeLog.qml:123
+#: core/ChangeLog.qml:124
 msgctxt "ChangeLog|"
 msgid "Fix some transitions in renewable_energy/watercycle on some platforms"
 msgstr ""
 "કેટલાક પ્લેટફોર્મ પર renewable_energy/watercycle માં કેટલીક ટ્રાન્ઝિશન ઠીક કરવી"
 
-#: core/ChangeLog.qml:124
+#: core/ChangeLog.qml:125
 msgctxt "ChangeLog|"
 msgid "Fix dead keys ignored on Linux for typing activities"
 msgstr "ટાઈપિંગ પ્રવૃત્તિઓ માટે Linux પર અવગણવામાં આવેલી ડેડ કીઓ ઠીક કરવી"
 
-#: core/ChangeLog.qml:125
+#: core/ChangeLog.qml:126
 msgctxt "ChangeLog|"
 msgid "Fix level reset when changing level manually in Logical associations"
 msgstr "તાર્કિક જોડાણોમાં મેન્યુઅલી સ્તર બદલતી વખતે સ્તર રીસેટ કરવાની સમસ્યા ઠીક કરવી"
 
-#: core/ChangeLog.qml:129
+#: core/ChangeLog.qml:130
 msgctxt "ChangeLog|"
 msgid ""
 "Fix Alphabet sequence, Even and odd numbers and Numbers in order activities"
 msgstr "મૂળાક્ષર ક્રમ, બેકી અને એકી સંખ્યાઓ અને ક્રમમાં સંખ્યાઓ પ્રવૃત્તિઓ ઠીક કરવી"
 
-#: core/ChangeLog.qml:133 core/ChangeLog.qml:141
+#: core/ChangeLog.qml:134 core/ChangeLog.qml:142
 msgctxt "ChangeLog|"
 msgid "Several bug fixes"
 msgstr "ઘણા બગ ફિક્સ"
 
-#: core/ChangeLog.qml:135
+#: core/ChangeLog.qml:136
 msgctxt "ChangeLog|"
 msgid "Translation updated for Russian"
 msgstr "રશિયન માટે અનુવાદ અપડેટ કરવામાં આવ્યો"
 
-#: core/ChangeLog.qml:136
+#: core/ChangeLog.qml:137
 msgctxt "ChangeLog|"
 msgid "New voices for Norwegian Nynorsk"
 msgstr "નોર્વેજીયન નયનોર્સ્ક માટે નવા અવાજો"
 
-#: core/ChangeLog.qml:140
+#: core/ChangeLog.qml:141
 msgctxt "ChangeLog|"
 msgid "Translations added for Breton, Czech and Macedonian"
 msgstr "બ્રેટોન, ચેક અને મેસેડોનિયન માટે અનુવાદ ઉમેરવામાં આવ્યો"
 
-#: core/ChangeLog.qml:145
+#: core/ChangeLog.qml:146
 msgctxt "ChangeLog|"
 msgid "Translation added for Azerbaijani"
 msgstr "અઝરબૈજાની માટે અનુવાદ ઉમેરવામાં આવ્યો"
 
-#: core/ChangeLog.qml:146
+#: core/ChangeLog.qml:147
 msgctxt "ChangeLog|"
 msgid "New maps and update of the maps for geography activities"
 msgstr "ભૂગોળની પ્રવૃત્તિઓ માટે નવા નકશા અને નકશાઓનું અપડેટ"
 
-#: core/ChangeLog.qml:147
+#: core/ChangeLog.qml:148
 msgctxt "ChangeLog|"
 msgid ""
 "New dataset containing loops operations for programming maze, and make "
@@ -28135,64 +28140,64 @@ msgid ""
 msgstr ""
 "પ્રોગ્રામિંગ મેઝ માટે લૂપ ઓપરેશન ધરાવતું નવું માહિતી સંગ્રહ, અને ટ્યુટોરીયલ છબીઓનો અનુવાદ કર્યો"
 
-#: core/ChangeLog.qml:148
+#: core/ChangeLog.qml:149
 msgctxt "ChangeLog|"
 msgid ""
 "Addition of a level to teach voltage source loop in analog electricity "
 "activity"
 msgstr "એનાલોગ વીજળી પ્રવૃત્તિમાં વોલ્ટેજ સ્ત્રોત લૂપ શીખવવા માટે એક સ્તરનો ઉમેરો"
 
-#: core/ChangeLog.qml:158
+#: core/ChangeLog.qml:159
 msgctxt "ChangeLog|"
 msgid "New Activity Settings menu, with dataset selection"
 msgstr "નવું પ્રવૃત્તિ સેટિંગ્સ મેનૂ, માહિતી સંગ્રહ પસંદગી સાથે"
 
-#: core/ChangeLog.qml:164
+#: core/ChangeLog.qml:165
 msgctxt "ChangeLog|"
 msgid "New sub-categories to organize activities"
 msgstr "પ્રવૃત્તિઓને વ્યવસ્થિત કરવા માટે નવી પેટા-શ્રેણીઓ"
 
-#: core/ChangeLog.qml:165
+#: core/ChangeLog.qml:166
 msgctxt "ChangeLog|"
 msgid "Translation added for Macedonian."
 msgstr "મેસેડોનિયન માટે અનુવાદ ઉમેરવામાં આવ્યો."
 
-#: core/ChangeLog.qml:166
+#: core/ChangeLog.qml:167
 msgctxt "ChangeLog|"
 msgid "New activities Programming Maze and Baby Tangram"
 msgstr "નવી પ્રવૃત્તિઓ પ્રોગ્રામિંગ મેઝ અને બેબી ટેંગ્રામ"
 
-#: core/ChangeLog.qml:167
+#: core/ChangeLog.qml:168
 msgctxt "ChangeLog|"
 msgid "New background music and volume settings."
 msgstr "નવું બેકગ્રાઉન્ડ સંગીત અને વોલ્યુમ સેટિંગ્સ."
 
-#: core/ChangeLog.qml:168
+#: core/ChangeLog.qml:169
 msgctxt "ChangeLog|"
 msgid "New speed setting in several activities."
 msgstr "ઘણી પ્રવૃત્તિઓમાં નવી ઝડપ સેટિંગ."
 
-#: core/ChangeLog.qml:169
+#: core/ChangeLog.qml:170
 msgctxt "ChangeLog|"
 msgid "New option in chess to display captured pieces."
 msgstr "ચેસમાં પકડાયેલા ટુકડાઓ દર્શાવવા માટે નવો વિકલ્પ."
 
-#: core/ChangeLog.qml:170
+#: core/ChangeLog.qml:171
 msgctxt "ChangeLog|"
 msgid "New images in Colors, Advanced colors and Target game."
 msgstr "રંગો, એડવાન્સ્ડ રંગો અને ટાર્ગેટ ગેમમાં નવી છબીઓ."
 
-#: core/ChangeLog.qml:171
+#: core/ChangeLog.qml:172
 msgctxt "ChangeLog|"
 msgid "New voices for US English."
 msgstr "યુએસ અંગ્રેજી માટે નવા અવાજો."
 
-#: core/ChangeLog.qml:172 core/ChangeLog.qml:180
+#: core/ChangeLog.qml:173 core/ChangeLog.qml:181
 msgctxt "ChangeLog|"
 msgid "Many little fixes and improvements."
 msgstr "ઘણા નાના સુધારાઓ અને કામગીરીમાં સુધારો."
 
-#: core/ChangeLog.qml:173
+#: core/ChangeLog.qml:174
 msgctxt "ChangeLog|"
 msgid ""
 "Translation updated for multiple languages (Breton, Brazilian Portuguese, "
@@ -28200,17 +28205,17 @@ msgid ""
 msgstr ""
 "ઘણી ભાષાઓ માટે અનુવાદ અપડેટ કરવામાં આવ્યો (બ્રેટોન, બ્રાઝિલિયન પોર્ટુગીઝ, ફિનિશ...)."
 
-#: core/ChangeLog.qml:174
+#: core/ChangeLog.qml:175
 msgctxt "ChangeLog|"
 msgid "Add Russian dataset for Click on letter activity."
 msgstr "અક્ષર પર ક્લિક કરો પ્રવૃત્તિ માટે રશિયન માહિતી સંગ્રહ ઉમેરો."
 
-#: core/ChangeLog.qml:175
+#: core/ChangeLog.qml:176
 msgctxt "ChangeLog|"
 msgid "Lang activity now available in Dutch."
 msgstr "લેંગ પ્રવૃત્તિ હવે ડચમાં ઉપલબ્ધ છે."
 
-#: core/ChangeLog.qml:176
+#: core/ChangeLog.qml:177
 msgctxt "ChangeLog|"
 msgid ""
 "Merge Norwegian counties Nord-Trøndelag and Sør-Trøndelag into Trøndelag in "
@@ -28219,64 +28224,64 @@ msgstr ""
 "ભૂગોળ-દેશ પ્રવૃત્તિમાં નોર્વેજીયન કાઉન્ટીઓ નોર્ડ-ટ્રોન્ડેલેગ અને સોર્-ટ્રોન્ડેલેગને ટ્રોન્ડેલેગમાં મર્જ "
 "કરો."
 
-#: core/ChangeLog.qml:177
+#: core/ChangeLog.qml:178
 msgctxt "ChangeLog|"
 msgid "Fix in braille activities where the cells start at 1, not 0."
 msgstr "બ્રેઈલ પ્રવૃત્તિઓમાં ફિક્સ જ્યાં સેલ 0 થી નહીં, પણ 1 થી શરૂ થાય છે."
 
-#: core/ChangeLog.qml:178
+#: core/ChangeLog.qml:179
 msgctxt "ChangeLog|"
 msgid "Translation added for Basque, Hungarian and Malayalam."
 msgstr "બાસ્ક, હંગેરિયન અને મલયાલમ માટે અનુવાદ ઉમેરવામાં આવ્યો."
 
-#: core/ChangeLog.qml:179
+#: core/ChangeLog.qml:180
 msgctxt "ChangeLog|"
 msgid ""
 "Loading/saving of creations (Baby Wordprocessor, Balance Box and Piano "
 "Composition)."
 msgstr "સર્જનોનું લોડિંગ/સેવિંગ (બેબી વર્ડપ્રોસેસર, બેલેન્સ બોક્સ અને પિયાનો કમ્પોઝિશન)."
 
-#: core/ChangeLog.qml:180
+#: core/ChangeLog.qml:181
 msgctxt "ChangeLog|"
 msgid "Translations added for Scottish Gaelic."
 msgstr "સ્કોટિશ ગેલિક માટે અનુવાદો ઉમેરવામાં આવ્યા."
 
-#: core/ChangeLog.qml:181
+#: core/ChangeLog.qml:182
 msgctxt "ChangeLog|"
 msgid "License page added in configuration."
 msgstr "કોન્ફિગરેશનમાં લાયસન્સ પૃષ્ઠ ઉમેરવામાં આવ્યું."
 
-#: core/ChangeLog.qml:181
+#: core/ChangeLog.qml:182
 msgctxt "ChangeLog|"
 msgid "Multiple changes on layouts to improve the ergonomy."
 msgstr "એર્ગોનોમી સુધારવા માટે લેઆઉટમાં ઘણા ફેરફારો."
 
-#: core/ChangeLog.qml:182
+#: core/ChangeLog.qml:183
 msgctxt "ChangeLog|"
 msgid "Lang activity now available in Polish, Swedish and Ukrainian."
 msgstr "લેંગ પ્રવૃત્તિ હવે પોલિશ, સ્વીડિશ અને યુક્રેનિયનમાં ઉપલબ્ધ છે."
 
-#: core/ChangeLog.qml:183
+#: core/ChangeLog.qml:184
 msgctxt "ChangeLog|"
 msgid "Search feature."
 msgstr "શોધ સુવિધા."
 
-#: core/ChangeLog.qml:184
+#: core/ChangeLog.qml:185
 msgctxt "ChangeLog|"
 msgid "A Changelog."
 msgstr "એક ચેન્જલોગ."
 
-#: core/ChangeLog.qml:185
+#: core/ChangeLog.qml:186
 msgctxt "ChangeLog|"
 msgid "Many little fixes."
 msgstr "ઘણા નાના સુધારાઓ."
 
-#: core/ChangeLog.qml:185
+#: core/ChangeLog.qml:186
 msgctxt "ChangeLog|"
 msgid "Lang activity now available in French."
 msgstr "લેંગ પ્રવૃત્તિ હવે ફ્રેન્ચમાં ઉપલબ્ધ છે."
 
-#: core/ChangeLog.qml:186
+#: core/ChangeLog.qml:187
 msgctxt "ChangeLog|"
 msgid ""
 "Adding a loading overlay to let the user know that some actions are taking "
@@ -28285,7 +28290,7 @@ msgstr ""
 "લોડિંગ ઓવરલે ઉમેરવું જેથી વપરાશકર્તાને ખબર પડે કે કેટલીક ક્રિયાઓ થઈ રહી છે (દાખલા તરીકે "
 "કોઈ પ્રવૃત્તિ લોડ કરવી) અને તેમાં થોડી સેકન્ડો લાગી શકે છે."
 
-#: core/ChangeLog.qml:186
+#: core/ChangeLog.qml:187
 msgctxt "ChangeLog|"
 msgid ""
 "Translations added for: Catalan (Valencian), Chinese Traditional, Finnish "
@@ -28294,12 +28299,12 @@ msgstr ""
 "અનુવાદો ઉમેર્યા: કેટલાન (વેલેન્સિયન), પરંપરાગત ચાઈનીઝ, ફિનિશ (92% અનુવાદિત), રશિયન "
 "(98% અનુવાદિત), સ્લોવાક (92% અનુવાદિત), ટર્કિશ."
 
-#: core/ChangeLog.qml:187
+#: core/ChangeLog.qml:188
 msgctxt "ChangeLog|"
 msgid "Translations added for: Slovenian, German, Galician."
 msgstr "અનુવાદો ઉમેર્યા: સ્લોવેનિયન, જર્મન, ગેલિશિયન."
 
-#: core/ChangeLog.qml:241
+#: core/ChangeLog.qml:242
 #, qt-format
 msgctxt "ChangeLog|"
 msgid "Version %1:"
