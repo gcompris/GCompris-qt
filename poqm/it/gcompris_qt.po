@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gcompris_qt\n"
-"PO-Revision-Date: 2026-12-09 17:17+0100\n"
+"PO-Revision-Date: 2026-12-21 14:04+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Qt-Contexts: true\n"
 
 #: activities/adjacent_numbers/ActivityConfig.qml:19
@@ -3848,12 +3848,9 @@ msgstr ""
 "in entrambe le direzioni."
 
 #: activities/canal_lock/ActivityInfo.qml:26
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Space or Enter: click on selected button."
 msgctxt "ActivityInfo|"
 msgid "Space or Enter: click on selected item"
-msgstr "Barra spaziatrice o Invio: fai clic sul pulsante selezionato."
+msgstr "Barra spaziatrice o Invio: fai clic sull'elemento selezionato"
 
 #: activities/canal_lock/CanalLock.qml:133
 msgctxt "CanalLock|"
@@ -5587,21 +5584,15 @@ msgstr ""
 
 #: activities/color_mix/ActivityInfo.qml:27
 #: activities/color_mix_light/ActivityInfo.qml:27
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down arrows: navigate through the answer list"
 msgctxt "ActivityInfo|"
 msgid "Left and Right arrows: navigate through the color sliders"
-msgstr "Frecce direzionali: naviga nell'elenco delle risposte"
+msgstr "Frecce sinistra e destra: per spostarsi tra i cursori dei colori"
 
 #: activities/color_mix/ActivityInfo.qml:28
 #: activities/color_mix_light/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Up and Down: increase or decrease the tempo"
 msgctxt "ActivityInfo|"
 msgid "Up and Down arrows: increase or decrease the selected slider"
-msgstr "Su e giù: aumenta o riduci il tempo"
+msgstr "Frecce su e giù: aumenta o riduci il cursore selezionato"
 
 # In questo caso non potrebbe essere "Abbina il colore"?
 #: activities/color_mix/ColorMix.qml:152
@@ -21614,33 +21605,24 @@ msgstr ""
 "punteggio del 100% per completare il livello."
 
 #: activities/note_names/ActivityInfo.qml:28
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Digits 1 to 7: white keys"
 msgctxt "ActivityInfo|"
 msgid "Digits 1 to 7: white keys from C to B"
-msgstr "Cifre da 1 a 7: tasti bianchi"
+msgstr "Cifre da 1 a 7: tasti bianchi ca Do a Si"
 
 #: activities/note_names/ActivityInfo.qml:29
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Left arrow: previous template step"
 msgctxt "ActivityInfo|"
 msgid "Left arrow: move to previous octave"
-msgstr "Freccia sinistra: passaggio precedente del modello"
+msgstr "Freccia sinistra: passa all'ottava precedente"
 
 #: activities/note_names/ActivityInfo.qml:30
-#, fuzzy
-#| msgctxt "ActivityInfo|"
-#| msgid "Right arrow: move the token to the right"
 msgctxt "ActivityInfo|"
 msgid "Right arrow: move to next octave"
-msgstr "Freccia destra: sposta la pedina a destra"
+msgstr "Freccia destra: passa all'ottava successiva"
 
 #: activities/note_names/ActivityInfo.qml:31
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" or \"New note\" messages"
-msgstr ""
+msgstr "Qualsiasi tasto: chiudi i messaggi «Sono pronto» o «Nuova nota»"
 
 #: activities/note_names/NoteNames.qml:219
 #, qt-format
@@ -23547,7 +23529,7 @@ msgstr "Backspace o Canc: annulla"
 #: activities/play_rhythm/ActivityInfo.qml:37
 msgctxt "ActivityInfo|"
 msgid "Any key: close \"I am Ready\" message"
-msgstr ""
+msgstr "Qualsiasi tasto: chiudi il messaggio \"Sono pronto\""
 
 #: activities/play_piano/PlayPiano.qml:196
 msgctxt "PlayPiano|"
@@ -29028,7 +29010,7 @@ msgstr ""
 #: core/ChangeLog.qml:31
 msgctxt "ChangeLog|"
 msgid "Keyboard controls added to multiple activities"
-msgstr ""
+msgstr "Aggiunti comandi da tastiera a diverse attività"
 
 #: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
 #: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76
