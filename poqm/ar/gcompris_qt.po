@@ -3,7 +3,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-19 08:20+0400\n"
+"PO-Revision-Date: 2026-12-24 09:51+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -27908,7 +27908,7 @@ msgstr ""
 #: core/ChangeLog.qml:31
 msgctxt "ChangeLog|"
 msgid "Keyboard controls added to multiple activities"
-msgstr ""
+msgstr "أضيف التحكم بلوحة المفاتيح إلى العديد من الأنشطة"
 
 #: core/ChangeLog.qml:32 core/ChangeLog.qml:49 core/ChangeLog.qml:55
 #: core/ChangeLog.qml:61 core/ChangeLog.qml:70 core/ChangeLog.qml:76

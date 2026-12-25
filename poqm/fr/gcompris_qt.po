@@ -7209,7 +7209,7 @@ msgid ""
 "is of value 1."
 msgstr ""
 "La porte OU délivre un signal de sortie égal à 1 aussitôt qu'un signal "
-"d'entrée est à 1. Pour obtenir un 0 en sortie toutes les sorties doivent "
+"d'entrée est à 1. Pour obtenir un 0 en sortie toutes les entrées doivent "
 "être égales à 0."
 
 #: activities/digital_electricity/TutorialDataset.qml:174
