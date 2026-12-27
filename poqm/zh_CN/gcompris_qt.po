@@ -12,8 +12,8 @@ msgstr ""
 "X-Crowdin-Project: kdeorg\n"
 "X-Crowdin-Project-ID: 269464\n"
 "X-Crowdin-Language: zh-CN\n"
-"X-Crowdin-File: /kf6-trunk/messages/gcompris/gcompris_qt.pot\n"
-"X-Crowdin-File-ID: 53746\n"
+"X-Crowdin-File: /kf6-stable/messages/gcompris/gcompris_qt.pot\n"
+"X-Crowdin-File-ID: 56776\n"
 
 #: activities/adjacent_numbers/ActivityConfig.qml:19
 #: activities/clickanddraw/ActivityConfig.qml:22
@@ -26717,12 +26717,12 @@ msgstr "解：%1"
 #: activities/vertical_subtraction/VerticalSubtraction.qml:106
 msgctxt "VerticalSubtraction|"
 msgid "Write your own addition and solve it."
-msgstr ""
+msgstr "写出你自己的加法算式并求解。"
 
 #: activities/vertical_subtraction/VerticalSubtraction.qml:107
 msgctxt "VerticalSubtraction|"
 msgid "Write your own subtraction and solve it."
-msgstr ""
+msgstr "写出你自己的减法算式并求解。"
 
 #: activities/vertical_subtraction/VerticalSubtraction.qml:433
 msgctxt "VerticalSubtraction|"
@@ -27986,7 +27986,7 @@ msgstr ""
 #: core/main.qml:572 core/main.qml:591 core/main.qml:666
 msgctxt "main|"
 msgid "OK"
-msgstr "好的"
+msgstr "确定"
 
 #: core/main.qml:587
 msgctxt "main|"

@@ -12,8 +12,8 @@ msgstr ""
 "X-Crowdin-Project: kdeorg\n"
 "X-Crowdin-Project-ID: 269464\n"
 "X-Crowdin-Language: zh-CN\n"
-"X-Crowdin-File: /kf6-trunk/messages/gcompris/gcompris_teachers_qt.pot\n"
-"X-Crowdin-File-ID: 59806\n"
+"X-Crowdin-File: /kf6-stable/messages/gcompris/gcompris_teachers_qt.pot\n"
+"X-Crowdin-File-ID: 59804\n"
 
 #: server/activities/adjacent_numbers/ActivityEditor.qml:13
 #: server/activities/binary_bulb/ActivityEditor.qml:12
