@@ -92,6 +92,7 @@
   <summary xml:lang="lv">Izglītojoša spēle bērniem</summary>
   <summary xml:lang="nl">Educatief spel voor kinderen</summary>
   <summary xml:lang="nn">Leik-og-lær-spel for barn</summary>
+  <summary xml:lang="pa">ਬੱਚਿਆਂ ਲਈ ਬਹੁ-ਸਰਗਰਮੀ ਸਿੱਖਿਅਕ ਖੇਡ</summary>
   <summary xml:lang="pl">Gra edukacyjna z dla dzieci</summary>
   <summary xml:lang="pt-BR">Jogo educacional para crianças</summary>
   <summary xml:lang="ro">Joc educațional pentru copii</summary>
@@ -279,6 +280,7 @@
       <li xml:lang="lt">kompiuterio pažinimas: klaviatūra, pelė, įvairūs pelės gestai ir kt.</li>
       <li xml:lang="lv">dators: tastatūra, pele, dažādi žesti ar peli u.c.</li>
       <li xml:lang="nl">ontdekken van de computer: toetsenbord, muis, verschillende muisbewegingen, etc.</li>
+      <li xml:lang="pa">ਕੰਪਿਊਟਰ ਖੋਜ: ਕੀਬੋਰਡ, ਮਾਊਸ, ਵੱਖੋ-ਵੱਖ ਮਾਊਸ ਜੈਸਚਰ ਆਦਿ</li>
       <li xml:lang="pl">odkrywanie komputera: klawiatura, mysz, różne ruchy myszą, itp.</li>
       <li xml:lang="pt-BR">conhecendo o computador: teclado, mouse, diferentes movimentações com o mouse, etc.</li>
       <li xml:lang="ru">знакомство с компьютером: клавиатура, мышь, различные жесты мышью и так далее</li>
@@ -311,6 +313,7 @@
       <li xml:lang="lt">aritmetika: daugybos lentelė, skaičiavimas iš eilės, sudėtis ir atimtis, subalansuok svarstykles, suskaičiuok grąžą ir kt.</li>
       <li xml:lang="lv">aritmētika: atmiņas tabula, skaitīšana, spoguļattēls, svaru līdzsvarošana, atlikuma izdošana u.c.</li>
       <li xml:lang="nl">rekenen: tafels oefenen, reeksen, afbeelding spiegelen, de schaal in evenwicht brengen, wisselgeld geven, etc.</li>
+      <li xml:lang="pa">ਗਣਿਤ: ਸਾਰਣੀ ਯਾਦਦਾਸ਼ਤ, ਗਿਣਤੀ, ਮਿਰਰ ਚਿੱਤਰ, ਸਕੇਲ ਦੀ ਤੁਲਨਾ, ਜੋੜ ਘਟਾਓ ਆਦਿ।</li>
       <li xml:lang="pl">arytmetyka: tablice pamięciowe, wyliczanie, obraz lustrzany, wyrównoważanie wagi, wydawanie reszty, itp.</li>
       <li xml:lang="pt-BR">matemática: memória matemática, enumeração, imagens espelhadas, balanceamento de escalas, moedas e troco, etc.</li>
       <li xml:lang="ru">арифметика: игра «память» с подсчётом, счёт, отражение рисунка, уравновешивание весов, подсчёт сдачи и так далее</li>
@@ -342,6 +345,7 @@
       <li xml:lang="lt">mokslas: kanalų šliuzai, spalvų maišymas, elektros grandinė, gravitacija ir kt.</li>
       <li xml:lang="lv">zinātne: kanāla slūžas, krāsu jaukšana, gravitācija u.c.</li>
       <li xml:lang="nl">natuurkunde: de sluizen bedienen, mengen van kleuren, concept van zwaartekracht, etc.</li>
+      <li xml:lang="pa">ਵਿਗਿਆਨ: ਦਰਿਆ ਲਾਕ, ਰੰਗ ਮਿਲਾਉਣੇ, ਗੁਰੂਤਾ ਦਾ ਸਿਧਾਂਤ ਆਦਿ।</li>
       <li xml:lang="pl">nauka: śluza na kanale, mieszanie barw, poczucie grawitacji, itp.</li>
       <li xml:lang="pt-BR">ciência: comporta de canal, mistura de cores, conceito de gravidade, etc.</li>
       <li xml:lang="ru">наука: работа судоходного шлюза, смешивание цветов, представление о гравитации и так далее</li>
@@ -373,6 +377,7 @@
       <li xml:lang="lt">žaidimai: šachmatai, atminties lavinimas, sujunk 4, tic tac toe, Sudoku ir kt.</li>
       <li xml:lang="lv">spēles: atmiņa, četri rindā, krustiņi un nullītes, sudoku, Hanojas tornis u.c.</li>
       <li xml:lang="nl">spellen: geheugenspel, vier op een rij, boter kaas en eieren, sudoku, torens van hanoi, etc.</li>
+      <li xml:lang="pa">ਖੇਡਾਂ: ਮੈਮੋਰੀ, 4 ਜੋੜੋ, ਟਿਕ-ਟਾਕ ਟੋਏ, ਸਡੂਕੂ, ਹਨੋਈ ਦਾ ਮਿਨਾਰ ਆਦਿ।</li>
       <li xml:lang="pl">gry: na pamięć, łączenie czwórek, tic tac toe, sudoku, wieża hanoi, itp.</li>
       <li xml:lang="pt-BR">jogos: memória, ligue 4, jogo da velha, sudoku, torre de Hanói, etc.</li>
       <li xml:lang="ru">игры: память, соедини 4, крестики-нолики, судоку, Ханойская башня и так далее</li>
@@ -405,6 +410,7 @@
       <li xml:lang="lt">skaitymas: mokymasis skaityti ir kt.</li>
       <li xml:lang="lv">lasīšana: lasīšanas vingrinājumi u.c.</li>
       <li xml:lang="nl">lezen: lees oefening, etc.</li>
+      <li xml:lang="pa">ਪੜ੍ਹਨਾ: ਪੜ੍ਹਨ ਦਾ ਅਭਿਆਸ ਆਦਿ।</li>
       <li xml:lang="pl">czytanie: nauka czytania, itp.</li>
       <li xml:lang="pt-BR">leitura: prática de leitura, etc.</li>
       <li xml:lang="ru">чтение: упражнение в чтении и так далее</li>
@@ -437,6 +443,7 @@
       <li xml:lang="lt">kita: laikrodžio bei laiko pažinimas, Brailio raštas, labirintas, muzikos instrumentai ir kt.</li>
       <li xml:lang="lv">citas: pateikt laiku, Braila raksts, labirints, mūzikas instrumenti u.c.</li>
       <li xml:lang="nl">overig: leren klokkijken, het braille-systeem, doolhof, muziekinstrumenten, etc.</li>
+      <li xml:lang="pa">ਹੋਰ: ਮੈਨੂੰ ਵੇਲਾ ਦੱਸੋ, ਨੇਤਰਹੀਣਾਂ ਲਈ ਪ੍ਰਣਾਲੀ, ਬੁਝਾਰਤਾਂ, ਸੰਗੀਤ ਸਾਧਨ ਆਦਿ।</li>
       <li xml:lang="pl">inne: naucz się godzin na zegarze, systemu brajla, labiryntów, instrumentów muzycznych, itp.</li>
       <li xml:lang="pt-BR">outros: aprendendo a ver as horas, o sistema Braille, labirintos, instrumentos musicais, etc.</li>
       <li xml:lang="ru">другое: определение времени по часам, шрифт Брайля, лабиринт, музыкальные инструменты и так далее</li>
@@ -589,6 +596,7 @@
       <caption xml:lang="ml">"ഒരു വലിയ അക്ഷരത്തിൽ ക്ലിക്ക് ചെയ്യുക" പ്രവർത്തനം</caption>
       <caption xml:lang="nl">"Click op een hoofdletter" activiteit</caption>
       <caption xml:lang="nn">Aktiviteten «Trykk på ein stor bokstav»</caption>
+      <caption xml:lang="pa">ਅੰਗਰੇਜ਼ੀ ਦੇ ਕਿਸੇ ਵੱਡੇ ਅੱਖਰ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ" ਸਰਗਰਮੀ</caption>
       <caption xml:lang="pl">Aktywność "klikania na wielkie litery"</caption>
       <caption xml:lang="pt">Actividade para "Carregar numa letra maiúscula"</caption>
       <caption xml:lang="pt-BR">Atividade "Clique em uma letra maiúscula"</caption>
@@ -641,6 +649,7 @@
       <caption xml:lang="ml">"ക്ലോക്ക് പഠനം" പ്രവർത്തനം</caption>
       <caption xml:lang="nl">Activiteit "Leren klok kijken</caption>
       <caption xml:lang="nn">Aktiviteten «Lær klokka»</caption>
+      <caption xml:lang="pa">"ਘੜੀ ਬਾਰੇ ਸਿੱਖਣਾ" ਸਰਗਰਮੀ</caption>
       <caption xml:lang="pl">Aktywność "nauki zegara"</caption>
       <caption xml:lang="pt">Actividade para "Descobrir o Relógio"</caption>
       <caption xml:lang="pt-BR">Atividade "O Relógio"</caption>
@@ -692,6 +701,7 @@
       <caption xml:lang="ml">"ചായത്തിന്റെ നിറങ്ങൾ കൂട്ടിക്കലർത്താം" പ്രവർത്തനം</caption>
       <caption xml:lang="nl">Activiteit "Verfkleuren mengen"</caption>
       <caption xml:lang="nn">Aktiviteten «Blanda målingsfargar»</caption>
+      <caption xml:lang="pa">"ਪੇਂਟ ਦੇ ਰੰਗ ਨੂੰ ਮਿਲਾਉਣਾ" ਸਰਗਰਮੀ</caption>
       <caption xml:lang="pl">Aktywność "mieszania barw"</caption>
       <caption xml:lang="pt">Actividade para "Misturar a cor das tintas"</caption>
       <caption xml:lang="pt-BR">Atividade "Mistura de tintas coloridas"</caption>
@@ -847,6 +857,7 @@
       <caption xml:lang="ml">"എത്രയെണ്ണം?" പ്രവർത്തനം</caption>
       <caption xml:lang="nl">Activiteit "Tel het aantal items"</caption>
       <caption xml:lang="nn">Aktiviteten «Tel gjenstandane»</caption>
+      <caption xml:lang="pa">"ਚੀਜ਼ਾਂ ਦੀ ਗਿਣਤੀ" ਸਰਗਰਮੀ</caption>
       <caption xml:lang="pl">Aktywność "zliczania elementów"</caption>
       <caption xml:lang="pt">Actividade para "Contar os itens"</caption>
       <caption xml:lang="pt-BR">Atividade "Contagem de itens"</caption>
@@ -898,6 +909,7 @@
       <caption xml:lang="ml">"പതിനഞ്ചിന്റെ കളി" പ്രവർത്തനം</caption>
       <caption xml:lang="nl">Activiteit "Het vijftien-spel"</caption>
       <caption xml:lang="nn">Aktiviteten «Spelet 15»</caption>
+      <caption xml:lang="pa">"ਪੰਦਰਾਂ ਖੇਡ" ਸਰਗਰਮੀ</caption>
       <caption xml:lang="pl">Aktywność "gra w piętnaście"</caption>
       <caption xml:lang="pt">Actividade do "Jogo dos quinze"</caption>
       <caption xml:lang="pt-BR">Atividade "O jogo do quinze"</caption>
@@ -1000,6 +1012,7 @@
       <caption xml:lang="ml">"തട്ടുകളിലെ തൂക്കമൊപ്പിക്കൂ" പ്രവർത്തനം</caption>
       <caption xml:lang="nl">Activiteit "Breng de weegschaal in evenwicht"</caption>
       <caption xml:lang="nn">Aktiviteten «Få vekta i likevekt»</caption>
+      <caption xml:lang="pa">ਸਕੇਲਾਂ ਨੂੰ ਠੀਕ ਢੰਗ ਨਾਲ ਬਰਾਬਰ ਕਰਨਾ" ਸਰਗਰਮੀ</caption>
       <caption xml:lang="pl">Aktywność "zrównoważenia skal"</caption>
       <caption xml:lang="pt">Actividade para "Equilibrar as balanças adequadamente"</caption>
       <caption xml:lang="pt-BR">Atividade "Equilibre a balança"</caption>
@@ -1051,6 +1064,7 @@
       <caption xml:lang="ml">"ചെസ്സു കളിയുടെ അവസാനം" പ്രവർത്തനം</caption>
       <caption xml:lang="nl">Activiteit "Eindspel van schaken"</caption>
       <caption xml:lang="nn">Aktiviteten «Sluttspel i sjakk»</caption>
+      <caption xml:lang="pa">"ਸਤਰੰਜ਼ ਦੀ ਖੇਡ ਦੀ ਸਮਾਪਤੀ" ਸਰਗਰਮੀ</caption>
       <caption xml:lang="pl">Aktywność "zakończeń partii szachowych"</caption>
       <caption xml:lang="pt">Actividade de "Fim de jogo de xadrez"</caption>
       <caption xml:lang="pt-BR">Atividade "Finalize o jogo de xadrez"</caption>
