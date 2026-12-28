@@ -236,6 +236,7 @@ ActivityBase {
                         color: GCStyle.lightText
                         fontSize: regularSize
                         fontSizeMode: Text.Fit
+                        textFormat: TextEdit.RichText
                         width: mainArea.width - GCStyle.baseMargins * 2
                         height: Math.min((mainArea.height - GCStyle.baseMargins * 3) * 0.2, 60 * ApplicationInfo.ratio)
                         horizontalAlignment: Text.AlignHCenter
