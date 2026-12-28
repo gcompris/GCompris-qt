@@ -179,10 +179,11 @@ Rectangle {
 
     function deleteFile() {
         dialogOpened = true;
-        var filePath = filePrefix + sharedDirectoryPath + fileNames.get(creationsList.currentIndex).name
+        var displayPath = sharedDirectoryPath + fileNames.get(creationsList.currentIndex).name
+        var filePath = filePrefix + displayPath
         if(file.rmpath(filePath)) {
             Core.showMessageDialog(creationHandler,
-                                   qsTr("File deleted successfully!") + "<br><br>" + fileFullPath,
+                                   qsTr("File deleted successfully!") + "<br><br>" + displayPath,
                                    qsTr("OK"), null, "", null, function() { restoreFocusTimer.restart(); });
             if(usePngSnapshot) {
                 file.rmpath(replaceExtension(filePath, ".png"));
@@ -190,7 +191,7 @@ Rectangle {
         }
         else {
             Core.showMessageDialog(creationHandler,
-                                   qsTr("Unable to delete the file!") + "<br><br>" + fileFullPath,
+                                   qsTr("Unable to delete the file!") + "<br><br>" + displayPath,
                                    qsTr("OK"), null, "", null, function() { restoreFocusTimer.restart(); });
         }
 
