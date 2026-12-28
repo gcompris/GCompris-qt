@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the gcompris package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: gcompris\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-22 00:40+0000\n"
-"PO-Revision-Date: 2026-10-15 12:00+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "adjacent_numbers"
 #: activities/adjacent_numbers/ActivityInfo.qml:17
@@ -36,7 +37,7 @@ msgstr "spied uz vajadzīgās krāsas"
 msgid ""
 "Multiply the two numbers together and type in your answer before the balloon "
 "lands in the water"
-msgstr "Reizini divus skaitļus un ieraksti atbildi pirms balons iekrīt ūdenī"
+msgstr "Reizini divus skaitļus un ieraksti atbildi, pirms balons iekrīt ūdenī"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "algebra_div"
 #: activities/algebra_div/ActivityInfo.qml:18
@@ -45,7 +46,7 @@ msgid ""
 "Find the result of the division and type in your answer before the balloon "
 "lands in the water"
 msgstr ""
-"Atrodi dalīšana rezultātu un ieraksti atbildi pirms balons iekrīt ūdenī"
+"Atrodi dalīšanas rezultātu un ieraksti atbildi, pirms balons iekrīt ūdenī"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "algebra_minus"
 #: activities/algebra_minus/ActivityInfo.qml:18
@@ -53,7 +54,7 @@ msgstr ""
 msgid ""
 "Subtract the two numbers and type in your answer before the balloon lands in "
 "the water"
-msgstr "Atņem divus skaitļus un ieraksti atbildi pirms balons iekrīt ūdenī"
+msgstr "Atņem divus skaitļus un ieraksti atbildi, pirms balons iekrīt ūdenī"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "algebra_plus"
 #: activities/algebra_plus/ActivityInfo.qml:18
@@ -62,7 +63,7 @@ msgid ""
 "Add the two numbers together and type in your answer before the balloon "
 "lands in the water"
 msgstr ""
-"Saskaiti šos divus skaitļus un ieraksti atbildi pirms balons iekrīt ūdenī"
+"Saskaiti šos divus skaitļus un ieraksti atbildi, pirms balons iekrīt ūdenī"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "algorithm"
 #: activities/algorithm/ActivityInfo.qml:18
@@ -82,7 +83,7 @@ msgid ""
 "tokens before Tux."
 msgstr ""
 "Klikšķini uz kolonnas, kur vēlies, lai krīt tavs žetons, un mēģini rindā "
-"izkārtot četrus pirms to izdara Tukss."
+"izkārtot četrus, pirms to izdara Tukss."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "align4_2players"
 #: activities/align4_2players/ActivityInfo.qml:18
@@ -99,13 +100,13 @@ msgstr ""
 #, kde-format
 msgid ""
 "Move the helicopter to catch the clouds following the order of the alphabet."
-msgstr "Pārvieto helikopteri, lai noķertu mākoņus alfabēta secībā."
+msgstr "Pārvieto helikopteru, lai noķertu mākoņus alfabēta secībā."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "analog_electricity"
 #: activities/analog_electricity/ActivityInfo.qml:18
 #, kde-format
 msgid "Learn how analog electricity works and create your own circuit."
-msgstr "Mācies, kā strādā analogā elektrība un izveido savu ķēdi."
+msgstr "Mācies, kā darbojas analogā elektrība, un izveido savu ķēdi."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "baby_keyboard"
 #: activities/baby_keyboard/ActivityInfo.qml:18
@@ -133,8 +134,7 @@ msgstr ""
 #: activities/baby_wordprocessor/ActivityInfo.qml:18
 #, kde-format
 msgid "A simplistic word processor to play around with the keyboard"
-msgstr ""
-"Vienkāršota tekstu apstrādes programma, kas ļauj spēlēties ar tastatūru"
+msgstr "Vienkāršota tekstu apstrādes lietotne, kas ļauj spēlēties ar tastatūru"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "babymatch"
 #: activities/babymatch/ActivityInfo.qml:21
@@ -146,7 +146,7 @@ msgstr "Velc objektus līdz atbilstošajam attēlam"
 #: activities/babyshapes/ActivityInfo.qml:22
 #, kde-format
 msgid "Drag and drop the objects matching the shapes."
-msgstr "Velc objektus līdz atbilstošajai formai"
+msgstr "Velc objektus līdz atbilstošajai formai."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "balancebox"
 #: activities/balancebox/ActivityInfo.qml:21
@@ -171,8 +171,8 @@ msgid ""
 "Select the number of balls you wish to place in the holes and then click on "
 "the OK button. The winner is the one who hasn't put a ball in the red hole."
 msgstr ""
-"Izvēlies bumbu skaitu, kuras vēlies novietot caurumus un tas spied uz „Labi“ "
-"pogas. Uzvarētājs ir persona, kura nav novietojusi bumbu sarkanajā caurumā."
+"Izvēlies, cik bumbu vēlies ielikt caurumos, un tad spied uz „Labi“ pogas. "
+"Uzvar tas, kurš nav ielicis bumbu sarkanajā caurumā."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "binary_bulb"
 #: activities/binary_bulb/ActivityInfo.qml:18
@@ -181,14 +181,14 @@ msgid ""
 "Turn on the right bulbs to represent the binary of the given decimal number. "
 "When you have achieved it, press OK"
 msgstr ""
-"Ieslēdz pareizās spuldzes, lai parādītu dotā decimālskaitļa bināro skaitli. "
-"Pēc tā izdarīšanas, spied „Labi“"
+"Ieslēdz pareizās spuldzes, lai parādītu dotā decimālskaitļa bināro "
+"pierakstu. Kad tas izdarīts, spied „Labi“"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "braille_alphabets"
 #: activities/braille_alphabets/ActivityInfo.qml:18
 #, kde-format
 msgid "Click on Tux to start and then re-create the Braille cells."
-msgstr "Klikšķini uz Tuksa, lai sāktu un no jauna izveidot Braila šūnas."
+msgstr "Klikšķini uz Tuksa, lai sāktu, un no jauna izveido Braila šūnas."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "braille_fun"
 #: activities/braille_fun/ActivityInfo.qml:18
@@ -212,7 +212,7 @@ msgstr ""
 #: activities/calendar/ActivityInfo.qml:18
 #, kde-format
 msgid "Select the asked date on the calendar"
-msgstr "Atlasi prasītu datumu kalendārā"
+msgstr "Atlasi prasīto datumu kalendārā"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "canal_lock"
 #: activities/canal_lock/ActivityInfo.qml:18
@@ -222,9 +222,9 @@ msgid ""
 "on the valves to cause either a drop or an increase in the water level, and "
 "click on the gates to open or close a path."
 msgstr ""
-"Tu esi atbildīgs par slūžām un tavs uzdevums ir palīdzēt Tuksam tikt tām "
+"Tu esi atbildīgs par slūžām, un tavs uzdevums ir palīdzēt Tuksam tikt tām "
 "cauri. Spied uz vārstiem, lai liktu ūdens līmenim celties vai kristies, un "
-"uz vārtiem, lai atvērtu vai aizvērt ceļu."
+"uz vārtiem, lai atvērtu vai aizvērtu ceļu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "categorization"
 #: activities/categorization/ActivityInfo.qml:18
@@ -263,8 +263,8 @@ msgid ""
 "Click on a white chess piece and green boxes will appear to indicate all the "
 "movements that piece can make. Try and get the black king into checkmate."
 msgstr ""
-"Klikšķini uz baltā kauliņa, lai redzētu zaļās kastītes, kas norāda, kur "
-"kauliņš var iet. Mēģini melno karali iedzīt matā."
+"Klikšķini uz baltās figūras, un parādīsies zaļi lauciņi, kas norāda visus "
+"gājienus, ko šī figūra var veikt. Mēģini melnajam karalim pieteikt matu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "chronos"
 #: activities/chronos/ActivityInfo.qml:22
@@ -294,13 +294,13 @@ msgstr "Klikšķini uz atlasītajiem punktiem un zīmē"
 #: activities/clickgame/ActivityInfo.qml:18
 #, kde-format
 msgid "Catch the fish before they leave the aquarium."
-msgstr "Noķer zivi pirms tā atstāj akvāriju."
+msgstr "Noķer zivis, pirms tās atstāj akvāriju."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "clockgame"
 #: activities/clockgame/ActivityInfo.qml:18
 #, kde-format
 msgid "Drag and drop the needles of the clock to display the required time"
-msgstr "Velc pulksteņa adatas, lai parādītu prasīto laiku"
+msgstr "Velc pulksteņa rādītājus, lai parādītu prasīto laiku"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "color_mix"
 #: activities/color_mix/ActivityInfo.qml:18
@@ -353,7 +353,7 @@ msgstr "Aizvelc attēlus uz to attiecīgajiem mērķiem"
 #: activities/digital_electricity/ActivityInfo.qml:18
 #, kde-format
 msgid "Learn how digital electronics work and create your own circuit."
-msgstr "Mācies, kā strādā digitālā elektronika un izveido savu ķēdi."
+msgstr "Mācies, kā darbojas digitālā elektronika, un izveido savu ķēdi."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "drawing_wheels"
 #: activities/drawing_wheels/ActivityInfo.qml:22
@@ -406,7 +406,7 @@ msgstr ""
 #: activities/explore_farm_animals/ActivityInfo.qml:18
 #, kde-format
 msgid "Learn about farmyard animals and the noises that they make."
-msgstr "Mācies par fermas dzīvniekiem un to, kā viņi saka."
+msgstr "Mācies par fermas dzīvniekiem un to, kādas skaņas tie izdod."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "explore_monuments"
 #: activities/explore_monuments/ActivityInfo.qml:18
@@ -418,7 +418,7 @@ msgstr "Izpēti pieminekļus visā pasaulē."
 #: activities/explore_world_animals/ActivityInfo.qml:22
 #, kde-format
 msgid "Learn about world animals and locate them on a map."
-msgstr "Mācies par pasaule dzīvniekiem un atrodi tos kartē."
+msgstr "Mācies par pasaules dzīvniekiem un atrodi tos kartē."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "explore_world_music"
 #: activities/explore_world_music/ActivityInfo.qml:18
@@ -466,7 +466,7 @@ msgstr " Pārvieto peli vai pirkstu pa šļūteni, lai nodzēstu uguni."
 #: activities/football/ActivityInfo.qml:18
 #, kde-format
 msgid "Drag a line from the ball to set the speed and direction of your kick."
-msgstr "Velc līniju no bumbas, lai noteikti spēriena ātrumu un virzienu."
+msgstr "Velc līniju no bumbas, lai noteiktu spēriena ātrumu un virzienu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "fractions_create"
 #: activities/fractions_create/ActivityInfo.qml:17
@@ -503,7 +503,7 @@ msgstr "Velc objektus, lai pabeigtu karti."
 #: activities/gletters/ActivityInfo.qml:18
 #, kde-format
 msgid "Type the letters on your keyboard before they reach the ground."
-msgstr "Raksti tastatūrā burtus pirms tie sasniedz zemi."
+msgstr "Raksti tastatūrā burtus, pirms tie sasniedz zemi."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "gnumch-equality"
 #: activities/gnumch-equality/ActivityInfo.qml:18
@@ -523,7 +523,7 @@ msgid ""
 "number and press space to swallow them."
 msgstr ""
 "Ar bultiņu taustiņiem vadi skaitļu ēdāju līdz parādītā skaitļa dalītājiem un "
-"spied atstarpes taustiņu, lai to norītu."
+"spied atstarpes taustiņu, lai tos norītu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "gnumch-inequality"
 #: activities/gnumch-inequality/ActivityInfo.qml:19
@@ -542,7 +542,7 @@ msgid ""
 "Guide the number eater with the arrow keys to the multiples of the displayed "
 "number and press space to swallow them."
 msgstr ""
-"Ar bultiņu taustiņiem vai skaitļu ēdāju līdz parādītā skaitļa reizinātājiem "
+"Ar bultiņu taustiņiem vadi skaitļu ēdāju līdz parādītā skaitļa daudzkārtņiem "
 "un spied atstarpes taustiņu, lai tos norītu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "gnumch-primes"
@@ -579,7 +579,9 @@ msgstr "Norādi parādīto vārdu vārdšķiru."
 #: activities/graph-coloring/ActivityInfo.qml:18
 #, kde-format
 msgid "Color the graph so that no two adjacent nodes have the same color."
-msgstr "Aizkrāso diagrammu tā, lai blakus esošās daļas nebūtu vienā krāsā."
+msgstr ""
+"Izkrāso grafu tā, lai nekādām divām blakus esošām virsotnēm nebūtu vienāda "
+"krāsa."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "gravity"
 #: activities/gravity/ActivityInfo.qml:22
@@ -609,7 +611,7 @@ msgstr ""
 #: activities/guessnumber/ActivityInfo.qml:18
 #, kde-format
 msgid "Find out the number by typing a number from the range proposed."
-msgstr "Atrodi skaitli, rakstot skaitli norādītajā diapazonā"
+msgstr "Uzmini skaitli, ierakstot skaitli no norādītā diapazona."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "hangman"
 #: activities/hangman/ActivityInfo.qml:21
@@ -633,8 +635,8 @@ msgid ""
 "Rebuild the model tower on the right support. Take care, no disc may be "
 "placed atop a smaller disc."
 msgstr ""
-"Uzbūvē parādīto torni uz pareizajā vietā. Ievēro, ka uz mazāka diska nevar "
-"likt lielāku disku."
+"Uzbūvē parauga torni uz labā stieņa. Ievēro, ka disku nedrīkst likt uz "
+"mazāka diska."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "hexagon"
 #: activities/hexagon/ActivityInfo.qml:18
@@ -662,7 +664,7 @@ msgstr "Spied uz pareizā mūzikas instrumenta."
 #: activities/keyboard_training/ActivityInfo.qml:17
 #, kde-format
 msgid "Find the requested character and type it on the keyboard."
-msgstr "Atrodi prasīto rakstzīmi un raksti uz tastatūras."
+msgstr "Atrodi prasīto rakstzīmi un ieraksti to ar tastatūru."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "land_safe"
 #: activities/land_safe/ActivityInfo.qml:18
@@ -720,7 +722,7 @@ msgstr "Klikšķini uz kvadrātiem, lai reprezentētu atņemšanas rezultātu."
 #: activities/learn_digits/ActivityInfo.qml:18
 #, kde-format
 msgid "Click on the circles to match the given digit."
-msgstr "Klikšķini uz apļiem, lai atrast doto skaitli."
+msgstr "Klikšķini uz apļiem, lai atbilstu dotajam ciparam."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "learn_quantities"
 #: activities/learn_quantities/ActivityInfo.qml:17
@@ -780,8 +782,8 @@ msgid ""
 "Count the number of stars hidden under the hat and then click on the stars "
 "to indicate their number."
 msgstr ""
-"Saskaiti zvaigznes, kas slēpjas zem cepures un tad klikšķini uz zvaigznēm, "
-"lai norādītu to skaitli."
+"Saskaiti zvaigznes, kas slēpjas zem cepures, un tad klikšķini uz zvaigznēm, "
+"lai norādītu to skaitu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "maze"
 #: activities/maze/ActivityInfo.qml:18
@@ -820,8 +822,8 @@ msgid ""
 "Listen to the sound sequence played, and reproduce it by clicking on the "
 "xylophone's bars"
 msgstr ""
-"Noklausies atskaņoto skaņu, tad mēģini to atkārtot, klikšķinot uz ksilofona "
-"joslām"
+"Noklausies atskaņoto skaņu virkni, tad mēģini to atkārtot, klikšķinot uz "
+"ksilofona joslām"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "memory-case-association-tux"
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "memory-case-association"
@@ -837,8 +839,8 @@ msgstr "Atrodi lielā burta kartiņai atbilstošo mazā burta kartiņu."
 msgid ""
 "Match a number card with a card displaying the same number of butterflies."
 msgstr ""
-"Atrodi skaitļa kartiņai atbilstošo kartiņu, kas parāda to pašu taureņu "
-"skaitli."
+"Atrodi skaitļa kartiņai atbilstošo kartiņu, kurā redzams tikpat daudz "
+"tauriņu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "memory-math-minus"
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "memory-math-add-tux"
@@ -913,14 +915,14 @@ msgid ""
 "Find the missing letter and complete the word by clicking on one of the "
 "letters proposed on the side."
 msgstr ""
-"Atrodi trūkstošo burtu un pabeidz vārdu, klikšķinot uz kāda on malā "
+"Atrodi trūkstošo burtu un pabeidz vārdu, klikšķinot uz kāda no malā "
 "redzamajiem burtiem."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "money"
 #: activities/money/ActivityInfo.qml:18
 #, kde-format
 msgid "Click or tap on the money to pay."
-msgstr "Klikšķini vai uzsit uz naudas, lai spēlētu."
+msgstr "Klikšķini vai pieskaries naudai, lai samaksātu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "money_back_cents"
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "money_back"
@@ -928,19 +930,19 @@ msgstr "Klikšķini vai uzsit uz naudas, lai spēlētu."
 #: activities/money_back_cents/ActivityInfo.qml:18
 #, kde-format
 msgid "Click on the money at the bottom of the screen to give Tux his change."
-msgstr "Klikšķini uz naudas ekrāna apakšā, lai atdotu Tuksam atlikumu."
+msgstr "Klikšķini uz naudas ekrāna apakšā, lai izdotu Tuksam atlikumu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "money_cents"
 #: activities/money_cents/ActivityInfo.qml:18
 #, kde-format
 msgid "Click on the money to pay."
-msgstr "Klikšķini uz naudas, lai spēlētu."
+msgstr "Klikšķini uz naudas, lai samaksātu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "morse_code"
 #: activities/morse_code/ActivityInfo.qml:21
 #, kde-format
 msgid "Learn and practice the International Morse code"
-msgstr "Mācies un trenējies Starptautisko Morzes kodu"
+msgstr "Mācies un trenējies lietot starptautisko Morzes kodu"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "mosaic"
 #: activities/mosaic/ActivityInfo.qml:18
@@ -961,8 +963,8 @@ msgid ""
 "Click on the dot where you wish to place your piece and try to take all "
 "Tux's pieces."
 msgstr ""
-"Klikšķini uz punkta, kurā vēlies novietot savu gabaliņu un mēģini paņemt "
-"visus Tuksa gabaliņus."
+"Klikšķini uz punkta, kurā vēlies novietot savu kauliņu, un mēģini paņemt "
+"visus Tuksa kauliņus."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "nine_men_morris_2players"
 #: activities/nine_men_morris_2players/ActivityInfo.qml:18
@@ -971,8 +973,8 @@ msgid ""
 "Click on the dot where you wish to place your piece and try to take all your "
 "friend's pieces."
 msgstr ""
-"Klikšķini uz punkta, kur vēlies novietot savu gabaliņu un mēģini paņemt "
-"visus drauga gabaliņus."
+"Klikšķini uz punkta, kurā vēlies novietot savu kauliņu, un mēģini paņemt "
+"visus drauga kauliņus."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "note_names"
 #: activities/note_names/ActivityInfo.qml:21
@@ -984,7 +986,7 @@ msgstr "Atpazīsti noti un spied pareizo klavieru taustiņu"
 #: activities/number_sequence/ActivityInfo.qml:18
 #, kde-format
 msgid "Draw the picture by touching the numbers in ascending order."
-msgstr "Zīmē attēlu, pieskaroties skaitļiem augšupejošā secībā."
+msgstr "Zīmē attēlu, pieskaroties skaitļiem augošā secībā."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "numbers-odd-even"
 #: activities/numbers-odd-even/ActivityInfo.qml:18
@@ -1052,13 +1054,13 @@ msgstr ""
 #: activities/path_encoding_relative/ActivityInfo.qml:17
 #, kde-format
 msgid "Use the arrows to move Tux along the path and reach the target."
-msgstr "Izmanto bultiņas, lai pārvietotu Tuksu gar ceļu un sasniegtu mērķi."
+msgstr "Izmanto bultiņas, lai pārvietotu Tuksu pa ceļu un sasniegtu mērķi."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "peg_solitaire"
 #: activities/peg_solitaire/ActivityInfo.qml:17
 #, kde-format
 msgid "Remove all the pieces in the correct order until only one remains."
-msgstr "Noņem visus gabaliņus pareizā secībā līdz ir palicis tikai viens."
+msgstr "Noņem visus kauliņus pareizā secībā, līdz paliek tikai viens."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "penalty"
 #: activities/penalty/ActivityInfo.qml:18
@@ -1080,7 +1082,7 @@ msgid ""
 "Learn to compose piano music using the octaves and the tools presented above "
 "the staff."
 msgstr ""
-"Mācies komponēt klavieru skaņdarbus, izmantojot oktāvas un virs notīm "
+"Mācies komponēt klavieru skaņdarbus, izmantojot oktāvas un virs nošu līnijām "
 "redzamos rīkus."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "planegame"
@@ -1090,28 +1092,27 @@ msgid ""
 "Move the helicopter with the arrow keys and catch the numbers in the clouds, "
 "in ascending order."
 msgstr ""
-"Ar bultiņu taustiņiem pārvieto helikopteru un augšupejošā kārtībā ķer "
-"mākoņos redzamos skaitļus."
+"Ar bultiņu taustiņiem pārvieto helikopteru un augošā secībā ķer mākoņos "
+"redzamos skaitļus."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "play_piano"
 #: activities/play_piano/ActivityInfo.qml:22
 #, kde-format
 msgid "Click on the keyboard keys that match the notes that you see and hear"
 msgstr ""
-"Klikšķini uz tastatūras taustiņiem, kas atbilst redzamajām un dzirdamajām "
-"notīm"
+"Klikšķini uz klavieru taustiņiem, kas atbilst redzamajām un dzirdamajām notīm"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "play_rhythm"
 #: activities/play_rhythm/ActivityInfo.qml:22
 #, kde-format
 msgid "Click the drum to recreate the rhythm"
-msgstr "Klikšķini uz bungām, lai atjaunotu ritmu"
+msgstr "Klikšķini uz bungām, lai atkārtotu ritmu"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "polygons"
 #: activities/polygons/ActivityInfo.qml:22
 #, kde-format
 msgid "Draw the requested polygons by clicking on the grid."
-msgstr ""
+msgstr "Uzzīmē prasītos daudzstūrus, klikšķinot uz režģa."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "positions"
 #: activities/positions/ActivityInfo.qml:18
@@ -1131,7 +1132,8 @@ msgstr "Izkārto instrukcijas un ej pa pareizo ceļu, lai sasniegtu zivi."
 #, kde-format
 msgid "Observe the train and then click on the items to set up a similar train"
 msgstr ""
-"Apskati vilcienu un tad klikšķini uz vienībām, lai izveidotu līdzīgu vilcienu"
+"Apskati vilcienu un tad klikšķini uz vienumiem, lai izveidotu līdzīgu "
+"vilcienu"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "readingh"
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "readingv"
@@ -1145,15 +1147,14 @@ msgstr "Nolasi sarakstu ar vārdiem un pasaki, vai tajā ir dotais vārds."
 #: activities/redraw/ActivityInfo.qml:18
 #, kde-format
 msgid "Use the drawing tools to build an identical pattern on the right."
-msgstr "Izmanto zīmēšanas rīkus, lai labajā pusē izveidotu līdzīgu rakstu"
+msgstr "Izmanto zīmēšanas rīkus, lai labajā pusē izveidotu identisku rakstu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "redraw_symmetrical"
 #: activities/redraw_symmetrical/ActivityInfo.qml:18
 #, kde-format
 msgid ""
 "Use the drawing tools to reproduce symmetrically the pattern on the right."
-msgstr ""
-"Izmanto zīmēšanas rīkus, lai simetriski izveidoto līdzīgu rakstu labajā pusē."
+msgstr "Izmanto zīmēšanas rīkus, lai simetriski atveidotu rakstu labajā pusē."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "renewable_energy"
 #: activities/renewable_energy/ActivityInfo.qml:18
@@ -1175,7 +1176,7 @@ msgstr ""
 #: activities/roman_numerals/ActivityInfo.qml:18
 #, kde-format
 msgid "Learn and practice roman to arabic numerals conversion"
-msgstr "Mācies un trenējies pārveidošanu starp romiešu un arābu skaitļiem"
+msgstr "Mācies un trenējies pārveidot romiešu skaitļus arābu skaitļos"
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "scalesboard"
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "scalesboard_weight_avoirdupois"
@@ -1206,19 +1207,15 @@ msgstr "Atlasi krāsu un izkrāso rūtiņas pēc patikas, lai izveidotos zīmēj
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "sixteen"
 #: activities/sixteen/ActivityInfo.qml:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "Click or drag an element next to a free space, the element will move and "
-#| "release its space. You must put all the pieces in the correct order. The "
-#| "numbers on the pieces can help you."
+#, kde-format
 msgid ""
 "Click on an arrow to slide the corresponding row or column in this "
 "direction. You must put all the pieces in the correct order. The numbers on "
 "the pieces can help you."
 msgstr ""
-"Klikšķini vai velc elementu pie brīvās vietas, elements pārvietosies un "
-"atbrīvos tā vietu. Tev visi gabaliņi jāizvieto pareizā secībā. Tev palīdzēs "
-"uz tiem esošie skaitļi."
+"Klikšķini uz bultiņas, lai pabīdītu attiecīgo rindu vai kolonnu tajā "
+"virzienā. Tev visi gabaliņi jāizvieto pareizā secībā. Tev palīdzēs uz tiem "
+"esošie skaitļi."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "sketch"
 #: activities/sketch/ActivityInfo.qml:21
@@ -1233,8 +1230,8 @@ msgid ""
 "Count the number on the dice and type it on your keyboard before it reaches "
 "the ground."
 msgstr ""
-"Saskaiti punktiņus uz metamā kauliņa un raksti tos ar tastatūru pirms "
-"kauliņš ir nokritis."
+"Saskaiti punktiņus uz metamā kauliņa un ieraksti to skaitu ar tastatūru, "
+"pirms kauliņš nokrīt zemē."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "smallnumbers2"
 #: activities/smallnumbers2/ActivityInfo.qml:18
@@ -1267,7 +1264,7 @@ msgid ""
 "appear only once in a row, in a column and in a subregion if any."
 msgstr ""
 "Atlasi skaitli vai simbolu un klikšķini uz tā mērķa zonas. Katrs simbols "
-"rindā, kolonnā un kastē drīkst atkārtoties tikai vienu reizi."
+"drīkst parādīties tikai vienu reizi rindā, kolonnā un apgabalā (ja tāds ir)."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "superbrain"
 #: activities/superbrain/ActivityInfo.qml:18
@@ -1306,8 +1303,8 @@ msgid ""
 "number of the same operation to swap their position. Then, select the result "
 "box to type the result."
 msgstr ""
-"Izveido skaitļu pārus, kuru summas ir desmit. Atlasi skaitli, tad atlasi "
-"citu skaitli tajā pašā operācijā, lai tos samainītu vietām. P\"ec tam atlasi "
+"Izveido skaitļu pārus, kuru summa ir desmit. Atlasi skaitli, tad atlasi citu "
+"skaitli tajā pašā darbībā, lai tos samainītu vietām. Pēc tam atlasi "
 "rezultāta lauciņu un ieraksti rezultātu."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "tens_complement_find"
@@ -1338,8 +1335,8 @@ msgid ""
 "number in the list, then select an empty spot of an operation to move the "
 "selected number there."
 msgstr ""
-"Sadali darbību, lai tā sastāvētu ar skaitļu pāri, kuru summa ir desmit. "
-"Atlasi skaitli sarakstā, tad atlasi tukšu vietu darbībā, lai turp pārvietotu "
+"Sadali darbību tā, lai tajā būtu skaitļu pāris, kura summa ir desmit. Atlasi "
+"skaitli sarakstā, tad atlasi tukšu vietu darbībā, lai turp pārvietotu "
 "atlasīto skaitli."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "tic_tac_toe_2players"
@@ -1351,8 +1348,8 @@ msgid ""
 "Click on the square which you wish to mark and try to mark 3 consecutive "
 "squares before Tux."
 msgstr ""
-"Klikšķini uz kvadrāta, kurā vēlies atzīmēt un mēģini atzīmēt trīs lauciņus "
-"pēc kārtas pirms to izdara Tukss."
+"Klikšķini uz lauciņa, kuru vēlies atzīmēt, un mēģini atzīmēt trīs lauciņus "
+"pēc kārtas, pirms to izdara Tukss."
 
 #. i18n: intro voices, see GCompris-voices/README.md - activity: "traffic"
 #: activities/traffic/ActivityInfo.qml:18
@@ -1391,4 +1388,4 @@ msgstr ""
 #: activities/wordsgame/ActivityInfo.qml:18
 #, kde-format
 msgid "Type the words on your keyboard before they reach the ground."
-msgstr "Raksti tastatūrā vārdus pirms tie ir nokrituši uz zemes."
+msgstr "Raksti tastatūrā vārdus, pirms tie ir nokrituši zemē."

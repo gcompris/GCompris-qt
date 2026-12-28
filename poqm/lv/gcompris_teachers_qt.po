@@ -1,18 +1,20 @@
 # SPDX-FileCopyrightText: 2025-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-10-15 11:52+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Poedit 3.10\n"
+"X-Qt-Contexts: true\n"
 
 #: server/activities/adjacent_numbers/ActivityEditor.qml:13
 #: server/activities/binary_bulb/ActivityEditor.qml:12
@@ -37,10 +39,10 @@ msgid ""
 "minimum between the \"Sublevels\" value and the result of: (\"Maximum start "
 "number\" - \"Minimum start number\") / \"Step between numbers\" + 1."
 msgstr ""
-"Ir ir atlasīts „Nejaušs sākuma skaitlis“, apakšlīmeņu skaits būs minimālais "
+"Ja ir atlasīts „Nejaušs sākuma skaitlis“, apakšlīmeņu skaits būs minimālais "
 "skaits starp „Apakšlīmeņu“ vērtību un izteiksmes vērtību: („Maksimālais "
-"sākuma skaitlis“ − „Minimālais sākuma skaitlis“) / „Solis starp skaitļiem“ "
-"+1."
+"sākuma skaitlis“ − „Minimālais sākuma skaitlis“) / „Solis starp skaitļiem“ + "
+"1."
 
 #: server/activities/adjacent_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -50,7 +52,7 @@ msgid ""
 "sublevel."
 msgstr ""
 "Ja „Nejaušs sākuma skaitlis“ nav atlasīts, „Sākuma skaitļu“ saraksts drīkst "
-"saturēt tikai skaitļus, bet katrs no tiem tiks izmantots kā apakšlīmeņa "
+"saturēt tikai skaitļus, un katrs no tiem tiks izmantots kā apakšlīmeņa "
 "sākuma skaitlis."
 
 #: server/activities/adjacent_numbers/ActivityEditor.qml:19
@@ -62,16 +64,16 @@ msgid ""
 "1. Also, the length of the list can not be greater than \"Sequence length\" "
 "- 2, to always have at least 2 visible numbers in the sequence."
 msgstr ""
-"„Trūkstošos skaitļu novietojums“ drīkst saturēt tikai skaitļu sarakstu, kas "
-"atbilst atrodamo skaitļu indeksam. Indeksa skaitļi sākas no 0 (secības "
-"pirmais skaitlis) un nevar pārsniegt „Secības garums“ − 1. Tāpat arī "
-"saraksta garums nevar pārsniegt „Secības garums“ − 2, lai secība vienmēr "
-"saturētu vismaz divus redzamus skaitļus."
+"„Trūkstošo skaitļu novietojumam“ jāsatur skaitļu saraksts, kas atbilst "
+"atrodamo skaitļu indeksiem. Indeksa skaitļi sākas no 0 (secības pirmais "
+"skaitlis) un nedrīkst pārsniegt „Secības garums“ − 1. Tāpat arī saraksta "
+"garums nedrīkst pārsniegt „Secības garums“ − 2, lai secība vienmēr saturētu "
+"vismaz divus redzamus skaitļus."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:36
 msgctxt "AdjacentNumbersDataDisplay|"
 msgid "Tiles:"
-msgstr "Nosaukumi:"
+msgstr "Lauciņi:"
 
 #: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:60
 msgctxt "AdjacentNumbersDataDisplay|"
@@ -106,7 +108,7 @@ msgstr "Maksimālais sākuma skaitlis"
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:33
 msgctxt "AdjacentNumbersEditor|"
 msgid "Step between numbers"
-msgstr "Soļi starp skaitļiem"
+msgstr "Solis starp skaitļiem"
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:34
 msgctxt "AdjacentNumbersEditor|"
@@ -131,25 +133,25 @@ msgstr "Datu kopa ir tukša."
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:100
 msgctxt "AdjacentNumbersEditor|"
 msgid "\"Start numbers\" must contain only numbers, and not be empty."
-msgstr "Sākuma skaitļiem ir jāsatur tikai skaitļus un tie nevar būt tukši."
+msgstr "„Sākuma skaitļiem“ jāsatur tikai skaitļi, un tie nedrīkst būt tukši."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:102
 msgctxt "AdjacentNumbersEditor|"
 msgid ""
 "\"Position of missing numbers\" must contain only numbers, and not be empty."
 msgstr ""
-"Trūkstošo skaitļu novietojumam ir jāsatur tikai skaitļi un tie nevar būt "
-"tukši."
+"„Trūkstošo skaitļu novietojumam“ jāsatur tikai skaitļi, un tas nedrīkst būt "
+"tukšs."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:104
 msgctxt "AdjacentNumbersEditor|"
 msgid "\"Position of missing numbers\" contains too much numbers."
-msgstr "Trūkstošo skaitļu novietojums satur pārāk daudz skaitļu."
+msgstr "„Trūkstošo skaitļu novietojums“ satur pārāk daudz skaitļu."
 
 #: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:106
 msgctxt "AdjacentNumbersEditor|"
 msgid "\"Position of missing numbers\" contains invalid numbers."
-msgstr "Trūkstošo skaitļu novietojums satur nederīgus skaitļus."
+msgstr "„Trūkstošo skaitļu novietojums“ satur nederīgus skaitļus."
 
 #: server/activities/algebra_by/AlgebraDataDisplay.qml:19
 msgctxt "AlgebraDataDisplay|"
@@ -183,11 +185,10 @@ msgid ""
 "be large enough to generate enough questions for the given number of "
 "sublevels using the minimum and maximum operand values."
 msgstr ""
-"Ja ir atlasīti „Nejauši operandi“, bet „Rezultātu vērtības robeža“ ir "
-"lielāka par nulli, tā nosaka katras operācijas rezultāta maksimālo atļauto "
-"vērtību. Tai ir jābūt pietiekami lielai, lai ģenerētu pietiekami daudz "
-"jautājumu dotā skaitļa apakšlīmeņiem, izmantojot minimālās un maksimālās "
-"operandu vērtības."
+"Ja ir atlasīti „Nejauši operandi“ un „Rezultāta vērtības robeža“ ir lielāka "
+"par 0, tā nosaka katras operācijas rezultāta maksimālo atļauto vērtību. Tai "
+"jābūt pietiekami lielai, lai ar minimālo un maksimālo operandu vērtību "
+"varētu ģenerēt pietiekami daudz jautājumu dotajam apakšlīmeņu skaitam."
 
 #: server/activities/algebra_by/AlgebraEditor.qml:29
 msgctxt "AlgebraEditor|"
@@ -195,8 +196,8 @@ msgid ""
 "If \"Random operands\" is not selected, the sublevel list on the right side "
 "must not be empty."
 msgstr ""
-"Ja ir atlasīta opcijas „Nejauši operandi“, labajā pusē esošajam apakšlīmeņu "
-"sarakstam ir jābūt tukšam."
+"Ja „Nejauši operandi“ nav atlasīti, labajā pusē esošais apakšlīmeņu saraksts "
+"nedrīkst būt tukšs."
 
 #: server/activities/algebra_by/AlgebraEditor.qml:33
 msgctxt "AlgebraEditor|"
@@ -222,7 +223,7 @@ msgstr "Maksimālā operanda vērtība"
 #: server/activities/algebra_by/AlgebraEditor.qml:37
 msgctxt "AlgebraEditor|"
 msgid "Result value limit"
-msgstr "Rezultāt vērtības limits"
+msgstr "Rezultāta vērtības robeža"
 
 #: server/activities/algebra_by/AlgebraEditor.qml:38
 msgctxt "AlgebraEditor|"
@@ -247,10 +248,10 @@ msgid ""
 "multiplying the right side operand by another number between minimum and "
 "maximum values."
 msgstr ""
-"Ja ir atlasīta opcijas „Nejauši operandi“, labajā pusē esošajam operandam "
-"vienmēr ir jābūt starp minimālo un maksimālo vērtību. Kreisās puses operands "
-"tiek ģenerēts, pareizinot labās puses operandu ar citu skaitli star minimālo "
-"un maksimālo vērtību."
+"Ja ir atlasīti „Nejauši operandi“, labās puses operands vienmēr ir starp "
+"minimālo un maksimālo vērtību. Kreisās puses operands tiek ģenerēts, "
+"reizinot labās puses operandu ar citu skaitli starp minimālo un maksimālo "
+"vērtību."
 
 #: server/activities/algebra_div/ActivityEditor.qml:18
 msgctxt "ActivityEditor|"
@@ -258,8 +259,8 @@ msgid ""
 "If \"Random operands\" is not selected, for each sublevel you must make sure "
 "that the \"First operand\" is a multiple of the \"Second operand\"."
 msgstr ""
-"Ja opcija „Nejaušs operands“ nav atlasīta, jums jāpārliecinās, ka katram "
-"apakšlīmenim „Pirmais operands“ ir „Otrā operanda“ dalāmais."
+"Ja „Nejauši operandi“ nav atlasīti, jums jāpārliecinās, ka katrā apakšlīmenī "
+"„Pirmais operands“ ir „Otrā operanda“ daudzkārtnis."
 
 #: server/activities/algebra_div/ActivityEditor.qml:23
 msgctxt "ActivityEditor|"
@@ -285,7 +286,7 @@ msgstr "Maksimālā operanda vērtība"
 #: server/activities/algebra_div/ActivityEditor.qml:27
 msgctxt "ActivityEditor|"
 msgid "Result value limit"
-msgstr "Rezultāt vērtības limits"
+msgstr "Rezultāta vērtības robeža"
 
 #: server/activities/algebra_div/ActivityEditor.qml:28
 msgctxt "ActivityEditor|"
@@ -308,8 +309,8 @@ msgid ""
 "If \"Random operands\" is not selected, for each sublevel you must make sure "
 "that the \"First operand\" is greater than the \"Second operand\"."
 msgstr ""
-"Ja opcija „Nejaušs operands“ nav atlasīta, jums jāpārliecinās, ka katrā "
-"apakšlīmenī „Pirmais operands“ ir lielāks par „Otro operandu“."
+"Ja „Nejauši operandi“ nav atlasīti, jums jāpārliecinās, ka katrā apakšlīmenī "
+"„Pirmais operands“ ir lielāks par „Otro operandu“."
 
 #: server/activities/binary_bulb/ActivityEditor.qml:14
 msgctxt "ActivityEditor|"
@@ -318,9 +319,9 @@ msgid ""
 "list of integer numbers. Each number must be between 0 and the maximum "
 "number which can be represented with the given \"Bulb count\"."
 msgstr ""
-"Ja opcija „Nejaušs skaitlis“ nav atlasīta, „Atrodamajiem skaitļiem“ ir "
-"jāsatur veselu skaitļu saraksts. Katram skaitlim ir jābūt starp 0 un "
-"maksimālo skaitli, ko iespējams reprezentēt ar doto „Spuldžu skaitu“."
+"Ja „Nejauši skaitļi“ nav atlasīti, „Atrodamajos skaitļos“ jābūt veselu "
+"skaitļu sarakstam. Katram skaitlim jābūt starp 0 un maksimālo skaitli, ko "
+"var attēlot ar doto „Spuldžu skaitu“."
 
 #: server/activities/binary_bulb/BinaryBulbDataDisplay.qml:28
 msgctxt "BinaryBulbDataDisplay|"
@@ -420,22 +421,22 @@ msgstr "Vingrinājumu skaits"
 #: server/activities/clockgame/ClockgameEditor.qml:28
 msgctxt "ClockgameEditor|"
 msgid "Find minutes"
-msgstr "Atrodi minūtes"
+msgstr "Atrast minūtes"
 
 #: server/activities/clockgame/ClockgameEditor.qml:29
 msgctxt "ClockgameEditor|"
 msgid "Find seconds"
-msgstr "Atrodi sekundes"
+msgstr "Atrast sekundes"
 
 #: server/activities/clockgame/ClockgameEditor.qml:30
 msgctxt "ClockgameEditor|"
 msgid "Display hours numbers"
-msgstr "Parādi stundu skaitļus"
+msgstr "Parādīt stundu skaitļus"
 
 #: server/activities/clockgame/ClockgameEditor.qml:31
 msgctxt "ClockgameEditor|"
 msgid "Display hours marks"
-msgstr "Parādi stundu atzīmes"
+msgstr "Parādīt stundu atzīmes"
 
 #: server/activities/clockgame/ClockgameEditor.qml:32
 msgctxt "ClockgameEditor|"
@@ -603,7 +604,7 @@ msgstr "Datu kopa ir tukša."
 msgctxt "ActivityEditor|"
 msgid ""
 "\"Instruction\" must contain some text telling the fraction to represent."
-msgstr "„Norādījumiem“ jāsatur teksts, kas norāda reprezentējamās daļas."
+msgstr "„Norādījumiem“ jāsatur teksts, kas norāda attēlojamo daļu."
 
 #: server/activities/fractions_create/FractionsCreateEditor.qml:29
 msgctxt "FractionsCreateEditor|"
@@ -628,7 +629,7 @@ msgstr "Saucējs"
 #: server/activities/fractions_create/FractionsCreateEditor.qml:38
 msgctxt "FractionsCreateEditor|"
 msgid "Instruction"
-msgstr "Norādījumi"
+msgstr "Norādījums"
 
 #: server/activities/fractions_create/FractionsCreateEditor.qml:130
 msgctxt "FractionsCreateEditor|"
@@ -645,7 +646,7 @@ msgstr "%1. līmenis nedrīkst būt tukšs."
 #, qt-format
 msgctxt "FractionsCreateEditor|"
 msgid "\"Instruction\" of Question %1 from Level %2 must not be empty."
-msgstr "%2. līmeņa %1. jautājumā „Norādījumi“ nevar būt tukši."
+msgstr "%2. līmeņa %1. jautājumā „Norādījums“ nedrīkst būt tukšs."
 
 #: server/activities/fractions_create/FractionsCreateEditor.qml:152
 #, qt-format
@@ -879,7 +880,7 @@ msgstr "Jānovērš šīs kļūdas:<ul>%1</ul>"
 #: server/activities/learn_decimals/LearnDecimalsEditor.qml:162
 msgctxt "LearnDecimalsEditor|"
 msgid "Random"
-msgstr "Nejauša secība"
+msgstr "Nejaušs"
 
 #: server/activities/learn_decimals/LearnDecimalsEditor.qml:163
 msgctxt "LearnDecimalsEditor|"
@@ -941,7 +942,7 @@ msgstr "Jānovērš šīs kļūdas:<ul>%1</ul>"
 #: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:204
 msgctxt "DecimalAdditionEditor|"
 msgid "Random"
-msgstr "Nejauša secība"
+msgstr "Nejaušs"
 
 #: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:205
 msgctxt "DecimalAdditionEditor|"
@@ -1067,7 +1068,7 @@ msgstr "Atpakaļ"
 #: server/activities/LineReport.qml:71
 msgctxt "LineReport|"
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: server/activities/LineReport.qml:77
 #, qt-format
@@ -1109,8 +1110,8 @@ msgid ""
 "numbers must not be larger than the corresponding maximum numbers."
 msgstr ""
 "„Maksimālais zvaigžņu skaits“ un „Minimālais zvaigžņu skaits“ ierobežo "
-"zvaigžņu skaitu katrai no trim pirmā (augšējā) operanda rindām. Tām jāsatur "
-"vismaz trīs veselus skaitļus — pa vienam katrā rindā. Pirmajam ierakstam "
+"zvaigžņu skaitu katrā no trim pirmā (augšējā) operanda rindām. Tajos jābūt "
+"tieši trim veseliem skaitļiem — pa vienam katrai rindai. Pirmajam ierakstam "
 "jābūt starp %1 un %2, bet pārējiem starp 0 un %2. Tāpat arī minimālie "
 "skaitļi nedrīkst būt lielāki par attiecīgajiem maksimālajiem skaitļiem."
 
@@ -1122,9 +1123,9 @@ msgid ""
 "of the corresponding row of the first operand, the result will not be more "
 "than the \"Maximum result per row\" value."
 msgstr ""
-"Katra rinda ar otro operandu (apakšējais) saturēs zvaigžņu skaitu, kas būs "
-"ģenerētas tā, lai, lai atņemot attiecīgās rindas pirmā operanda zvaigžņu "
-"skaitu, rezultāts nebūtu lielāks par „Maksimālais rezultāts rindā“ vērtību."
+"Katrā otrā (apakšējā) operanda rindā būs tāds zvaigžņu skaits, lai, to "
+"atņemot no pirmā operanda attiecīgās rindas zvaigžņu skaita, rezultāts "
+"nebūtu lielāks par „Maksimālais rezultāts rindā“ vērtību."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:37
 msgctxt "MagicHatEditor|"
@@ -1134,9 +1135,9 @@ msgid ""
 "corresponding row of the first operand, the result will not be more than the "
 "\"Maximum result per row\" value."
 msgstr ""
-"Katra rinda ar otro operandu (apakšējais) saturēs zvaigžņu skaitu, kas būs "
-"ģenerētas tā, lai, pieskaitot attiecīgās rindas pirmā operanda zvaigžņu "
-"skaitu, rezultāts nebūtu lielāks par „Maksimālais rezultāts rindā“ vērtību."
+"Katrā otrā (apakšējā) operanda rindā būs tāds zvaigžņu skaits, lai, to "
+"pieskaitot pirmā operanda attiecīgās rindas zvaigžņu skaitam, rezultāts "
+"nebūtu lielāks par „Maksimālais rezultāts rindā“ vērtību."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:41
 msgctxt "MagicHatEditor|"
@@ -1168,9 +1169,9 @@ msgid ""
 "must be between 1 and 10, the others between 0 and 10, and the sum of the 3 "
 "entries must not be larger than 10."
 msgstr ""
-"„Rindu koeficienti“ laukam ir jāsatur precīzi trīs veselus skaitļus. "
-"Pirmajam skaitlim jābūt starp 1 un 10, bet pārējiem starp 0 un 10, tomēr "
-"visu trīs skaitļu summa nedrīkst pārsniegt 10."
+"„Rindu koeficientos“ jābūt tieši trim veseliem skaitļiem. Pirmajam skaitlim "
+"jābūt starp 1 un 10, bet pārējiem starp 0 un 10, un visu trīs skaitļu summa "
+"nedrīkst pārsniegt 10."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:52
 msgctxt "MagicHatEditor|"
@@ -1180,7 +1181,7 @@ msgstr "Lietot koeficientus"
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:53
 msgctxt "MagicHatEditor|"
 msgid "Maximum result per row"
-msgstr "Maksimālā summa rindā"
+msgstr "Maksimālais rezultāts rindā"
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:54
 msgctxt "MagicHatEditor|"
@@ -1219,9 +1220,9 @@ msgid ""
 "Level %1 must contain exactly 3 integer numbers in \"Maximum number of stars"
 "\". The first entry must be between %2 and %3, the others between 0 and %3."
 msgstr ""
-"%1. līmenim ir jāsatur tieši trīs veselus skaitļus „Maksimālais zvaigžņu "
-"skaits“ laukā. Pirmajam ierakstam jābūt starp %2 un %3, bet pārējiem starp 0 "
-"un %3."
+"%1. līmenī laukā „Maksimālais zvaigžņu skaits“ jābūt tieši trim veseliem "
+"skaitļiem. Pirmajam ierakstam jābūt starp %2 un %3, bet pārējiem starp 0 un "
+"%3."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:169
 #, qt-format
@@ -1232,10 +1233,10 @@ msgid ""
 "and each number must not be larger than the corresponding number in "
 "\"Maximum number of stars\"."
 msgstr ""
-"%1. līmenis ir jāsatur vismaz trīs veseli skaitļi „Minimālais zvaigžņu "
-"skaits“ laukā. Pirmajam ierakstam jābūt starp %2 un %3, bet pārējiem starp 0 "
-"un %3, kā arī neviens skaitlis nedrīkst būt lielāks par attiecīgo skaitli "
-"„Maksimālais zvaigžņu skaits“ laukā."
+"%1. līmenī laukā „Minimālais zvaigžņu skaits“ jābūt tieši trim veseliem "
+"skaitļiem. Pirmajam ierakstam jābūt starp %2 un %3, bet pārējiem starp 0 un "
+"%3, un neviens skaitlis nedrīkst būt lielāks par attiecīgo skaitli laukā "
+"„Maksimālais zvaigžņu skaits“."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:183
 #, qt-format
@@ -1244,8 +1245,8 @@ msgid ""
 "In Level %1, \"Maximum result per row\" must be larger than any value in "
 "\"Maximum number of stars\"."
 msgstr ""
-"%1. līmenī „Maksimālā summa rindā“ vērtībai ir jābūt lielākai par vērtību "
-"„Maksimālais zvaigžņu skaits“ laukā."
+"%1. līmenī „Maksimālais rezultāts rindā“ jābūt lielākam par jebkuru vērtību "
+"laukā „Maksimālais zvaigžņu skaits“."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:213
 #, qt-format
@@ -1255,9 +1256,9 @@ msgid ""
 "first entry must be between 1 and 10, the others between 0 and 10, and the "
 "sum of the 3 entries must not be larger than 10."
 msgstr ""
-"%1. līmenim ir jāsatur vismaz trīs veseli skaitļi „Rindu koeficientu“ laukā. "
-"Pirmajam skaitlim jābūt starp 1 un 10, bet pārējiem starp 0 un 10, tomēr "
-"visu trīs skaitļu summa nedrīkst pārsniegt 10."
+"%1. līmenī laukā „Rindu koeficienti“ jābūt tieši trim veseliem skaitļiem. "
+"Pirmajam skaitlim jābūt starp 1 un 10, bet pārējiem starp 0 un 10, un visu "
+"trīs skaitļu summa nedrīkst pārsniegt 10."
 
 #: server/activities/magic-hat-minus/MagicHatEditor.qml:219
 #, qt-format
@@ -1287,8 +1288,7 @@ msgid ""
 "All entries in the \"Correct answers\" list must also be present in the "
 "\"Answers\" list."
 msgstr ""
-"Visiem ierakstiem „Pareizo atbilžu“ sarakstā ir jādublējas arī „Atbilžu“ "
-"sarakstā."
+"Visiem ierakstiem „Pareizo atbilžu“ sarakstā jābūt arī „Atbilžu“ sarakstā."
 
 #: server/activities/multiple_choice_questions/ActivityEditor.qml:19
 msgctxt "ActivityEditor|"
@@ -1382,7 +1382,7 @@ msgstr "%2. līmeņa %1. apakšlīmeņa „Jautājums“ nedrīkst būt tukšs."
 #, qt-format
 msgctxt "MultipleChoiceEditor|"
 msgid "\"Answers\" in Sublevel %1 of Level %2 must not be empty."
-msgstr "%2. līmeņa %1. apakšlīmeņa „Atbildes“ nevar būt tukšas"
+msgstr "%2. līmeņa %1. apakšlīmeņa „Atbildes“ nevar būt tukšas."
 
 #: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:148
 #, qt-format
@@ -1427,66 +1427,57 @@ msgid ""
 "Always provide letters in ascending order (e.g., a, b, c); the sorting mode "
 "option handles reversing to descending (c, b, a)."
 msgstr ""
+"Vienmēr norādiet burtus augošā secībā (piemēram, a, b, c); apgriešanu "
+"dilstošā secībā (c, b, a) nodrošina kārtošanas režīma opcija."
 
 #: server/activities/ordering_alphabets/ActivityEditor.qml:18
 msgctxt "ActivityEditor|"
 msgid "At least two letters must be entered."
-msgstr ""
+msgstr "Jāievada vismaz divi burti."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:31
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "Augoši"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:32
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "Dilstoši"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:37
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Letters to sort"
-msgstr ""
+msgstr "Kārtojamie burti"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Sorting mode"
-msgstr "Domino režīms:"
+msgstr "Kārtošanas režīms"
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:81
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Dataset is empty."
 msgstr "Datu kopa ir tukša."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:100
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "Level %1: \"Letters to sort\" must contain at least 2 letters."
-msgstr "„Skaitļi“ %1. līmenim jāsatur vismaz divi ieraksti."
+msgstr "%1. līmenis: laukā „Kārtojamie burti“ jābūt vismaz 2 burtiem."
 
 #: server/activities/ordering_alphabets/OrderingAlphabetsEditor.qml:105
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingAlphabetsEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "Jānovērš šīs kļūdas:<ul>%1</ul>"
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:15
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "\"Start numbers\" must contain only numbers, and not be empty."
 msgctxt "ActivityEditor|"
 msgid "\"Numbers to sort\" must contain numbers only, and at least 2 numbers."
-msgstr "Sākuma skaitļiem ir jāsatur tikai skaitļus un tie nevar būt tukši."
+msgstr ""
+"Laukā „Kārtojamie skaitļi“ drīkst būt tikai skaitļi, un tajā jābūt vismaz 2 "
+"skaitļiem."
 
 #: server/activities/ordering_numbers/ActivityEditor.qml:17
 msgctxt "ActivityEditor|"
@@ -1494,19 +1485,15 @@ msgid ""
 "Always provide numbers in ascending order (1, 2, 3); the sorting mode option "
 "handles reversing to descending (3, 2, 1)."
 msgstr ""
+"Vienmēr norādiet skaitļus augošā secībā (1, 2, 3); apgriešanu dilstošā "
+"secībā (3, 2, 1) nodrošina kārtošanas režīma opcija."
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:85
-#, fuzzy
-#| msgctxt "BinaryBulbDataDisplay|"
-#| msgid "Expected:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Expected:"
 msgstr "Gaidīts:"
 
 #: server/activities/ordering_numbers/OrderingNumbersDataDisplay.qml:107
-#, fuzzy
-#| msgctxt "AdjacentNumbersDataDisplay|"
-#| msgid "Answer:"
 msgctxt "OrderingNumbersDataDisplay|"
 msgid "Answer:"
 msgstr "Atbilde:"
@@ -1514,63 +1501,48 @@ msgstr "Atbilde:"
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:31
 msgctxt "OrderingNumbersEditor|"
 msgid "Ascending"
-msgstr ""
+msgstr "Augoši"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:32
 msgctxt "OrderingNumbersEditor|"
 msgid "Descending"
-msgstr ""
+msgstr "Dilstoši"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:37
-#, fuzzy
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "Numbers to find"
 msgctxt "OrderingNumbersEditor|"
 msgid "Numbers to sort"
-msgstr "Atrodamie skaitļi"
+msgstr "Kārtojamie skaitļi"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:42
-#, fuzzy
-#| msgctxt "GlettersDataDisplay|"
-#| msgid "Domino mode:"
 msgctxt "OrderingNumbersEditor|"
 msgid "Sorting mode"
-msgstr "Domino režīms:"
+msgstr "Kārtošanas režīms"
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:84
-#, fuzzy
-#| msgctxt "AdjacentNumbersEditor|"
-#| msgid "Dataset is empty."
 msgctxt "OrderingNumbersEditor|"
 msgid "Dataset is empty."
 msgstr "Datu kopa ir tukša."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:129
-#, fuzzy, qt-format
-#| msgctxt "SmallnumbersEditor|"
-#| msgid "\"Numbers\" for level %1 must contain at least two entries."
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain at least 2 numbers."
-msgstr "„Skaitļi“ %1. līmenim jāsatur vismaz divi ieraksti."
+msgstr "%1. līmenis: laukā „Kārtojamie skaitļi“ jābūt vismaz 2 skaitļiem."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:132
 #, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: \"Numbers to sort\" must contain numbers only."
-msgstr ""
+msgstr "%1. līmenis: laukā „Kārtojamie skaitļi“ drīkst būt tikai skaitļi."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:135
-#, fuzzy, qt-format
-#| msgctxt "ActivityEditor|"
-#| msgid "All numbers must be positive integers"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "Level %1: numbers must be in ascending order."
-msgstr "Visiem skaitļiem jābūt pozitīviem veseliem skaitļiem"
+msgstr "%1. līmenis: skaitļiem jābūt augošā secībā."
 
 #: server/activities/ordering_numbers/OrderingNumbersEditor.qml:140
-#, fuzzy, qt-format
-#| msgctxt "BinaryBulbEditor|"
-#| msgid "The following errors need to be fixed:<ul>%1</ul>"
+#, qt-format
 msgctxt "OrderingNumbersEditor|"
 msgid "The following errors need to be fixed:<ul>%1</ul>"
 msgstr "Jānovērš šīs kļūdas:<ul>%1</ul>"
@@ -1632,7 +1604,7 @@ msgid ""
 msgstr ""
 "„Intervāliem“ ir jāsatur veseli skaitļi starp 1 un maksimālo intervālu. Šie "
 "skaitļi tiks izvēlēti nejauši katram jautājumam. Varat vairākkārtīgi ievadīt "
-"vienu un to pašu skaitli, lai palielinātu iespējamību, ka tas būt atlasīts."
+"vienu un to pašu skaitli, lai palielinātu iespējamību, ka tas tiks atlasīts."
 
 #: server/activities/reversecount/ReversecountEditor.qml:35
 msgctxt "ReversecountEditor|"
@@ -1667,7 +1639,7 @@ msgid ""
 "These intervals are invalid for level %1: %2. Read the instructions for more "
 "details."
 msgstr ""
-"%1. līmenim šie intervāli ir nederīgi: %2. Lai uzzinātu vairāk, izlasi "
+"%1. līmenim šie intervāli ir nederīgi: %2. Lai uzzinātu vairāk, izlasiet "
 "noteikumus."
 
 #: server/activities/reversecount/ReversecountEditor.qml:116
@@ -1754,8 +1726,8 @@ msgid ""
 "If \"Random numbers\" is selected, the number of already placed candies per "
 "child must be defined such that not all candies are already placed."
 msgstr ""
-"Ja ir atlasīts lauks „Nejauši skaitļi“, tad jau novietoto konfekšu skaitam "
-"ir jātiek noteiktam, tā, lai nebūtu izdalītas jau visas konfektes."
+"Ja ir atlasīts „Nejauši skaitļi“, jau novietoto konfekšu skaitam katram "
+"bērnam jābūt tādam, lai visas konfektes vēl nebūtu novietotas."
 
 #: server/activities/share/ShareEditor.qml:28
 msgctxt "ShareEditor|"
@@ -1763,8 +1735,8 @@ msgid ""
 "The \"Instruction\" field allows to give a specific instruction for each "
 "sublevel. If it is empty, a default instruction text is used."
 msgstr ""
-"„Noteikumu“ lauks ļauj katram apakšlīmenim norādīt savus noteikumus. Ja tas "
-"ir tukšs, tiek lietots noklusējuma noteikumu teksts."
+"Lauks „Norādījums“ ļauj katram apakšlīmenim norādīt savu norādījumu. Ja tas "
+"ir tukšs, tiek lietots noklusējuma norādījuma teksts."
 
 #: server/activities/share/ShareEditor.qml:33
 msgctxt "ShareEditor|"
@@ -1809,7 +1781,7 @@ msgstr "Konfektes jau izdalītas katram zēnam"
 #: server/activities/share/ShareEditor.qml:49
 msgctxt "ShareEditor|"
 msgid "Force showing the jar"
-msgstr "Likt parādīt burku"
+msgstr "Vienmēr rādīt burku"
 
 #: server/activities/share/ShareEditor.qml:52
 msgctxt "ShareEditor|"
@@ -1834,7 +1806,7 @@ msgstr "Sākt ar jau novietotām konfektēm"
 #: server/activities/share/ShareEditor.qml:58
 msgctxt "ShareEditor|"
 msgid "Instruction"
-msgstr "Noteikumi"
+msgstr "Norādījums"
 
 #: server/activities/share/ShareEditor.qml:289
 msgctxt "ShareEditor|"
@@ -1851,7 +1823,7 @@ msgstr "%1. līmenis nedrīkst būt tukšs."
 #, qt-format
 msgctxt "ShareEditor|"
 msgid "In Sublevel %2 of Level %1, the total number of children is 0."
-msgstr "%1. līmeņa %2. apakšlīmenī kopējas bērnu skaits ir 0."
+msgstr "%1. līmeņa %2. apakšlīmenī kopējais bērnu skaits ir 0."
 
 #: server/activities/share/ShareEditor.qml:317
 #, qt-format
@@ -1889,17 +1861,15 @@ msgid ""
 "times to increase the probability that it will appear."
 msgstr ""
 "„Skaitļiem“ jāsatur saraksts ar veseliem skaitļiem starp 0 un 9, kā arī "
-"jāsatur vismaz divi skaitļi. Vari ierakstīt to pašu skaitli vairākas reizes, "
-"lai palielinātu iespējamību, ka tas parādīsies."
+"jāsatur vismaz divi skaitļi. Varat ierakstīt to pašu skaitli vairākas "
+"reizes, lai palielinātu iespējamību, ka tas parādīsies."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:31
 msgctxt "SmallnumbersEditor|"
 msgid ""
 "You can enter an optional instruction sentence in the \"Instruction\" field, "
 "or leave it empty."
-msgstr ""
-"„Noteikumu“ laukā vari ierakstīt savu noteikumu, bet vari to atstāt arī "
-"tukšu."
+msgstr "Laukā „Norādījums“ vari ierakstīt savu norādījumu vai atstāt to tukšu."
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:36
 msgctxt "SmallnumbersEditor|"
@@ -1914,7 +1884,7 @@ msgstr "Skaitļi"
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:38
 msgctxt "SmallnumbersEditor|"
 msgid "Instruction"
-msgstr "Noteikumi"
+msgstr "Norādījums"
 
 #: server/activities/smallnumbers/SmallnumbersEditor.qml:79
 msgctxt "SmallnumbersEditor|"
@@ -2031,9 +2001,9 @@ msgid ""
 "cards, and there is already 1 card per addition, or 2 cards per addition if "
 "\"Find both numbers\" is selected."
 msgstr ""
-"Nepievieno par daudz „Papildu kartīšu“! Katrs apakšlīmenis nedrīkst saturēt "
-"vairāk par 6 kartītēm, bet jau tagad katrai saskaitīšanai ir viena kartīte "
-"vai divas kartītes, ja ir atlasīts „Atrast abus skaitļus“."
+"Nepievienojiet par daudz „Papildu kartīšu“! Katrs apakšlīmenis nedrīkst "
+"saturēt vairāk par 6 kartītēm, bet jau tagad katrai saskaitīšanai ir viena "
+"kartīte vai divas kartītes, ja ir atlasīts „Atrast abus skaitļus“."
 
 #: server/activities/tens_complement_find/ActivityEditor.qml:19
 msgctxt "ActivityEditor|"
@@ -2054,7 +2024,7 @@ msgstr "Nejauši jautājumi"
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:28
 msgctxt "TensComplementFindEditor|"
 msgid "Find both numbers"
-msgstr "Atrodi abus skaitļus"
+msgstr "Atrast abus skaitļus"
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:29
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:35
@@ -2065,7 +2035,7 @@ msgstr "Apakšlīmeņi"
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:30
 msgctxt "TensComplementFindEditor|"
 msgid "Additions per sublevel"
-msgstr "Saskaitīšanu katrā apakšlīmenī"
+msgstr "Saskaitīšanu skaits apakšlīmenī"
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:31
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:41
@@ -2091,7 +2061,7 @@ msgstr "Jaukt operandu secību"
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:40
 msgctxt "TensComplementFindEditor|"
 msgid "First operands"
-msgstr "Pirmais operands"
+msgstr "Pirmie operandi"
 
 #: server/activities/tens_complement_find/TensComplementFindEditor.qml:163
 msgctxt "TensComplementFindEditor|"
@@ -2157,10 +2127,9 @@ msgid ""
 "entries. Each entry must be a number between 1 and 9. The resulting addition "
 "will contain the given entries and their complement to 10."
 msgstr ""
-"Ja nav atlasīti „Nejauši operandi“, „Operandiem“ ir jāsatur vienu, divus vai "
-"trīs ierakstus. Katram ierakstam jābūt skaitlim starp 1 un 9. Beigu summai "
-"jāsatur norādītie ieraksti un skaitļi, kas nepieciešami, lai to summa būtu "
-"10."
+"Ja nav atlasīti „Nejauši operandi“, „Operandos“ jābūt vienam, diviem vai "
+"trim ierakstiem. Katram ierakstam jābūt skaitlim starp 1 un 9. Iegūtajā "
+"saskaitīšanā būs norādītie ieraksti un to papildinājumi līdz 10."
 
 #: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:31
 msgctxt "TensComplementSwapEditor|"
@@ -2171,9 +2140,9 @@ msgid ""
 "numbers."
 msgstr ""
 "„Papildu operands“ var saturēt vienu skaitli starp 1 un 9, kas tiks "
-"pievienots saskaitīšanai. Tas ir obligāts, ka „Operandi“ satur vienu "
-"skaitli, bet izvēles, ja „Operandi“ satur divus skaitļus, bet netiek "
-"lietots, ja „Operandi“ satur trīs skaitļus."
+"pievienots saskaitīšanai. Tas ir obligāts, ja „Operandi“ satur vienu "
+"skaitli, neobligāts, ja „Operandi“ satur divus skaitļus, un netiek lietots, "
+"ja „Operandi“ satur trīs skaitļus."
 
 #: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:35
 msgctxt "TensComplementSwapEditor|"
@@ -2222,7 +2191,7 @@ msgctxt "TensComplementSwapEditor|"
 msgid ""
 "Content of Addition %2 of Level %1 is not valid. Please check the "
 "instructions."
-msgstr "%1. līmeņa %2. saskaitīšanas saturs nav derīgs. Pārbaudi noteikumus."
+msgstr "%1. līmeņa %2. saskaitīšanas saturs nav derīgs. Pārbaudiet noteikumus."
 
 #: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:198
 #, qt-format
@@ -2236,7 +2205,7 @@ msgid ""
 "Do not add too many \"Extra cards\"! Each sublevel must not have more than 6 "
 "cards, and there are already 2 cards per addition."
 msgstr ""
-"Nepievieno par daudz „Papildu kartīšu“! Katra apakšlīmenis nevar saturēt "
+"Nepievieno par daudz „Papildu kartīšu“! Katrs apakšlīmenis nevar saturēt "
 "vairāk par sešām kartītēm, bet jau šobrīd katrai saskaitīšanai ir divas "
 "kartītes."
 
@@ -2246,8 +2215,8 @@ msgid ""
 "In \"Additions\", each entry must be an addition which first number is "
 "between 1 and 9, and which result is between 11 and 99."
 msgstr ""
-"„Saskaitīšanai“ jāsatur tikai tādas darbības, kuru rezultāts ir veseli "
-"skaitļi starp 0 un 9 un kuru summa ir starp 11 un 99."
+"Katram „Saskaitīšanas“ ierakstam jābūt saskaitīšanai, kuras pirmais skaitlis "
+"ir starp 1 un 9 un rezultāts ir starp 11 un 99."
 
 #: server/activities/tens_complement_use/TensComplementUseDataDisplay.qml:36
 msgctxt "TensComplementUseDataDisplay|"
@@ -2278,7 +2247,7 @@ msgstr "Apakšlīmeņi"
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:29
 msgctxt "TensComplementUseEditor|"
 msgid "Additions per sublevel"
-msgstr "Saskaitīšanu katrā apakšlīmenī"
+msgstr "Saskaitīšanu skaits apakšlīmenī"
 
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:30
 #: server/activities/tens_complement_use/TensComplementUseEditor.qml:40
@@ -2371,7 +2340,7 @@ msgstr "Rindu skaits"
 #: server/activities/vertical_subtraction/VerticalEditor.qml:34
 msgctxt "VerticalEditor|"
 msgid "With carry"
-msgstr "Ar pārnesi"
+msgstr "Ar pārnesumu"
 
 #: server/activities/vertical_subtraction/VerticalEditor.qml:35
 msgctxt "VerticalEditor|"
@@ -2426,7 +2395,7 @@ msgstr "Noņemt pēdējo ierakstu"
 #: server/components/FoldDown.qml:156
 msgctxt "FoldDown|@action"
 msgid "Filter list"
-msgstr "Filtru saraksts"
+msgstr "Filtrēt sarakstu"
 
 #: server/components/OkCancelButtons.qml:21
 msgctxt "OkCancelButtons|"
@@ -2469,7 +2438,7 @@ msgid ""
 "Error SQL: %2"
 msgstr ""
 "Datne „%1“\n"
-"Kļūda SQL: %2"
+"SQL kļūda: %2"
 
 #: server/controllers/database-controller.cpp:121
 msgctxt "controllers::DatabaseController|"
@@ -2514,7 +2483,7 @@ msgstr "Grupu <b>%1</b> neizdevās dzēst no tabulas „group_user_“."
 #, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid "Pupil login <b>%1</b> already exists."
-msgstr "Skolēna ierakstīšanās vārds <b>%1</b> jau pastāv."
+msgstr "Skolēna pierakstīšanās vārds <b>%1</b> jau pastāv."
 
 #: server/controllers/database-controller.cpp:500
 #, qt-format
@@ -2556,7 +2525,7 @@ msgstr "Lietotāja <b>%1</b> grupu <b>%2</b> neizdevās dzēst."
 #, qt-format
 msgctxt "controllers::DatabaseController|"
 msgid "Result could not be added for user <b>%1</b>"
-msgstr "Lietotājam<b>%1</b> neizdevās pievienot rezultātu"
+msgstr "Lietotājam <b>%1</b> neizdevās pievienot rezultātu"
 
 #: server/controllers/database-controller.cpp:617
 #, qt-format
@@ -2645,7 +2614,7 @@ msgstr "Jaunas datubāzes izveide"
 #: server/dialogs/CreateDbDialog.qml:92
 msgctxt "CreateDbDialog|"
 msgid "Teacher login"
-msgstr "Skolotāja ierakstīšanās"
+msgstr "Skolotāja pierakstīšanās"
 
 #: server/dialogs/CreateDbDialog.qml:108
 msgctxt "CreateDbDialog|"
@@ -2655,7 +2624,7 @@ msgstr "Parole"
 #: server/dialogs/CreateDbDialog.qml:124
 msgctxt "CreateDbDialog|"
 msgid "Encrypted database (enabled by default)"
-msgstr "Šifrēta datubāze (ieslēgts pēc noklusējuma)"
+msgstr "Šifrēta datubāze (ieslēgta pēc noklusējuma)"
 
 #: server/dialogs/DatasetEditorDialog.qml:57
 msgctxt "DatasetEditorDialog|"
@@ -2675,7 +2644,7 @@ msgstr "Datu kopas nosaukums ir tukšs"
 #: server/dialogs/DatasetEditorDialog.qml:89
 msgctxt "DatasetEditorDialog|"
 msgid "Difficulty should be between 1 and 6"
-msgstr "Grūtībai ir jābūt starp 1 un 6"
+msgstr "Grūtības pakāpei jābūt no 1 līdz 6"
 
 #: server/dialogs/DatasetEditorDialog.qml:243
 msgctxt "DatasetEditorDialog|"
@@ -2710,7 +2679,7 @@ msgstr "Mērķis"
 #: server/dialogs/DatasetEditorDialog.qml:422
 msgctxt "DatasetEditorDialog|"
 msgid "Difficulty"
-msgstr "Grūtība"
+msgstr "Grūtības pakāpe"
 
 #: server/dialogs/DatasetEditorDialog.qml:520
 msgctxt "DatasetEditorDialog|"
@@ -2768,7 +2737,7 @@ msgid ""
 msgstr ""
 "Formāts: vārds;grupas;parole\n"
 "Piemērs:\n"
-"Patriks Paraugs;grupa1;%1\n"
+"Patriks Paraugs;grupa 1;%1\n"
 "Patrīcija Brauna;grupa 1,grupa 2;%2\n"
 
 #: server/dialogs/ImportPupilsDialog.qml:94
@@ -2820,7 +2789,7 @@ msgstr "Atlasiet grupas, no kurām noņemt šos skolēnus:"
 msgctxt "RemoveDatasetDialog|"
 msgid ""
 "Are you sure you want to delete the following dataset from the database?"
-msgstr "Vai vēlaties dzēst atlasīto datubāzi no datu kopas?"
+msgstr "Vai tiešām vēlaties dzēst šo datu kopu no datubāzes?"
 
 #: server/dialogs/RemovePupilsDialog.qml:76
 msgctxt "RemovePupilsDialog|"
@@ -2842,14 +2811,15 @@ msgstr "Vai vēlaties datu kopu nosūtīt atlasītajiem skolēniem?"
 #: server/dialogs/SendDatasetDialog.qml:94
 msgctxt "SendDatasetDialog|"
 msgid "Are you sure you want to remove the dataset from selected pupils?"
-msgstr "Vai vēlaties no datu kopas noņemt atlasītos skolēnus?"
+msgstr "Vai tiešām vēlaties noņemt datu kopu atlasītajiem skolēniem?"
 
 #: server/dialogs/SendDatasetDialog.qml:95
 msgctxt "SendDatasetDialog|"
 msgid ""
 "Are you sure you want to remove all the existing datasets from selected "
 "pupils?"
-msgstr "Vai atlasītos skolēnu vēlaties noņemt no visām datu kopām?"
+msgstr ""
+"Vai tiešām vēlaties noņemt atlasītajiem skolēniem visas esošās datu kopas?"
 
 #: server/dialogs/SendDatasetDialog.qml:129
 msgctxt "SendDatasetDialog|"
@@ -2871,7 +2841,7 @@ msgctxt "SendSequenceDialog|"
 msgid ""
 "Are you sure you want to remove all the existing sequences from selected "
 "pupils?"
-msgstr "Vai vēlaties dzēst visus esošās secības no atlasītajiem skolēniem?"
+msgstr "Vai vēlaties dzēst visas esošās secības no atlasītajiem skolēniem?"
 
 #: server/dialogs/SendSequenceDialog.qml:140
 msgctxt "SendSequenceDialog|"
@@ -2951,7 +2921,7 @@ msgstr "„GCompris“ skolotāja rīks"
 #: server/panels/NavigationPanel.qml:71
 msgctxt "NavigationPanel|"
 msgid "Login"
-msgstr "Ierakstīšanās"
+msgstr "Pierakstīšanās"
 
 #: server/panels/NavigationPanel.qml:79
 msgctxt "NavigationPanel|"
@@ -3234,12 +3204,12 @@ msgstr "Atjaunināt datu kopu"
 #: server/views/DatasetsView.qml:135
 msgctxt "DatasetsView|"
 msgid "Send dataset to clients"
-msgstr "Sūtīt datu kopas klientiem"
+msgstr "Nosūtīt datu kopu klientiem"
 
 #: server/views/DatasetsView.qml:154
 msgctxt "DatasetsView|"
 msgid "Remove dataset from clients"
-msgstr "Noņemt no klientiem datu kopas"
+msgstr "Noņemt datu kopu no klientiem"
 
 #: server/views/DatasetsView.qml:179
 msgctxt "DatasetsView|"
@@ -3249,7 +3219,7 @@ msgstr "Noņemt no klientiem visas datu kopas"
 #: server/views/DatasetsView.qml:189
 msgctxt "DatasetsView|"
 msgid "Delete dataset"
-msgstr "Dzēst datu kopas"
+msgstr "Dzēst datu kopu"
 
 #: server/views/DevelopmentView.qml:43
 msgctxt "DevelopmentView|"
@@ -3274,7 +3244,7 @@ msgstr "Nepareiza parole"
 #: server/views/DevicesView.qml:56
 msgctxt "DevicesView|"
 msgid "Logged in"
-msgstr "Ierakstījies"
+msgstr "Pierakstījies"
 
 #: server/views/DevicesView.qml:58
 msgctxt "DevicesView|"
@@ -3314,7 +3284,7 @@ msgstr "Savienot ierīces"
 #: server/views/DevicesView.qml:171
 msgctxt "DevicesView|"
 msgid "Send login list"
-msgstr "Nosūtīt ierakstīšanās sarakstu"
+msgstr "Nosūtīt pierakstīšanās sarakstu"
 
 #: server/views/DevicesView.qml:195
 msgctxt "DevicesView|"
@@ -3344,7 +3314,7 @@ msgstr "Savienots:"
 #: server/views/DevicesView.qml:250
 msgctxt "DevicesView|"
 msgid "Logged in:"
-msgstr "Ierakstījies:"
+msgstr "Pierakstījies:"
 
 #: server/views/DevicesView.qml:257
 msgctxt "DevicesView|"
@@ -3365,7 +3335,7 @@ msgstr "Notīrīt žurnālus"
 #, qt-format
 msgctxt "DevicesView|"
 msgid "Server already running on port %1"
-msgstr "Serveris jau ir palaists ar portu %1"
+msgstr "Serveris jau darbojas portā %1"
 
 #: server/views/LoginView.qml:43
 msgctxt "LoginView|"
@@ -3385,7 +3355,7 @@ msgstr "Ir atļauta tikai datu pārlūkošana"
 #: server/views/LoginView.qml:89
 msgctxt "LoginView|"
 msgid "Teacher login"
-msgstr "Skolotāja ierakstīšanās"
+msgstr "Skolotāja pierakstīšanās"
 
 #: server/views/LoginView.qml:110
 msgctxt "LoginView|"
@@ -3395,7 +3365,7 @@ msgstr "Parole"
 #: server/views/LoginView.qml:128
 msgctxt "LoginView|"
 msgid "Login"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: server/views/LoginView.qml:137
 msgctxt "LoginView|"
@@ -3485,7 +3455,7 @@ msgstr "Secības"
 #: server/views/SequencesView.qml:102
 msgctxt "SequencesView|"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: server/views/SequencesView.qml:169
 msgctxt "SequencesView|"
@@ -3616,7 +3586,7 @@ msgstr "„Qt“ versija"
 #: server/views/SettingsView.qml:250
 msgctxt "SettingsView|"
 msgid "Teacher login"
-msgstr "Skolotāja ierakstīšanās"
+msgstr "Skolotāja pierakstīšanās"
 
 #: server/views/SettingsView.qml:258
 msgctxt "SettingsView|"
@@ -3651,7 +3621,7 @@ msgstr "Grupas"
 #: server/views/SettingsView.qml:290
 msgctxt "SettingsView|"
 msgid "Pupils connected"
-msgstr "Pievienojušies skolēni"
+msgstr "Savienojušies skolēni"
 
 #: server/views/SettingsView.qml:297
 msgctxt "SettingsView|"
