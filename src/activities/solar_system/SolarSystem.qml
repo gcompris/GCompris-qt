@@ -301,6 +301,9 @@ ActivityBase {
                 anchors.fill: parent
                 sourceSize.width: Math.max(parent.width, parent.height)
                 anchors.centerIn: parent
+                MouseArea {
+                    anchors.fill: parent
+                }
             }
 
             GridView {
