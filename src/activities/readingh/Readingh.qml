@@ -317,6 +317,7 @@ ActivityBase {
             anchors.fill: wordToFindBoxBg
             anchors.margins: GCStyle.baseMargins
             fontSizeMode: Text.Fit
+            textFormat: Text.StyledText
         }
 
         Score {

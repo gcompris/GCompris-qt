@@ -70,7 +70,6 @@ ActivityBase {
             property alias questionAnim: questionAnim
             property alias answers: answers
             property GCAudio audioVoices: activity.audioVoices
-            property alias englishFallbackDialog: englishFallbackDialog
             property alias parser: parser
             property alias locale: activityBackground.locale
             property string answer

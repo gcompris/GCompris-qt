@@ -99,7 +99,7 @@ Rectangle {
         horizontalAlignment: Text.AlignHCenter
         verticalAlignment: Text.AlignVCenter
         text: warning.fault + qsTr("Press \"Return\" or click on me to continue.")
-        textFormat: Text.RichText
+        textFormat: Text.StyledText
         width: Math.min(400 * ApplicationInfo.ratio, warning.parent.width * 0.7)
         height: warning.parent.height * 0.8
         fontSize: smallSize

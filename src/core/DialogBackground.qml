@@ -150,7 +150,7 @@ Rectangle {
                     anchors.margins: parent.anchors.margins
                     fontSize: regularSize
                     wrapMode: TextEdit.Wrap
-                    textFormat: TextEdit.RichText
+                    textFormat: Text.RichText
                     readonly property string instructionStyle: "<head><style>A {color: #191919;}</style></head>"
                 }
             }

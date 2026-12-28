@@ -129,6 +129,7 @@ Item {
         minimumPixelSize: 7
         wrapMode: Text.WordWrap
         fontSizeMode: Text.Fit
+        textFormat: Text.StyledText
         text: message.index != -1 && message.intro.count != 0 ? message.intro.get(parent.index).text : ""
     }
 

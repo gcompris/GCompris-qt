@@ -120,6 +120,7 @@ Item {
         horizontalAlignment: isLeftToRightLocale ? Text.AlignLeft : Text.AlignRight
         verticalAlignment: Text.AlignVCenter
         wrapMode: Text.WordWrap
+        textFormat: Text.StyledText
         readonly property bool isLeftToRightLocale: Core.isLeftToRightLocale(ApplicationSettings.locale)
     }
 

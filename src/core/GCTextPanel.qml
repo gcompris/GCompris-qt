@@ -61,6 +61,8 @@ Rectangle {
      */
     property alias textItem: textItem
 
+    property alias textFormat: textItem.textFormat
+
     visible: hideIfEmpty ? (textItem.text != "") : true
     width: textItem.contentWidth + GCStyle.baseMargins * 2
     height: fixedHeight ? panelHeight : textItem.contentHeight + GCStyle.baseMargins

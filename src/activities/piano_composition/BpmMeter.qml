@@ -52,6 +52,7 @@ Item {
         fontSizeMode: Text.Fit
         fontSize: smallSize
         minimumPointSize: 5
+        textFormat: Text.StyledText
     }
     Item {
         id: bpmDown

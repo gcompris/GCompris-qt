@@ -94,6 +94,7 @@ ActivityBase {
             anchors.horizontalCenter: parent.horizontalCenter
             anchors.top: parent.top
             anchors.topMargin: GCStyle.baseMargins
+            textFormat: Text.StyledText
         }
 
         ListModel {
