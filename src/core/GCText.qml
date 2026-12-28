@@ -119,4 +119,5 @@ Text {
     font.capitalization: ApplicationSettings.fontCapitalization
     font.letterSpacing: ApplicationSettings.fontLetterSpacing
     color: GCStyle.darkerText
+    textFormat: Text.PlainText
 }
