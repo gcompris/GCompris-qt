@@ -15,7 +15,7 @@ Flow {
     id: gridContainer
     // color needs to be in hex format with lowercase for comparison checks to work
     readonly property string selectedColor: "#80ffffff"
-    readonly property string unselectedColor: "#00000000"
+    readonly property string unselectedColor: "#01000000"
     property double layoutWidth: 10
     property double layoutHeight: 10
     property double gridItemHeight: 1
