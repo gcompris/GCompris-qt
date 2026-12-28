@@ -25,7 +25,7 @@ Item {
         id: itemBody
         target: item
         world: physicsWorld
-        active: item.visible
+        enabled: item.visible
         
         fixtures: Box {
             id: itemFixture
