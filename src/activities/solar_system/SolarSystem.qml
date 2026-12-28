@@ -105,7 +105,7 @@ ActivityBase {
                     Activity.showQuizScreen(planetView.currentIndex);
                 }
             } else {
-                if(mainQuizScreen.blockAnswerButtons) {
+                if(mainQuizScreen.blockAnswerButtons || solarSystemImageHint.visible) {
                     return;
                 }
                 if(event.key === Qt.Key_Down || event.key === Qt.Key_Right) {
