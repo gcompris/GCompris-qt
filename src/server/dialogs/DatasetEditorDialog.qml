@@ -289,6 +289,7 @@ Popup {
                 wrapMode: Text.Wrap
                 color: Style.selectedPalette.text
                 font.pixelSize: Style.textSize
+                textFormat: Text.StyledText
             }
         }
 
