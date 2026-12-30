@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-21 16:56+0300\n"
+"PO-Revision-Date: 2026-12-29 22:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -4419,7 +4419,7 @@ msgstr ""
 "oyuncu koyu renk taşları, diğeri ise açık renk taşları alır. Oyuncular "
 "sırayla hamle yaparlar. Bir oyuncu, rakibinin taşını oynatamaz. Bir hareket, "
 "bir taşı köşelemesine bitişikteki boş bir kareye hareket ettirmekten "
-"oluşur. \n"
+"oluşur.\n"
 "Bitişik karede rakibin taşı varsa ve hemen arkasındaki kare boşsa taş "
 "üstünden atlanarak ele geçirilebilir (ve taş oyundan çıkarılabilir)..\n"
 "Yalnızca tahtadaki koyu renkli kareler kullanılabilir. Bir taş yalnızca "
@@ -4427,7 +4427,7 @@ msgstr ""
 "kalmayan veya engellendiğinden hareket edemeyen oyuncu, oyunu kaybeder.\n"
 "Bir kişi krallar sırasına (en uzakta sondaki sıra) geçerse kral olur ve "
 "taşın üstüne bir taş daha koyularak işaretlenir. Geriye doğru hareket etme "
-"özelliği de dahil ek güçler edinir. Bir kralın yakalayabileceği çapraz bir "
+"özelliği de dâhil ek güçler edinir. Bir kralın yakalayabileceği çapraz bir "
 "parça varsa, köşegen boyunca istediği mesafeyi kat edebilir ve hemen "
 "ötesinde boş olan karelerden birine atlayarak rakibinin taşını alabilir."
 
@@ -4504,13 +4504,13 @@ msgstr ""
 "bir taşı köşelemesine bitişikteki boş bir kareye hareket ettirmekten "
 "oluşur. \n"
 "Bitişik karede rakibin taşı varsa ve hemen arkasındaki kare boşsa taş "
-"üstünden atlanarak ele geçirilebilir (ve taş oyundan çıkarılabilir)..\n"
+"üstünden atlanarak ele geçirilebilir (ve taş oyundan çıkarılabilir).\n"
 "Yalnızca tahtadaki koyu renkli kareler kullanılabilir. Bir taş yalnızca "
 "çapraz ve boş olan kareye hareket ettirilebilir. Taşı almak zorunludur. Taşı "
 "kalmayan veya engellendiğinden hareket edemeyen oyuncu, oyunu kaybeder.\n"
 "Bir kişi krallar sırasına (en uzakta sondaki sıra) geçerse kral olur ve "
 "taşın üstüne bir taş daha koyularak işaretlenir. Geriye doğru hareket etme "
-"özelliği de dahil ek güçler edinir. Bir kralın yakalayabileceği çapraz bir "
+"özelliği de dâhil ek güçler edinir. Bir kralın yakalayabileceği çapraz bir "
 "parça varsa, köşegen boyunca istediği mesafeyi kat edebilir ve hemen "
 "ötesinde boş olan karelerden birine atlayarak rakibinin taşını alabilir.\n"
 
@@ -8458,9 +8458,9 @@ msgid ""
 "“houses on the river, churches on the houses, rocks on the churches, castle "
 "on the rock”."
 msgstr ""
-"Cahors’dan karayoluyla gelirken, Rocamadour aniden Alzou kanyonunun "
+"Cahors’dan kara yoluyla gelirken, Rocamadour aniden Alzou kanyonunun "
 "üstündeki uçuruma karşı tutunamıyor gibi gözüküyor. Avrupa’nın en ünlü "
-"kasabalarından biri olan Rocamadour, ilk bakışta yerçekimi kanunlarına "
+"kasabalarından biri olan Rocamadour, ilk bakışta yer çekimi kanunlarına "
 "meydan okuyor gibidir. İncil’in baş döndürücü Kalesi, eski bir yerli "
 "deyişiyle şu şekilde özetlenebilir: ırmak evleri, evler üzerindeki "
 "kiliseler, kiliselerdeki kayalar, kayadaki kale”."
@@ -8864,7 +8864,7 @@ msgstr ""
 "Nation’ın bir parçasıdır. Yaklaşık 84000 dönümlük bir dizi önemli erken "
 "Kızılderili alanı korunmuştur. Parkland ve Canyon de Chelly, kanyon "
 "tabanının dibinden ürkütücü bir şekilde yükselen 800 ayak uzunluğunda bir "
-"kumtaşı sivri olan Spider Rock da dahil olmak üzere bir dizi güneybatı "
+"kumtaşı sivri olan Spider Rock da dâhil olmak üzere bir dizi güneybatı "
 "jeolojik oluşumunu sunar."
 
 #: activities/explore_monuments/resource/board/board5.qml:95
@@ -9321,7 +9321,7 @@ msgstr ""
 "Yapımına 1173 yılında başlanan kulenin inşası yaklaşık 200 yıl sürmüş ve bu "
 "süre zarfında eğimini dengelemek için çaba sarf edilmiştir. Yaklaşık 56 "
 "metre (183 feet) uzunluğundaki kulenin Romanesk tasarımı, karmaşık oyma "
-"sütunlar ve kemerlerle süslenmiş bir çan odası da dahil olmak üzere sekiz "
+"sütunlar ve kemerlerle süslenmiş bir çan odası da dâhil olmak üzere sekiz "
 "kata sahiptir. UNESCO Dünya Mirası Listesi’nde yer alan kule, dayanıklılık "
 "ve yaratıcılığın sembolü olmayı sürdürmektedir."
 
@@ -10051,7 +10051,7 @@ msgid ""
 "parties."
 msgstr ""
 "Mariachi ünlü bir Meksika müziği türüdür. Gitar, trompet ve keman ön plana "
-"çıkar. Bu gruplar, düğünler ve partiler de dahil olmak üzere birçok yerde "
+"çıkar. Bu gruplar, düğünler ve partiler de dâhil olmak üzere birçok yerde "
 "çalarlar."
 
 #: activities/explore_world_music/resource/board/board1.qml:104
@@ -15924,13 +15924,13 @@ msgstr "Sağ ve Sol oklar: Dolaş"
 #: activities/gravity/ActivityInfo.qml:19
 msgctxt "ActivityInfo|"
 msgid "Gravity"
-msgstr "Yerçekimi"
+msgstr "Yer Çekimi"
 
 #. Help title
 #: activities/gravity/ActivityInfo.qml:21
 msgctxt "ActivityInfo|"
 msgid "Introduction to the concept of gravity."
-msgstr "Yerçekimi kavramına giriş."
+msgstr "Yer çekimi kavramına giriş."
 
 #. Help goal
 #: activities/gravity/ActivityInfo.qml:24
@@ -15951,8 +15951,8 @@ msgid ""
 "gravity force."
 msgstr ""
 "Uzay gemisini sol ve sağ düğmelerle veya taşınabilir aygıtlar için ekrandaki "
-"düğmelerle hareket ettir. Ekranın merkezine yakın durmaya çalış ve yerçekimi "
-"kuvvetini gösteren okun boyutuna ve yönüne bakarak tahmin et."
+"düğmelerle hareket ettir. Ekranın merkezine yakın durmaya çalış ve yer "
+"çekimi kuvvetini gösteren okun boyutuna ve yönüne bakarak tahmin et."
 
 #: activities/gravity/ActivityInfo.qml:29
 msgctxt "ActivityInfo|"
@@ -15967,8 +15967,8 @@ msgid ""
 "dependent upon the mass of both objects and inversely proportional to the "
 "square of the distance between their centers."
 msgstr ""
-"Yerçekimi evrenseldir ve Newton’un evrensel çekim yasası yerçekimini "
-"dünyanın ötesine taşır. Bu yerçekimi çekim kuvveti, her iki nesnenin "
+"Yer çekimi evrenseldir ve Newton’un evrensel çekim yasası yer çekimini "
+"dünyanın ötesine taşır. Bu yer çekimi çekim kuvveti, her iki nesnenin "
 "kütlesine doğrudan bağlıdır ve merkezleri arasındaki mesafenin karesiyle "
 "ters orantılıdır."
 
@@ -15979,8 +15979,8 @@ msgid ""
 "interacting objects, more massive objects will attract each other with a "
 "greater gravitational force."
 msgstr ""
-"Yerçekimi kuvveti, etkileşen her iki nesnenin kütlesiyle doğru orantılı "
-"olduğundan, daha büyük nesneler, daha büyük bir yerçekimi kuvveti ile "
+"Yer çekimi kuvveti, etkileşen her iki nesnenin kütlesiyle doğru orantılı "
+"olduğundan, daha büyük nesneler, daha büyük bir yer çekimi kuvveti ile "
 "birbirlerini çekecektir."
 
 #: activities/gravity/Gravity.qml:240
@@ -15991,7 +15991,7 @@ msgid ""
 "gravitational force."
 msgstr ""
 "Ancak bu kuvvet, etkileşen iki nesne arasındaki mesafenin karesiyle ters "
-"orantılı olduğundan, daha fazla mesafe, daha zayıf yerçekimi kuvveti ile "
+"orantılı olduğundan, daha fazla mesafe, daha zayıf yer çekimi kuvveti ile "
 "sonuçlanacaktır."
 
 #: activities/gravity/Gravity.qml:243
@@ -17012,7 +17012,7 @@ msgstr "Uzay gemisini yeşil iniş alanına yönlendir."
 #: activities/land_safe/ActivityInfo.qml:20
 msgctxt "ActivityInfo|"
 msgid "Understand the acceleration caused by the gravity."
-msgstr "Yerçekimin neden olduğu ivmeyi anlamaya çalış."
+msgstr "Yer çekimin neden olduğu ivmeyi anlamaya çalış."
 
 #. Help manual
 #: activities/land_safe/ActivityInfo.qml:23
@@ -17024,7 +17024,7 @@ msgid ""
 "every planet the acceleration will differ and as the spaceship comes closer "
 "and closer to the planet the acceleration increases."
 msgstr ""
-"Uzay gemisinin yaşadığı yerçekimin neden olduğu ivme, gezegenin kütlesi ile "
+"Uzay gemisinin yaşadığı yer çekimin neden olduğu ivme, gezegenin kütlesi ile "
 "doğru orantılıdır ve gezegenin merkezinden uzaklığın karesiyle ters "
 "orantılıdır. Böylece, her gezegende ivme farklı olacak ve uzay gemisi "
 "gezegene yaklaştıkça ivme artacaktır."
@@ -17065,8 +17065,8 @@ msgid ""
 "the lower red area it's lower, and on the blue baseline in the yellow middle "
 "area the two forces cancel each other out."
 msgstr ""
-"Sağ kenardaki ivmeölçer, yerçekimi kuvveti dahil roketinin genel dikey "
-"ivmesini gösterir. İvmeölçerin üst yeşil alanında ivmen yerçekimi "
+"Sağ kenardaki ivmeölçer, yer çekimi kuvveti dâhil roketinin genel dikey "
+"ivmesini gösterir. İvmeölçerin üst yeşil alanında ivmen yer çekimi "
 "kuvvetinden daha yüksektir, alt kırmızı alanda daha düşüktür ve sarı orta "
 "alandaki mavi taban çizgisinde iki kuvvet birbirini iptal eder."
 
@@ -17112,7 +17112,7 @@ msgstr "İvmelenme: %1"
 #, qt-format
 msgctxt "LandSafe|"
 msgid "Gravity: %1"
-msgstr "Yerçekimi: %1"
+msgstr "Yer çekimi: %1"
 
 #: activities/land_safe/resource/1/Data.qml:13
 msgctxt "Data|"
@@ -20761,7 +20761,7 @@ msgstr ""
 #: activities/money_back_cents/ActivityInfo.qml:15
 msgctxt "ActivityInfo|"
 msgid "Give Tux his change, including cents"
-msgstr "Tux’a para üstünü ver, kuruşlar dahil"
+msgstr "Tux’a para üstünü ver, kuruşlar dâhil"
 
 #. Help goal
 #: activities/money_back_cents/ActivityInfo.qml:20
@@ -20780,7 +20780,7 @@ msgstr "Kuruşlu para"
 #: activities/money_cents/ActivityInfo.qml:17
 msgctxt "ActivityInfo|"
 msgid "Practice money usage including cents."
-msgstr "Kuruşlar dahil para kullanma egzersizi yap."
+msgstr "Kuruşlar dâhil para kullanma egzersizi yap."
 
 #. Help manual
 #: activities/money_cents/ActivityInfo.qml:24
@@ -24850,7 +24850,7 @@ msgstr "100 grama kadar dengele."
 #: activities/scalesboard_weight/resource/6/Data.qml:13
 msgctxt "Data|"
 msgid "Balance up to 10 kilograms including grams."
-msgstr "Gramlar dahil 10 kilograma kadar dengele."
+msgstr "Gramlar dâhil 10 kilograma kadar dengele."
 
 #: activities/scalesboard_weight/resource/6/Data.qml:32
 msgctxt "Data|"
@@ -25010,7 +25010,7 @@ msgstr ""
 #: activities/scalesboard_weight_avoirdupois/resource/6/Data.qml:13
 msgctxt "Data|"
 msgid "Balance up to 10 pounds including ounces."
-msgstr "Ons dahil 10 libreye kadar dengele."
+msgstr "Ons dâhil 10 libreye kadar dengele."
 
 #: activities/scalesboard_weight_avoirdupois/resource/6/Data.qml:52
 #: activities/scalesboard_weight_avoirdupois/resource/6/Data.qml:58
@@ -29049,7 +29049,7 @@ msgstr ""
 "><br />KDE, iş birliğine dayalı bir kuruluştur; yönünü veya ürünlerini tek "
 "başına denetleyen bir kuruluş yoktur. Bunun yerine, dünyanın en iyi özgür "
 "yazılımlarını oluşturma ortak ereğine ulaşmak için birlikte çalışıyoruz. Siz "
-"de dahil olmak üzere herkes <a href=\"%2\">katılıp katkıda bulunabilir</a>."
+"de dâhil olmak üzere herkes <a href=\"%2\">katılıp katkıda bulunabilir</a>."
 "<br /><br />KDE topluluğu ve ürettiği yazılımlar hakkında daha fazla bilgi "
 "almak için <a href=\"%2\">%2</a> adresini ziyaret edin.</html>"
 
