@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -3626,7 +3626,7 @@ msgstr "Savienojušies skolēni"
 #: server/views/SettingsView.qml:297
 msgctxt "SettingsView|"
 msgid "Pupils logged in"
-msgstr "Ierakstījušies skolēni"
+msgstr "Pierakstījušies skolēni"
 
 #: server/views/SettingsView.qml:304
 msgctxt "SettingsView|"
