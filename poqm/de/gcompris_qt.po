@@ -14556,7 +14556,7 @@ msgstr "Tuvalu"
 #: activities/geography/resource/board/board14_0.qml:94
 msgctxt "board14_0|"
 msgid "Samoan Islands"
-msgstr "Salomonen"
+msgstr "Samoa-Inseln"
 
 #: activities/geography/resource/board/board14_0.qml:101
 msgctxt "board14_0|"
