@@ -25639,8 +25639,7 @@ msgid ""
 "Michael wants to share 5 pieces of candy equally between 5 of his girl "
 "friends. Can you help him?"
 msgstr ""
-"Michele vuole condividere 20 caramelle equamente con con 5 amiche. Puoi "
-"aiutarlo?"
+"Michele vuole condividere 20 caramelle equamente con 5 amiche. Puoi aiutarlo?"
 
 #: activities/share/resource/1/Data.qml:197
 msgctxt "Data|"
